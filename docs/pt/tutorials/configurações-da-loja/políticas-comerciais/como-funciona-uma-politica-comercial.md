@@ -69,6 +69,6 @@ O excesso de políticas comerciais em um ambiente VTEX faz com que o processo de
 ## Regras de cobrança
 Cada cliente VTEX tem, em seu contrato, valores estabelecidos para a contratação de políticas comerciais adicionais, que têm custo.
 
-> ℹ️ Cada conta VTEX já tem uma política comercial nativa, que não se enquadra nestas regras de cobrança.
-
 Para cada política comercial adicional, é cobrado um valor mensal, seja ela utilizada para integração com marketplaces certificados, parceiros, externos ou VTEX. A cobrança começa a partir da criação da política, mesmo que não haja pedidos sendo realizados.
+
+> ℹ️ Cada conta VTEX já tem uma política comercial nativa, que não se enquadra nestas regras de cobrança.
