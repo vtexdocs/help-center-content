@@ -8,7 +8,7 @@ slugEN: managing-user-access-to-ai-workspace
 locale: pt
 ---
 
-> ℹ️ O AI Workspace está na fase Beta fechado, o que significa que somente clientes selecionados têm acesso a ele no momento. Se já é cliente da VTEX e deseja adotar o AI Workspace em seu negócio, entre em contato com o [Suporte Comercial](https://help.vtex.com/pt/docs/tracks/suporte-comercial).
+> ⚠️ O AI Workspace está na fase Beta fechado, o que significa que somente clientes selecionados têm acesso a ele no momento. Se já é cliente da VTEX e deseja adotar o AI Workspace no seu negócio, entre em contato com o [Suporte Comercial](https://help.vtex.com/pt/docs/tracks/suporte-comercial).
 
 > ℹ️ Esta funcionalidade está disponível apenas para contas que utilizam o AI Workspace. Caso contrário, consulte [Gerenciar usuários administrativos](https://help.vtex.com/pt/docs/tutorials/gerenciar-usuarios-administrativos).
 
@@ -25,7 +25,7 @@ A página apresenta as seguintes informações em uma tabela:
 | Email | Email do usuário administrativo cadastrado no Admin VTEX. |
 | Perfis de acesso | Perfis de acesso associados ao usuário administrativo. |
 | Agentes | Agentes do AI Workspace aos quais o usuário tem acesso. |
-| MFA | Configuração de autenticação multifator (MFA), que pode ter status *Inativo* ou exibir o método configurado (*SMS* ou *Authenticator*). Saiba mais em [Habilitar login por autenticação de 2 fatores](https://help.vtex.com/pt/docs/tutorials/habilitar-login-por-autenticacao-de-2-fatores). |
+| MFA | Configuração de autenticação multifator (MFA), que pode estar com status *Inativo* ou exibir o método configurado (*SMS* ou *Authenticator*). Saiba mais em [Habilitar login por autenticação de 2 fatores](https://help.vtex.com/pt/docs/tutorials/habilitar-login-por-autenticacao-de-2-fatores). |
 
 ## Requisitos
 
@@ -38,7 +38,7 @@ Para gerenciar usuários administrativos, você precisa ter um [perfil de acesso
 
 ## Criar um usuário com acesso ao AI Workspace
 
-Para adicionar um novo usuário e definir seu acesso ao AI Workspace, siga os passos abaixo.
+Para adicionar um novo usuário e definir seu acesso ao AI Workspace, siga os passos abaixo:
 
 1. Na barra superior do Admin VTEX, clique no avatar do seu perfil, marcado pela inicial do seu email, e depois em **Configurações da conta > Usuários**.
 2. Clique em **Novo**.
@@ -47,13 +47,14 @@ Para adicionar um novo usuário e definir seu acesso ao AI Workspace, siga os pa
 5. Na seção **Agentes**, marque os agentes que o usuário poderá acessar.
 
    > ℹ️ Para ver quais recursos cada agente utiliza em nome do usuário, passe o cursor sobre **Recursos** ao lado do agente.
+
 6. Clique em **Criar**.
 
 ![Tela de criação de um novo usuário com a aba AI Workspace selecionada e agentes marcados](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/ai-workspace-e-agentes-beta/gerenciar-acesso-de-usuarios-ao-ai-workspace_2.png)
 
 ## Editar o acesso de um usuário existente
 
-Se for necessário ajustar os agentes disponíveis para um usuário já cadastrado, edite o usuário conforme as instruções a seguir.
+Se for necessário ajustar os agentes disponíveis para um usuário já cadastrado, edite o usuário conforme as instruções a seguir:
 
 1. Na barra superior do Admin VTEX, clique no avatar do seu perfil, marcado pela inicial do seu email, e depois em **Configurações da conta > Usuários**.
 2. Na linha do usuário desejado, clique em **⋮ > Editar**.
@@ -61,6 +62,7 @@ Se for necessário ajustar os agentes disponíveis para um usuário já cadastra
 4. Na seção **Agentes**, marque ou desmarque os agentes conforme necessário.
 
    > ℹ️ Para ver quais recursos cada agente utiliza em nome do usuário, passe o cursor sobre **Recursos** ao lado do agente.
+
 5. Clique em **Salvar**.
 
 ![Tela de edição de um usuário existente com a aba AI Workspace selecionada](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/ai-workspace-e-agentes-beta/gerenciar-acesso-de-usuarios-ao-ai-workspace_3.png)
