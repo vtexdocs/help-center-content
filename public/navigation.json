@@ -46494,6 +46494,21 @@
             },
             {
               "name": {
+                "en": "Delivery option reverts to the cheapest one in split carts when Lean Shipping is enabled",
+                "es": "La opción de envío vuelve a ser la más barata en los carritos divididos cuando se habilita Lean Shipping.",
+                "pt": "A opção de entrega volta a ser a mais barata em carrinhos divididos quando o Envio Simplificado está ativado."
+              },
+              "slug": {
+                "en": "delivery-option-reverts-to-the-cheapest-one-in-split-carts-when-lean-shipping-is-enabled",
+                "es": "la-opcion-de-envio-vuelve-a-ser-la-mas-barata-en-los-carritos-divididos-cuando-se-habilita-lean-shipping",
+                "pt": "a-opcao-de-entrega-volta-a-ser-a-mais-barata-em-carrinhos-divididos-quando-o-envio-simplificado-esta-ativado"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Pickup option does not return selected option if switching between delivery and pickup",
                 "es": "La opción de recogida no muestra la opción seleccionada al cambiar entre entrega y recogida",
                 "pt": "A opção de retirada não retorna a opção selecionada ao alternar entre entrega e retirada"
