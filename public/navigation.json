@@ -27161,6 +27161,21 @@
             },
             {
               "name": {
+                "en": "Intelligent Search: Semantic search",
+                "es": "Intelligent Search: Búsqueda semántica",
+                "pt": "Intelligent Search: Busca semântica"
+              },
+              "slug": {
+                "en": "intelligent-search-semantic-search",
+                "es": "intelligent-search-busqueda-semantica",
+                "pt": "intelligent-search-busca-semantica"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "VTEX Intelligent Search: Multilanguage settings",
                 "es": "VTEX Intelligent Search: configuración Multidioma",
                 "pt": "VTEX Intelligent Search: configurações Multi-idioma"
@@ -37247,37 +37262,6 @@
                     "en": "data-insights-agent",
                     "es": "data-insights-agent",
                     "pt": "data-insights-agent"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                }
-              ]
-            },
-            {
-              "name": {
-                "en": "Intelligent Search Beta",
-                "es": "Intelligent Search Beta",
-                "pt": "Intelligent Search Beta"
-              },
-              "slug": {
-                "en": "intelligent-search-beta-subcategory",
-                "es": "intelligent-search-beta-subcategoria",
-                "pt": "intelligent-search-beta-subcategoria"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "Intelligent Search: Semantic search (Beta)",
-                    "es": "Intelligent Search: Búsqueda semántica (beta)",
-                    "pt": "Intelligent Search: Busca semântica (Beta)"
-                  },
-                  "slug": {
-                    "en": "intelligent-search-semantic-search-beta",
-                    "es": "intelligent-search-busqueda-semantica-beta",
-                    "pt": "intelligent-search-busca-semantica-beta"
                   },
                   "origin": "",
                   "type": "markdown",
