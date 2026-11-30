@@ -27161,6 +27161,21 @@
             },
             {
               "name": {
+                "en": "Intelligent Search: Semantic search",
+                "es": "Intelligent Search: Búsqueda semántica",
+                "pt": "Intelligent Search: Busca semântica"
+              },
+              "slug": {
+                "en": "intelligent-search-semantic-search",
+                "es": "intelligent-search-busqueda-semantica",
+                "pt": "intelligent-search-busca-semantica"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "VTEX Intelligent Search: Multilanguage settings",
                 "es": "VTEX Intelligent Search: configuración Multidioma",
                 "pt": "VTEX Intelligent Search: configurações Multi-idioma"
@@ -37256,37 +37271,6 @@
             },
             {
               "name": {
-                "en": "Intelligent Search Beta",
-                "es": "Intelligent Search Beta",
-                "pt": "Intelligent Search Beta"
-              },
-              "slug": {
-                "en": "intelligent-search-beta-subcategory",
-                "es": "intelligent-search-beta-subcategoria",
-                "pt": "intelligent-search-beta-subcategoria"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "Intelligent Search: Semantic search (Beta)",
-                    "es": "Intelligent Search: Búsqueda semántica (beta)",
-                    "pt": "Intelligent Search: Busca semântica (Beta)"
-                  },
-                  "slug": {
-                    "en": "intelligent-search-semantic-search-beta",
-                    "es": "intelligent-search-busqueda-semantica-beta",
-                    "pt": "intelligent-search-busca-semantica-beta"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                }
-              ]
-            },
-            {
-              "name": {
                 "en": "Product Recommendations Beta",
                 "es": "Recomendaciones de productos Beta",
                 "pt": "Recomendações de produtos Beta"
@@ -46487,6 +46471,21 @@
                 "en": "scheduled-delivery-option-does-not-appear-in-the-cart-if-lean-shipping-is-disabled-and-the-item-has-both-type-of-deliveries",
                 "es": "la-opcion-de-entrega-programada-no-aparece-en-el-carrito-si-el-envio-lean-esta-desactivado-y-el-articulo-ofrece-ambos-tipos-de-entrega",
                 "pt": "a-opcao-de-entrega-programada-nao-aparece-no-carrinho-se-o-envio-simplificado-estiver-desativado-e-o-item-tiver-os-dois-tipos-de-entrega"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Delivery option reverts to the cheapest one in split carts when Lean Shipping is enabled",
+                "es": "La opción de envío vuelve a ser la más barata en los carritos divididos cuando se habilita Lean Shipping.",
+                "pt": "A opção de entrega volta a ser a mais barata em carrinhos divididos quando o Envio Simplificado está ativado."
+              },
+              "slug": {
+                "en": "delivery-option-reverts-to-the-cheapest-one-in-split-carts-when-lean-shipping-is-enabled",
+                "es": "la-opcion-de-envio-vuelve-a-ser-la-mas-barata-en-los-carritos-divididos-cuando-se-habilita-lean-shipping",
+                "pt": "a-opcao-de-entrega-volta-a-ser-a-mais-barata-em-carrinhos-divididos-quando-o-envio-simplificado-esta-ativado"
               },
               "origin": "",
               "type": "markdown",
