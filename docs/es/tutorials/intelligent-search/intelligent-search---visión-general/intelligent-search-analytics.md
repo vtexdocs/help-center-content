@@ -15,6 +15,8 @@ locale: es
 subcategoryId: l3DubpOCHBfKyF2ueg2Vs
 ---
 
+> ℹ️ Este artículo se refiere a la versión anterior de la página **Analytics de la búsqueda**. Una nueva versión está en fase Beta cerrada, con acceso restringido a clientes seleccionados. Para más información, consulta [Analytics de la búsqueda (Beta)](https://help.vtex.com/es/docs/tutorials/analytics-de-la-busqueda).
+
 **Analytics** es una pantalla en el VTEX Intelligent Search que organiza los datos relacionados con las búsquedas realizadas en la tienda y permite exportar esos datos en un archivo .csv.
 
 Con esta información, podrá ver el desempeño de los resultados de la búsqueda y de los términos de búsqueda de [Autocomplete](/es/tracks/vtex-intelligent-search--19wrbB7nEQcmwzDPl1l4Cb/4gXFsEWjF7QF7UtI2GAvhL?&utm_source=autocomplete) y realizar acciones para mejorar el rendimiento, como configurar una redirección o registrar un nuevo sinónimo.
