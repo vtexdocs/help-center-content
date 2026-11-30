@@ -71498,6 +71498,21 @@
             },
             {
               "name": {
+                "en": "Facebook Out-of-stock products appear incomplete in the Facebook catalog",
+                "es": "Facebook Los productos agotados aparecen incompletos en el catálogo de Facebook.",
+                "pt": "Facebook Produtos fora de estoque aparecem incompletos no catálogo do Facebook"
+              },
+              "slug": {
+                "en": "facebook-outofstock-products-appear-incomplete-in-the-facebook-catalog",
+                "es": "facebook-los-productos-agotados-aparecen-incompletos-en-el-catalogo-de-facebook",
+                "pt": "facebook-produtos-fora-de-estoque-aparecem-incompletos-no-catalogo-do-facebook"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "FBE PLP/PDP images intermittently fail to load when Meta",
                 "es": "FBE Las imágenes PLP/PDP fallan intermitentemente al cargarse cuando Meta",
                 "pt": "FBE Imagens PLP/PDP falham intermitentemente ao carregar o Meta"
