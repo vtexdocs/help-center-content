@@ -34450,9 +34450,9 @@
                   "children": [
                     {
                       "name": {
-                        "en": "How to set up B2B with VTEX",
-                        "es": "Configurar B2B en VTEX",
-                        "pt": "Configurar B2B na VTEX"
+                        "en": "How to set up B2B with VTEX (B2B Suite)",
+                        "es": "Configurar B2B en VTEX (B2B Suite)",
+                        "pt": "Configurar B2B na VTEX (B2B Suite)"
                       },
                       "slug": {
                         "en": "setting-up-b2b-on-vtex",
