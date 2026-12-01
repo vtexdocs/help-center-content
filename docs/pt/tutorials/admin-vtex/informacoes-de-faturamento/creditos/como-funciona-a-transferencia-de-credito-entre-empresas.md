@@ -43,20 +43,20 @@ Você escolhe o valor e não precisa de aprovação. Porém, só pode transferir
 
 ## Prazo para abater a fatura
 
-O crédito aparece na página **Créditos** conforme os clientes da empresa pagam ao longo do mês. Você pode transferi-lo assim que ele aparece.
+O crédito aparece na página **Créditos** à medida que a empresa paga as faturas da VTEX ao longo do mês. Você pode transferi-lo assim que ele aparece.
 
 A VTEX gera a fatura no primeiro dia do mês seguinte, e o crédito que a empresa tem nesse momento abate a cobrança de Master Data. Por isso:
 
 - Uma transferência só abate a fatura se o crédito chegar à empresa de destino antes de a VTEX gerar a fatura.
 - Uma transferência posterior não altera a fatura que a VTEX já gerou. Ela vale a partir da fatura seguinte.
 
-> ℹ️ Quando os clientes realizam pagamentos nos últimos dias do mês, você pode não ter tempo hábil para transferir o crédito antes de a VTEX gerar a fatura.
+> ℹ️ Quando a empresa paga as faturas da VTEX nos últimos dias do mês, você pode não ter tempo hábil para transferir o crédito antes de a VTEX gerar a fatura.
 
 ## Como a transferência aparece no extrato
 
 Cada transferência gera duas entradas no **Extrato de crédito**, uma em cada empresa:
 
 - **Empresa de origem:** mostra a transferência enviada para a empresa de destino, com valor, data e quem a realizou.
-- **Empresa de destino:** mostra a transferência recebida da empresa de origem, com valor, data e quem a realizou. Quando uma integração faz a transferência, o extrato mostra a chave de API (appKey) no lugar do email.
+- **Empresa de destino:** mostra a transferência recebida da empresa de origem, com valor, data e quem a realizou. Quando uma integração faz a transferência, o extrato mostra a chave de aplicação (`appKey`) no lugar do email.
 
 Cada empresa vê apenas a sua própria entrada. Para saber como consultar o extrato, veja [Consultar carteira de crédito](/pt/docs/tutorials/consultar-carteira-de-credito).
