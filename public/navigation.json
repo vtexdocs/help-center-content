@@ -25,6 +25,37 @@
           "children": [
             {
               "name": {
+                "en": "December",
+                "es": "Diciembre",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "2026-december",
+                "es": "2026-diciembre",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Indeva: Deprecation of the Lista da Vez app",
+                    "es": "Indeva: Descontinuación de la aplicación Lista da Vez",
+                    "pt": "Indeva: Descontinuação do aplicativo Lista da Vez"
+                  },
+                  "slug": {
+                    "en": "2026-12-01-indeva-lista-da-vez-app-deprecation",
+                    "es": "2026-12-01-descontinuacion-de-la-aplicacion-indeva-lista-da-vez",
+                    "pt": "2026-12-01-descontinuacao-do-aplicativo-indeva-lista-da-vez"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
@@ -37,21 +68,6 @@
               "origin": "",
               "type": "category",
               "children": [
-                {
-                  "name": {
-                    "en": "Indeva: Deprecation of the Lista da Vez app",
-                    "es": "Indeva: Descontinuación de la aplicación Lista da Vez",
-                    "pt": "Indeva: Descontinuação do aplicativo Lista da Vez"
-                  },
-                  "slug": {
-                    "en": "2026-11-25-indeva-lista-da-vez-app-deprecation",
-                    "es": "2026-11-25-descontinuacion-de-la-aplicacion-indeva-lista-da-vez",
-                    "pt": "2026-11-25-descontinuacao-do-aplicativo-indeva-lista-da-vez"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                },
                 {
                   "name": {
                     "en": "Desk Copilot: suggestions for human representatives in Live Desk",
@@ -41433,12 +41449,12 @@
             {
               "name": {
                 "en": "Insert SKU File API doesnt accept URLs from servers that require \"User-Agent\" header",
-                "es": "La API de inserción de archivos SKU no acepta URL de servidores que requieran el encabezado \"User-Agent\".",
-                "pt": "A API Insert SKU File não aceita URLs de servidores que exigem o cabeçalho \"User-Agent\""
+                "es": "La API Insertar archivo SKU no acepta URL de servidores que requieren el encabezado \"User-Agent\".",
+                "pt": "A API Insert SKU File não aceita URLs de servidores que exigem o cabeçalho \"User-Agent\"."
               },
               "slug": {
                 "en": "insert-sku-file-api-doesnt-accept-urls-from-servers-that-require-useragent-header",
-                "es": "la-api-de-insercion-de-archivos-sku-no-acepta-url-de-servidores-que-requieran-el-encabezado-useragent",
+                "es": "la-api-insertar-archivo-sku-no-acepta-url-de-servidores-que-requieren-el-encabezado-useragent",
                 "pt": "a-api-insert-sku-file-nao-aceita-urls-de-servidores-que-exigem-o-cabecalho-useragent"
               },
               "origin": "",
@@ -46317,6 +46333,21 @@
                 "en": "scheduled-delivery-option-does-not-appear-in-the-cart-if-lean-shipping-is-disabled-and-the-item-has-both-type-of-deliveries",
                 "es": "la-opcion-de-entrega-programada-no-aparece-en-el-carrito-si-el-envio-lean-esta-desactivado-y-el-articulo-ofrece-ambos-tipos-de-entrega",
                 "pt": "a-opcao-de-entrega-programada-nao-aparece-no-carrinho-se-o-envio-simplificado-estiver-desativado-e-o-item-tiver-os-dois-tipos-de-entrega"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Delivery option reverts to the cheapest one in split carts when Lean Shipping is enabled",
+                "es": "La opción de envío vuelve a ser la más barata en los carritos divididos cuando se habilita Lean Shipping.",
+                "pt": "A opção de entrega volta a ser a mais barata em carrinhos divididos quando o Envio Simplificado está ativado."
+              },
+              "slug": {
+                "en": "delivery-option-reverts-to-the-cheapest-one-in-split-carts-when-lean-shipping-is-enabled",
+                "es": "la-opcion-de-envio-vuelve-a-ser-la-mas-barata-en-los-carritos-divididos-cuando-se-habilita-lean-shipping",
+                "pt": "a-opcao-de-entrega-volta-a-ser-a-mais-barata-em-carrinhos-divididos-quando-o-envio-simplificado-esta-ativado"
               },
               "origin": "",
               "type": "markdown",
@@ -69000,6 +69031,21 @@
             },
             {
               "name": {
+                "en": "Failed SSR returns empty 200 cached with normal TTL and shared ETag",
+                "es": "El SSR fallido devuelve un código 200 vacío almacenado en caché con TTL normal y ETag compartido.",
+                "pt": "A falha na SSR retorna um código 200 vazio em cache com TTL normal e ETag compartilhado."
+              },
+              "slug": {
+                "en": "failed-ssr-returns-empty-200-cached-with-normal-ttl-and-shared-etag",
+                "es": "el-ssr-fallido-devuelve-un-codigo-200-vacio-almacenado-en-cache-con-ttl-normal-y-etag-compartido",
+                "pt": "a-falha-na-ssr-retorna-um-codigo-200-vazio-em-cache-com-ttl-normal-e-etag-compartilhado"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Telesales impersonation fails for specific customers in unified Profile System stores",
                 "es": "La suplantación de identidad en las ventas telefónicas falla para clientes específicos en las tiendas del sistema de perfiles unificado.",
                 "pt": "A falsificação de identidade em vendas por telefone falha para clientes específicos em lojas do Sistema de Perfil Unificado"
@@ -71322,6 +71368,21 @@
                 "en": "facebook-review-your-account-permission-on-facebook-error-requires-support-to-remove-the-integration-authentication",
                 "es": "facebook-el-error-revisa-los-permisos-de-tu-cuenta-en-facebook-requiere-asistencia-para-eliminar-la-autenticacion-de-integracion",
                 "pt": "facebook-o-erro-revise-as-permissoes-da-sua-conta-no-facebook-requer-suporte-para-remover-a-autenticacao-de-integracao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Facebook Out-of-stock products appear incomplete in the Facebook catalog",
+                "es": "Facebook Los productos agotados aparecen incompletos en el catálogo de Facebook.",
+                "pt": "Facebook Produtos fora de estoque aparecem incompletos no catálogo do Facebook"
+              },
+              "slug": {
+                "en": "facebook-outofstock-products-appear-incomplete-in-the-facebook-catalog",
+                "es": "facebook-los-productos-agotados-aparecen-incompletos-en-el-catalogo-de-facebook",
+                "pt": "facebook-produtos-fora-de-estoque-aparecem-incompletos-no-catalogo-do-facebook"
               },
               "origin": "",
               "type": "markdown",
