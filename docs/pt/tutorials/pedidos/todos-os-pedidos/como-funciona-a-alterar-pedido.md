@@ -56,7 +56,7 @@ Para mais informações, leia o artigo [Como alterar pedidos](/pt/docs/tutorials
 
 ### Por API
 
-> ℹ️ Por API, a alteração de pedidos não é bloqueada pelo status do pedido. A solicitação é validada de acordo com a alteração, conforme descrito na seção [Restrições](#restrições). Por isso, um pedido em qualquer status pode ser modificado, desde que não se enquadre em nenhuma das restrições.
+> ⚠️ Por API, a alteração de pedidos não é bloqueada pelo status do pedido. Um pedido em qualquer status pode ser alterado, contanto que não tenha restrições próprias da funcionalidade Alterar pedidos. Leia as [características gerais](#caracteristicas-gerais) para entender essas restrições.
 
 Para alterar pedidos, visualizar alterações feitas ou ajustar as configurações de alteração de pedidos por API, você pode usar os endpoints a seguir.
 
@@ -71,19 +71,6 @@ Para alterar pedidos, visualizar alterações feitas ou ajustar as configuraçõ
 
 O histórico de alterações do pedido fica registrado na sua [página de detalhes](/pt/docs/tutorials/pagina-de-detalhes-do-pedido), na seção **Histórico de itens alterados**. Para consultar essa informação por API, utilize o endpoint [Get order modifications history](https://developers.vtex.com/docs/api-reference/orders-api#get-/api/order-system/orders/-changeOrderId-/changes).
 
-#### Restrições
-
-Não é possível modificar um pedido que se enquadre em um dos cenários abaixo:
-
-| Restrição | Descrição |
-|---|---|
-| Pagamento já liquidado | **[CONFIRMAR]** Pedidos com o pagamento já liquidado não podem ser modificados. Verificar se isso invalida o cenário atual do artigo (cartão de crédito + Adyen com reembolso parcial). |
-| Pedidos sem workflow | Pedidos que não têm workflow associado não podem ser modificados. |
-| Chain orders | Pedidos do tipo *chain order* não podem ser modificados. |
-| Pagamento dividido (*split payment*) | **[CONFIRMAR]** Pedidos com [pagamento dividido](/pt/docs/tutorials/split-payment) não podem ser modificados. Isso contradiz a linha atual do artigo sobre marketplaces com mais de um seller e pagamento. |
-| Múltiplos docks | Pedidos com itens em mais de um dock não podem ser modificados. |
-| Pedidos incompletos | Não é possível modificar [pedidos incompletos](/pt/docs/tutorials/understanding-incomplete-orders). |
-
 ## Características gerais
 
 A **Alterar pedidos** possui características específicas, como apresentado na tabela a seguir:
@@ -92,6 +79,7 @@ A **Alterar pedidos** possui características específicas, como apresentado na 
 | --- | --- |
 | Número de alterações do pedido | Não existe um limite para quantas vezes um pedido pode ser alterado. |
 | Pedidos incompletos | Não é possível alterar [pedidos incompletos](/pt/docs/tutorials/entendendo-os-pedidos-incompletos), aqueles que não têm todas as informações necessárias para serem processados pela plataforma VTEX. |
+| Itens já faturados | Pedidos totalmente faturados não podem ser modificados. <br> Em pedidos [parcialmente faturados](/pt/docs/tracks/partial-invoices), é possível modificar os itens que ainda não foram faturados. Por exemplo, em um pedido com os itens A e B em que 1 unidade do item A foi faturada, você pode modificar as demais unidades do item A e o item B inteiro. |
 | Contas franquia | É possível alterar pedidos nos quais o seller é uma conta franquia. |
 | Marketplace VTEX, certificado, parceiro e externo | A funcionalidade Alterar pedidos se comporta da mesma forma nos vários cenários de marketplace na VTEX:<ul><li>É possível alterar pedidos de lojas que atuam tanto como seller VTEX quanto como [marketplace VTEX](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#ser-um-marketplace-vtex).</li><li>É possível alterar pedidos de [Multilevel Omnichannel Inventory (MOI)](/pt/docs/tutorials/multilevel-omnichannel-inventory) quando são realizados em [marketplaces externos](https://developers.vtex.com/docs/guides/change-orders-multilevel-omnichannel-inventory-external-marketplaces).</li><li>É possível alterar pedidos realizados em [marketplaces certificados](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-marketplaces-certificados) e [marketplaces parceiros](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-marketplaces-parceiros).</li></ul> |
 | Reserva | A [reserva](/pt/docs/tutorials/como-a-reserva-funciona) de itens em cenários de alteração de pedidos é automática. |
