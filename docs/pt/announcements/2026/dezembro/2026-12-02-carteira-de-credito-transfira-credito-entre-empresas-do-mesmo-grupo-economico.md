@@ -1,10 +1,10 @@
 ---
 title: 'Carteira de crédito: transfira crédito entre empresas do mesmo grupo econômico'
-createdAt: 2026-11-30T12:00:00.000Z
-updatedAt: 2026-11-30T12:00:00.000Z
+createdAt: 2026-12-02T00:00:00.000Z
+updatedAt: 2026-12-02T00:00:00.000Z
 contentType: updates
 productTeam: Billing
-slugEN: 2026-11-30-credit-wallet-transfer-credit-between-companies-in-the-same-economic-group
+slugEN: 2026-12-02-credit-wallet-transfer-credit-between-companies-in-the-same-economic-group
 locale: pt
 announcementSynopsisPT: 'Agora você pode transferir parte do saldo da carteira de crédito de uma empresa para outra do mesmo grupo econômico pela página Créditos do Admin VTEX.'
 tags:
