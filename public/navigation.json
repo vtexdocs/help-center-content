@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Credit wallet: transfer credit between companies in the same economic group",
+                    "es": "Cartera de crédito: transfiere crédito entre empresas del mismo grupo económico",
+                    "pt": "Carteira de crédito: transfira crédito entre empresas do mesmo grupo econômico"
+                  },
+                  "slug": {
+                    "en": "2026-12-02-credit-wallet-transfer-credit-between-companies-in-the-same-economic-group",
+                    "es": "2026-12-02-cartera-de-credito-transfiere-credito-entre-empresas-del-mismo-grupo-economico",
+                    "pt": "2026-12-02-carteira-de-credito-transfira-credito-entre-empresas-do-mesmo-grupo-economico"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Indeva: Deprecation of the Lista da Vez app",
                     "es": "Indeva: Descontinuación de la aplicación Lista da Vez",
                     "pt": "Indeva: Descontinuação do aplicativo Lista da Vez"
@@ -68,21 +83,6 @@
               "origin": "",
               "type": "category",
               "children": [
-                {
-                  "name": {
-                    "en": "Credit wallet: transfer credit between companies in the same economic group",
-                    "es": "Cartera de crédito: transfiere crédito entre empresas del mismo grupo económico",
-                    "pt": "Carteira de crédito: transfira crédito entre empresas do mesmo grupo econômico"
-                  },
-                  "slug": {
-                    "en": "2026-11-30-credit-wallet-transfer-credit-between-companies-in-the-same-economic-group",
-                    "es": "2026-11-30-cartera-de-credito-transfiere-credito-entre-empresas-del-mismo-grupo-economico",
-                    "pt": "2026-11-30-carteira-de-credito-transfira-credito-entre-empresas-do-mesmo-grupo-economico"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                },
                 {
                   "name": {
                     "en": "Bid Monitor now available in Open Beta in VTEX Ads",
@@ -17416,7 +17416,7 @@
                       "slug": {
                         "en": "how-credit-transfer-between-companies-works",
                         "es": "como-funciona-la-transferencia-de-credito-entre-empresas",
-                        "pt": "como-funciona-a-transferencia-de-credito"
+                        "pt": "como-funciona-a-transferencia-de-credito-entre-empresas"
                       },
                       "origin": "",
                       "type": "markdown",
