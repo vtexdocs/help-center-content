@@ -30,7 +30,7 @@ La estructura de facturación de VTEX sigue esta jerarquía: **cuenta → empres
 
 Cuando una empresa opera con más de una cuenta en VTEX (por ejemplo, [cuentas franquicia](/es/docs/tutorials/que-es-una-cuenta-franquicia) o entornos adicionales), todas se agrupan en una misma empresa para fines de facturación. Esa empresa recibe una factura consolidada, y el crédito de la cartera de crédito se calcula y se aplica en ese nivel, y no por cuenta individual.
 
-Cada mes VTEX suma lo que le pagaron todas las cuentas de la empresa. La suma va del día 1 al último día del mes. De esa suma VTEX convierte el 2% en el crédito del mes siguiente.
+Por cada factura que paga la empresa — considerando todas las cuentas vinculadas a ella —, VTEX registra un crédito equivalente al 2% del valor pagado. El crédito se acumula a lo largo del mes (del día 1 al último día) y el total acumulado puede usarse en la factura del mes siguiente.
 
 > ⚠️ Los pagos de Ads, Professional Services y consultoría en general no se incluyen en esta base de cálculo.
 

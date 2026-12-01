@@ -30,7 +30,7 @@ The VTEX billing structure follows this hierarchy: **account → company → eco
 
 When a company operates with more than one account on VTEX (for example, [franchise accounts](/en/docs/tutorials/what-is-a-franchise-account) or additional environments), all of them are grouped under a single company for billing purposes. This company receives a consolidated invoice, and credit from the credit wallet is calculated and applied at this level, not per individual account.
 
-Every month, VTEX adds up everything the company — meaning all accounts grouped under it — paid to VTEX during the previous month (from the 1st to the last day of the month) and grants a credit equal to 2% of that total in the following month.
+For each invoice the company pays — considering all accounts grouped under it — VTEX records a credit equal to 2% of the amount paid. The credit accumulates throughout the month (from the 1st to the last day) and the accumulated total can be used on the following month's invoice.
 
 > ⚠️ Payments related to Ads, Professional Services, and consulting in general aren't included in this calculation base.
 
