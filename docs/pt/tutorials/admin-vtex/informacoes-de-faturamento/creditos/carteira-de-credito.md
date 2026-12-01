@@ -1,7 +1,7 @@
 ---
 title: 'Carteira de crédito'
 createdAt: '2026-10-08T00:00:00.000Z'
-updatedAt: '2026-11-24T00:00:00.000Z'
+updatedAt: '2026-11-27T00:00:00.000Z'
 contentType: tutorial
 productTeam: Billing
 slugEN: credit-wallet
@@ -28,7 +28,7 @@ A estrutura de faturamento da VTEX segue esta hierarquia: **conta → empresa �
 
 ## Como o crédito é calculado
 
-Quando uma empresa opera com mais de uma conta na VTEX (por exemplo, [contas franquia](/pt/docs/tutorials/o-que-e-conta-franquia) ou ambientes adicionais), todas são agrupadas em uma empresa para fins de faturamento. É essa empresa que recebe uma fatura consolidada, e é nesse nível que o crédito da carteira de crédito é calculado e aplicado, e não por conta individual.
+Quando uma empresa opera com mais de uma conta na VTEX (por exemplo, [contas franquia](/pt/docs/tutorials/o-que-e-conta-franquia) ou ambientes adicionais), todas são agrupadas em uma empresa para fins de faturamento. É essa empresa que recebe uma fatura consolidada, e é neste nível que o crédito da carteira de crédito é calculado e aplicado, e não por conta individual.
 
 Todo mês, a VTEX soma o valor total pago pela empresa — considerando todas as contas vinculadas a ela — ao valor pago no mês anterior (do primeiro ao último dia do mês) e concede, no mês seguinte, um crédito equivalente a 2% desse valor total.
 

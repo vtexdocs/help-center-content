@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-11-30",
   "providers": [
     {
       "name": "55Pay",
@@ -376,7 +376,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-braintree-dcc--3Is3N2MmTldXPa2FtiV8xy",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-braintree-dcc--3Is3N2MmTldXPa2FtiV8xy"
       },
-      "countries": ["BR", "CA", "US"]
+      "countries": ["BR", "CA", "US", "PR"]
     },
     {
       "name": "Braintree-Wallet",
@@ -631,7 +631,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-deuna--5Y4BfCdbQWraZAyoSm0Zzr",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-deuna--5Y4BfCdbQWraZAyoSm0Zzr"
       },
-      "countries": ["CO", "MX"]
+      "countries": ["CO", "MX", "EC"]
     },
     {
       "name": "Digital River V2",
@@ -642,6 +642,16 @@
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-digital-river-v2--5dlXHutd9Ik6vtN3WP7GRP"
       },
       "countries": ["US"]
+    },
+    {
+      "name": "Dimo",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-dimo",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-dimo",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-dimo"
+      },
+      "countries": ["BR"]
     },
     {
       "name": "Dinelco",
@@ -661,7 +671,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-directa",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-directa"
       },
-      "countries": ["US"]
+      "countries": ["US", "EC"]
     },
     {
       "name": "Directo",
@@ -741,7 +751,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-easypay--3xJQqjMIn0ARDI1HcwK88J",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-easypay--3xJQqjMIn0ARDI1HcwK88J"
       },
-      "countries": ["PT"]
+      "countries": ["PT", "ES", "RO"]
     },
     {
       "name": "Ecart Pay",
@@ -1071,7 +1081,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-izipay--7bGGw6A9xidRfaOhOU1Ibd",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-izipay--7bGGw6A9xidRfaOhOU1Ibd"
       },
-      "countries": ["PE", "US"]
+      "countries": ["PE", "US", "EC"]
     },
     {
       "name": "JumboOneClickTBK",
@@ -1101,7 +1111,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-klarnapayments",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-klarnapayments"
       },
-      "countries": ["PT", "MX"]
+      "countries": ["PT", "MX", "AR", "DE", "ES"]
     },
     {
       "name": "K8Bank",
@@ -1311,7 +1321,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-multipago",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-multipago"
       },
-      "countries": ["BO"]
+      "countries": ["BO", "CO"]
     },
     {
       "name": "MSC-Payment",
@@ -1321,7 +1331,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-msc-payment",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-msc-payment"
       },
-      "countries": ["US", "VE"]
+      "countries": ["US", "VE", "EC"]
     },
     {
       "name": "Nave",
@@ -1371,7 +1381,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-niubiz--6rtGmpkdZUw4AjlRcOePRu",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-niubiz--6rtGmpkdZUw4AjlRcOePRu"
       },
-      "countries": ["PE", "US"]
+      "countries": ["PE", "US", "CO"]
     },
     {
       "name": "Nubank (NuPay)",
@@ -1381,7 +1391,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-nupay--4nVjWfJw7PwraBHCoS45tc",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-nupay--4nVjWfJw7PwraBHCoS45tc"
       },
-      "countries": ["BR"]
+      "countries": ["BR", "US"]
     },
     {
       "name": "NuPay",
@@ -1401,7 +1411,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-nuvei--67DjdrpIaZZmhXv9Iwa6Ev",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-nuvei--67DjdrpIaZZmhXv9Iwa6Ev"
       },
-      "countries": ["BR", "CO", "PE"]
+      "countries": ["BR", "CO", "PE", "US"]
     },
     {
       "name": "OderoPay",
@@ -1451,7 +1461,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-pagaleve--3ro5eb99noG7T4QpoQaJI5",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-pagaleve--3ro5eb99noG7T4QpoQaJI5"
       },
-      "countries": ["BR"]
+      "countries": ["BR", "US"]
     },
     {
       "name": "Pagali",
@@ -1531,7 +1541,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-pagoefectivov2--63Raoh7hlWoWbMJOAacfMV",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-pagoefectivov2--63Raoh7hlWoWbMJOAacfMV"
       },
-      "countries": ["PE"]
+      "countries": ["PE", "CO"]
     },
     {
       "name": "PagoExpress",
@@ -1551,7 +1561,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-pagoplux",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-pagoplux"
       },
-      "countries": ["US"]
+      "countries": ["US", "EC"]
     },
     {
       "name": "PagoWebPE",
@@ -1671,7 +1681,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-paymentezv2",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-paymentezv2"
       },
-      "countries": ["CO", "MX", "PE", "US"]
+      "countries": ["CO", "MX", "PE", "US", "EC", "ES", "UY"]
     },
     {
       "name": "PayMee",
@@ -1691,7 +1701,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-paypalcheckout--16hMsDk96fEeIH6n34NA9N",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-paypalcheckout--16hMsDk96fEeIH6n34NA9N"
       },
-      "countries": ["MX", "US"]
+      "countries": ["MX", "US", "EC", "PR", "AR", "CO", "PT", "RO", "VE"]
     },
     {
       "name": "PayPalV2",
@@ -1701,7 +1711,24 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-paypalv2--2nGiQVk3YKvOAu8Zg4RKFr",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-paypalv2--2nGiQVk3YKvOAu8Zg4RKFr"
       },
-      "countries": ["AE", "AT", "BE", "BR", "CA", "GB", "MX", "US"]
+      "countries": [
+        "AE",
+        "AT",
+        "BE",
+        "BR",
+        "CA",
+        "GB",
+        "MX",
+        "US",
+        "DE",
+        "IT",
+        "AR",
+        "EC",
+        "ES",
+        "FR",
+        "IE",
+        "PT"
+      ]
     },
     {
       "name": "PayUv2",
@@ -1711,7 +1738,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-payuv2--7twMgKUZZtJGmR72wS1k3n",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-payuv2--7twMgKUZZtJGmR72wS1k3n"
       },
-      "countries": ["CO", "MX", "PE"]
+      "countries": ["CO", "MX", "PE", "PA", "RO"]
     },
     {
       "name": "Payway",
@@ -1771,7 +1798,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-placetopaylatam--1Xda32LgbEV54wHLzEAFgA",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-placetopaylatam--1Xda32LgbEV54wHLzEAFgA"
       },
-      "countries": ["CO", "US", "UY"]
+      "countries": ["CO", "US", "UY", "EC", "PR", "AR", "PT"]
     },
     {
       "name": "Pideky Escala",
@@ -1844,6 +1871,16 @@
       "countries": ["BO"]
     },
     {
+      "name": "QPayPro",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-qpaypro",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-qpaypro",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-qpaypro"
+      },
+      "countries": ["GT"]
+    },
+    {
       "name": "RedebanConnector",
       "payoutSplit": false,
       "docs": {
@@ -1881,7 +1918,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-safetypayv2--5VBwbJODDKJ6zIW5a23l8V",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-safetypayv2--5VBwbJODDKJ6zIW5a23l8V"
       },
-      "countries": ["CO", "PE", "US"]
+      "countries": ["CO", "PE", "US", "EC"]
     },
     {
       "name": "SafraPay",
@@ -1901,7 +1938,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-scalapay--4AnHnXht5bUDVNJG362DbQ",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-scalapay--4AnHnXht5bUDVNJG362DbQ"
       },
-      "countries": ["IT"]
+      "countries": ["IT", "AR", "ES", "PT"]
     },
     {
       "name": "Serfinsa",
@@ -1951,7 +1988,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-sibs--sNLPtJlAMnDpq40CCPKNo",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-sibs--sNLPtJlAMnDpq40CCPKNo"
       },
-      "countries": ["PT"]
+      "countries": ["PT", "ES"]
     },
     {
       "name": "Sicoob",
@@ -2054,6 +2091,16 @@
       ]
     },
     {
+      "name": "sumas",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-sumas",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-sumas",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-sumas"
+      },
+      "countries": ["CO"]
+    },
+    {
       "name": "SumasPay",
       "payoutSplit": false,
       "docs": {
@@ -2091,7 +2138,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-tilopay--2ZJUBq9WTNvrErhNveaRIs",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-tilopay--2ZJUBq9WTNvrErhNveaRIs"
       },
-      "countries": ["CR", "GT", "HN", "US"]
+      "countries": ["CR", "GT", "HN", "US", "PA", "SV", "MX"]
     },
     {
       "name": "TilopayOnSite",
@@ -2101,7 +2148,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-tilopayonsite",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-tilopayonsite"
       },
-      "countries": ["CR", "DO", "GT", "HN", "NI", "US"]
+      "countries": ["CR", "DO", "GT", "HN", "NI", "US", "PA", "SV"]
     },
     {
       "name": "Tino",
@@ -2319,7 +2366,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-wompi",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-wompi"
       },
-      "countries": ["CO", "GT"]
+      "countries": ["CO", "GT", "MX"]
     },
     {
       "name": "Wompi-Nequi",
@@ -2329,7 +2376,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-wompi-nequi",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-wompi-nequi"
       },
-      "countries": ["CO"]
+      "countries": ["CO", "MX"]
     },
     {
       "name": "Wompi-PSE",
@@ -2352,6 +2399,16 @@
       "countries": ["CO"]
     },
     {
+      "name": "WompiCo",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-wompico",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-wompico",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-wompico"
+      },
+      "countries": ["CO"]
+    },
+    {
       "name": "WompiCoV2",
       "payoutSplit": false,
       "docs": {
@@ -2369,7 +2426,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-worldline-global-online-pay",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-worldline-global-online-pay"
       },
-      "countries": ["NL", "PT", "ES"]
+      "countries": ["NL", "PT", "ES", "IT"]
     },
     {
       "name": "Worldpay-Payments-Via-WPG",
@@ -2411,7 +2468,8 @@
         "NL",
         "PT",
         "SI",
-        "SK"
+        "SK",
+        "US"
       ]
     },
     {
@@ -2432,7 +2490,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-yuno--h7PS0vDJJokqI9axZPNzE",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-yuno--h7PS0vDJJokqI9axZPNzE"
       },
-      "countries": ["BR", "PE", "MX"]
+      "countries": ["BR", "PE", "MX", "EC"]
     },
     {
       "name": "Zoop",
