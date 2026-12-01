@@ -15,7 +15,7 @@ seeAlso:
 
 Puedes transferir parte del saldo de la [cartera de crédito](/es/docs/tutorials/cartera-de-credito) de una empresa a otra del mismo grupo económico desde la página **Créditos** del Admin VTEX. Esto es útil cuando algunas empresas del grupo tienen crédito excedente y otras consumen más [Master Data](/es/docs/tutorials/master-data-es) que el crédito disponible. Para entender la diferencia entre cuenta, empresa y grupo económico, consulta [Estructura de facturación](/es/docs/tutorials/cartera-de-credito#estructura-de-facturación).
 
-En este artículo, aprenderás a transferir crédito entre empresas y a buscar la empresa de destino por el nombre de la cuenta. Para entender las reglas de la transferencia y el plazo para descontar la factura, consulta [Cómo funciona la transferencia de crédito entre empresas](/es/docs/tutorials/como-funciona-la-transferencia-de-credito-entre-empresas).
+En este artículo, aprenderás a transferir crédito entre empresas, incluso buscando la empresa de destino por el nombre de la cuenta. Para entender las reglas de la transferencia y el plazo para descontar la factura, consulta [Cómo funciona la transferencia de crédito entre empresas](/es/docs/tutorials/como-funciona-la-transferencia-de-credito-entre-empresas).
 
 ## Antes de empezar
 
@@ -26,13 +26,6 @@ Antes de iniciar la transferencia, verifica que cumples los siguientes requisito
 
 ## Instrucciones
 
-Esta es una visión general de los pasos:
-
-- [Transferir crédito](#transferir-crédito)
-- [Buscar la empresa de destino por nombre de cuenta](#buscar-la-empresa-de-destino-por-nombre-de-cuenta)
-
-### Transferir crédito
-
 Para transferir crédito de la empresa de origen a otra empresa del grupo económico, sigue las instrucciones a continuación:
 
 1. En el Admin VTEX, haz clic en tu avatar, identificado por la inicial de tu email, en la esquina superior derecha de la pantalla.
@@ -42,10 +35,10 @@ Para transferir crédito de la empresa de origen a otra empresa del grupo econó
    - **Origen:** muestra la empresa de origen, con el saldo disponible. No puedes modificar este campo.
    - **Destino:** en la lista, selecciona la empresa que recibirá el crédito. La lista muestra solo empresas del mismo grupo económico, con el nombre guardado en Billing. Si dos empresas tienen el mismo nombre, el identificador (ID) aparece junto al nombre.
    - **O busca la empresa por el nombre de la cuenta:** si no sabes el nombre de la empresa, pero conoces el nombre de una de sus cuentas, ingresa el nombre de la cuenta en este campo. La pantalla muestra a qué empresa pertenece la cuenta, y esa empresa pasa a ser el destino de la transferencia. Si la cuenta pertenece a la empresa de origen, la pantalla muestra un mensaje que indica que es la misma empresa y no te deja continuar. Si ninguna cuenta del grupo económico coincide con la búsqueda, la pantalla muestra un mensaje que indica que no hay resultados.
+   - **Valor:** ingresa el valor que quieres transferir. Debe ser mayor que cero y hasta el saldo disponible de la empresa de origen.
 
    > ℹ️ El crédito pertenece a la empresa, no a la cuenta. Por eso, la transferencia siempre va a la empresa en su conjunto, incluso cuando la encuentras por el nombre de una cuenta.
-
-   - **Valor:** ingresa el valor que quieres transferir. Debe ser mayor que cero y hasta el saldo disponible de la empresa de origen.
+   
 5. Haz clic en `Continuar`.
 6. Revisa el resumen de la transferencia, que muestra el origen, el destino, el valor y el nuevo saldo de la empresa de origen.
 
@@ -55,7 +48,7 @@ Para transferir crédito de la empresa de origen a otra empresa del grupo econó
 
 La transferencia solo se envía después de que la confirmes. Al concluir la transferencia, el modal muestra el identificador de la transferencia, la empresa de destino y el valor transferido. Al cerrar el modal, el sistema actualiza el **Estado de cuenta de créditos** y el saldo de la empresa de origen.
 
-> ℹ️ El crédito transferido solo descuenta la factura si llega a la empresa de destino antes de que Billing genere la factura, el primer día del mes siguiente. Obtén más información en [Plazo para descontar la factura](/es/docs/tutorials/como-funciona-la-transferencia-de-credito-entre-empresas#plazo-para-descontar-la-factura).
+> ℹ️ El crédito transferido solo descuenta la factura si llega a la empresa de destino antes de que VTEX genere la factura, el primer día del mes siguiente. Obtén más información en [Plazo para descontar la factura](/es/docs/tutorials/como-funciona-la-transferencia-de-credito-entre-empresas#plazo-para-descontar-la-factura).
 
 ## Errores comunes
 

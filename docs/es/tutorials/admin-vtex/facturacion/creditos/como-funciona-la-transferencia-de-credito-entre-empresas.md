@@ -40,16 +40,18 @@ Eliges el valor y no necesitas aprobación. Sin embargo, solo puedes transferir 
 | Vencimiento del crédito recibido | Sigue la política de vencimiento de la empresa de destino. Cada empresa configura su propia política, y no cada crédito. |
 | Efecto sobre el crédito del grupo | La transferencia no crea un conjunto de crédito compartido del grupo económico. Tampoco cambia cómo se genera el crédito ni cómo VTEX lo aplica al cobro de Master Data. Para saber cómo el sistema calcula y usa el crédito, consulta [Cartera de crédito](/es/docs/tutorials/cartera-de-credito). |
 
+> ⚠️ La transferencia no se puede deshacer.
+
 ## Plazo para descontar la factura
 
-El crédito aparece en la página **Créditos** a medida que los clientes de la empresa pagan a lo largo del mes. Puedes transferirlo en cuanto aparece.
+El crédito aparece en la página **Créditos** a medida que la empresa paga las facturas de VTEX a lo largo del mes. Puedes transferirlo en cuanto aparece.
 
 VTEX genera la factura el primer día del mes siguiente, y el crédito que la empresa tiene en ese momento descuenta el cobro de Master Data. Por eso:
 
 - Una transferencia solo descuenta la factura si el crédito llega a la empresa de destino antes de que VTEX genere la factura.
 - Una transferencia posterior no modifica la factura que VTEX ya generó. Se aplica a partir de la factura siguiente.
 
-> ℹ️ Cuando los clientes realizan pagos en los últimos días del mes, es posible que no tengas tiempo suficiente para transferir el crédito antes de que VTEX genere la factura.
+> ℹ️ Cuando la empresa paga las facturas de VTEX en los últimos días del mes, es posible que no tengas tiempo suficiente para transferir el crédito antes de que VTEX genere la factura.
 
 ## Cómo aparece la transferencia en el estado de cuenta de créditos
 
