@@ -1,7 +1,7 @@
 ---
 title: 'Transferir crédito entre empresas do mesmo grupo econômico'
-createdAt: '2026-11-24T00:00:00.000Z'
-updatedAt: '2026-11-24T00:00:00.000Z'
+createdAt: '2026-12-02T00:00:00.000Z'
+updatedAt: '2026-12-02T00:00:00.000Z'
 contentType: tutorial
 productTeam: Billing
 slugEN: transferring-credit-between-companies-in-the-same-economic-group
@@ -21,7 +21,7 @@ Neste artigo, você aprenderá a transferir crédito entre empresas, inclusive b
 Antes de iniciar a transferência, verifique se você atende aos seguintes requisitos:
 
 - **Acesso à página Créditos:** você precisa ter o perfil [Finance](/pt/docs/tutorials/perfis-de-acesso-predefinidos#finance), o perfil [Finance Full Access](/pt/docs/tutorials/perfis-de-acesso-predefinidos#finance-full-access) ou o recurso `View Credits` de [Billing](/pt/docs/tutorials/perfis-de-acesso-predefinidos#billing) vinculado ao seu perfil.
-- **Permissão para transferir:** você precisa ter o recurso `Transfer Credit` de Billing vinculado ao seu perfil e habilitado na empresa de origem. Esse requisito vale para usuários (email) e para chaves de aplicação (`appKey`).
+- **Permissão para transferir:** você precisa ter o recurso `Transfer Credits` de Billing vinculado ao seu perfil e habilitado na empresa de origem. Esse requisito vale para usuários (email) e para chaves de aplicação (`appKey`).
 
 ## Instruções
 
@@ -30,20 +30,20 @@ Para transferir crédito da empresa de origem para outra empresa do grupo econô
 1. No Admin VTEX, clique no seu avatar — identificado pela inicial do seu email — no canto superior direito da tela.
 2. Clique em **Informações de faturamento > Créditos**.
 3. Clique em `Transferir crédito`.
-4. No modal que se abre, preencha os campos:
-   - **Origem:** exibe a empresa de origem, com o saldo disponível. Você não pode alterar este campo.
-   - **Destino:** selecione, na lista, a empresa que receberá o crédito. A lista exibe apenas empresas do mesmo grupo econômico, com o nome cadastrado no Billing. Se duas empresas tiverem o mesmo nome, o identificador (ID) aparece ao lado do nome.
-   - **Ou encontre a empresa pelo nome da conta:** se você não souber o nome da empresa, mas conhecer o nome de uma de suas contas, digite o nome da conta neste campo. A tela informa a qual empresa a conta pertence, e essa empresa passa a ser o destino da transferência. Se a conta pertencer à empresa de origem, a tela informa que é a mesma empresa e não permite continuar. Se nenhuma conta do grupo econômico corresponder à busca, a tela informa que não há resultados.
-   - **Valor:** informe o valor a transferir. Ele deve ser maior que zero e até o saldo disponível da empresa de origem.
+4. No modal que se abre, o campo **Origem** mostra a empresa de origem e o saldo disponível. Você não pode alterar esse campo.
+5. Defina a empresa de destino de uma das formas a seguir:
+   - No campo **Destino**, clique em **Selecione uma empresa** e escolha a empresa que receberá o crédito. A lista exibe apenas empresas do mesmo grupo econômico, com o nome cadastrado no Billing, e não inclui a empresa de origem. Se duas empresas tiverem o mesmo nome, o identificador (ID) aparece ao lado do nome.
+   - Se você não souber o nome da empresa, mas conhecer o nome de uma de suas contas, digite o nome da conta no campo **Ou encontre a empresa pelo nome da conta**. A tela informa a qual empresa a conta pertence, e essa empresa passa a ser o destino da transferência.
 
-   > ℹ️ O crédito pertence à empresa, não à conta. Por isso, a transferência vai sempre para a empresa como um todo, mesmo quando você a encontra pelo nome de uma conta.
+   > ℹ️ Se a conta pertencer à empresa de origem, a tela informa que é a mesma empresa e não permite continuar. Se nenhuma conta do grupo econômico corresponder à busca, a tela informa que não há resultados.
 
-5. Clique em `Continuar`.
-6. Revise o resumo da transferência, que mostra a origem, o destino, o valor e o novo saldo da empresa de origem.
+6. No campo **Valor**, informe o valor a transferir. Ele deve ser maior que zero e até o saldo disponível da empresa de origem.
+7. Clique em `Continuar`.
+8. Revise o resumo da transferência, que mostra a origem, o destino, o valor e o novo saldo da empresa de origem.
 
    > ⚠️ Você não pode desfazer a transferência após confirmá-la. Antes de confirmar, verifique a empresa de destino e o valor.
 
-7. Clique em `Sim, transfira {valor}` para confirmar a transferência. Por exemplo, se você informou **R$ 500** no campo **Valor**, o botão exibe `Sim, transfira R$ 500`.
+9. Clique em `Sim, transfira {valor}` para confirmar a transferência. Por exemplo, se você informou **R$ 500** no campo **Valor**, o botão exibe `Sim, transfira R$ 500`.
 
 O sistema não envia a transferência antes da sua confirmação. Ao concluir a transferência, o modal exibe o identificador da transferência, a empresa de destino e o valor transferido. Ao fechar o modal, o sistema atualiza o extrato e o saldo da empresa de origem.
 
@@ -56,5 +56,5 @@ Se o sistema não concluir a transferência, a tela exibe uma mensagem com o mot
 - **Saldo insuficiente:** o valor é maior que o saldo disponível da empresa de origem. Informe um valor menor.
 - **Empresa de destino fora do grupo econômico ou inexistente:** selecione outra empresa na lista do campo **Destino**.
 - **Valor inválido:** informe um valor maior que zero.
-- **Falta de permissão:** verifique se o seu perfil tem o recurso `Transfer Credit` habilitado na empresa de origem.
+- **Falta de permissão:** verifique se o seu perfil tem o recurso `Transfer Credits` habilitado na empresa de origem.
 - **Transferência duplicada:** a mensagem descreve a transferência já realizada. Consulte o **Extrato de crédito** antes de tentar novamente.

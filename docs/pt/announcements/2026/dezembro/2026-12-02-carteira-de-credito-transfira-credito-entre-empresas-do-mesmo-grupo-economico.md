@@ -34,6 +34,6 @@ Cada empresa gera e usa o crédito da carteira de crédito no próprio nível, e
 
 ## O que precisa ser feito?
 
-Para transferir crédito, você precisa ter a permissão `Transfer Credit` na empresa de origem. Essa regra vale para usuários e para chaves de aplicação (`appKey`).
+Para transferir crédito, você precisa ter a permissão `Transfer Credits` na empresa de origem. Essa regra vale para usuários e para chaves de aplicação (`appKey`).
 
 Para instruções detalhadas, acesse [Transferir crédito entre empresas do mesmo grupo econômico](/pt/docs/tutorials/transferir-credito-entre-empresas-do-mesmo-grupo-economico).
