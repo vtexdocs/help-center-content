@@ -1,5 +1,5 @@
 ---
-title: 'Configurar B2B na VTEX (B2B Suite)'
+title: 'Configurar B2B na VTEX'
 id: tutorials_238
 status: PUBLISHED
 createdAt: 2017-04-27T22:13:02.487Z
@@ -15,7 +15,7 @@ locale: pt
 subcategoryId: 2LrbEY7MFeKqmdfYLBCnfi
 ---
 
-> ⚠️ Esta documentação se aplica apenas ao B2B Suite.
+> ⚠️ Este tutorial é para lojas no [CMS Portal (Legado)](/pt/docs/tracks/cms-portal-legado). Ele restringe o acesso com uma regra condicional na política comercial e as pastas `sistema/401` e `sistema/403` do CMS, sem usar os apps do B2B Suite. Para o B2B Suite, acesse [B2B Suite - Visão geral](/pt/docs/tutorials/b2b-suite-visao-geral). Para o B2B Buyer Portal, acesse [B2B Buyer Portal](/pt/docs/tutorials/b2b-buyer-portal-pt).
 
 B2B (Business to Business) é a sigla utilizada no comércio eletrônico para definir transações comerciais entre empresas. Em outras palavras, é um ambiente onde uma empresa comercializa seus produtos para outras empresas.
 
