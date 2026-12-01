@@ -82,6 +82,16 @@
       "countries": ["BR"]
     },
     {
+      "name": "adyen-payment-provider-v3-v2",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-adyen-payment-provider-v3-v2",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-adyen-payment-provider-v3-v2",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-adyen-payment-provider-v3-v2"
+      },
+      "countries": ["BR", "FR", "US", "NL", "PT", "PL"]
+    },
+    {
       "name": "AdyenV3",
       "payoutSplit": false,
       "docs": {
@@ -167,6 +177,16 @@
         "es": "https://help.vtex.com/es/tutorial/configur-pago-con-ame-digital--4oEhDjLM4uk95X8omwLEG2"
       },
       "countries": ["BR"]
+    },
+    {
+      "name": "Aplazame",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-aplazame",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-aplazame",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-aplazame"
+      },
+      "countries": ["ES"]
     },
     {
       "name": "aplazo",
@@ -327,6 +347,16 @@
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-bellunopagamentos"
       },
       "countries": ["BR"]
+    },
+    {
+      "name": "Belpay",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-belpay",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-belpay",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-belpay"
+      },
+      "countries": ["CO", "PE", "EC"]
     },
     {
       "name": "Bizum",
@@ -497,6 +527,16 @@
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-conekta--7kiAD3SlnABF75xLSL3eSA"
       },
       "countries": ["MX"]
+    },
+    {
+      "name": "Convênios Clamed",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-convenios-clamed",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-convenios-clamed",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-convenios-clamed"
+      },
+      "countries": ["BR"]
     },
     {
       "name": "CrecosCorp",
@@ -822,6 +862,16 @@
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-evopayments--7CxSgoftps0DHsfR8otQMf"
       },
       "countries": ["MX"]
+    },
+    {
+      "name": "FACv2",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-facv2",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-facv2",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-facv2"
+      },
+      "countries": ["CR", "GT", "NI", "SV"]
     },
     {
       "name": "FastPayBrasil",
@@ -2057,6 +2107,16 @@
         "PT",
         "US"
       ]
+    },
+    {
+      "name": "StripeConnector",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-stripeconnector",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-stripeconnector",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-stripeconnector"
+      },
+      "countries": ["AU", "BR", "CH", "GB", "MX", "US"]
     },
     {
       "name": "StripeV2",
