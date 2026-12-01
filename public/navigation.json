@@ -27705,6 +27705,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with adyen-payment-provider-v3-v2",
+                        "es": "Configurar pago con adyen-payment-provider-v3-v2",
+                        "pt": "Configurar pagamento com adyen-payment-provider-v3-v2"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-adyen-payment-provider-v3-v2",
+                        "es": "configurar-pago-con-adyen-payment-provider-v3-v2",
+                        "pt": "configurar-pagamento-com-adyen-payment-provider-v3-v2"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with AdyenV2",
                         "es": "Configurar pago con AdyenV2",
                         "pt": "Configurar pagamento com AdyenV2"
@@ -27743,6 +27758,21 @@
                         "en": "setting-up-payments-with-almacenessi",
                         "es": "configurar-pago-con-almacenessi",
                         "pt": "configurar-pagamento-com-almacenessi"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Aplazame",
+                        "es": "Configurar pago con Aplazame",
+                        "pt": "Configurar pagamento com Aplazame"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-aplazame",
+                        "es": "configurar-pago-con-aplazame",
+                        "pt": "configurar-pagamento-com-aplazame"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -27990,6 +28020,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with Belpay",
+                        "es": "Configurar pago con Belpay",
+                        "pt": "Configurar pagamento com Belpay"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-belpay",
+                        "es": "configurar-pago-con-belpay",
+                        "pt": "configurar-pagamento-com-belpay"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with Bizum",
                         "es": "Configurar pago con Bizum",
                         "pt": "Configurar pagamento com Bizum"
@@ -28223,6 +28268,21 @@
                         "en": "setting-up-payments-with-conekta",
                         "es": "configurar-pago-con-conekta",
                         "pt": "configurar-pagamento-com-conekta"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Convênios Clamed",
+                        "es": "Configurar pago con Convênios Clamed",
+                        "pt": "Configurar pagamento com Convênios Clamed"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-convenios-clamed",
+                        "es": "configurar-pago-con-convenios-clamed",
+                        "pt": "configurar-pagamento-com-convenios-clamed"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28719,6 +28779,21 @@
                         "en": "setting-up-payments-with-evopayments",
                         "es": "configurar-pago-con-evopayments",
                         "pt": "configurar-pagamento-com-evopayments"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with FACv2",
+                        "es": "Configurar pago con FACv2",
+                        "pt": "Configurar pagamento com FACv2"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-facv2",
+                        "es": "configurar-pago-con-facv2",
+                        "pt": "configurar-pagamento-com-facv2"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -30687,6 +30762,21 @@
                         "en": "setting-up-payments-with-stark-bank",
                         "es": "configurar-pago-con-stark-bank",
                         "pt": "configurar-pagamento-com-stark-bank"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with StripeConnector",
+                        "es": "Configurar pago con StripeConnector",
+                        "pt": "Configurar pagamento com StripeConnector"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-stripeconnector",
+                        "es": "configurar-pago-con-stripeconnector",
+                        "pt": "configurar-pagamento-com-stripeconnector"
                       },
                       "origin": "",
                       "type": "markdown",
