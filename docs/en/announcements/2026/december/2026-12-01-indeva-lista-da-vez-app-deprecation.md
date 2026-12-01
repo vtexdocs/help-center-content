@@ -1,10 +1,10 @@
 ---
 title: 'Indeva: Deprecation of the Lista da Vez app'
-createdAt: 2026-11-25T16:00:00.000Z
-updatedAt: 2026-11-25T16:00:00.000Z
+createdAt: 2026-12-01T10:10:00.000Z
+updatedAt: 2026-12-01T10:10:00.000Z
 contentType: updates
 productTeam: Others
-slugEN: 2026-11-25-indeva-lista-da-vez-app-deprecation
+slugEN: 2026-12-01-indeva-lista-da-vez-app-deprecation
 locale: en
 announcementSynopsisEN: 'The Indeva – Lista da Vez app has been deprecated. Migrate to Lista da Vez in VTEX Sales App by December 15, 2026.'
 tags:

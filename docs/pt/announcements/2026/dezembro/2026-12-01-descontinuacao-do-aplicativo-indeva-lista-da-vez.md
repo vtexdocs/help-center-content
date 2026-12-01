@@ -1,10 +1,10 @@
 ---
 title: 'Indeva: Descontinuação do aplicativo Lista da Vez'
-createdAt: 2026-11-25T16:00:00.000Z
-updatedAt: 2026-11-25T16:00:00.000Z
+createdAt: 2026-12-01T10:10:00.000Z
+updatedAt: 2026-12-01T10:10:00.000Z
 contentType: updates
 productTeam: Others
-slugEN: 2026-11-25-indeva-lista-da-vez-app-deprecation
+slugEN: 2026-12-01-indeva-lista-da-vez-app-deprecation
 locale: pt
 announcementSynopsisPT: 'O aplicativo Indeva – Lista da Vez foi descontinuado. Migre para a Lista da Vez no VTEX Sales App até 15 de dezembro de 2026.'
 tags:
