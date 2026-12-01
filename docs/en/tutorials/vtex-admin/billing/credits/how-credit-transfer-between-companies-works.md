@@ -21,7 +21,7 @@ Learn when you can transfer credit, which rules apply, and how a transfer affect
 
 ## Transfer rules
 
-Credit belongs to the company, not to the account. For this reason, a transfer always happens between companies. To understand how accounts, companies, and economic groups relate to each other, see [Credit wallet](/en/docs/tutorials/credit-wallet).
+Credit belongs to the company, not to the account. For this reason, a transfer always happens between companies. To understand how accounts, companies, and economic groups relate to each other, see [Billing structure](/en/docs/tutorials/credit-wallet#billing-structure).
 
 You choose the amount and don't need approval. However, you can only transfer between companies in the same economic group, and you can't reverse the transfer. The following table presents the rules that apply to every credit transfer:
 
@@ -44,14 +44,14 @@ You choose the amount and don't need approval. However, you can only transfer be
 
 ## Deadline to offset the invoice
 
-Credit appears on the **Credits** page as customers of the company make payments throughout the month. You can transfer it as soon as it appears.
+Credit appears on the **Credits** page as the company pays VTEX invoices throughout the month. You can transfer it as soon as it appears.
 
 VTEX generates the invoice on the first day of the following month, and the credit the company has at that moment offsets the Master Data charges. For this reason:
 
 - A transfer only offsets the invoice if the credit reaches the destination company before VTEX generates the invoice.
 - A later transfer doesn't change an invoice that VTEX has already generated. It applies from the next invoice.
 
-> ℹ️ When customers make payments in the last days of the month, you may not have enough time to transfer the credit before VTEX generates the invoice.
+> ℹ️ When the company pays VTEX invoices in the last days of the month, you may not have enough time to transfer the credit before VTEX generates the invoice.
 
 ## How the transfer appears in the credit statement
 

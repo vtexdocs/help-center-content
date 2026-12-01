@@ -13,9 +13,9 @@ seeAlso:
   - "/en/docs/tutorials/checking-credit-wallet"
 ---
 
-You can transfer part of the balance of the [credit wallet](/en/docs/tutorials/credit-wallet) of a company to another company in the same economic group on the **Credits** page in the VTEX Admin. This is useful when some companies in the group have surplus credit and others use more [Master Data](/en/docs/tutorials/master-data) than the credit they have available. To understand the difference between account, company, and economic group, see [Credit wallet](/en/docs/tutorials/credit-wallet).
+You can transfer part of the balance of the [credit wallet](/en/docs/tutorials/credit-wallet) of a company to another company in the same economic group on the **Credits** page in the VTEX Admin. This is useful when some companies in the group have surplus credit and others use more [Master Data](/en/docs/tutorials/master-data) than the credit they have available. To understand the difference between account, company, and economic group, see [Billing structure](/en/docs/tutorials/credit-wallet#billing-structure).
 
-In this article, you'll learn how to transfer credit between companies and how to find the destination company by account name. To understand the transfer rules and the deadline to offset the invoice, see [How credit transfer between companies works](/en/docs/tutorials/how-credit-transfer-between-companies-works).
+In this article, you'll learn how to transfer credit between companies, including how to find the destination company by account name. To understand the transfer rules and the deadline to offset the invoice, see [How credit transfer between companies works](/en/docs/tutorials/how-credit-transfer-between-companies-works).
 
 ## Before you begin
 
@@ -26,13 +26,6 @@ Before starting the transfer, make sure you meet the following requirements:
 
 ## Instructions
 
-Here's an overview of the steps:
-
-- [Transferring credit](#transferring-credit)
-- [Finding the destination company by account name](#finding-the-destination-company-by-account-name)
-
-### Transferring credit
-
 To transfer credit from the source company to another company in the economic group, follow these instructions:
 
 1. In the VTEX Admin, click your avatar — identified by your email initial — in the top right corner of the screen.
@@ -42,10 +35,10 @@ To transfer credit from the source company to another company in the economic gr
    - **Source:** Shows the source company with its available balance. You can't change this field.
    - **Destination:** From the list, select the company that will receive the credit. The list shows only companies in the same economic group, with the name saved in Billing. If two companies have the same name, the ID appears next to the name.
    - **Or find the company by account name:** If you don't know the company name but know the name of one of its accounts, enter the account name in this field. The screen shows which company the account belongs to, and that company becomes the transfer destination. If the account belongs to the source company, the screen shows a message that it's the same company and doesn't let you continue. If no account in the economic group matches the search, the screen shows a message that there are no results.
+   - **Amount:** Enter the amount to transfer. It must be greater than zero and up to the available balance of the source company.
 
    > ℹ️ Credit belongs to the company, not to the account. For this reason, the transfer always goes to the company as a whole, even when you find it by account name.
 
-   - **Amount:** Enter the amount to transfer. It must be greater than zero and up to the available balance of the source company.
 5. Click `Continue`.
 6. Review the transfer summary, which shows the source, the destination, the amount, and the new balance of the source company.
 
@@ -55,7 +48,7 @@ To transfer credit from the source company to another company in the economic gr
 
 The transfer is only sent after you confirm it. When the transfer is complete, the modal shows the transfer ID, the destination company, and the amount transferred. When you close the modal, the system updates the **Credit statement** and the balance of the source company.
 
-> ℹ️ The transferred credit only offsets the invoice if it reaches the destination company before Billing generates the invoice on the first day of the following month. Learn more in [Deadline to offset the invoice](/en/docs/tutorials/how-credit-transfer-between-companies-works#deadline-to-offset-the-invoice).
+> ℹ️ The transferred credit only offsets the invoice if it reaches the destination company before VTEX generates the invoice on the first day of the following month. Learn more in [Deadline to offset the invoice](/en/docs/tutorials/how-credit-transfer-between-companies-works#deadline-to-offset-the-invoice).
 
 ## Common errors
 
