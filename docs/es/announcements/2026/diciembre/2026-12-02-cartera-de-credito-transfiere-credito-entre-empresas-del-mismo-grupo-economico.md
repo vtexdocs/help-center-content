@@ -34,6 +34,6 @@ Cada empresa genera y usa el crédito de la cartera de crédito en su propio niv
 
 ## ¿Qué se necesita hacer?
 
-Para transferir crédito, necesitas el permiso `Transfer Credit` en la empresa de origen. Esta regla se aplica a usuarios y a claves de API (`appKey`).
+Para transferir crédito, necesitas el permiso `Transfer Credits` en la empresa de origen. Esta regla se aplica a usuarios y a claves de aplicación (`appKey`).
 
 Para ver instrucciones detalladas, consulta [Transferir crédito entre empresas del mismo grupo económico](/es/docs/tutorials/transferir-credito-entre-empresas-del-mismo-grupo-economico).

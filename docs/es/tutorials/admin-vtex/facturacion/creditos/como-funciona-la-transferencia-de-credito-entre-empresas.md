@@ -1,7 +1,7 @@
 ---
 title: 'Cómo funciona la transferencia de crédito entre empresas'
-createdAt: '2026-11-24T00:00:00.000Z'
-updatedAt: '2026-11-24T00:00:00.000Z'
+createdAt: '2026-12-02T00:00:00.000Z'
+updatedAt: '2026-12-02T00:00:00.000Z'
 contentType: tutorial
 productTeam: Billing
 slugEN: how-credit-transfer-between-companies-works
@@ -58,6 +58,6 @@ VTEX genera la factura el primer día del mes siguiente, y el crédito que la em
 Cada transferencia genera dos movimientos en el **Estado de cuenta de créditos**, uno en cada empresa:
 
 - **Empresa de origen:** muestra la transferencia enviada a la empresa de destino, con valor, fecha y quién la realizó.
-- **Empresa de destino:** muestra la transferencia recibida de la empresa de origen, con valor, fecha y quién la realizó. Cuando una integración hace la transferencia, el estado de cuenta de créditos muestra la clave de API (`appKey`) en lugar del email.
+- **Empresa de destino:** muestra la transferencia recibida de la empresa de origen, con valor, fecha y quién la realizó. Cuando una integración hace la transferencia, el estado de cuenta de créditos muestra la clave de aplicación (`appKey`) en lugar del email.
 
 Cada empresa ve solo su propio movimiento. Para saber cómo consultar el estado de cuenta de créditos, consulta [Consultar cartera de crédito](/es/docs/tutorials/consultar-cartera-de-credito).
