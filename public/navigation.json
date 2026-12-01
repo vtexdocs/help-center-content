@@ -34450,9 +34450,9 @@
                   "children": [
                     {
                       "name": {
-                        "en": "How to set up B2B with VTEX (B2B Suite)",
-                        "es": "Configurar B2B en VTEX (B2B Suite)",
-                        "pt": "Configurar B2B na VTEX (B2B Suite)"
+                        "en": "How to set up B2B with VTEX",
+                        "es": "Configurar B2B en VTEX",
+                        "pt": "Configurar B2B na VTEX"
                       },
                       "slug": {
                         "en": "setting-up-b2b-on-vtex",
@@ -40694,6 +40694,21 @@
                 "en": "top-bar-customization-inactive-organization-message-doesnt-work",
                 "es": "el-mensaje-de-organizacion-inactiva-de-personalizacion-de-la-barra-superior-no-funciona",
                 "pt": "a-personalizacao-da-barra-superior-e-a-mensagem-de-organizacao-inativa-nao-funcionam"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Organization search by custom field fails when the custom field name has spaces",
+                "es": "La búsqueda de organizaciones por campo personalizado falla cuando el nombre del campo personalizado contiene espacios.",
+                "pt": "A pesquisa de organizações por campo personalizado falha quando o nome do campo personalizado contém espaços."
+              },
+              "slug": {
+                "en": "organization-search-by-custom-field-fails-when-the-custom-field-name-has-spaces",
+                "es": "la-busqueda-de-organizaciones-por-campo-personalizado-falla-cuando-el-nombre-del-campo-personalizado-contiene-espacios",
+                "pt": "a-pesquisa-de-organizacoes-por-campo-personalizado-falha-quando-o-nome-do-campo-personalizado-contem-espacos"
               },
               "origin": "",
               "type": "markdown",
