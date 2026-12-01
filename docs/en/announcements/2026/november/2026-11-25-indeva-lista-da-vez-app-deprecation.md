@@ -16,7 +16,7 @@ The **Indeva – Lista da Vez** app has been deprecated. Lista da Vez is now ava
 
 ## What has changed?
 
-Previously, sales associates used the **Indeva – Lista da Vez** app to organize the store's service queue. Now, [Lista da Vez](https://help.vtex.com/en/docs/tutorials/lista-da-vez) is a VTEX Sales App capability.
+Previously, sales associates used the **Indeva – Lista da Vez** app to organize the store's service queue. Now, [Lista da Vez](https://help.vtex.com/en/docs/tutorials/lista-da-vez) is a capability accessed exclusively through VTEX Sales App.
 
 Team and metrics tracking continues to be done on the Indeva platform.
 

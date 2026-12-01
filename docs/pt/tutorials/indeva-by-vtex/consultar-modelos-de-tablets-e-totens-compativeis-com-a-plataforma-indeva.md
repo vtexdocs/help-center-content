@@ -15,7 +15,7 @@ locale: pt
 subcategoryId: 4dnEsUKLcKwtXi4VwWTH1L
 ---
 
-> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
+> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível exclusivamente no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
 
 Este documento apresenta os modelos de tablets recomendados para uso com os aplicativos da **Indeva**, além das orientações para utilização de suportes físicos (**totens**) no salão de vendas.
 

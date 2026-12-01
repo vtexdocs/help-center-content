@@ -15,7 +15,7 @@ locale: pt
 subcategoryId: 28FNnk5j9BdyzEExn889Fz
 ---
 
-> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
+> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível exclusivamente no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
 
 A **usabilidade** é uma métrica criada pela Indeva para avaliar se os registros de **sucessos** realizados pelos vendedores na **Lista da Vez** estão consistentes com as vendas efetivadas no ponto de venda (PDV).
 

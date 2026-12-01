@@ -15,7 +15,7 @@ locale: pt
 subcategoryId: 78bsG4YLzz1TR7eUzFSf4F
 ---
 
-> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
+> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível exclusivamente no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
 
 As marcações representam as ações que o vendedor pode registrar no aplicativo **Lista da Vez** para indicar como foi o atendimento realizado.
 

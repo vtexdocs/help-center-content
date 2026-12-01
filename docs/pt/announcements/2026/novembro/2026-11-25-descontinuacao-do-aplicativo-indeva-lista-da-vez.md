@@ -16,7 +16,7 @@ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez passa
 
 ## O que mudou?
 
-Antes, os vendedores usavam o aplicativo **Indeva – Lista da Vez** para organizar a fila de atendimento da loja. Agora, a [Lista da Vez](https://help.vtex.com/pt/docs/tutorials/lista-da-vez) é uma capacidade do VTEX Sales App.
+Antes, os vendedores usavam o aplicativo **Indeva – Lista da Vez** para organizar a fila de atendimento da loja. Agora, a [Lista da Vez](https://help.vtex.com/pt/docs/tutorials/lista-da-vez) é uma capacidade acessada exclusivamente pelo VTEX Sales App.
 
 O acompanhamento da equipe e das métricas continua sendo feito na plataforma Indeva.
 

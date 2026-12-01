@@ -15,7 +15,7 @@ locale: pt
 subcategoryId: 2basvwwwR3pbjG1BxlHqrc
 ---
 
-> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
+> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível exclusivamente no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
 
 O recurso de **Rankings** permite criar competições entre vendedores ou lojas, estimulando a performance em um ambiente saudável.
 

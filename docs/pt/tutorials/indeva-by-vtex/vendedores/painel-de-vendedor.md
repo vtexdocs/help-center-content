@@ -15,7 +15,7 @@ locale: pt
 subcategoryId: 1acPW0OHXq4PjbQUFVrNrY
 ---
 
-> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
+> ⚠️ O aplicativo **Indeva – Lista da Vez** foi descontinuado. A Lista da Vez agora está disponível exclusivamente no VTEX Sales App. Para saber mais, consulte [Lista da Vez (Beta)](https://help.vtex.com/pt/docs/tutorials/lista-da-vez).
 
 Para acessar o painel do vendedor, clique na **foto do vendedor** desejado, localizada na coluna **Vendedores**, no lado direito da tela.
 
