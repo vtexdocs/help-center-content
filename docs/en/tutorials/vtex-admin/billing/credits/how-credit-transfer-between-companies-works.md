@@ -1,7 +1,7 @@
 ---
 title: 'How credit transfer between companies works'
-createdAt: '2026-11-19T00:00:00.000Z'
-updatedAt: '2026-11-19T00:00:00.000Z'
+createdAt: '2026-12-02T00:00:00.000Z'
+updatedAt: '2026-12-02T00:00:00.000Z'
 contentType: tutorial
 productTeam: Billing
 slugEN: how-credit-transfer-between-companies-works
@@ -58,6 +58,6 @@ VTEX generates the invoice on the first day of the following month, and the cred
 Each transfer creates two entries in the **Credit statement**, one in each company:
 
 - **Source company:** Shows the transfer sent to the destination company, with the amount, date, and who made it.
-- **Destination company:** Shows the transfer received from the source company, with the amount, date, and who made it. When an integration makes the transfer, the statement shows the API key (`appKey`) instead of the email.
+- **Destination company:** Shows the transfer received from the source company, with the amount, date, and who made it. When an integration makes the transfer, the statement shows the application key (`appKey`) instead of the email.
 
 Each company only sees its own entry. To learn how to check the credit statement, see [Checking credit wallet](/en/docs/tutorials/checking-credit-wallet).

@@ -34,6 +34,6 @@ Each company generates and uses credit from the credit wallet at its own level, 
 
 ## What needs to be done?
 
-To transfer credit, you must have the `Transfer Credit` permission in the source company. This rule applies to users and to API keys (`appKey`).
+To transfer credit, you must have the `Transfer Credits` permission in the source company. This rule applies to users and to application keys (`appKey`).
 
 For detailed instructions, see [Transferring credit between companies in the same economic group](/en/docs/tutorials/transferring-credit-between-companies-in-the-same-economic-group).
