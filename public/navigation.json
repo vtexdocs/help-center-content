@@ -25,6 +25,37 @@
           "children": [
             {
               "name": {
+                "en": "December",
+                "es": "Diciembre",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "2026-december",
+                "es": "2026-diciembre",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Indeva: Deprecation of the Lista da Vez app",
+                    "es": "Indeva: Descontinuación de la aplicación Lista da Vez",
+                    "pt": "Indeva: Descontinuação do aplicativo Lista da Vez"
+                  },
+                  "slug": {
+                    "en": "2026-12-01-indeva-lista-da-vez-app-deprecation",
+                    "es": "2026-12-01-descontinuacion-de-la-aplicacion-indeva-lista-da-vez",
+                    "pt": "2026-12-01-descontinuacao-do-aplicativo-indeva-lista-da-vez"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
@@ -38994,21 +39025,6 @@
                   "origin": "",
                   "type": "markdown",
                   "children": []
-                },
-                {
-                  "name": {
-                    "en": "Approved tablets and kiosk usage with the Indeva app",
-                    "es": "Tablets homologados y uso de tótems con la app Indeva",
-                    "pt": "Tablets homologados e uso de totens com o aplicativo Indeva"
-                  },
-                  "slug": {
-                    "en": "approved-tablets-use-totems-indeva-app",
-                    "es": "tablets-homologadas-uso-totems-aplicacion-indeva",
-                    "pt": "tablets-homologados-uso-totens-aplicativo-indeva"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
                 }
               ]
             },
@@ -69162,6 +69178,21 @@
                 "en": "creating-and-deleting-a-large-number-of-redirects-breaks-the-redirects-page",
                 "es": "crear-y-eliminar-un-gran-numero-de-redirecciones-rompe-la-pagina-de-redirecciones",
                 "pt": "a-criacao-e-a-exclusao-de-um-grande-numero-de-redirecionamentos-quebram-a-pagina-de-redirecionamentos"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Failed SSR returns empty 200 cached with normal TTL and shared ETag",
+                "es": "El SSR fallido devuelve un código 200 vacío almacenado en caché con TTL normal y ETag compartido.",
+                "pt": "A falha na SSR retorna um código 200 vazio em cache com TTL normal e ETag compartilhado."
+              },
+              "slug": {
+                "en": "failed-ssr-returns-empty-200-cached-with-normal-ttl-and-shared-etag",
+                "es": "el-ssr-fallido-devuelve-un-codigo-200-vacio-almacenado-en-cache-con-ttl-normal-y-etag-compartido",
+                "pt": "a-falha-na-ssr-retorna-um-codigo-200-vazio-em-cache-com-ttl-normal-e-etag-compartilhado"
               },
               "origin": "",
               "type": "markdown",
