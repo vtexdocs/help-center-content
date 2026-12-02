@@ -29,7 +29,7 @@ The list of payment methods displayed in Checkout doesn't change.
 
 The migration will happen in five waves. Pix will be the first payment method migrated, in wave 1, scheduled for [DATE]. During an adaptation period, templates will be available in both formats (the current one and the new one), so stores can adjust their customizations without interruptions.
 
-To check which payment methods are part of each wave and their dates, see the [Checkout: New payment template model may impact CSS and JavaScript customizations](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-new-payment-template-model) release note.
+To check which payment methods are part of each wave and their dates, see the [Checkout: Change in payment templates may impact CSS and JavaScript customizations](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations) release note.
 
 ## How does this affect my store?
 
@@ -48,7 +48,7 @@ If your store doesn't customize payment templates, no action is required.
 If your store has custom CSS or JavaScript in Checkout, ask the team or agency responsible for your store's development to:
 
 1. Review the existing customizations and identify those applied to payment templates.
-2. Check in the [release note](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-new-payment-template-model) in which wave each customized payment method will be migrated.
+2. Check in the [release note](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations) in which wave each customized payment method will be migrated.
 3. Adapt the customizations by following the [Migrating CSS and JavaScript customizations to the new payment template model](https://developers.vtex.com/docs/guides/migrating-customizations-to-the-new-payment-template-model) guide before the migration date of each payment method.
 4. Test the changes in a test account with the new format enabled. To enable it, open a ticket with [VTEX Support](https://supporticket.vtex.com/support).
 

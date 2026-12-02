@@ -29,7 +29,7 @@ A lista de meios de pagamento exibida no Checkout não muda.
 
 A migração será feita em cinco ondas. O Pix será o primeiro meio de pagamento migrado, na onda 1, prevista para [DATA]. Durante um período de adaptação, os templates ficarão disponíveis nos dois formatos (o atual e o novo), para que as lojas possam ajustar suas customizações sem interrupções.
 
-Para conferir quais meios de pagamento fazem parte de cada onda e as respectivas datas, veja a release note [Checkout: New payment template model may impact CSS and JavaScript customizations](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-new-payment-template-model) (em inglês).
+Para conferir quais meios de pagamento fazem parte de cada onda e as respectivas datas, veja a release note [Checkout: Change in payment templates may impact CSS and JavaScript customizations](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations) (em inglês).
 
 ## Como isso afeta a minha loja?
 
@@ -48,7 +48,7 @@ Se a sua loja não customiza templates de pagamento, nenhuma ação é necessár
 Se a sua loja tem CSS ou JavaScript customizado no Checkout, peça à equipe ou agência responsável pelo desenvolvimento da loja para:
 
 1. Revisar as customizações existentes e identificar aquelas aplicadas aos templates de pagamento.
-2. Conferir na [release note](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-new-payment-template-model) em qual onda cada meio de pagamento customizado será migrado.
+2. Conferir na [release note](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations) em qual onda cada meio de pagamento customizado será migrado.
 3. Adaptar as customizações seguindo o guia [Migrating CSS and JavaScript customizations to the new payment template model](https://developers.vtex.com/docs/guides/migrating-customizations-to-the-new-payment-template-model) (em inglês), antes da data de migração de cada meio de pagamento.
 4. Testar as alterações em uma conta de teste com o novo formato ativado. Para ativá-lo, abra um chamado com o [suporte](https://supporticket.vtex.com/support).
 

@@ -29,7 +29,7 @@ La lista de medios de pago que se muestra en el Checkout no cambia.
 
 La migración se realizará en cinco etapas. Pix será el primer medio de pago migrado, en la etapa 1, prevista para el [FECHA]. Durante un período de adaptación, las plantillas estarán disponibles en ambos formatos (el actual y el nuevo), para que las tiendas puedan ajustar sus personalizaciones sin interrupciones.
 
-Para consultar qué medios de pago forman parte de cada etapa y sus fechas, consulta la release note [Checkout: New payment template model may impact CSS and JavaScript customizations](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-new-payment-template-model) (en inglés).
+Para consultar qué medios de pago forman parte de cada etapa y sus fechas, consulta la release note [Checkout: Change in payment templates may impact CSS and JavaScript customizations](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations) (en inglés).
 
 ## ¿Cómo afecta esto a mi tienda?
 
@@ -48,7 +48,7 @@ Si tu tienda no personaliza las plantillas de pago, no es necesario realizar nin
 Si tu tienda tiene CSS o JavaScript personalizado en el Checkout, solicita al equipo o agencia responsable del desarrollo de la tienda que:
 
 1. Revise las personalizaciones existentes e identifique las que se aplican a las plantillas de pago.
-2. Consulte en la [release note](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-new-payment-template-model) en qué etapa se migrará cada medio de pago personalizado.
+2. Consulte en la [release note](https://developers.vtex.com/updates/release-notes/2026-XX-XX-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations) en qué etapa se migrará cada medio de pago personalizado.
 3. Adapte las personalizaciones siguiendo la guía [Migrating CSS and JavaScript customizations to the new payment template model](https://developers.vtex.com/docs/guides/migrating-customizations-to-the-new-payment-template-model) (en inglés), antes de la fecha de migración de cada medio de pago.
 4. Pruebe los cambios en una cuenta de prueba con el nuevo formato activado. Para activarlo, abre un ticket con el [Soporte VTEX](https://supporticket.vtex.com/support).
 
