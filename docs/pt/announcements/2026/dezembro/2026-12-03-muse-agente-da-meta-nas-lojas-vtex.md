@@ -24,9 +24,9 @@ Quando o Muse precisa de uma informação sensível, o consumidor assume o contr
 
 ## Bloquear o Muse na loja VTEX
 
-Se você não quer que o Muse acesse o site da sua loja, é possível abrir um chamado com o suporte solicitando o bloqueio. Para isso, siga os passos abiaxo:
+Se você não quer que o Muse acesse o site da sua loja, abra um chamado com o suporte solicitando o bloqueio; essa solicitação deve ser feita apenas uma vez por conta VTEX. Para isso, siga os passos abaixo:
 
 1. [Abra um chamado com o suporte](https://help.vtex.com/pt/docs/tutorials/registrar-chamado-com-o-suporte-por-meio-da-assistente-virtual-eva).
 2. Informe o nome da sua loja e solicite o bloqueio do acesso do Muse.
 
-O bloqueioo ocorrerá em X dias e só precisa ser realizado uma vez por conta VTEX.
+O bloqueio ocorrerá de acordo com o SLA de atendimento descrito no tutorial [Abrir chamados para o suporte VTEX](https://help.vtex.com/pt/docs/tutorials/abrir-chamados-para-o-suporte-vtex).
