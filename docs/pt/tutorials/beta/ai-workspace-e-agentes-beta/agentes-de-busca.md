@@ -47,7 +47,7 @@ As iniciativas passam por dois agentes: o primeiro encontra o problema e o segun
 
 O **Agente de Monitoramento de Busca** analisa semanalmente os dados de busca da sua loja e abre uma iniciativa quando encontra um problema. Nesse momento, ele mostra o que está acontecendo e quais termos de busca são afetados, mas ainda não explica o motivo.
 
-![Tela de uma iniciativa no AI Workspace, com diagnóstico, principais descobertas, tarefas e atividade](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/ai-workspace-e-agentes-beta/iniciativa-pt.png)
+![Tela de uma iniciativa no AI Workspace, com diagnóstico, principais descobertas, tarefas e atividade](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/ai-workspace-e-agentes-beta/agentes-de-busca_1.png)
 
 As iniciativas que ele pode abrir são:
 
@@ -76,7 +76,7 @@ Se for recomendado alterar outras configurações, o agente explica a causa e re
 
 > ℹ️ Se você descartar uma tarefa, o agente não volta a sugerir a mesma ação.
 
-![Tela de uma tarefa no AI Workspace, atribuída ao Agente de Otimização de Busca, com a lista de termos sem resultados](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/ai-workspace-e-agentes-beta/tarefa-pt.png)
+![Tela de uma tarefa no AI Workspace, atribuída ao Agente de Otimização de Busca, com a lista de termos sem resultados](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/ai-workspace-e-agentes-beta/agentes-de-busca_2.png)
 
 ## Conversar com o Agente de Otimização de Busca
 
