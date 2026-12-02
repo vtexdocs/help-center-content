@@ -1,12 +1,12 @@
 ---
 title: 'Orders: New orders listing now generally available'
-slug: '2026-12-01-pedidos-nova-lista-de-pedidos-disponivel-geral'
+slug: '2026-12-11-pedidos-nova-lista-de-pedidos-disponivel-geral'
 hidden: false
-createdAt: 2026-12-01T00:00:00.000Z
-updatedAt: 2026-12-01T00:00:00.000Z
+createdAt: 2026-12-11T00:00:00.000Z
+updatedAt: 2026-12-11T00:00:00.000Z
 contentType: updates
 productTeam: Orders
-slugEN: '2026-12-01-orders-new-orders-list-general-availability'
+slugEN: '2026-12-11-orders-new-orders-list-general-availability'
 locale: en
 announcementSynopsisEN: 'The new version of the order listing in the VTEX Admin is now generally available to all accounts, after the open beta.'
 tags:
