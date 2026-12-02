@@ -80,7 +80,7 @@ Se for recomendado alterar outras configurações, o agente explica a causa e re
 
 Além das iniciativas, você pode conversar com o **Agente de Otimização de Busca** no AI Workspace para tirar dúvidas sobre a busca da sua loja, pedir uma análise ou fazer ajustes. Também é possível abrir a conversa a partir de uma tarefa para entender melhor uma recomendação.
 
-<!-- TODO: GIF aqui (abertura da conversa com o Agente de Otimização de Busca no chat; arquivo ainda não enviado) -->
+![Abertura da conversa com o Agente de Otimização de Busca no chat do AI Workspace](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/ai-workspace-e-agentes-beta/agentes-de-busca_3.gif)
 
 O agente recebe mensagens em linguagem natural e responde no idioma da mensagem. As ações a seguir estão organizadas por tema.
 
