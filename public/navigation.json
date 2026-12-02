@@ -56,6 +56,37 @@
             },
             {
               "name": {
+                "en": "Dezembro",
+                "es": "Dezembro",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "dezembro",
+                "es": "dezembro",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Criação de contas franquia diretamente no Admin VTEX",
+                    "es": "Criação de contas franquia diretamente no Admin VTEX",
+                    "pt": "Criação de contas franquia diretamente no Admin VTEX"
+                  },
+                  "slug": {
+                    "en": "",
+                    "es": "",
+                    "pt": "2026-12-02-criar-contas-franquia-pelo-admin"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
@@ -34604,6 +34635,21 @@
                 },
                 {
                   "name": {
+                    "en": "Create franchise accounts from Admin",
+                    "es": "Crear cuentas franquicia desde el Admin",
+                    "pt": "Create franchise accounts from Admin"
+                  },
+                  "slug": {
+                    "en": "create-franchise-accounts-from-admin",
+                    "es": "crear-cuentas-franquicia-desde-el-admin",
+                    "pt": ""
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "White label sellers selection",
                     "es": "Selección de sellers white label",
                     "pt": "Seleção de sellers white label"
@@ -42622,6 +42668,36 @@
             },
             {
               "name": {
+                "en": "Changing an attachment name won't update it",
+                "es": "Cambiar el nombre de un archivo adjunto no lo actualizará.",
+                "pt": "Alterar o nome de um anexo não o atualizará."
+              },
+              "slug": {
+                "en": "changing-an-attachment-name-wont-update-it",
+                "es": "cambiar-el-nombre-de-un-archivo-adjunto-no-lo-actualizara",
+                "pt": "alterar-o-nome-de-um-anexo-nao-o-atualizara"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Attachments linked to many SKUs can fail due to timeouts",
+                "es": "Los archivos adjuntos vinculados a múltiples SKU pueden fallar debido a tiempos de espera agotados.",
+                "pt": "Anexos vinculados a muitos SKUs podem falhar devido a tempos limite."
+              },
+              "slug": {
+                "en": "attachments-linked-to-many-skus-can-fail-due-to-timeouts",
+                "es": "los-archivos-adjuntos-vinculados-a-multiples-sku-pueden-fallar-debido-a-tiempos-de-espera-agotados",
+                "pt": "anexos-vinculados-a-muitos-skus-podem-falhar-devido-a-tempos-limite"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Exporting SKU images for accounts starting with 'h','t' or 'p' get this character cut in the \"Image URL\" rows.",
                 "es": "Al exportar imágenes de SKU para cuentas que empiezan por «h», «t» o «p», este carácter aparece truncado en las filas de «URL de la imagen».",
                 "pt": "Ao exportar imagens de SKUs para contas que começam com \"h\", \"t\" ou \"p\", esse caractere é cortado nas linhas \"URL da imagem\"."
@@ -44887,14 +44963,14 @@
             },
             {
               "name": {
-                "en": "Products can enter inactive state despite all skus being inactive",
-                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén inactivos.",
-                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam inativos."
+                "en": "Products can enter inactive state despite all skus being active",
+                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén activos.",
+                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam ativos."
               },
               "slug": {
-                "en": "products-can-enter-inactive-state-despite-all-skus-being-inactive",
-                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-inactivos",
-                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-inativos"
+                "en": "products-can-enter-inactive-state-despite-all-skus-being-active",
+                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-activos",
+                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-ativos"
               },
               "origin": "",
               "type": "markdown",
@@ -70138,6 +70214,21 @@
                 "en": "quantity-selector-component-doesnt-return-to-the-limit-value-when-user-quickly-clicks",
                 "es": "el-componente-selector-de-cantidad-no-vuelve-al-valor-limite-cuando-el-usuario-hace-clic-rapidamente",
                 "pt": "o-componente-seletor-de-quantidade-nao-retorna-ao-valor-limite-quando-o-usuario-clica-rapidamente"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Scheduled Site Editor content can take hours to appear on the storefront after its start date",
+                "es": "El contenido programado del editor del sitio puede tardar horas en aparecer en la tienda después de su fecha de inicio.",
+                "pt": "O conteúdo agendado do Editor do Site pode levar horas para aparecer na loja após a data de início."
+              },
+              "slug": {
+                "en": "scheduled-site-editor-content-can-take-hours-to-appear-on-the-storefront-after-its-start-date",
+                "es": "el-contenido-programado-del-editor-del-sitio-puede-tardar-horas-en-aparecer-en-la-tienda-despues-de-su-fecha-de-inicio",
+                "pt": "o-conteudo-agendado-do-editor-do-site-pode-levar-horas-para-aparecer-na-loja-apos-a-data-de-inicio"
               },
               "origin": "",
               "type": "markdown",
