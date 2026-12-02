@@ -20,5 +20,6 @@ This is a list of VTEX [AI agents](https://help.vtex.com/en/docs/tutorials/ai-wo
 | Promotions Agent | AI Workspace |
 | Catalog Agent | AI Workspace |
 | [Data Insights Agent](https://help.vtex.com/en/docs/tutorials/data-insights-agent) | AI Workspace |
-| Search Optimization Agent | Admin, AI Workspace |
+| Search Monitoring Agent | AI Workspace |
+| Search Optimizer Agent | AI Workspace |
 | Storefront Insights Agent | AI Workspace |
