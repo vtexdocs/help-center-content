@@ -21,10 +21,10 @@ O recurso **Visibilidade** permite ativar a nova versão do conteúdo imediatame
 
 > ⚠️ A atualização agendada pode demorar até 30 minutos para ser efetivada e aparecer na sua loja.
 
-Para ativar uma nova versão de conteúdo na sua loja, siga as instruções a seguir. Neste exemplo, usamos o bloco [Slider-Layout](https://developers.vtex.com/vtex-developer-docs/docs/vtex-slider-layout):
+Para ativar uma nova versão de conteúdo na sua loja, siga os passos a seguir. Neste exemplo, usamos o bloco [`Slider-Layout`](https://developers.vtex.com/vtex-developer-docs/docs/vtex-slider-layout):
 
 1. No Admin VTEX, acesse **Storefront > Site Editor**.
-2. Clique no bloco desejado (por exemplo, Slider-Layout).
+2. Clique no bloco desejado (por exemplo, `Slider-Layout`).
 3. Clique em **VERSÕES**.
 4. Clique no conteúdo que deseja publicar.
 5. Na seção **Visibilidade**, selecione quando o conteúdo será ativado:
