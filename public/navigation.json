@@ -71,6 +71,37 @@
             },
             {
               "name": {
+                "en": "Dezembro",
+                "es": "Dezembro",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "dezembro",
+                "es": "dezembro",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Breaking change: Mudanças nos templates de pagamento do Checkout podem afetar customizações da loja",
+                    "es": "Breaking change: Mudanças nos templates de pagamento do Checkout podem afetar customizações da loja",
+                    "pt": "Breaking change: Mudanças nos templates de pagamento do Checkout podem afetar customizações da loja"
+                  },
+                  "slug": {
+                    "en": "",
+                    "es": "",
+                    "pt": "2026-12-02-breaking-change-mudancas-nos-templates-de-pagamento-do-checkout-podem-afetar-customizacoes-da-loja"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
