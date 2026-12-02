@@ -93,7 +93,7 @@ As [Políticas de compras](https://help.vtex.com/pt/docs/tutorials/politicas-de-
 - **Fluxos de aprovação:** até cinco níveis hierárquicos de aprovação, onde a aprovação final requer a autorização de todos os níveis.
 - **Critérios customizados:** regras de aprovação de pedidos baseadas em budgets, origem do pedido e outros fatores.
 
-Quando um pedido é enviado, essas regras definem se ele é aprovado, negado ou fica aguardando aprovação, para que só avance no fluxo depois de estar em conformidade com as políticas internas.
+Essas regras são avaliadas quando um pedido é enviado, para que ele só avance no fluxo de pedidos depois de estar em conformidade com as políticas internas.
 
 > ℹ️ Saiba mais sobre configurações em [Adicionar ou editar Políticas de compras](https://help.vtex.com/pt/docs/tutorials/adicionar-ou-editar-politicas-de-compras).
 

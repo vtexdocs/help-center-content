@@ -93,7 +93,7 @@ Las [políticas de compras](https://help.vtex.com/es/docs/tutorials/politicas-de
 - **Flujos de aprobación:** hasta cinco niveles jerárquicos de aprobación, donde la aprobación final requiere la autorización de todos los niveles.
 - **Criterios personalizados:** reglas de aprobación de pedidos basadas en presupuestos, origen del pedido y otros factores.
 
-Cuando se envía un pedido, estas reglas definen si se aprueba, se rechaza o queda a la espera de aprobación, de modo que solo avanza en el flujo una vez que cumple con las políticas internas.
+Estas reglas se evalúan cuando se envía un pedido, de modo que solo avanza en el flujo de pedidos una vez que cumple con las políticas internas.
 
 > ℹ️ Consulta más información sobre configuraciones en [Agregar o editar políticas de compras](https://help.vtex.com/es/docs/tutorials/agregar-o-editar-politicas-de-compras).
 

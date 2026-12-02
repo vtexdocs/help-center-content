@@ -93,7 +93,7 @@ During checkout, the system automatically verifies applicable allocations, ensur
 - **Approval workflows:** Up to five hierarchical approval levels, where final approval requires all levels' authorization.
 - **Custom criteria:** Order approval rules based on budgets, order origin, and other factors.
 
-When an order is submitted, these rules decide whether it is approved, denied, or held for approval, so it only moves forward in the order flow once it complies with internal policies.
+These rules are evaluated when an order is submitted, so it only moves forward in the order flow once it complies with internal policies.
 
 > ℹ️ Learn more about settings in [Adding or editing buying policies](https://help.vtex.com/en/docs/tutorials/adding-or-editing-buying-policies).
 
