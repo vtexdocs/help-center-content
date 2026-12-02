@@ -1,0 +1,36 @@
+---
+title: 'Criação de contas franquia diretamente no Admin VTEX'
+createdAt: 2026-12-02T00:00:00.000Z
+updatedAt: 2026-12-02T00:00:00.000Z
+contentType: updates
+productTeam: Channels
+slugEN: 2026-12-02-create-franchise-accounts-from-admin
+locale: pt
+announcementSynopsisPT: 'Agora é possível criar contas franquia diretamente no Admin VTEX, sem abrir um ticket com o Suporte.'
+tags:
+  - Nova funcionalidade
+  - Admin
+  - Marketplace
+---
+
+Agora é possível criar contas franquia diretamente no **Admin VTEX**, sem abrir um ticket com o Suporte. Uma conta franquia é uma conta VTEX vinculada à conta principal da sua marca, usada para cadastrar lojas físicas, franqueados ou representantes da sua rede.
+
+## O que mudou?
+
+A criação de contas franquia passa a ser feita na página **Gerenciamento de sellers**. Acesse **Marketplace > Gerenciamento**, clique em **Franquia VTEX** e preencha os dados de até cinco contas por vez. Depois do envio, a criação é feita em até cinco minutos.
+
+Fizemos essa mudança para que o lojista possa criar contas franquia de forma autônoma, sem depender do Suporte.
+
+## O que precisa ser feito?
+
+Antes de criar as contas, confira os requisitos da conta principal:
+
+- Ter um contrato elegível para criação de Franquias VTEX.
+- Estar ativa e sem faturas em aberto.
+- Fazer a solicitação a partir da conta principal, já que uma conta franquia não pode criar outras contas franquia.
+- Ter permissão para adicionar sellers no Admin.
+
+> ⚠️ Cada conta franquia criada é adicionada ao seu contrato e pode gerar cobrança.
+> Caso você não tenha acordado em contrato o valor de uma conta franquia, abra um ticket com o suporte e selecione **Comercial**.
+
+Para conhecer a funcionalidade por completa e como criar suas contas franquia, leia o tutorial [Criar contas franquia pelo Admin](https://help.vtex.com/pt/docs/tutorials/criar-contas-franquia-pelo-admin).
