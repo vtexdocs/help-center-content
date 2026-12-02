@@ -70145,6 +70145,21 @@
             },
             {
               "name": {
+                "en": "Scheduled Site Editor content can take hours to appear on the storefront after its start date",
+                "es": "El contenido programado del editor del sitio puede tardar horas en aparecer en la tienda después de su fecha de inicio.",
+                "pt": "O conteúdo agendado do Editor do Site pode levar horas para aparecer na loja após a data de início."
+              },
+              "slug": {
+                "en": "scheduled-site-editor-content-can-take-hours-to-appear-on-the-storefront-after-its-start-date",
+                "es": "el-contenido-programado-del-editor-del-sitio-puede-tardar-horas-en-aparecer-en-la-tienda-despues-de-su-fecha-de-inicio",
+                "pt": "o-conteudo-agendado-do-editor-do-site-pode-levar-horas-para-aparecer-na-loja-apos-a-data-de-inicio"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Price Range Slider defaults to minimum value after selecting a filter",
                 "es": "El control deslizante de rango de precios vuelve al valor mínimo por defecto tras seleccionar un filtro",
                 "pt": "O controle deslizante de faixa de preço volta ao valor mínimo após a seleção de um filtro"
