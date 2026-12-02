@@ -1,7 +1,7 @@
 ---
 title: 'B2B Buyer Portal'
 createdAt: '2026-04-06T10:00:00.000Z'
-updatedAt: '2026-04-24T10:00:00.000Z'
+updatedAt: '2026-12-01T00:00:00.000Z'
 contentType: tutorial
 productTeam: B2B
 slugEN: b2b-buyer-portal
@@ -93,7 +93,7 @@ During checkout, the system automatically verifies applicable allocations, ensur
 - **Approval workflows:** Up to five hierarchical approval levels, where final approval requires all levels' authorization.
 - **Custom criteria:** Order approval rules based on budgets, order origin, and other factors.
 
-This governance layer ensures purchasing activity complies with internal policies before orders are placed.
+When an order is submitted, these rules decide whether it is approved, denied, or held for approval, so it only moves forward in the order flow once it complies with internal policies.
 
 > ℹ️ Learn more about settings in [Adding or editing buying policies](https://help.vtex.com/en/docs/tutorials/adding-or-editing-buying-policies).
 
