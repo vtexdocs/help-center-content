@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Muse, the Meta agent, in VTEX stores",
+                    "es": "Muse, agente de Meta, en tiendas VTEX",
+                    "pt": "Muse, agente da Meta, nas lojas VTEX "
+                  },
+                  "slug": {
+                    "en": "2026-12-03-muse-the-meta-agent-in-vtex-stores",
+                    "es": "2026-12-03-muse-agente-de-meta-en-tiendas-vtex",
+                    "pt": "2026-12-03-muse-agente-da-meta-nas-lojas-vtex"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Indeva: Deprecation of the Lista da Vez app",
                     "es": "Indeva: Descontinuación de la aplicación Lista da Vez",
                     "pt": "Indeva: Descontinuação do aplicativo Lista da Vez"
@@ -70138,6 +70153,21 @@
                 "en": "quantity-selector-component-doesnt-return-to-the-limit-value-when-user-quickly-clicks",
                 "es": "el-componente-selector-de-cantidad-no-vuelve-al-valor-limite-cuando-el-usuario-hace-clic-rapidamente",
                 "pt": "o-componente-seletor-de-quantidade-nao-retorna-ao-valor-limite-quando-o-usuario-clica-rapidamente"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Scheduled Site Editor content can take hours to appear on the storefront after its start date",
+                "es": "El contenido programado del editor del sitio puede tardar horas en aparecer en la tienda después de su fecha de inicio.",
+                "pt": "O conteúdo agendado do Editor do Site pode levar horas para aparecer na loja após a data de início."
+              },
+              "slug": {
+                "en": "scheduled-site-editor-content-can-take-hours-to-appear-on-the-storefront-after-its-start-date",
+                "es": "el-contenido-programado-del-editor-del-sitio-puede-tardar-horas-en-aparecer-en-la-tienda-despues-de-su-fecha-de-inicio",
+                "pt": "o-conteudo-agendado-do-editor-do-site-pode-levar-horas-para-aparecer-na-loja-apos-a-data-de-inicio"
               },
               "origin": "",
               "type": "markdown",
