@@ -19,8 +19,6 @@ Os agentes trabalham de duas formas:
 
 Para começar, acesse o AI Workspace, o ambiente da VTEX onde você trabalha com agentes de IA. Para ver as iniciativas, acesse a aba **Iniciativas**. Para conversar, acesse a aba **Meu assistente** e, no chat, selecione o **Agente de Otimização de Busca**. A página do agente é composta por uma janela de conversa e por sugestões de perguntas para iniciar uma análise.
 
-<!-- TODO: GIF aqui (navegação até as abas Iniciativas e Meu assistente no AI Workspace) -->
-
 ## Pré-requisitos
 
 Para utilizar os agentes, é necessário cumprir os requisitos abaixo:
@@ -82,9 +80,7 @@ Se for recomendado alterar outras configurações, o agente explica a causa e re
 
 Além das iniciativas, você pode conversar com o **Agente de Otimização de Busca** no AI Workspace para tirar dúvidas sobre a busca da sua loja, pedir uma análise ou fazer ajustes. Também é possível abrir a conversa a partir de uma tarefa para entender melhor uma recomendação.
 
-<!-- TODO: imagem da conversa com o Agente de Otimização de Busca (arquivo ainda não enviado) -->
-
-<!-- TODO: GIF aqui (conversa com o Agente de Otimização de Busca no chat) -->
+<!-- TODO: GIF aqui (abertura da conversa com o Agente de Otimização de Busca no chat; arquivo ainda não enviado) -->
 
 O agente recebe mensagens em linguagem natural e responde no idioma da mensagem. As ações a seguir estão organizadas por tema.
 
