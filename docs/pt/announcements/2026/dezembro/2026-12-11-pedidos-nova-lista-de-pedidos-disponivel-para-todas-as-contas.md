@@ -1,6 +1,6 @@
 ---
 title: 'Pedidos: nova lista de pedidos disponível para todas as contas'
-slug: '2026-12-11-pedidos-nova-lista-de-pedidos-disponivel-geral'
+slug: '2026-12-11-pedidos-nova-lista-de-pedidos-disponivel-para-todas-as-contas'
 hidden: false
 createdAt: 2026-12-11T00:00:00.000Z
 updatedAt: 2026-12-11T00:00:00.000Z
