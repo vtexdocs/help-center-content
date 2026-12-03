@@ -1,7 +1,7 @@
 ---
 title: 'B2B Buyer Portal'
 createdAt: '2026-04-06T10:00:00.000Z'
-updatedAt: '2026-04-24T10:00:00.000Z'
+updatedAt: '2026-12-01T00:00:00.000Z'
 contentType: tutorial
 productTeam: B2B
 slugEN: b2b-buyer-portal
@@ -93,7 +93,7 @@ As [Políticas de compras](https://help.vtex.com/pt/docs/tutorials/politicas-de-
 - **Fluxos de aprovação:** até cinco níveis hierárquicos de aprovação, onde a aprovação final requer a autorização de todos os níveis.
 - **Critérios customizados:** regras de aprovação de pedidos baseadas em budgets, origem do pedido e outros fatores.
 
-Essa camada de governança garante que a atividade de compras esteja em conformidade com as políticas internas antes que os pedidos sejam realizados.
+Essas regras são avaliadas quando um pedido é enviado, para que ele só avance no fluxo de pedidos depois de estar em conformidade com as políticas internas.
 
 > ℹ️ Saiba mais sobre configurações em [Adicionar ou editar Políticas de compras](https://help.vtex.com/pt/docs/tutorials/adicionar-ou-editar-politicas-de-compras).
 

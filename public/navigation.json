@@ -25,6 +25,67 @@
           "children": [
             {
               "name": {
+                "en": "December",
+                "es": "Diciembre",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "2026-december",
+                "es": "2026-diciembre",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Muse, the Meta agent, in VTEX stores",
+                    "es": "Muse, el agente de Meta, en tiendas VTEX",
+                    "pt": "Muse, agente da Meta, nas lojas VTEX "
+                  },
+                  "slug": {
+                    "en": "2026-12-03-muse-the-meta-agent-in-vtex-stores",
+                    "es": "2026-12-03-muse-agente-de-meta-en-tiendas-vtex",
+                    "pt": "2026-12-03-muse-agente-da-meta-nas-lojas-vtex"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Credit wallet: transfer credit between companies in the same economic group",
+                    "es": "Cartera de crédito: transfiere crédito entre empresas del mismo grupo económico",
+                    "pt": "Carteira de crédito: transfira crédito entre empresas do mesmo grupo econômico"
+                  },
+                  "slug": {
+                    "en": "2026-12-02-credit-wallet-transfer-credit-between-companies-in-the-same-economic-group",
+                    "es": "2026-12-02-cartera-de-credito-transfiere-credito-entre-empresas-del-mismo-grupo-economico",
+                    "pt": "2026-12-02-carteira-de-credito-transfira-credito-entre-empresas-do-mesmo-grupo-economico"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Indeva: Deprecation of the Lista da Vez app",
+                    "es": "Indeva: Descontinuación de la aplicación Lista da Vez",
+                    "pt": "Indeva: Descontinuação do aplicativo Lista da Vez"
+                  },
+                  "slug": {
+                    "en": "2026-12-01-indeva-lista-da-vez-app-deprecation",
+                    "es": "2026-12-01-descontinuacion-de-la-aplicacion-indeva-lista-da-vez",
+                    "pt": "2026-12-01-descontinuacao-do-aplicativo-indeva-lista-da-vez"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
@@ -17350,12 +17411,27 @@
                       "name": {
                         "en": "Credit wallet",
                         "es": "Cartera de crédito",
-                        "pt": "Carteira de Crédito"
+                        "pt": "Carteira de crédito"
                       },
                       "slug": {
                         "en": "credit-wallet",
                         "es": "cartera-de-credito",
                         "pt": "carteira-de-credito"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "How credit transfer between companies works",
+                        "es": "Cómo funciona la transferencia de crédito entre empresas",
+                        "pt": "Como funciona a transferência de crédito entre empresas"
+                      },
+                      "slug": {
+                        "en": "how-credit-transfer-between-companies-works",
+                        "es": "como-funciona-la-transferencia-de-credito-entre-empresas",
+                        "pt": "como-funciona-a-transferencia-de-credito-entre-empresas"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -17371,6 +17447,21 @@
                         "en": "checking-credit-wallet",
                         "es": "consultar-cartera-de-credito",
                         "pt": "consultar-carteira-de-credito"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Transferring credit between companies in the same economic group",
+                        "es": "Transferir crédito entre empresas del mismo grupo económico",
+                        "pt": "Transferir crédito entre empresas do mesmo grupo econômico"
+                      },
+                      "slug": {
+                        "en": "transferring-credit-between-companies-in-the-same-economic-group",
+                        "es": "transferir-credito-entre-empresas-del-mismo-grupo-economico",
+                        "pt": "transferir-credito-entre-empresas-do-mesmo-grupo-economico"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -20485,6 +20576,21 @@
                   "children": []
                 }
               ]
+            },
+            {
+              "name": {
+                "en": "Scheduling features for special events",
+                "es": "Programar funcionalidades para eventos especiales",
+                "pt": "Agendar preços, promoções e taxas para eventos especiais"
+              },
+              "slug": {
+                "en": "scheduling-features-for-special-events",
+                "es": "programacion-de-funcionalidades-para-eventos-especiales",
+                "pt": "agendamento-para-eventos-especiais"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
             }
           ]
         },
@@ -27146,6 +27252,21 @@
             },
             {
               "name": {
+                "en": "Intelligent Search: Semantic search",
+                "es": "Intelligent Search: Búsqueda semántica",
+                "pt": "Intelligent Search: Busca semântica"
+              },
+              "slug": {
+                "en": "intelligent-search-semantic-search",
+                "es": "intelligent-search-busqueda-semantica",
+                "pt": "intelligent-search-busca-semantica"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "VTEX Intelligent Search: Multilanguage settings",
                 "es": "VTEX Intelligent Search: configuración Multidioma",
                 "pt": "VTEX Intelligent Search: configurações Multi-idioma"
@@ -27644,6 +27765,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with adyen-payment-provider-v3-v2",
+                        "es": "Configurar pago con adyen-payment-provider-v3-v2",
+                        "pt": "Configurar pagamento com adyen-payment-provider-v3-v2"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-adyen-payment-provider-v3-v2",
+                        "es": "configurar-pago-con-adyen-payment-provider-v3-v2",
+                        "pt": "configurar-pagamento-com-adyen-payment-provider-v3-v2"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with AdyenV2",
                         "es": "Configurar pago con AdyenV2",
                         "pt": "Configurar pagamento com AdyenV2"
@@ -27682,6 +27818,21 @@
                         "en": "setting-up-payments-with-almacenessi",
                         "es": "configurar-pago-con-almacenessi",
                         "pt": "configurar-pagamento-com-almacenessi"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Aplazame",
+                        "es": "Configurar pago con Aplazame",
+                        "pt": "Configurar pagamento com Aplazame"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-aplazame",
+                        "es": "configurar-pago-con-aplazame",
+                        "pt": "configurar-pagamento-com-aplazame"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -27929,6 +28080,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with Belpay",
+                        "es": "Configurar pago con Belpay",
+                        "pt": "Configurar pagamento com Belpay"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-belpay",
+                        "es": "configurar-pago-con-belpay",
+                        "pt": "configurar-pagamento-com-belpay"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with Bizum",
                         "es": "Configurar pago con Bizum",
                         "pt": "Configurar pagamento com Bizum"
@@ -28169,6 +28335,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with Convênios Clamed",
+                        "es": "Configurar pago con Convênios Clamed",
+                        "pt": "Configurar pagamento com Convênios Clamed"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-convenios-clamed",
+                        "es": "configurar-pago-con-convenios-clamed",
+                        "pt": "configurar-pagamento-com-convenios-clamed"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with CrecosCorp",
                         "es": "Configurar pago con CrecosCorp",
                         "pt": "Configurar pagamento com CrecosCorp"
@@ -28373,6 +28554,21 @@
                         "en": "setting-up-payments-with-digital-river-v2",
                         "es": "configurar-pago-con-digital-river-v2",
                         "pt": "configurar-pagamento-com-digital-river-v2"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Dimo",
+                        "es": "Configurar pago con Dimo",
+                        "pt": "Configurar pagamento com Dimo"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-dimo",
+                        "es": "configurar-pago-con-dimo",
+                        "pt": "configurar-pagamento-com-dimo"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28643,6 +28839,21 @@
                         "en": "setting-up-payments-with-evopayments",
                         "es": "configurar-pago-con-evopayments",
                         "pt": "configurar-pagamento-com-evopayments"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with FACv2",
+                        "es": "Configurar pago con FACv2",
+                        "pt": "Configurar pagamento com FACv2"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-facv2",
+                        "es": "configurar-pago-con-facv2",
+                        "pt": "configurar-pagamento-com-facv2"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -30257,6 +30468,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with QPayPro",
+                        "es": "Configurar pago con QPayPro",
+                        "pt": "Configurar pagamento com QPayPro"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-qpaypro",
+                        "es": "configurar-pago-con-qpaypro",
+                        "pt": "configurar-pagamento-com-qpaypro"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with RedebanConnector",
                         "es": "Configurar pago con RedebanConnector",
                         "pt": "Configurar pagamento com RedebanConnector"
@@ -30603,6 +30829,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with StripeConnector",
+                        "es": "Configurar pago con StripeConnector",
+                        "pt": "Configurar pagamento com StripeConnector"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-stripeconnector",
+                        "es": "configurar-pago-con-stripeconnector",
+                        "pt": "configurar-pagamento-com-stripeconnector"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with StripeV2",
                         "es": "Configurar pago con StripeV2",
                         "pt": "Configurar pagamento com StripeV2"
@@ -30611,6 +30852,21 @@
                         "en": "setting-up-payments-with-stripev2",
                         "es": "configurar-pago-con-stripev2",
                         "pt": "configurar-pagamento-com-stripev2"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with sumas",
+                        "es": "Configurar pago con sumas",
+                        "pt": "Configurar pagamento com sumas"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-sumas",
+                        "es": "configurar-pago-con-sumas",
+                        "pt": "configurar-pagamento-com-sumas"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -30986,6 +31242,21 @@
                         "en": "setting-up-payments-with-wompibancoltrans",
                         "es": "configurar-pago-con-wompibancoltrans",
                         "pt": "configurar-pagamento-com-wompibancoltrans"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with WompiCo",
+                        "es": "Configurar pago con WompiCo",
+                        "pt": "Configurar pagamento com WompiCo"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-wompico",
+                        "es": "configurar-pago-con-wompico",
+                        "pt": "configurar-pagamento-com-wompico"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -34516,6 +34787,21 @@
                 },
                 {
                   "name": {
+                    "en": "Analytics: Configuring Handled by AI criteria",
+                    "es": "Analytics: Configurar criterios de Atendido por IA",
+                    "pt": "Analytics: Configurar critérios de Atendido por IA"
+                  },
+                  "slug": {
+                    "en": "analytics-configuring-handled-by-ai-criteria",
+                    "es": "analytics-configurar-criterios-de-atendido-por-ia",
+                    "pt": "analytics-configurar-criterios-de-atendido-por-ia"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Analytics: Create custom dashboard",
                     "es": "Analytics: Crear dashboard personalizado",
                     "pt": "Analytics: Criar dashboard personalizado"
@@ -34552,9 +34838,9 @@
                     "pt": "Meus agentes"
                   },
                   "slug": {
-                    "en": "assigning-and-testing-agents-in-agent-builder",
-                    "es": "asignar-y-probar-agentes",
-                    "pt": "atribuir-e-testar-agentes"
+                    "en": "agent-builder-my-agents",
+                    "es": "agent-builder-mis-agentes",
+                    "pt": "agent-builder-meus-agentes"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -34569,6 +34855,21 @@
                         "en": "official-agents-from-vtex-cx-platform",
                         "es": "agentes-oficiales-de-vtex-cx-platform",
                         "pt": "agentes-oficiais-da-vtex-cx-platform"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Assigning and testing agents in Agent Builder",
+                        "es": "Asignar y probar agentes en Agent Builder",
+                        "pt": "Atribuir e testar agentes no Agent Builder"
+                      },
+                      "slug": {
+                        "en": "assigning-and-testing-agents-in-agent-builder",
+                        "es": "asignar-y-probar-agentes",
+                        "pt": "atribuir-e-testar-agentes-no-agent-builder"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -34941,6 +35242,21 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "name": {
+                    "en": "Knowledge base",
+                    "es": "Base de conocimiento",
+                    "pt": "Base de conhecimento"
+                  },
+                  "slug": {
+                    "en": "knowledge-base",
+                    "es": "base-de-conocimiento",
+                    "pt": "base-de-conhecimento"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
                 }
               ]
             },
@@ -36102,6 +36418,21 @@
           "children": [
             {
               "name": {
+                "en": "VTEX Academy",
+                "es": "VTEX Academy",
+                "pt": "VTEX Academy"
+              },
+              "slug": {
+                "en": "vtex-academy-overview",
+                "es": "vtex-academy-vision-geral",
+                "pt": "vtex-academy-visao-geral"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Opening tickets with VTEX Support",
                 "es": "Abrir tickets con el Soporte VTEX",
                 "pt": "Abrir chamados para o suporte VTEX"
@@ -36432,6 +36763,21 @@
                   "children": []
                 }
               ]
+            },
+            {
+              "name": {
+                "en": "Accessing the beta environment through the myvtex.com domain",
+                "es": "Accede al entorno beta a través del dominio myvtex.com",
+                "pt": "Acessar o ambiente beta pelo domínio myvtex.com"
+              },
+              "slug": {
+                "en": "accessing-the-beta-environment",
+                "es": "acceder-al-ambiente-beta",
+                "pt": "acessar-o-ambiente-beta-pelo-dominio-myvtex-com"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
             }
           ]
         },
@@ -37112,37 +37458,6 @@
                     "en": "data-insights-agent",
                     "es": "data-insights-agent",
                     "pt": "data-insights-agent"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                }
-              ]
-            },
-            {
-              "name": {
-                "en": "Intelligent Search Beta",
-                "es": "Intelligent Search Beta",
-                "pt": "Intelligent Search Beta"
-              },
-              "slug": {
-                "en": "intelligent-search-beta-subcategory",
-                "es": "intelligent-search-beta-subcategoria",
-                "pt": "intelligent-search-beta-subcategoria"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "Intelligent Search: Semantic search (Beta)",
-                    "es": "Intelligent Search: Búsqueda semántica (beta)",
-                    "pt": "Intelligent Search: Busca semântica (Beta)"
-                  },
-                  "slug": {
-                    "en": "intelligent-search-semantic-search-beta",
-                    "es": "intelligent-search-busqueda-semantica-beta",
-                    "pt": "intelligent-search-busca-semantica-beta"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -38875,21 +39190,6 @@
                   "origin": "",
                   "type": "markdown",
                   "children": []
-                },
-                {
-                  "name": {
-                    "en": "Approved tablets and kiosk usage with the Indeva app",
-                    "es": "Tablets homologados y uso de tótems con la app Indeva",
-                    "pt": "Tablets homologados e uso de totens com o aplicativo Indeva"
-                  },
-                  "slug": {
-                    "en": "approved-tablets-use-totems-indeva-app",
-                    "es": "tablets-homologadas-uso-totems-aplicacion-indeva",
-                    "pt": "tablets-homologados-uso-totens-aplicativo-indeva"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
                 }
               ]
             },
@@ -39801,112 +40101,6 @@
         },
         {
           "name": {
-            "en": "Other",
-            "es": "Otros",
-            "pt": "Outros"
-          },
-          "slug": {
-            "en": "tutorials-other-category",
-            "es": "tutoriales-otros-categoria",
-            "pt": "tutoriais-outros-categoria"
-          },
-          "origin": "",
-          "type": "category",
-          "children": [
-            {
-              "name": {
-                "en": "VTEX Academy - Overview",
-                "es": "VTEX Academy - Visión Geral",
-                "pt": "VTEX Academy - Visão geral"
-              },
-              "slug": {
-                "en": "vtex-academy-overview",
-                "es": "vtex-academy-vision-geral",
-                "pt": "vtex-academy-visao-geral"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Accessing the beta environment through the myvtex.com domain",
-                "es": "Accede al entorno beta a través del dominio myvtex.com",
-                "pt": "Acessar o ambiente beta pelo domínio myvtex.com"
-              },
-              "slug": {
-                "en": "accessing-the-beta-environment",
-                "es": "acceder-al-ambiente-beta",
-                "pt": "acessar-o-ambiente-beta-pelo-dominio-myvtex-com"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Scheduling features for special events",
-                "es": "Programación de funcionalidades para eventos especiales",
-                "pt": "Agendamento para eventos especiais"
-              },
-              "slug": {
-                "en": "scheduling-features-for-special-events",
-                "es": "programacion-de-funcionalidades-para-eventos-especiales",
-                "pt": "agendamento-para-eventos-especiais"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Compatibility with browsers in VTEX Admin",
-                "es": "Compatibilidad con navegadores en el panel administrativo de VTEX",
-                "pt": "Compatibilidade com navegadores no painel administrativo da VTEX"
-              },
-              "slug": {
-                "en": "compatibility-with-browsers-in-the-admin-module",
-                "es": "compatibilidad-con-navegadores-en-el-panel-administrativo-de-vtex",
-                "pt": "compatibilidade-com-navegadores-no-modulo-administrativo-admin"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Partner Program - Intranet and VTEX Store Manual",
-                "es": "Programa Partner - Manual de Intranet y VTEX Store",
-                "pt": "Programa Partner - Manual da Intranet e VTEX Store"
-              },
-              "slug": {
-                "en": "partner-program-intranet-and-vtex-store-manual",
-                "es": "programa-partner-manual-de-intranet-y-vtex-store",
-                "pt": "programa-partner-manual-da-intranet-e-vtex-store"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "VTEX Network",
-                "es": "VTEX Network",
-                "pt": "VTEX Network"
-              },
-              "slug": {
-                "en": "connecting-to-retailers-and-marketplaces-using-vtex-network",
-                "es": "conectandose-a-comerciantes-y-marketplaces-por-el-vtex-network",
-                "pt": "vtex-network"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            }
-          ]
-        },
-        {
-          "name": {
             "en": "VTEX ADS",
             "es": "VTEX ADS",
             "pt": "VTEX ADS"
@@ -40575,6 +40769,21 @@
                 "en": "top-bar-customization-inactive-organization-message-doesnt-work",
                 "es": "el-mensaje-de-organizacion-inactiva-de-personalizacion-de-la-barra-superior-no-funciona",
                 "pt": "a-personalizacao-da-barra-superior-e-a-mensagem-de-organizacao-inativa-nao-funcionam"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Organization search by custom field fails when the custom field name has spaces",
+                "es": "La búsqueda de organizaciones por campo personalizado falla cuando el nombre del campo personalizado contiene espacios.",
+                "pt": "A pesquisa de organizações por campo personalizado falha quando o nome do campo personalizado contém espaços."
+              },
+              "slug": {
+                "en": "organization-search-by-custom-field-fails-when-the-custom-field-name-has-spaces",
+                "es": "la-busqueda-de-organizaciones-por-campo-personalizado-falla-cuando-el-nombre-del-campo-personalizado-contiene-espacios",
+                "pt": "a-pesquisa-de-organizacoes-por-campo-personalizado-falha-quando-o-nome-do-campo-personalizado-contem-espacos"
               },
               "origin": "",
               "type": "markdown",
@@ -42481,6 +42690,36 @@
                 "en": "changing-the-order-of-a-sku-specification-on-the-admin-could-make-the-page-not-work-correctly",
                 "es": "cambiar-el-orden-de-una-especificacion-de-sku-en-el-admin-podria-hacer-que-la-pagina-no-funcione-correctamente",
                 "pt": "alterar-a-ordem-de-uma-especificacao-de-sku-no-admin-pode-fazer-a-pagina-nao-funcionar-corretamente"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Changing an attachment name won't update it",
+                "es": "Cambiar el nombre de un archivo adjunto no lo actualizará.",
+                "pt": "Alterar o nome de um anexo não o atualizará."
+              },
+              "slug": {
+                "en": "changing-an-attachment-name-wont-update-it",
+                "es": "cambiar-el-nombre-de-un-archivo-adjunto-no-lo-actualizara",
+                "pt": "alterar-o-nome-de-um-anexo-nao-o-atualizara"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Attachments linked to many SKUs can fail due to timeouts",
+                "es": "Los archivos adjuntos vinculados a múltiples SKU pueden fallar debido a tiempos de espera agotados.",
+                "pt": "Anexos vinculados a muitos SKUs podem falhar devido a tempos limite."
+              },
+              "slug": {
+                "en": "attachments-linked-to-many-skus-can-fail-due-to-timeouts",
+                "es": "los-archivos-adjuntos-vinculados-a-multiples-sku-pueden-fallar-debido-a-tiempos-de-espera-agotados",
+                "pt": "anexos-vinculados-a-muitos-skus-podem-falhar-devido-a-tempos-limite"
               },
               "origin": "",
               "type": "markdown",
@@ -44753,14 +44992,14 @@
             },
             {
               "name": {
-                "en": "Products can enter inactive state despite all skus being inactive",
-                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén inactivos.",
-                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam inativos."
+                "en": "Products can enter inactive state despite all skus being active",
+                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén activos.",
+                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam ativos."
               },
               "slug": {
-                "en": "products-can-enter-inactive-state-despite-all-skus-being-inactive",
-                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-inactivos",
-                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-inativos"
+                "en": "products-can-enter-inactive-state-despite-all-skus-being-active",
+                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-activos",
+                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-ativos"
               },
               "origin": "",
               "type": "markdown",
@@ -46458,6 +46697,21 @@
                 "en": "scheduled-delivery-option-does-not-appear-in-the-cart-if-lean-shipping-is-disabled-and-the-item-has-both-type-of-deliveries",
                 "es": "la-opcion-de-entrega-programada-no-aparece-en-el-carrito-si-el-envio-lean-esta-desactivado-y-el-articulo-ofrece-ambos-tipos-de-entrega",
                 "pt": "a-opcao-de-entrega-programada-nao-aparece-no-carrinho-se-o-envio-simplificado-estiver-desativado-e-o-item-tiver-os-dois-tipos-de-entrega"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Delivery option reverts to the cheapest one in split carts when Lean Shipping is enabled",
+                "es": "La opción de envío vuelve a ser la más barata en los carritos divididos cuando se habilita Lean Shipping.",
+                "pt": "A opção de entrega volta a ser a mais barata em carrinhos divididos quando o Envio Simplificado está ativado."
+              },
+              "slug": {
+                "en": "delivery-option-reverts-to-the-cheapest-one-in-split-carts-when-lean-shipping-is-enabled",
+                "es": "la-opcion-de-envio-vuelve-a-ser-la-mas-barata-en-los-carritos-divididos-cuando-se-habilita-lean-shipping",
+                "pt": "a-opcao-de-entrega-volta-a-ser-a-mais-barata-em-carrinhos-divididos-quando-o-envio-simplificado-esta-ativado"
               },
               "origin": "",
               "type": "markdown",
@@ -69141,6 +69395,21 @@
             },
             {
               "name": {
+                "en": "Failed SSR returns empty 200 cached with normal TTL and shared ETag",
+                "es": "El SSR fallido devuelve un código 200 vacío almacenado en caché con TTL normal y ETag compartido.",
+                "pt": "A falha na SSR retorna um código 200 vazio em cache com TTL normal e ETag compartilhado."
+              },
+              "slug": {
+                "en": "failed-ssr-returns-empty-200-cached-with-normal-ttl-and-shared-etag",
+                "es": "el-ssr-fallido-devuelve-un-codigo-200-vacio-almacenado-en-cache-con-ttl-normal-y-etag-compartido",
+                "pt": "a-falha-na-ssr-retorna-um-codigo-200-vazio-em-cache-com-ttl-normal-e-etag-compartilhado"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Telesales impersonation fails for specific customers in unified Profile System stores",
                 "es": "La suplantación de identidad en las ventas telefónicas falla para clientes específicos en las tiendas del sistema de perfiles unificado.",
                 "pt": "A falsificação de identidade em vendas por telefone falha para clientes específicos em lojas do Sistema de Perfil Unificado"
@@ -69974,6 +70243,21 @@
                 "en": "quantity-selector-component-doesnt-return-to-the-limit-value-when-user-quickly-clicks",
                 "es": "el-componente-selector-de-cantidad-no-vuelve-al-valor-limite-cuando-el-usuario-hace-clic-rapidamente",
                 "pt": "o-componente-seletor-de-quantidade-nao-retorna-ao-valor-limite-quando-o-usuario-clica-rapidamente"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Scheduled Site Editor content can take hours to appear on the storefront after its start date",
+                "es": "El contenido programado del editor del sitio puede tardar horas en aparecer en la tienda después de su fecha de inicio.",
+                "pt": "O conteúdo agendado do Editor do Site pode levar horas para aparecer na loja após a data de início."
+              },
+              "slug": {
+                "en": "scheduled-site-editor-content-can-take-hours-to-appear-on-the-storefront-after-its-start-date",
+                "es": "el-contenido-programado-del-editor-del-sitio-puede-tardar-horas-en-aparecer-en-la-tienda-despues-de-su-fecha-de-inicio",
+                "pt": "o-conteudo-agendado-do-editor-do-site-pode-levar-horas-para-aparecer-na-loja-apos-a-data-de-inicio"
               },
               "origin": "",
               "type": "markdown",
@@ -71463,6 +71747,21 @@
                 "en": "facebook-review-your-account-permission-on-facebook-error-requires-support-to-remove-the-integration-authentication",
                 "es": "facebook-el-error-revisa-los-permisos-de-tu-cuenta-en-facebook-requiere-asistencia-para-eliminar-la-autenticacion-de-integracion",
                 "pt": "facebook-o-erro-revise-as-permissoes-da-sua-conta-no-facebook-requer-suporte-para-remover-a-autenticacao-de-integracao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Facebook Out-of-stock products appear incomplete in the Facebook catalog",
+                "es": "Facebook Los productos agotados aparecen incompletos en el catálogo de Facebook.",
+                "pt": "Facebook Produtos fora de estoque aparecem incompletos no catálogo do Facebook"
+              },
+              "slug": {
+                "en": "facebook-outofstock-products-appear-incomplete-in-the-facebook-catalog",
+                "es": "facebook-los-productos-agotados-aparecen-incompletos-en-el-catalogo-de-facebook",
+                "pt": "facebook-produtos-fora-de-estoque-aparecem-incompletos-no-catalogo-do-facebook"
               },
               "origin": "",
               "type": "markdown",
