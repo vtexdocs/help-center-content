@@ -115,9 +115,9 @@
                 },
                 {
                   "name": {
-                    "en": "Channel Activation Assistant for Mercado Libre in Closed Beta",
-                    "es": "Asistente de activación Mercado Libre en closed beta",
-                    "pt": "Assistente de ativação Mercado Livre em closed beta"
+                    "en": "Channel Activation Agent for Mercado Libre in Closed Beta",
+                    "es": "Agente de Activación de Canales para Mercado Libre en closed beta",
+                    "pt": "Agente de Ativação de Canais para Mercado Livre em closed beta"
                   },
                   "slug": {
                     "en": "2026-11-19-channel-activation-assistant-for-mercado-libre-in-closed-beta",
@@ -54999,6 +54999,21 @@
                 "en": "search-analytics-report-divergences-between-versions-withwithout-funnel-metrics",
                 "es": "el-informe-de-analisis-de-busquedas-muestra-las-diferencias-entre-las-versiones-con-y-sin-metricas-de-embudo",
                 "pt": "o-relatorio-de-analise-de-pesquisa-aponta-divergencias-entre-as-versoes-com-e-sem-metricas-de-funil"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Search result \"fetchMore\" skips products on the first page when \"maxItemsPerPage\" is greater than initial item limit",
+                "es": "El resultado de búsqueda \"fetchMore\" omite los productos de la primera página cuando \"maxItemsPerPage\" es mayor que el límite inicial de elementos.",
+                "pt": "O resultado da pesquisa \"fetchMore\" ignora produtos na primeira página quando \"maxItemsPerPage\" é maior que o limite inicial de itens."
+              },
+              "slug": {
+                "en": "search-result-fetchmore-skips-products-on-the-first-page-when-maxitemsperpage-is-greater-than-initial-item-limit",
+                "es": "el-resultado-de-busqueda-fetchmore-omite-los-productos-de-la-primera-pagina-cuando-maxitemsperpage-es-mayor-que-el-limite-inicial-de-elementos",
+                "pt": "o-resultado-da-pesquisa-fetchmore-ignora-produtos-na-primeira-pagina-quando-maxitemsperpage-e-maior-que-o-limite-inicial-de-itens"
               },
               "origin": "",
               "type": "markdown",
