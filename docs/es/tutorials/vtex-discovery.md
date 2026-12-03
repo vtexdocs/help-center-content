@@ -23,7 +23,7 @@ Discovery Pro incluye las siguientes funcionalidades:
 | Búsqueda semántica | Búsqueda que considera el significado de la consulta del cliente, y no solo las palabras escritas. | [Búsqueda semántica](https://help.vtex.com/es/docs/tutorials/intelligent-search-busqueda-semantica) |
 | Purchase Signal Reranking | Reordena los resultados de la búsqueda semántica con base en señales de compra. | [Purchase Signal Reranking](https://help.vtex.com/es/docs/tutorials/intelligent-search-busqueda-semantica#purchase-signal-reranking) |
 | Agente de Monitoreo de Búsqueda | Agente que monitorea el desempeño de la búsqueda de la tienda y genera insights sobre oportunidades de mejora. | [Agente de Monitoreo de Búsqueda](https://help.vtex.com/es/docs/tutorials/agente-de-busqueda#agente-de-monitoreo-de-busqueda) |
-| Filtros de Delivery Promise | Filtros de entrega en los resultados de búsqueda. | [Delivery Promise](https://developers.vtex.com/docs/guides/delivery-promise) |
+| Filtros de Delivery Promise | Filtros de entrega en los resultados de búsqueda. | [Delivery Promise](https://developers.vtex.com/docs/guides/delivery-promise), [Filtros de entrega](https://developers.vtex.com/docs/guides/search-delivery-filters), [Filtros de entrega headless](https://developers.vtex.com/docs/guides/search-delivery-filters-headless) |
 
 ## Discovery Max
 
