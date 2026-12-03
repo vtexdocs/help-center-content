@@ -37327,6 +37327,21 @@
                 },
                 {
                   "name": {
+                    "en": "Search Agents",
+                    "es": "Agentes de Búsqueda",
+                    "pt": "Agentes de Busca"
+                  },
+                  "slug": {
+                    "en": "search-agents",
+                    "es": "agentes-de-busqueda",
+                    "pt": "agentes-de-busca"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "AI Workspace and Agents - Glossary",
                     "es": "AI Workspace y Agentes - Glosario",
                     "pt": "AI Workspace e Agentes - Glossário"
