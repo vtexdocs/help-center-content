@@ -22,7 +22,7 @@ O Discovery Pro inclui as seguintes funcionalidades:
 | :-- | :-- | :-- |
 | Busca semântica | Busca que considera o significado da pesquisa do cliente, e não apenas as palavras digitadas. | [Busca semântica](https://help.vtex.com/pt/docs/tutorials/intelligent-search-busca-semantica) |
 | Purchase Signal Reranking | Reordena os resultados da busca semântica com base em sinais de compra. | [Purchase Signal Reranking](https://help.vtex.com/pt/docs/tutorials/intelligent-search-busca-semantica#purchase-signal-reranking) |
-| Agente de Monitoramento de Busca | Agente que monitora o desempenho da busca da loja e gera insights sobre as oportunidades de melhoria. | [Agente de Monitoramento de Busca](https://help.vtex.com/pt/docs/tutorials/agente-de-busca#agente-de-monitoramento-de-busca) |
+| Agente de Monitoramento de Busca | Agente que monitora o desempenho da busca da loja e gera insights sobre as oportunidades de melhoria. | [Agente de Monitoramento de Busca](https://help.vtex.com/pt/docs/tutorials/agentes-de-busca#agente-de-monitoramento-de-busca) |
 | Filtros do Delivery Promise | Filtros de entrega nos resultados de busca. | [Delivery Promise](https://developers.vtex.com/docs/guides/delivery-promise), [Filtros de delivery](https://developers.vtex.com/docs/guides/search-delivery-filters), [Filtros de delivery headless](https://developers.vtex.com/docs/guides/search-delivery-filters-headless) |
 
 ## Discovery Max
@@ -31,5 +31,5 @@ O Discovery Max inclui tudo o que está no Discovery Pro e as funcionalidades a 
 
 | Funcionalidade | Descrição | Saiba mais |
 | :-- | :-- | :-- |
-| Agente de Otimização de Busca | Agente que apoia a otimização das configurações e regras de busca da loja, ajudando a melhorar a relevância dos resultados exibidos aos clientes. | [Agente de Otimização de Busca](https://help.vtex.com/pt/docs/tutorials/agente-de-busca#agente-de-otimizacao-de-busca) |
+| Agente de Otimização de Busca | Agente que apoia a otimização das configurações e regras de busca da loja, ajudando a melhorar a relevância dos resultados exibidos aos clientes. | [Agente de Otimização de Busca](https://help.vtex.com/pt/docs/tutorials/agentes-de-busca#agente-de-otimizacao-de-busca) |
 | Recomendações de produtos | Prateleiras de produtos personalizadas para cada cliente. | [Recomendações de produtos](https://help.vtex.com/pt/docs/tutorials/recomendacoes-de-produtos-beta), [Recommendation Shelf (FastStore)](https://developers.vtex.com/docs/guides/faststore/storefront-features-displaying-product-recommendations-with-recommendation-shelf) |
