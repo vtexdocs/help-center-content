@@ -15,37 +15,39 @@ locale: en
 subcategoryId: 3tDGibM2tqMyqIyukqmmMw
 ---
 
-Your customers can shop using Apple Pay, the [digital wallet](/en/docs/tutorials/what-is-an-e-wallet) from Apple. For this, you need to fulfill some requirements:
+Your customers can make purchases using Apple Pay, Apple's [digital wallet](/docs/tutorials/what-is-an-e-wallet). You need to meet some requirements:
 
-- Have an account in `developer.apple.com`.
-- Hire a gateway that processes payments with Apple Pay.
+- Have an account on `developer.apple.com`.
+- Have a contract with a gateway that processes Apple Pay payments.
 
-> ⚠️ Apple Pay currently only works on MacOs, IOS operating systems, and the Safari browser. For more information, go to [Devices compatible with Apple Pay](https://support.apple.com/en-gb/HT208531).
+> ⚠️ Apple Pay currently only works on macOS and iOS operating systems and the Safari browser. For more information, go to [Devices compatible with Apple Pay](https://support.apple.com/en-us/102896).
 
-## Setting up the payment provider
+If you meet the requirements, follow the steps below to provide this payment condition in your store:
 
-Firstly, you need to configure a provider in your store's Admin that processes transactions with Apple Pay, such as [Adyen](/en/tutorial/configuring-payment-with-adyenv3) and [Stripe](/en/docs/tutorials/configuring-stripe-gateway-affiliation).
+## Configuring payment providers
 
-To check all the provider options available for this payment method, access the list as described in Step 5 of the section [Set up payment with Apple Pay](#setting-up-payment-with-apple-pay).
+First, you need to configure a provider in the store Admin to process Apple Pay transactions, such as [Adyen](/en/tutorial/configuring-payment-with-adyenv3) or [Stripe](/en/docs/tutorials/configuring-stripe-gateway-affiliation).
+
+To check all the provider options available for this payment method, access the list as described in Step 5 of the section [Configuring Apple Pay](#configuring-apple-pay).
 
 > ⚠️ Before starting to configure the provider, you must [register your Merchant ID with Apple Pay](https://developer.apple.com/help/account/capabilities/configure-apple-pay#create-a-merchant-identifier).
 
-## Setting up payment with Apple Pay
+## Configuring Apple Pay
 
 1. In the VTEX Admin, go to **Store Settings** > **Payment** > **Settings**, or type **Settings** in the search bar at the top of the page.
-2. Click the __Payment conditions__ tab and then the __+__ button.
-3. Select the __Apple Pay__ payment method.
-4. Click the `Status` button to enable this payment condition.
-5. In the __Process with provider__ field, select the provider that will be used to process the payments.
-6. If there is an anti-fraud set up in your store, you can activate it for this payment condition by checking the __Use anti-Fraud solutio__ box.
-7. Choose whether you want payments to be made in cash or installments.
-8. If you wish, you can also opt for a [special payment condition](/en/docs/tutorials/special-conditions).
+2. Click the **Payment conditions** tab and then the **+** button.
+3. Select the **Apple Pay** payment method.
+4. Click the `Status` button to activate this payment condition.
+5. In the **Process with provider** field, select the provider that will be used to process the payments.
+6. If there is an anti-fraud solution set up in your store, you can activate it for this payment condition by checking the **Use anti-fraud solution** box.
+7. Choose whether you want payments to be made in full or in installments.
+8. If you want, you can also configure a [special payment condition](/docs/tutorials/special-conditions).
 9. Click `Save`.
 
-After following the indicated steps, Apple Pay may take up to 10 minutes to appear at your store's checkout as a payment option.
+After following the steps above, Apple Pay can take up to 10 minutes to be displayed as a payment option at the store checkout.
 
 ### Related articles
 
 - [Setting up Merchant ID in Apple Pay](https://developers.vtex.com/vtex-rest-api/docs/setting-up-merchant-id-in-apple-pay)
-- [Configuring payment special conditions](/en/docs/tutorials/special-conditions)
+- [Configuring payment special conditions](/docs/tutorials/special-conditions)
 - [What is an ewallet?](/en/docs/tutorials/what-is-an-e-wallet)
