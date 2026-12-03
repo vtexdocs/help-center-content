@@ -26,7 +26,7 @@ When Muse requires sensitive information, the shopper takes control of the brows
 
 If you don't want Muse to access your store website, open a ticket with VTEX Support to request that its access be blocked. You only need to submit this request once per VTEX account. To do so, follow the steps below:
 
-1. [Open a support ticket](https://help.vtex.com/docs/tutorials/open-support-ticket-through-virtual-assistant-eva).
+1. [Open a support ticket](https://help.vtex.com/en/docs/tutorials/open-support-ticket-through-virtual-assistant-eva).
 2. Provide your store name and request that Muse's access be blocked.
 
-Access will be blocked in accordance with the support SLA described in the [Open tickets for VTEX support](https://help.vtex.com/docs/tutorials/opening-tickets-to-vtex-support) guide.
+Access will be blocked in accordance with the support SLA described in the [Open tickets for VTEX support](https://help.vtex.com/en/docs/tutorials/opening-tickets-to-vtex-support) guide.
