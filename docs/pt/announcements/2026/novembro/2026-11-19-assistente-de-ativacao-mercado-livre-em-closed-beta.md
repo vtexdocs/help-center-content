@@ -1,22 +1,22 @@
 ---
-title: 'Assistente de ativação Mercado Livre em closed beta'
+title: 'Agente de Ativação de Canais para Mercado Livre em closed beta'
 createdAt: 2026-11-19T12:00:00.000Z
 updatedAt: 2026-11-19T12:00:00.000Z
 contentType: updates
 productTeam: Channels
 slugEN: 2026-11-19-channel-activation-assistant-for-mercado-libre-in-closed-beta
 locale: pt
-announcementSynopsisPT: 'O Assistente de ativação de canal guia lojistas na ativação do canal Mercado Livre, direto no Admin, e está disponível em closed beta.'
+announcementSynopsisPT: 'O Agente de Ativação de Canais guia lojistas na ativação do canal Mercado Livre, direto no Admin, e está disponível em closed beta.'
 tags:
   - Nova funcionalidade
   - Marketplace
 ---
 
-Liberamos o closed beta do **Assistente de ativação de canal**, o assistente da VTEX que guia lojistas na ativação do canal Mercado Livre, direto no Admin, para que você comece a vender mais rápido. Em contrapartida, os lojistas que participarem da fase de teste precisam contribuir com feedbacks para a evolução do produto.
+Liberamos o closed beta do **Agente de Ativação de Canais**, o agente da VTEX que guia lojistas na ativação do canal Mercado Livre, direto no Admin, para que você comece a vender mais rápido. Em contrapartida, os lojistas que participarem da fase de teste precisam contribuir com feedbacks para a evolução do produto.
 
-## Por que desenvolvemos o assistente?
+## Por que desenvolvemos o agente?
 
-O assistente conduz a ativação do canal no Admin. É possível realizar as seguintes ações:
+O agente conduz a ativação do canal no Admin. É possível realizar as seguintes ações:
 
 - **Configuração guiada:** conduz a ativação em cinco etapas: integração do Mercado Livre ativa, política comercial, preferências de oferta (título e descrição), estratégia de estoque e estratégia de frete.
 - **Ordem clara:** mostra o que está bloqueado e libera cada etapa conforme a anterior é validada.
