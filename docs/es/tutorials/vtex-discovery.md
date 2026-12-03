@@ -1,7 +1,5 @@
 ---
 title: 'VTEX Discovery'
-id: bNAiUZqG8TLNqEY9eeKyxi
-status: PUBLISHED
 createdAt: 2026-12-03T19:45:08.000Z
 updatedAt: 2026-12-03T19:45:08.000Z
 contentType: tutorial
@@ -9,3 +7,29 @@ productTeam: Intelligent Search
 slugEN: vtex-discovery
 locale: es
 ---
+
+VTEX Discovery es el conjunto de soluciones de VTEX para ayudar a tus clientes a encontrar productos en la tienda. Reúne funcionalidades de [**Intelligent Search**](https://help.vtex.com/es/docs/tutorials/intelligent-search-vision-general), [**Recomendaciones de productos**](https://help.vtex.com/es/docs/tutorials/recomendaciones-de-productos-beta) y [**Ads**](https://help.vtex.com/es/docs/tracks/vtex-ads-primeros-pasos), y está disponible en dos planes: **Discovery Pro** y **Discovery Max**.
+
+En este artículo, encontrarás lo que incluye cada plan y los enlaces a la documentación de cada funcionalidad.
+
+⚠️ VTEX Discovery está disponible solo para cuentas seleccionadas. Se aplican cargos adicionales.
+
+## Discovery Pro
+
+Discovery Pro incluye las siguientes funcionalidades:
+
+| Funcionalidad | Descripción | Saber más |
+| :-- | :-- | :-- |
+| Búsqueda semántica | Búsqueda que considera el significado de la consulta del cliente, y no solo las palabras escritas. | [Búsqueda semántica](https://help.vtex.com/es/docs/tutorials/intelligent-search-busqueda-semantica) |
+| Purchase Signal Reranking | Reordena los resultados de la búsqueda semántica con base en señales de compra. | [Purchase Signal Reranking](https://help.vtex.com/es/docs/tutorials/intelligent-search-busqueda-semantica#purchase-signal-reranking) |
+| Agente de Monitoreo de Búsqueda | Agente que monitorea el desempeño de la búsqueda de la tienda y genera insights sobre oportunidades de mejora. | [Agente de Monitoreo de Búsqueda](https://help.vtex.com/es/docs/tutorials/agente-de-busqueda#agente-de-monitoreo-de-busqueda) |
+| Filtros de Delivery Promise | Filtros de entrega en los resultados de búsqueda. | [Delivery Promise](https://developers.vtex.com/docs/guides/delivery-promise) |
+
+## Discovery Max
+
+Discovery Max incluye todo lo que está en Discovery Pro y las siguientes funcionalidades:
+
+| Funcionalidad | Descripción | Saber más |
+| :-- | :-- | :-- |
+| Agente de Optimización de Búsqueda | Agente que apoya la optimización de las configuraciones y reglas de búsqueda de la tienda, ayudando a mejorar la relevancia de los resultados que se muestran a los clientes. | [Agente de Optimización de Búsqueda](https://help.vtex.com/es/docs/tutorials/agente-de-busqueda#agente-de-optimizacion-de-busqueda) |
+| Recomendaciones de productos | Estanterías de productos personalizadas para cada cliente. | [Recomendaciones de productos](https://help.vtex.com/es/docs/tutorials/recomendaciones-de-productos-beta), [Recommendation Shelf (FastStore)](https://developers.vtex.com/docs/guides/faststore/storefront-features-displaying-product-recommendations-with-recommendation-shelf) |
