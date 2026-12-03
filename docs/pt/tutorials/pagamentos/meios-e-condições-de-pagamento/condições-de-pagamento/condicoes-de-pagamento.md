@@ -1,7 +1,7 @@
 ---
 title: 'Configurar condições de pagamento'
 createdAt: 2017-04-27T22:04:07.105Z
-updatedAt: 2026-02-12T00:00:00.000Z
+updatedAt: 2026-12-02T00:00:00.000Z
 contentType: tutorial
 productTeam: Financial
 slugEN: how-to-configure-payment-conditions
