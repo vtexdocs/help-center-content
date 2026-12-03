@@ -33,10 +33,10 @@ Para ver o passo a passo completo de como realizar cada ação, veja a documenta
 
 Existem duas vias pelas quais um pedido pode ser alterado:
 
-- [Pelo Admin VTEX](#pelo-admin-vtex)
-- [Por API](por-api)
+- [Pelo Admin VTEX](#alteracao-pelo-admin-vtex)
+- [Por API](#alteracao-por-api)
 
-### Pelo Admin VTEX
+### Alteração pelo Admin VTEX
 
 > ⚠️ Apenas pedidos com status `preparando entrega` podem ser alterados pelo Admin VTEX.
 
@@ -54,9 +54,9 @@ Também é possível acessar o pedido usando a barra de busca no topo do Admin V
 
 Para mais informações, leia o artigo [Como alterar pedidos](/pt/docs/tutorials/como-alterar-pedidos).
 
-### Por API
+### Alteração por API
 
-> ⚠️ Por API, a alteração de pedidos não é bloqueada pelo status do pedido. Um pedido em qualquer status pode ser alterado, contanto que não tenha restrições próprias da funcionalidade Alterar pedidos. Para entender essas restrições, leia as [características gerais](#características-gerais) e as [mudanças de preço](#mudanças-de-preço).
+> ⚠️ É possível alterar pedidos em qualquer status, desde que respeitadas as restrições da funcionalidade Alterar pedidos. Para mais informações, consulte as [características gerais](#caracteristicas-gerais) e a seção [Mudanças de preço](#mudanças-de-preço).
 
 Para alterar pedidos, visualizar alterações feitas ou ajustar as configurações de alteração de pedidos por API, você pode usar os endpoints a seguir.
 
