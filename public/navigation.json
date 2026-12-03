@@ -40,7 +40,7 @@
                 {
                   "name": {
                     "en": "Muse, the Meta agent, in VTEX stores",
-                    "es": "Muse, agente de Meta, en tiendas VTEX",
+                    "es": "Muse, el agente de Meta, en tiendas VTEX",
                     "pt": "Muse, agente da Meta, nas lojas VTEX "
                   },
                   "slug": {
@@ -42637,6 +42637,36 @@
             },
             {
               "name": {
+                "en": "Changing an attachment name won't update it",
+                "es": "Cambiar el nombre de un archivo adjunto no lo actualizará.",
+                "pt": "Alterar o nome de um anexo não o atualizará."
+              },
+              "slug": {
+                "en": "changing-an-attachment-name-wont-update-it",
+                "es": "cambiar-el-nombre-de-un-archivo-adjunto-no-lo-actualizara",
+                "pt": "alterar-o-nome-de-um-anexo-nao-o-atualizara"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Attachments linked to many SKUs can fail due to timeouts",
+                "es": "Los archivos adjuntos vinculados a múltiples SKU pueden fallar debido a tiempos de espera agotados.",
+                "pt": "Anexos vinculados a muitos SKUs podem falhar devido a tempos limite."
+              },
+              "slug": {
+                "en": "attachments-linked-to-many-skus-can-fail-due-to-timeouts",
+                "es": "los-archivos-adjuntos-vinculados-a-multiples-sku-pueden-fallar-debido-a-tiempos-de-espera-agotados",
+                "pt": "anexos-vinculados-a-muitos-skus-podem-falhar-devido-a-tempos-limite"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Exporting SKU images for accounts starting with 'h','t' or 'p' get this character cut in the \"Image URL\" rows.",
                 "es": "Al exportar imágenes de SKU para cuentas que empiezan por «h», «t» o «p», este carácter aparece truncado en las filas de «URL de la imagen».",
                 "pt": "Ao exportar imagens de SKUs para contas que começam com \"h\", \"t\" ou \"p\", esse caractere é cortado nas linhas \"URL da imagem\"."
@@ -44902,14 +44932,14 @@
             },
             {
               "name": {
-                "en": "Products can enter inactive state despite all skus being inactive",
-                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén inactivos.",
-                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam inativos."
+                "en": "Products can enter inactive state despite all skus being active",
+                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén activos.",
+                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam ativos."
               },
               "slug": {
-                "en": "products-can-enter-inactive-state-despite-all-skus-being-inactive",
-                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-inactivos",
-                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-inativos"
+                "en": "products-can-enter-inactive-state-despite-all-skus-being-active",
+                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-activos",
+                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-ativos"
               },
               "origin": "",
               "type": "markdown",
