@@ -1,11 +1,11 @@
 ---
 title: 'Analytics de la búsqueda (beta)'
-createdAt:  2026-08-26T00:00:00.000Z
-updatedAt:  2026-08-26T00:00:00.000Z
-contentType:  tutorial
-productTeam:  Marketing & Merchandising
-slugEN:  search-analytics
-locale:  es
+createdAt: 2026-08-26T00:00:00.000Z
+updatedAt: 2026-08-26T00:00:00.000Z
+contentType: tutorial
+productTeam: Marketing & Merchandising
+slugEN: search-analytics
+locale: es
 subcategoryId: 23WdCYqmn2V2Z7SDlc14DF
 ---
 
