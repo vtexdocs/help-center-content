@@ -37964,6 +37964,37 @@
                   "children": []
                 }
               ]
+            },
+            {
+              "name": {
+                "en": "VTEX discovery BETA",
+                "es": "VTEX discovery BETA",
+                "pt": "VTEX discovery BETA"
+              },
+              "slug": {
+                "en": "vtex-discovery-beta",
+                "es": "vtex-discovery-beta",
+                "pt": "vtex-discovery-beta"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "VTEX Discovery",
+                    "es": "VTEX Discovery",
+                    "pt": "VTEX Discovery"
+                  },
+                  "slug": {
+                    "en": "vtex-discovery",
+                    "es": "vtex-discovery",
+                    "pt": "vtex-discovery"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
             }
           ]
         },
