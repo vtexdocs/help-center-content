@@ -86,6 +86,37 @@
             },
             {
               "name": {
+                "en": "Dezembro",
+                "es": "Dezembro",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "dezembro",
+                "es": "dezembro",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Criação de contas franquia diretamente no Admin VTEX",
+                    "es": "Criação de contas franquia diretamente no Admin VTEX",
+                    "pt": "Criação de contas franquia diretamente no Admin VTEX"
+                  },
+                  "slug": {
+                    "en": "",
+                    "es": "",
+                    "pt": "2026-12-02-criar-contas-franquia-pelo-admin"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
@@ -34657,6 +34688,21 @@
                     "en": "what-is-a-franchise-account",
                     "es": "que-es-una-cuenta-franquicia",
                     "pt": "o-que-e-conta-franquia"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Create franchise accounts from Admin",
+                    "es": "Crear cuentas franquicia desde el Admin",
+                    "pt": "Create franchise accounts from Admin"
+                  },
+                  "slug": {
+                    "en": "create-franchise-accounts-from-admin",
+                    "es": "crear-cuentas-franquicia-desde-el-admin",
+                    "pt": ""
                   },
                   "origin": "",
                   "type": "markdown",
