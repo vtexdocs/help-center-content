@@ -21,7 +21,7 @@ Mercado Pago cuenta con algunos medios de pago exclusivos, entre los que podemos
 
 Para utilizar las soluciones de Mercado Pago ponte en contacto con VTEX y solicita la instalación de la aplicación "Mercado Pago Payment APP". Si la aplicación no está instalada, tu cliente no verá la ventana emergente para completar la compra al final de la transacción.
 
-También debes asegurarte de que los subadquirentes [MercadoPagoV1](/es/tutorial/configurar-el-subadquirente-mercadopagov1#) o [MercadoPagoV2](/es/docs/tutorials/configurar-el-subadquirente-mercadopagov2) estén registrados en tu tienda.
+También debes asegurarte de que los subadquirentes MercadoPagoV1 o [MercadoPagoV2](/es/docs/tutorials/configurar-el-subadquirente-mercadopagov2) estén registrados en tu tienda.
 
 ## Configurar Mercado Pago Offline
 

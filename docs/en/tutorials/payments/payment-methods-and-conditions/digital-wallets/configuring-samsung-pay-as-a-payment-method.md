@@ -15,7 +15,7 @@ locale: en
 subcategoryId: 3tDGibM2tqMyqIyukqmmMw
 ---
 
-You can offer Samsung Pay, Samsung's [digital wallet](/docs/tutorials/what-is-an-e-wallet), as a payment method in your store. At checkout, customers who have Samsung Pay installed and configured on their mobile devices select this payment method and authorize the purchase in the app using biometrics or a password.
+You can offer Samsung Pay, Samsung's [digital wallet](/en/docs/tutorials/what-is-an-e-wallet), as a payment method in your store. At checkout, customers who have Samsung Pay installed and configured on their mobile devices select this payment method and authorize the purchase in the app using biometrics or a password.
 
 ## Configuring Samsung Pay
 
@@ -27,7 +27,7 @@ To configure Samsung Pay, follow the steps below:
 4. Activate the condition in the **Status** field.
 5. In **Process with provider**, select the provider that will process the payments.
 6. (Optional) To use an anti-fraud solution, select the **Use anti-fraud solution** option.
-7. (Optional) [Configure special payment conditions](/docs/tutorials/special-conditions).
+7. (Optional) [Configure special payment conditions](/en/docs/tutorials/special-conditions).
 8. Click **Save**.
 
 After saving, Samsung Pay can take up to 10 minutes to be displayed as a payment option in your store's checkout.

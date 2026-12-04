@@ -21,7 +21,7 @@ Mercado Pago has some exclusive payment methods, among which we can highlight:
 
 To use Mercado Pago's solutions, contact VTEX and request the installation of the “Mercado Pago Payment APP” application. If the app isn't installed, your customer won't see the pop-up to complete the purchase at the end of the transaction.
 
-Also, make sure the [MercadoPagoV1](/en/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) or [MercadoPagoV2](/en/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) sub-acquirers are registered in your store.
+Also, make sure the MercadoPagoV1 or [MercadoPagoV2](/en/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) sub-acquirers are registered in your store.
 
 ## Configuring Mercado Pago Offline
 

@@ -15,7 +15,7 @@ locale: en
 subcategoryId: 3tDGibM2tqMyqIyukqmmMw
 ---
 
-Your customers can make purchases using Apple Pay, Apple's [digital wallet](/docs/tutorials/what-is-an-e-wallet). You need to meet some requirements:
+Your customers can make purchases using Apple Pay, Apple's [digital wallet](/en/docs/tutorials/what-is-an-e-wallet). You need to meet some requirements:
 
 - Have an account on `developer.apple.com`.
 - Have a contract with a gateway that processes Apple Pay payments.
@@ -26,7 +26,7 @@ If you meet the requirements, follow the steps below to provide this payment con
 
 ## Configuring payment providers
 
-First, you need to configure a provider in the store Admin to process Apple Pay transactions, such as [Adyen](/en/tutorial/configuring-payment-with-adyenv3) or [Stripe](/en/docs/tutorials/configuring-stripe-gateway-affiliation).
+First, you need to configure a provider in the store Admin to process Apple Pay transactions, such as [Adyen](https://developers.vtex.com/docs/apps/adyen.payment-provider-v3) or [Stripe](/en/docs/tutorials/configuring-stripe-gateway-affiliation).
 
 To check all the provider options available for this payment method, access the list as described in Step 5 of the section [Configuring Apple Pay](#configuring-apple-pay).
 
@@ -41,7 +41,7 @@ To check all the provider options available for this payment method, access the 
 5. In the **Process with provider** field, select the provider that will be used to process the payments.
 6. If there is an anti-fraud solution set up in your store, you can activate it for this payment condition by checking the **Use anti-fraud solution** box.
 7. Choose whether you want payments to be made in full or in installments.
-8. If you want, you can also configure a [special payment condition](/docs/tutorials/special-conditions).
+8. If you want, you can also configure a [special payment condition](/en/docs/tutorials/special-conditions).
 9. Click `Save`.
 
 After following the steps above, Apple Pay can take up to 10 minutes to be displayed as a payment option at the store checkout.
@@ -49,5 +49,5 @@ After following the steps above, Apple Pay can take up to 10 minutes to be displ
 ### Related articles
 
 - [Setting up Merchant ID in Apple Pay](https://developers.vtex.com/vtex-rest-api/docs/setting-up-merchant-id-in-apple-pay)
-- [Configuring payment special conditions](/docs/tutorials/special-conditions)
+- [Configuring payment special conditions](/en/docs/tutorials/special-conditions)
 - [What is an ewallet?](/en/docs/tutorials/what-is-an-e-wallet)
