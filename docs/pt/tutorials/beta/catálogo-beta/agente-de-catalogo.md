@@ -16,7 +16,7 @@ seeAlso:
 
 O **Agente de Catálogo** é um agente de inteligência artificial no [AI Workspace](https://help.vtex.com/pt/docs/tutorials/ai-workspace-visao-geral) que ajuda as equipes de catálogo a melhorar o conteúdo de vários produtos ao mesmo tempo. Isso permite corrigir textos e adicionar informações mais completas sem editar cada produto separadamente no Admin VTEX.
 
-O agente está disponível no [AI Workspace](https://help.vtex.com/pt/docs/tutorials/ai-workspace-visao-geral) e é destinado a operadores de conteúdo e líderes de catálogo. É possível receber sugestões em [iniciativas](https://help.vtex.com/docs/tutorials/ai-workspace-initiatives) criadas pelo agente ou solicitar alterações pelo chat. Em ambos os casos, sua equipe avalia as sugestões antes de qualquer alteração ser aplicada ao catálogo.
+O agente está disponível no [AI Workspace](https://help.vtex.com/pt/docs/tutorials/ai-workspace-visao-geral) e é destinado a operadores de conteúdo e líderes de catálogo. É possível receber sugestões em [iniciativas](https://help.vtex.com/pt/docs/tutorials/ai-workspace-iniciativas) criadas pelo agente ou solicitar alterações pelo chat. Em ambos os casos, sua equipe avalia as sugestões antes de qualquer alteração ser aplicada ao catálogo.
 
 ## Como o Agente de Catálogo funciona
 
