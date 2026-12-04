@@ -3,7 +3,7 @@ title: 'How to use Subtemplates'
 id: tutorials_577
 status: PUBLISHED
 createdAt: 2017-04-27T21:59:46.725Z
-updatedAt: 2023-03-29T15:25:52.828Z
+updatedAt: 2026-12-04T17:00:00.000Z
 publishedAt: 2023-03-29T15:25:52.828Z
 firstPublishedAt: 2017-04-27T23:03:40.959Z
 contentType: tutorial
