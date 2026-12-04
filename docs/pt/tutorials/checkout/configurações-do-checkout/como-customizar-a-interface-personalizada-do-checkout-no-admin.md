@@ -37,7 +37,7 @@ Nesta aba é possível realizar as seguintes configurações:
 
 1. **Opções de pagamento estilo sanfona:** ao habilitar o botão, os meios de pagamento são exibidos em cascata (sanfona), se houver até cinco meios de pagamento. Quando desabilitado, os meios de pagamento são exibidos em abas laterais.
 
-2. **Data de entrega simplificada:** ao habilitar o botão você terá acesso à visualização da estimativa de entrega em formato de data, como, por exemplo, segunda-feira, 18/09/23. Quando a opção estiver desabilitada, os dados fornecidos se limitarão a uma estimativa do prazo em dias, como, por exemplo, Até 5 dias úteis.
+2. **Data de entrega simplificada:** ao habilitar o botão você terá acesso à visualização da estimativa de entrega em formato de data, como, por exemplo, `segunda-feira, 18/09/23`. Quando a opção estiver desabilitada, os dados fornecidos se limitarão a uma estimativa do prazo em dias, como, por exemplo, `Até 5 dias úteis`.
 
 3. **Mostrar preço unitário do item:** ao habilitar o botão, o usuário irá visualizar o valor unitário de cada produto e o valor total somado, de acordo com a quantidade do mesmo produto. Quando a opção estiver desabilitada, é possível visualizar apenas o valor unitário de cada produto.
 
