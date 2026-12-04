@@ -3,7 +3,7 @@ title: 'La promoción no se aplicó al clúster de clientes'
 id: 1fQEKdmWwIAPfDQAbuP3Kr
 status: PUBLISHED
 createdAt: 2025-02-28T18:00:30.100Z
-updatedAt: 2025-08-14T22:53:01.477Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt: 2025-08-14T22:53:01.477Z
 firstPublishedAt: 2025-02-28T19:31:52.785Z
 contentType: tutorial
@@ -19,10 +19,12 @@ symptomFilters:
   - Configuración incorrecta
 ---
 
-Puedes configurar una [promoción personalizada](/es/tutorial/criando-promocao-para-um-cluster-de-clientes) para aplicarla a un grupo específico de usuarios de tu tienda, lo que se denomina como un [clúster de clientes](/es/docs/tutorials/como-crear-un-cluster-de-cliente). Sin embargo, en algunos casos la promoción no se muestra correctamente a ese subconjunto de clientes. Las principales causas son:
+Puedes configurar una [promoción personalizada](/es/docs/tutorials/creando-promociones-cluster-clientes) para aplicarla a un grupo específico de usuarios de tu tienda, lo que se denomina como un [clúster de clientes](/es/docs/tutorials/como-crear-un-cluster-de-cliente). Sin embargo, en algunos casos la promoción no se muestra correctamente a ese subconjunto de clientes. Las principales causas son:
 
 - Ausencia o registro incorrecto del valor del clúster durante la configuración de la promoción.
 - Diferencia entre los valores registrados en la promoción y los valores asignados en los perfiles de los clientes.
+
+> ℹ️ [VTEX Copilot](/es/docs/tutorials/vtex-copilot-en-el-admin-de-vtex) en el Admin VTEX compara los dos lados de este problema: ingresa el nombre de la promoción y el email de un cliente del clúster y Copilot verifica la condición de clúster configurada y los valores en el registro de ese cliente en Master Data.
 
 ## Solución
 
@@ -58,6 +60,6 @@ Para resolver esta situación, puedes realizar una de las siguientes acciones:
 
 - Cambiar la opción __Clúster de clientes__ a la condición __Al menos uno de los siguientes__, lo que permite acceso a la promoción tanto a los clientes identificados como __empleado__ como a los que tienen el código __platinum__.
 
-- Mantener la opción __Clúster de clientes__ con la condición __Todos los siguientes__ y actualizar los registros de los clientes deseados en [Master Data](/es/docs/tutorials/master-data) para que incluyan ambos criterios: ser __empleado__ y ser de la categoría __platinum__.
+- Mantener la opción __Clúster de clientes__ con la condición __Todos los siguientes__ y actualizar los registros de los clientes deseados en [Master Data](/es/docs/tutorials/master-data-es) para que incluyan ambos criterios: ser __empleado__ y ser de la categoría __platinum__.
 
 - Mantener la opción __Clúster de clientes__ con la condición __Todos los siguientes__ y utilizar otros valores que sean comunes a los clientes a los que deseas mostrar la promoción.

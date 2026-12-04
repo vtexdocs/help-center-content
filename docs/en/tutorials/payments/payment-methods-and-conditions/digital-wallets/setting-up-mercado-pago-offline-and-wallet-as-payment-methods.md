@@ -16,12 +16,12 @@ subcategoryId: 3tDGibM2tqMyqIyukqmmMw
 ---
 
 Mercado Pago has some exclusive payment methods, among which we can highlight:
-- **Mercado Pago Offline**: Allows merchants to support [offline payments available in Latin America (LATAM)](/docs/tutorials/list-of-payment-providers-by-country).
+- **Mercado Pago Offline**: Allows merchants to support [offline payments available in Latin America (LATAM)](/en/docs/tutorials/list-of-payment-providers-by-country).
 - **Mercado Pago Wallet**: A digital wallet that allows customers to pay using credits from their Mercado Pago account.
 
 To use Mercado Pago's solutions, contact VTEX and request the installation of the “Mercado Pago Payment APP” application. If the app isn't installed, your customer won't see the pop-up to complete the purchase at the end of the transaction.
 
-Also, make sure the [MercadoPagoV1](/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) or [MercadoPagoV2](/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) sub-acquirers are registered in your store.
+Also, make sure the [MercadoPagoV1](/en/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) or [MercadoPagoV2](/en/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) sub-acquirers are registered in your store.
 
 ## Configuring Mercado Pago Offline
 
@@ -37,7 +37,7 @@ To configure Mercado Pago Offline, follow these steps:
 > ℹ️ You don't need to select the **Process with provider** field, since the MercadoPagoV2 sub-acquirer is already set as the default affiliation for MercadoPagoOff.
 <br>
   <li>If you choose to use an anti-fraud solution, activate the **Use anti-fraud solution** option and choose one of the available anti-fraud solutions.</li><br>
-  <li>You can also [configure payment special conditions](/docs/tutorials/special-conditions).</li><br>
+  <li>You can also [configure payment special conditions](/en/docs/tutorials/special-conditions).</li><br>
   <li>Click **Save**.</li>
 </ol>
 Once the configuration is complete, wait up to 10 minutes for the solutions to display in the checkout.
@@ -53,7 +53,7 @@ To configure Mercado Pago Wallet, follow the instructions below:
 5. Below, click on the **Status** button to activate the rule.
 6. In **Process with provider**, select one of the options: _MercadoPagoV1_ or _MercadoPagoV2_.
 7. If you choose to use an anti-fraud solution, enable the **Use anti-fraud solution** option and choose one of the available anti-fraud solutions.
-8. You can also configure [special payment conditions](/docs/tutorials/special-conditions).
+8. You can also configure [special payment conditions](/en/docs/tutorials/special-conditions).
 9. Click **Save**.
 
 Once the configuration is complete, wait up to 10 minutes for the solutions to display in the checkout.

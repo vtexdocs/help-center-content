@@ -3,7 +3,7 @@ title: 'Meus pedidos do Mercado Livre apresentam erros'
 id: 170njWgSw9UQ5DG6NRl14d
 status: PUBLISHED
 createdAt: 2024-06-28T15:03:26.959Z
-updatedAt: 2025-08-14T22:54:23.267Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt: 2025-08-14T22:54:23.267Z
 firstPublishedAt: 2024-06-28T16:04:14.266Z
 contentType: tutorial
@@ -25,13 +25,15 @@ Quando ocorre um erro de integração em pedidos entre um marketplace e o Mercad
 
 Os pedidos apresentam erros de integração por **ID de Loja Oficial no Mercado Livre** cadastrado incorretamente ou por **Categorias inexistentes no Mercado Livre**. Para verificar se um pedido contém erros de integração, no Admin VTEX, acesse **Marketplace > Conexões > Pedidos** ou digite **Pedidos** na barra de busca.
 
+> ℹ️ O [VTEX Copilot](/pt/docs/tutorials/vtex-copilot-no-admin-vtex), no Admin VTEX, explica a mensagem de erro do seu pedido do Mercado Livre, guia você pelas instruções deste artigo e, se necessário, abre um ticket para o Suporte VTEX já preenchido, com suas capturas de tela anexadas.
+
 ## Solução
 
 Para corrigir erros de integração em pedidos do Mercado Livre, considere as seguintes opções: [verificar o ID da loja oficial no Mercado Livre](#verificando-o-id-da-loja-oficial-no-mercado-livre) e [verificar correspondência de categorias](#verificando-correspondencia-de-categorias) para erros de integração de pedidos.
 
 ### Verificando o ID da loja oficial no Mercado Livre
 
-Caso sua loja tenha o status de [Loja Oficial](https://www.mercadolivre.com.br/lojas-oficiais/catalogo) no Mercado Livre, é necessário informar no [cadastro do conector](/pt/docs/tracks/cadastro-da-integracao-do-mercado-livre) o ID fornecido pelo Mercado Livre.
+Caso sua loja tenha o status de [Loja Oficial](https://www.mercadolivre.com.br/lojas-oficiais/catalogo) no Mercado Livre, é necessário informar no [cadastro do conector](/pt/docs/tutorials/cadastro-da-integracao-do-mercado-livre) o ID fornecido pelo Mercado Livre.
 
 Para validar se foi inserido o ID correto, acesse **Marketplace > Conexões > Marketplaces e Integrações** e siga os passos abaixo:
 
@@ -43,7 +45,7 @@ Para validar se foi inserido o ID correto, acesse **Marketplace > Conexões > Ma
 
 ### Verificando correspondências de categorias
 
-Ao realizar o [mapeamento de categorias e atributos](/pt/docs/tracks/mapear-categorias-e-atributos-dos-produtos-para-o-mercado-livre-mapper) para o Mercado Livre, é necessário que os atributos de cada categoria cadastradas na VTEX correspondam aos atributos das categorias existentes no Mercado Livre.
+Ao realizar o [mapeamento de categorias e atributos](/pt/docs/tutorials/mapear-categorias-e-atributos-dos-produtos-para-o-mercado-livre-mapper) para o Mercado Livre, é necessário que os atributos de cada categoria cadastradas na VTEX correspondam aos atributos das categorias existentes no Mercado Livre.
 Se algum dos atributos for preenchido incorretamente, a integração retornará um erro no seguinte formato:
 `A categoria selecionada no atributo category_meli não existe no Mercado Livre.`
 

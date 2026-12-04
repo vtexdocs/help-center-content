@@ -37,7 +37,7 @@ Para configurar Mercado Pago Offline sigue las instrucciones a continuación:
 > ℹ️ No es necesario seleccionar el campo **Procesar con proveedor**, ya que el subadquirente MercadoPagoV2 ya está configurado como proveedor predeterminado para MercadoPagoOff.
 <br>
   <li>Si deseas usar el antifraude activa la opción **Utilizar antifraude** y selecciona una de las opciones antifraude disponibles.</li><br>
-  <li>Si lo deseas, también puedes [configurar condiciones especiales de pago](https://help.vtex.com/es/docs/tutorials/condiciones-especiales).</li><br>
+  <li>Si lo deseas, también puedes [configurar condiciones especiales de pago](/es/docs/tutorials/condiciones-especiales).</li><br>
   <li>Haz clic en **Guardar**.</li>
 </ol>
 Después de completar la configuración, espera hasta 10 minutos para que la opción se muestre en el checkout.
@@ -53,7 +53,7 @@ Para configurar Mercado Pago Wallet sigue las instrucciones a continuación:
 5. A continuación haz clic en el botón de alternancia **Status** para activarla.
 6. En **Processar con proveedor**, selecciona una de las opciones: MercadoPagoV1 o MercadoPagoV2.
 7. Si optas por utilizar el antifraude, activa la opción **Utilizar antifraude** y selecciona una de las opciones disponibles.
-8. Si lo deseas, también puedes [configurar condiciones especiales de pago](https://help.vtex.com/es/docs/tutorials/condiciones-especiales).
+8. Si lo deseas, también puedes [configurar condiciones especiales de pago](/es/docs/tutorials/condiciones-especiales).
 9. Haz clic en **Guardar**.
 
 Después de completar la configuración, espera hasta 10 minutos para que la opción se muestre en el checkout.
