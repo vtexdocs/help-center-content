@@ -60893,14 +60893,14 @@
             },
             {
               "name": {
-                "en": "Orders stuck in “Verifying Invoice”",
-                "es": "Pedidos atascados en “Verificando factura”",
-                "pt": "Pedidos presos em “Verificando fatura”"
+                "en": "Orders stuck in “Verifying Invoice” or \"Cancel\" and Seller Invoiced",
+                "es": "Pedidos atascados en “Verificando factura” o “Cancelar” y facturado por el vendedor",
+                "pt": "Pedidos presos em “Verificando fatura” ou “Cancelar” e o vendedor já foi faturado."
               },
               "slug": {
-                "en": "orders-stuck-in-verifying-invoice",
-                "es": "pedidos-atascados-en-verificando-factura",
-                "pt": "pedidos-presos-em-verificando-fatura"
+                "en": "orders-stuck-in-verifying-invoice-or-cancel-and-seller-invoiced",
+                "es": "pedidos-atascados-en-verificando-factura-o-cancelar-y-facturado-por-el-vendedor",
+                "pt": "pedidos-presos-em-verificando-fatura-ou-cancelar-e-o-vendedor-ja-foi-faturado"
               },
               "origin": "",
               "type": "markdown",
@@ -64849,6 +64849,21 @@
                 "en": "incorrect-refund-for-purchases-with-3-payment-methods-one-of-them-being-gc",
                 "es": "reembolso-incorrecto-de-las-compras-con-3-metodos-de-pago-uno-de-ellos-es-gc",
                 "pt": "reembolso-incorreto-para-compras-com-3-metodos-de-pagamento-um-deles-e-gc"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Refunds of the same operation sent to the connector with the same requestId",
+                "es": "Reembolsos de la misma operación enviados al conector con el mismo requestId",
+                "pt": "Reembolsos da mesma operação enviados ao conector com o mesmo requestId"
+              },
+              "slug": {
+                "en": "refunds-of-the-same-operation-sent-to-the-connector-with-the-same-requestid",
+                "es": "reembolsos-de-la-misma-operacion-enviados-al-conector-con-el-mismo-requestid",
+                "pt": "reembolsos-da-mesma-operacao-enviados-ao-conector-com-o-mesmo-requestid"
               },
               "origin": "",
               "type": "markdown",
