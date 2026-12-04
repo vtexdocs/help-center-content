@@ -38,7 +38,7 @@ The agent doesn't create or delete catalog items and doesn't change data such as
 
 Before working with Catalog Agent, check the following requirements:
 
-- Your account must have access to the AI Workspace closed beta.
+- Your account must have access to the [AI Workspace](https://help.vtex.com/docs/tutorials/ai-workspace-overview) closed beta.
 - To create or change content guidelines, your user must have the guidelines management permission. Without this permission, you can only view the guidelines.
 - To request improvements based on your store's writing rules, create the content guidelines before starting the request.
 
