@@ -3,7 +3,7 @@ title: 'Cómo utilizar Subtemplates'
 id: tutorials_577
 status: PUBLISHED
 createdAt: 2017-04-27T21:59:46.725Z
-updatedAt: 2023-03-29T15:25:52.828Z
+updatedAt: 2026-12-04T17:00:00.000Z
 publishedAt: 2023-03-29T15:25:52.828Z
 firstPublishedAt: 2017-04-27T23:03:40.959Z
 contentType: tutorial
@@ -23,11 +23,11 @@ Los Subtemplates sirven para pequeñas estructuras que podrán ser reaprovechada
 
 Usted crea un bloc de HTML que desea reaprovechar y después inserta una llamada dentro de un Template de Página. Para crear un subtemplate:
 
-1. En el Admin VTEX, accede a **Storefront > Layout > CMS** y acceda la carpeta **Templates de Página > Subtemplates**.
-2. Haga clic en la opción **Novo Subtemplate**.
-3. Rellene el campo `Nome do Template`.
-4. Pegue su código en el campo `XHTML do Template:`.
-5. Por último, haga clic en el botón **salvar**.
+1. En el Admin VTEX, accede a **Storefront > Layout > CMS** y acceda la carpeta **Plantillas de página (Templates de Página) > Subtemplates**.
+2. Haga clic en la opción **Nuevo subtemplate (Novo Subtemplate)**.
+3. Rellene el campo `Nombre de la plantilla (Nome do Template)`.
+4. Pegue su código en el campo `XHTML de la plantilla (XHTML do Template:)`.
+5. Por último, haga clic en el botón **Guardar (salvar)**.
 
 Para referenciar un Subtemplate dentro de un Template de página, use la sintaxis abajo:
 
