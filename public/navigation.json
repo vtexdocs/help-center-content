@@ -37512,6 +37512,37 @@
             },
             {
               "name": {
+                "en": "Intelligent Search Beta",
+                "es": "Intelligent Search Beta",
+                "pt": "Intelligent Search Beta"
+              },
+              "slug": {
+                "en": "intelligent-search-beta-subcategory",
+                "es": "intelligent-search-beta-subcategoria",
+                "pt": "intelligent-search-beta-subcategoria"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Search Analytics (Beta)",
+                    "es": "Analytics de la búsqueda (beta)",
+                    "pt": "Analytics da busca (Beta)"
+                  },
+                  "slug": {
+                    "en": "search-analytics",
+                    "es": "analytics-de-la-busqueda",
+                    "pt": "analytics-da-busca"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "Product Recommendations Beta",
                 "es": "Recomendaciones de productos Beta",
                 "pt": "Recomendações de produtos Beta"
