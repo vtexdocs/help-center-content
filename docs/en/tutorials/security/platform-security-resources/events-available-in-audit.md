@@ -84,10 +84,20 @@ Below, you will find a list of the potential events available in [Audit](/en/doc
 |---|---|---|
 | Carrier Create | Carrier creation. | Carrier ID. |
 | Carrier Update | Carrier update. | Carrier ID. |
+| Carrier Delete | Carrier deletion. | Carrier ID. |
+| Carrier Activate | Carrier activation. | Carrier ID. |
+| Carrier Deactivate | Carrier deactivation. | Carrier ID. |
 | Dock Create | Loading dock creation. | Loading dock ID. |
 | Dock Update | Loading dock update. | Loading dock ID. |
+| Dock Delete | Loading dock deletion. | Loading dock ID. |
+| Dock Activate | Loading dock activation. | Loading dock ID. |
+| Dock Deactivate | Loading dock deactivation. | Loading dock ID. |
+| Warehouse Create | Warehouse creation. | Warehouse ID. |
 | Warehouse Update | Warehouse update. | Warehouse ID. |
+| Warehouse Delete | Warehouse deletion. | Warehouse ID. |
 | warehouse deactivate | Warehouse deactivation. | Warehouse ID. |
+| Warehouse Activate | Warehouse activation. | Warehouse ID. |
+| Warehouse Deactivate | Warehouse deactivation. | Warehouse ID. |
 | Pickup Point Save | Pickup point creation or update. | Pickup point ID. |
 | UPDATE-ITEM-AVAILABILITY | Item availability update. | Previous and new item quantity, SKU ID, and warehouse ID. Example: `The quantity of 17_andreia-estoque-sp was updated from 30.0 to 200.0.` |
 | item-availability-delete | Item availability deletion. | SKU ID and warehouse ID. Example: `112233_andreia-estoque-sp was deleted.` |
@@ -96,6 +106,9 @@ Below, you will find a list of the potential events available in [Audit](/en/doc
 | Carrier New Freight Values | Freight table update. | Shipping policy ID. |
 | Holiday Update | Holiday update. | Holiday ID. |
 | Polygon Create | Polygon creation. | Polygon ID. |
+| Polygon Delete | Polygon deletion. | Polygon ID. |
+| Polygon Activate | Polygon activation. | Polygon ID. |
+| Polygon Deactivate | Polygon deactivation. | Polygon ID. |
 | Holiday Create | Holiday creation. | Holiday ID. |
 | Holiday Delete | Holiday deletion. | Holiday ID. |
 | Reservation Create | SKU reservation creation. | Item quantity, SKU ID, and warehouse ID. Example: `A quantity of 1.0 from 1_1_1 was reserved.` |

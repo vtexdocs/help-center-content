@@ -84,9 +84,20 @@ A continuación, verás la lista de posibles eventos disponibles en [Audit](/es/
 |---|---|---|
 | Carrier Create | Creación de transportadora. | ID de la transportadora. |
 | Carrier Update | Actualización de transportadora. | ID de la transportadora. |
+| Carrier Delete | Eliminación de transportadora. | ID de la transportadora. |
+| Carrier Activate | Activación de transportadora. | ID de la transportadora. |
+| Carrier Deactivate | Desactivación de transportadora. | ID de la transportadora. |
 | Dock Create | Creación de muelle de carga. | ID del muelle de carga. |
 | Dock Update | Actualización de muelle de carga. | ID del muelle de carga. |
+| Dock Delete | Eliminación de muelle de carga. | ID del muelle de carga. |
+| Dock Activate | Activación de muelle de carga. | ID del muelle de carga. |
+| Dock Deactivate | Desactivación de muelle de carga. | ID del muelle de carga. |
+| Warehouse Create | Creación de stock. | ID del stock. |
 | Warehouse Update | Actualización de stock. | ID del stock. |
+| Warehouse Delete | Eliminación de stock. | ID del stock. |
+| warehouse deactivate | Desactivación de stock. | ID del stock. |
+| Warehouse Activate | Activación de stock. | ID del stock. |
+| Warehouse Deactivate | Desactivación de stock. | ID del stock. |
 | warehouse deactivate | Desactivación de stock. | ID del stock. |
 | Pickup Point Save | Creación o modificación del punto de recogida. | ID del punto de recogida. |
 | UPDATE-ITEM-AVAILABILITY | Actualización de disponibilidad del artículo. | Cantidad anterior y nueva del artículo, ID del SKU y ID del stock. Ejemplo: `The quantity of 17_andreia-estoque-sp was updated from 30.0 to 200.0.` |
@@ -96,6 +107,9 @@ A continuación, verás la lista de posibles eventos disponibles en [Audit](/es/
 | Carrier New Freight Values | Actualización de tabla de fletes. | ID de la política de envío. |
 | Holiday Update | Actualización de feriado. | ID del feriado. |
 | Polygon Create | Creación de polígono. | ID del polígono. |
+| Polygon Delete | Eliminación de polígono. | ID del polígono. |
+| Polygon Activate | Activación de polígono. | ID del polígono. |
+| Polygon Deactivate | Desactivación de polígono. | ID del polígono. |
 | Holiday Create | Creación de feriado. | ID del feriado. |
 | Holiday Delete | Eliminación de feriado. | ID del feriado. |
 | Reservation Create | Creación de reserva de SKU. | Cantidad del artículo, ID del SKU y ID del stock. Ejemplo: `A quantity of 1.0 from 1_1_1 was reserved.` |
