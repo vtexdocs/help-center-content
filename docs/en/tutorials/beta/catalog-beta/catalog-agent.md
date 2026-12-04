@@ -119,7 +119,7 @@ To request changes, follow these steps:
 2. In the **Message box**, use **Agent selection** to select **Catalog Agent**.
 3. Send the product list, the fields, and, for a specific correction, the desired change.
 
-    If you don't specify the fields, the agent asks whether you want to change the product name, description, SEO title, or SEO meta description. No suggestions are generated before you respond.
+    > ℹ️ If you don't specify the fields, the agent asks whether you want to change the product name, description, SEO title, or SEO meta description. No suggestions are generated before you respond.
 
 4. Review the suggestions displayed in the canvas.
 
