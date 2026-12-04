@@ -1,5 +1,5 @@
 ---
-title: 'Setting up Mercado Pago Offline and Wallet as payment methods'
+title: 'Setting up payments with Mercado Pago Offline and Mercado Pago Wallet'
 id: 1oXH6VnfhGcVHdE7RD6cpd
 status: PUBLISHED
 createdAt: 2021-11-30T22:49:18.953Z
@@ -15,55 +15,45 @@ locale: en
 subcategoryId: 3tDGibM2tqMyqIyukqmmMw
 ---
 
-O Mercado Pago has some exclusive payment methods, among which we can highlight in this article:
-- __Mercado Pago Offline__:  allows the use of [offline payment conditions available in Latin America](/en/docs/tutorials/list-of-payment-providers-by-country).
-- __Mercado Pago Wallet__: digital wallet that allows you to pay using the credits in your Mercado Pago account.
+Mercado Pago has some exclusive payment methods, among which we can highlight:
+- **Mercado Pago Offline**: Allows merchants to support [offline payments available in Latin America (LATAM)](/docs/tutorials/list-of-payment-providers-by-country).
+- **Mercado Pago Wallet**: A digital wallet that allows customers to pay using credits from their Mercado Pago account.
 
-To use Mercado Pago's solutions, contact VTEX and request the installation of the “Mercado Pago Payment APP” application. If the application is not installed, your customer will not see the popup to complete the purchase at the end of the transaction.
+To use Mercado Pago's solutions, contact VTEX and request the installation of the “Mercado Pago Payment APP” application. If the app isn't installed, your customer won't see the pop-up to complete the purchase at the end of the transaction.
 
-Likewise, make sure that sub-acquirers [MercadoPagoV1](/en/tutorial/configurar-o-subadquirente-mercadopagov1#) or [MercadoPagoV2](/en/tutorial/configurar-o-subadquirente-mercadopagov2) are registered in your store.
+Also, make sure the [MercadoPagoV1](/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) or [MercadoPagoV2](/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) sub-acquirers are registered in your store.
 
-## Setting up Mercado Pago Offline
+## Configuring Mercado Pago Offline
 
 To configure Mercado Pago Offline, follow these steps:
 <ol>
-  <li>Access the **Admin** VTEX.</li>
-  <br>
-  <li>Click on **Payments**.</li>
-  <br>
-  <li>Then, click on **Settings**.</li>
-  <br>
-  <li>In the **Payment conditions** tab, click on the **+** button.</li>
-  <br>
-  <li>Search and click on **MercadoPagoOff**.</li>
-  <br>
-  <li>At the top of the page, fill in the **Rule name** field with a name of your choice for identification.</li>
-  <br>
-  <li>Below, click on the **Status** button to activate the rule.</li>
+  <li>Go to the VTEX **Admin**.</li><br>
+  <li>Click **Payments**.</li><br>
+  <li>Then, click **Settings**.</li><br>
+  <li>In the **Payment Conditions** tab, click the **+** button.</li><br>
+  <li>Search and click **MercadoPagoOff**.</li><br>
+  <li>At the top of the page, enter a name in the **Rule Name** field to identify the rule.</li><br>
+  <li>Below, click the **Status** button to activate the rule.</li><br>
+> ℹ️ You don't need to select the **Process with provider** field, since the MercadoPagoV2 sub-acquirer is already set as the default affiliation for MercadoPagoOff.
 <br>
-> ℹ️ It is not necessary to select the **Process with affiliation**, as the sub-acquirer MercadoPagoV2 is already configured as the default affiliation for MercadoPagoOff.
-<br>
-  <li>If you choose to use antifraud, enable the **Use antifraud solution** option and choose one of the available antifraud options.</li>
-  <br>
-  <li>You can also [configure payment special conditions](/en/tutorial/condicoes-especiais).</li>
-   <br> 
-  <br>Click on **Save**.</li>
+  <li>If you choose to use an anti-fraud solution, activate the **Use anti-fraud solution** option and choose one of the available anti-fraud solutions.</li><br>
+  <li>You can also [configure payment special conditions](/docs/tutorials/special-conditions).</li><br>
+  <li>Click **Save**.</li>
 </ol>
-After all settings are complete, wait up to 10 minutes for the MercadoPagoOff option to be available at checkout.
+Once the configuration is complete, wait up to 10 minutes for the solutions to display in the checkout.
 
-## Setting up Mercado Pago Wallet
+## Configuring Mercado Pago Wallet
 
-To configure Mercado Pago Wallet, follow these steps:
+To configure Mercado Pago Wallet, follow the instructions below:
 
-1. In the VTEX Admin, go to **Store Settings** > **Payment** > **Settings**, or type **Settings** in the search bar at the top of the page.
-2. In the __Payment conditions__ tab, click on the + button.
-3. Search and click on __MercadoPagoWallet__.
-4. At the top of the page, fill in the __Rule name__ field with a name of your choice for identification.
-5. Below, click on the __Status__ button to activate the rule.
-6. In __Process with affiliation__, select one of the options: MercadoPagoV1 or MercadoPagoV2.
-7. If you choose to use antifraud, enable the __Use antifraud solution__ option and choose one of the available antifraud options.
-8. You can also [configure payment special conditions](/en/tutorial/condicoes-especiais#).
-9. Click on __Save__.
+1. In the VTEX Admin, go to **Store Settings** > **Payments** > **Settings**, or type **Settings** in the search bar at the top of the page.
+2. In the Payment Conditions tab, click the **"+" button**.
+3. Search for and click **MercadoPagoWallet**.
+4. At the top of the page, complete the **Condition Name** field with a name of your choice for identification.
+5. Below, click on the **Status** button to activate the rule.
+6. In **Process with provider**, select one of the options: _MercadoPagoV1_ or _MercadoPagoV2_.
+7. If you choose to use an anti-fraud solution, enable the **Use anti-fraud solution** option and choose one of the available anti-fraud solutions.
+8. You can also configure [special payment conditions](/docs/tutorials/special-conditions).
+9. Click **Save**.
 
-After all settings are complete, wait up to 10 minutes for the MercadoPagoWallet option to be available at checkout.
-
+Once the configuration is complete, wait up to 10 minutes for the solutions to display in the checkout.
