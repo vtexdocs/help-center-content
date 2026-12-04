@@ -64661,6 +64661,21 @@
             },
             {
               "name": {
+                "en": "Refunds of the same operation sent to the connector with the same requestId",
+                "es": "Reembolsos de la misma operación enviados al conector con el mismo requestId",
+                "pt": "Reembolsos da mesma operação enviados ao conector com o mesmo requestId"
+              },
+              "slug": {
+                "en": "refunds-of-the-same-operation-sent-to-the-connector-with-the-same-requestid",
+                "es": "reembolsos-de-la-misma-operacion-enviados-al-conector-con-el-mismo-requestid",
+                "pt": "reembolsos-da-mesma-operacao-enviados-ao-conector-com-o-mesmo-requestid"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Logs stating that there was a refund, but due to an error on the part of the acquirer, the reversal does not actually occur",
                 "es": "Registros que indican que hubo un reembolso, pero debido a un error por parte del adquirente, la anulación no se produce realmente",
                 "pt": "Registros declarando que houve um reembolso, mas devido a um erro por parte do comprador, a reversão não ocorre de fato"
