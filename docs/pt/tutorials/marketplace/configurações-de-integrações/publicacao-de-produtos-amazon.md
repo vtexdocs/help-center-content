@@ -1,7 +1,7 @@
 ---
 title: 'Publicação de produtos Amazon'
 createdAt: 2026-07-24T18:40:00.000Z
-updatedAt: 2026-07-24T18:40:00.000Z
+updatedAt: 2026-12-04T17:40:00.000Z
 contentType: tutorial
 productTeam: Channels
 slugEN: amazon-product-publishing
@@ -14,7 +14,7 @@ Ao finalizar a [integração com a Amazon](/pt/docs/tracks/configurar-a-integrac
 
 > ℹ️ Todos os produtos precisam ter [Estoque](/pt/docs/tutorials/estoque) e [Preço](/pt/docs/tracks/modulo-de-precos-visao-geral) configurados antes de serem enviados ao marketplace. Também é necessário configurar o [campo EAN](/pt/docs/tutorials/adicionar-ou-editar-produto) dos produtos que você deseja enviar para a Amazon. Para mais detalhes, consulte o tutorial [Envio de produtos à Amazon](/pt/docs/tracks/envio-de-produtos-para-amazon).
 
-A página **Publicação de produtos** organiza os SKUs em duas abas, de acordo com o resultado da busca da Amazon no catálogo do marketplace. Assim, o seller identifica quais produtos devem ser vinculados com um anúncio existente e quais devem ser cadastrados como um novo anúnico.
+A página **Publicação de produtos** organiza os SKUs em duas abas, de acordo com o resultado da busca da Amazon no catálogo do marketplace. Assim, o seller identifica quais produtos devem ser vinculados com um anúncio existente e quais devem ser cadastrados como um novo anúncio.
 
 Para acessá-la, no Admin VTEX, clique em **Marketplace > Amazon > Publicação de produtos**, ou digite **Publicação de produtos** na barra de busca no topo da página.
 
@@ -125,11 +125,15 @@ Somente SKUs com status **Revisão pendente** serão processados e ao concluir, 
 
 Em alguns casos, a Amazon aplica restrições à publicação de um anúncio. Esses SKUs aparecem na listagem com o status **Restrito** e, ao serem abertos, exibem um aviso específico no topo da página **Detalhes da sugestão**. Existem dois cenários possíveis:
 
+![SKU com status Restrito na aba Prontos para vincular](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/marketplace/configurações-de-integrações/publicacao-de-produtos-amazon_11.png)
+
 #### Restrição que exige autorização
 
 O seller pode publicar o anúncio, mas somente após solicitar aprovação à Amazon. Nesse caso, o aviso exibido é: *Este produto tem uma restrição de publicação. Solicite autorização no Amazon Seller Central para continuar.*
 
 O botão `Solicitar autorização`, à direita do aviso, leva o seller à Amazon Seller Central para solicitar a liberação. Enquanto a autorização não é concedida, o botão `Confirmar e publicar` permanece desabilitado.
+
+![Aviso de restrição de publicação com o botão Solicitar autorização](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/marketplace/configurações-de-integrações/publicacao-de-produtos-amazon_2.png)
 
 #### ASIN não elegível
 
@@ -137,9 +141,13 @@ O seller não é elegível para listar aquele ASIN. Essa inelegibilidade pode oc
 
 O link `Saiba mais`, à direita do aviso, direciona para mais informações sobre elegibilidade de anúncios na Amazon e o botão `Confirmar e publicar` permanece desabilitado nesse cenário.
 
+![Aviso de ASIN não elegível para publicação](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/marketplace/configurações-de-integrações/publicacao-de-produtos-amazon_12.png)
+
 #### Imagens insuficientes
 
 A Amazon exige ao menos quatro imagens para criar ou vincular um anúncio. Quando o anúncio sugerido não tem imagens suficientes, a página **Detalhes da sugestão** exibe um aviso e o botão `Confirmar e publicar` permanece desabilitado até que as imagens sejam adicionadas no [catálogo VTEX](/pt/docs/tutorials/adicionar-ou-editar-produto).
+
+![Aviso de imagens insuficientes no anúncio da Amazon](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/marketplace/configurações-de-integrações/publicacao-de-produtos-amazon_2.png)
 
 ## Produtos prontos para criar e enviar
 
@@ -169,7 +177,7 @@ Para cadastrar um novo SKU, siga os passos abaixo:
 2. Selecione a aba **Prontos para criar e enviar**.
 3. Selecione o SKU que deseja cadastrar.
 4. Preencha os campos **Título**, **Descrição** e **Palavras-chave**. Se desejar, use as [sugestões por IA](#sugestoes-por-ia) disponíveis em cada campo.
-5. Confira a **Categoria** aplicada automaticamente e complete o [preenchimento dos atributos](#preenchimento-de-atributos).
+5. Confira a **Categoria** aplicada automaticamente e complete o [preenchimento dos atributos](#preencher-atributos).
 6. Clique no botão `Salvar e enviar` para validar o cadastro e enviar à Amazon, ou clique no botão `Finalizar depois` para armazenar os dados já cadastrados e finalizar posteriormente.
 
 O botão `Salvar e enviar` permanece desabilitado até que todos os atributos necessários estejam preenchidos.

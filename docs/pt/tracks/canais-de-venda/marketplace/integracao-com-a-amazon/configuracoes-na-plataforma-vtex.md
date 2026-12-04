@@ -3,7 +3,7 @@ title: 'Configurações na plataforma VTEX'
 id: 37hdzaRUhJqRfXH1bIRXAa
 status: PUBLISHED
 createdAt: 2019-02-28T23:02:24.211Z
-updatedAt: 2025-01-09T15:52:41.921Z
+updatedAt: 2026-12-04T18:30:00.000Z
 publishedAt: 2025-01-09T15:52:41.921Z
 firstPublishedAt: 2019-02-28T23:11:20.994Z
 contentType: trackArticle
@@ -17,7 +17,7 @@ order: 4
 
 Feita as configurações na plataforma da Amazon, iremos começar as configurações na plataforma da VTEX.
 
-Durante todo o processo de configuração na plataforma VTEX, tenha sempre em mãos as credenciais e os identificadores fornecidos. O [**ID do vendedor** e o **Token de autorização MWS**](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/43L0dpbjLBz6tcim1BbTzf#autorizacao-da-vtex-no-painel-da-amazon), por exemplo, são imprescindíveis para configurar a integração dentro da plataforma da VTEX.
+Antes de seguir, confirme que você já [autorizou a VTEX na sua conta Amazon](/pt/docs/tracks/configuracoes-na-conta-amazon#autorizacao-da-vtex-no-painel-da-amazon). Com a autorização concluída, o Admin VTEX exibe o status **Você está autenticado** na página da Amazon.
 
 ## Definição da política comercial na Amazon
 
@@ -34,6 +34,10 @@ Só será necessário [configurar uma política comercial para marketplace](/pt/
 - Configurar outras condições de pagamento.
 - Definir uma estratégia de envio diferente.
 
+Para consultar as políticas comerciais da sua conta, acesse **Configurações da loja > Políticas comerciais** no Admin VTEX.
+
+![Lista de políticas comerciais no Admin VTEX](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tracks/canais-de-venda/marketplace/integracao-com-a-amazon/configuracoes-na-plataforma-vtex_1.png)
+
 Para [contratar políticas comerciais adicionais](/pt/docs/tutorials/contratacao-de-politica-comercial-adicional), basta preencher o [Formulário de Liberação de Política Comercial](https://docs.google.com/forms/d/e/1FAIpQLSe9qCGB_KM_xsV5e9uNe06JE8tMZrWcv6EuHUOmqTiM8oRW7w/viewform). Em caso de dúvidas, entre em contato com o nosso time de Growth Operations em [*Suporte*](https://supporticket.vtex.com/support) selecionando a opção **Comercial** e o tipo de solicitação `Criação de Política Comercial`.
 
 Para cada política comercial adicional, é cobrado um valor mensal, seja ela utilizada para integração com marketplaces certificados, parceiros, externos ou VTEX. 
@@ -43,6 +47,8 @@ Para cada política comercial adicional, é cobrado um valor mensal, seja ela ut
 Para vender seus produtos na Amazon é preciso determinar uma Estratégia de Envio, ou seja, informar qual será a logística de entrega dos seus produtos. A Estratégia de Envio é composta de três etapas logísticas: [Política de Envio](/pt/docs/tutorials/politica-de-envio), [Estoque](/pt/docs/tutorials/estoque) e [Doca](/pt/docs/tutorials/gerenciar-doca).
 
 A Política de Envio estabelece o conjunto de regras das condições de frete, ou seja, informações de custo, transporte e tempo de entrega. Além disso, é também por meio Política de Envio que é feita a associação de qual será o local de armazenamento dos seus produtos (Estoque), e qual será o espaço de escoamento desses produtos (Doca).
+
+Para configurar a estratégia de envio, acesse **Envio > Estratégia de envio** no Admin VTEX, onde estão as abas **Políticas de envio**, **Docas** e **Estoques**.
 
 Se for do seu interesse utilizar a mesma Estratégia de Envio definida para sua loja VTEX na integração com a Amazon, não é necessário criar novas configurações de logística. Se, no entanto, você deseja criar uma Estratégia de Envio específica para o marketplace, é necessário realizar os seguintes passos:
 
