@@ -89,16 +89,20 @@ When writing the guidelines:
 
 ## Catalog Agent initiative
 
-In AI Workspace, an [initiative](https://help.vtex.com/docs/tutorials/ai-workspace-initiatives) groups [tasks](https://help.vtex.com/docs/tutorials/ai-workspace-tasks) created to correct a problem identified by the agent. **Catalog Agent** creates initiatives when it finds the following problems:
+In AI Workspace, an [initiative](https://help.vtex.com/docs/tutorials/ai-workspace-initiatives) groups [tasks](https://help.vtex.com/docs/tutorials/ai-workspace-tasks) that work toward a goal. **Catalog Agent** operates within the scope of a specific initiative of low-quality product pages that are affecting the conversion of high-traffic products.
 
-- Weak SEO title
-- Weak SEO meta description
-- Low-quality product name
-- Low-quality description
+All tasks that the agent executes are based on this initiative and aim to improve the conversion of high-traffic products by correcting their product pages.
 
-To identify these problems, the agent considers criteria such as clarity, amount of information, specificity, and consistency with the registered product data.
+Within this initiative, the agent creates tasks to improve:
 
-To build an initiative, the agent analyzes in-stock products responsible for most of the store's recent revenue. It then prioritizes the highest-revenue products among those with the identified problem. Each initiative includes up to 300 products.
+- Weak SEO titles
+- Weak SEO meta descriptions
+- Low-quality product names
+- Low-quality descriptions
+
+To identify content that needs improvement, the agent considers criteria such as clarity, amount of information, specificity, and consistency with the registered product data.
+
+To prioritize products, the agent analyzes in-stock products responsible for most of the store's recent revenue. It then prioritizes the highest-revenue products among those with content that needs improvement. Each initiative includes up to 300 products.
 
 Each task covers a single field and presents suggestions for the products in the initiative. When a task is awaiting your action, open the review and follow the instructions in [Reviewing and applying suggestions](#reviewing-and-applying-suggestions).
 
