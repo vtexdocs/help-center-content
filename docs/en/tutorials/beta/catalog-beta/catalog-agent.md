@@ -36,7 +36,7 @@ Suggestions can follow your store's content guidelines, including writing rules,
 
 ## Before you begin
 
-Before working with Catalog Agent, check the following requirements:
+Before working with **Catalog Agent**, check the following requirements:
 
 - Your account must have access to the [AI Workspace](https://help.vtex.com/docs/tutorials/ai-workspace-overview) closed beta.
 - To create or change content guidelines, your user must have the guidelines management permission. Without this permission, you can only view the guidelines. To require this permission, contact [VTEX Support](https://supporticket.vtex.com/support).
@@ -89,7 +89,7 @@ When writing the guidelines:
 
 ## Catalog Agent initiatives
 
-In AI Workspace, an [initiative](https://help.vtex.com/docs/tutorials/ai-workspace-initiatives) groups [tasks](https://help.vtex.com/docs/tutorials/ai-workspace-tasks) groups tasks created to correct a problem identified by the agent. Catalog Agent creates initiatives when it finds the following problems:
+In AI Workspace, an [initiative](https://help.vtex.com/docs/tutorials/ai-workspace-initiatives) groups [tasks](https://help.vtex.com/docs/tutorials/ai-workspace-tasks) groups tasks created to correct a problem identified by the agent. **Catalog Agent** creates initiatives when it finds the following problems:
 
 - Weak SEO title
 - Weak SEO meta description
