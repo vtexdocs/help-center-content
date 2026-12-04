@@ -15,7 +15,7 @@ locale: pt
 subcategoryId: 6XAvmMxp7yyY06ewYMuggs
 ---
 
-> ⚠️ A VTEX não mantém mais o Checkout UI Custom app. Isso significa que não oferecemos mais suporte nem manutenção.
+> ⚠️ O Checkout UI Custom app não recebe mais suporte ou manutenção da VTEX.
 
 As customizações do Checkout descritas neste artigo são realizadas por meio do Checkout UI Custom app. Antes de iniciar as configurações, você deve verificar se o app está instalado na loja, ou realizar a instalação conforme o artigo [Checkout UI Custom](https://developers.vtex.com/docs/apps/vtex.checkout-ui-custom).
 
