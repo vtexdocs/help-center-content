@@ -87,9 +87,9 @@ When writing the guidelines:
 - Record restrictions explicitly.
 - Keep a copy outside AI Workspace because there's no version history.
 
-## Catalog Agent initiatives
+## Catalog Agent initiative
 
-In AI Workspace, an [initiative](https://help.vtex.com/docs/tutorials/ai-workspace-initiatives) groups [tasks](https://help.vtex.com/docs/tutorials/ai-workspace-tasks) groups tasks created to correct a problem identified by the agent. **Catalog Agent** creates initiatives when it finds the following problems:
+In AI Workspace, an [initiative](https://help.vtex.com/docs/tutorials/ai-workspace-initiatives) groups [tasks](https://help.vtex.com/docs/tutorials/ai-workspace-tasks) created to correct a problem identified by the agent. **Catalog Agent** creates initiatives when it finds the following problems:
 
 - Weak SEO title
 - Weak SEO meta description
