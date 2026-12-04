@@ -62397,6 +62397,21 @@
             },
             {
               "name": {
+                "en": "Partial cancellation not refunded after automatic capture",
+                "es": "Cancelación parcial no reembolsable tras captura automática",
+                "pt": "Cancelamentos parciais não são reembolsáveis ​​após a captura automática."
+              },
+              "slug": {
+                "en": "partial-cancellation-not-refunded-after-automatic-capture",
+                "es": "cancelacion-parcial-no-reembolsable-tras-captura-automatica",
+                "pt": "cancelamentos-parciais-nao-sao-reembolsaveis-apos-a-captura-automatica"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Co-branded saved card with wrong payment system id",
                 "es": "Tarjeta guardada de marca compartida con un identificador de sistema de pago incorrecto",
                 "pt": "Cartão salvo em co-branding com ID incorreta do sistema de pagamento"
