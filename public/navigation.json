@@ -33528,6 +33528,21 @@
           "children": [
             {
               "name": {
+                "en": "Approving campaigns and creatives in VTEX Ads",
+                "es": "Aprobación de campañas y creatividades en VTEX Ads",
+                "pt": "Aprovação de campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-campaign-and-creative-approval",
+                "es": "aprobacion-de-campanas-y-creativos-en-vtex-ads",
+                "pt": "aprovacao-de-campanhas-e-criativos-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "VTEX Ads offsite campaigns",
                 "es": "Campañas offsite en VTEX Ads",
                 "pt": "Campanhas offsite no VTEX Ads"
@@ -33536,6 +33551,21 @@
                 "en": "vtex-ads-offsite-campaigns",
                 "es": "campanas-offsite-en-vtex-ads",
                 "pt": "campanhas-offsite-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "How to review and approve campaigns and creatives in VTEX Ads",
+                "es": "Cómo revisar y aprobar campañas y creatividades en VTEX Ads",
+                "pt": "Como revisar e aprovar campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-review-and-approve-campaigns-and-creatives",
+                "es": "como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads",
+                "pt": "como-revisar-e-aprovar-campanhas-e-criativos-no-vtex-ads"
               },
               "origin": "",
               "type": "markdown",
