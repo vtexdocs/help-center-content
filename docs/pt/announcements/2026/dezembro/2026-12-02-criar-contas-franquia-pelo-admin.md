@@ -28,7 +28,11 @@ Antes de criar as contas, confira os requisitos da conta principal:
 - Ter um contrato elegível para criação de Franquias VTEX.
 - Estar ativa e sem faturas em aberto.
 - Fazer a solicitação a partir da conta principal, já que uma conta franquia não pode criar outras contas franquia.
-- Ter permissão para adicionar sellers no Admin.
+- Ter a permissão “Create franchise accounts” para adicionar sellers no Admin.
+
+Criamos uma nova permissão chamada **Create franchise accounts**, um [recurso do License Manager](https://help.vtex.com/pt/docs/tutorials/recursos-do-license-manager), que já vem habilitada por padrão para usuários com o perfil **Owner (Admin Super)**.
+
+Caso queira conceder essa permissão a um usuário que não seja Super Admin, inclua o recurso **Create franchise accounts** em um [perfil de acesso](https://help.vtex.com/pt/docs/tutorials/perfis-de-acesso) desse usuário. Veja como fazer em [Criar perfil de acesso](https://help.vtex.com/pt/docs/tutorials/criar-perfil-de-acesso#criar-perfil-de-acesso-personalizado).
 
 > ⚠️ Cada conta franquia criada é adicionada ao seu contrato e pode gerar cobrança.
 > Caso você não tenha acordado em contrato o valor de uma conta franquia, abra um ticket com o suporte e selecione **Comercial**.

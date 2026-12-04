@@ -19,10 +19,11 @@ Uma conta franquia é uma conta VTEX vinculada à conta principal da sua marca, 
 - A conta principal precisa estar ativa.
 - A conta principal não pode ter faturas em aberto.
 - Uma conta franquia não pode criar outras contas franquia. Use sempre a conta principal para fazer a solicitação.
-- O seu usuário precisa ter permissão para adicionar sellers no Admin.
+- O seu usuário precisa ter a permissão **Create franchise accounts**, um [recurso do License Manager](/pt/docs/tutorials/recursos-do-license-manager), para adicionar sellers no Admin. Essa permissão já vem habilitada por padrão no perfil [Owner (Admin Super)](/pt/docs/tutorials/perfis-de-acesso). Para conceder a permissão a um usuário que não seja Super Admin, inclua o recurso em um [perfil de acesso](/pt/docs/tutorials/perfis-de-acesso) desse usuário.
+
+> ℹ️ Para incluir o recurso **Create franchise accounts** em um perfil de acesso, siga o passo a passo em [Criar perfil de acesso personalizado](/pt/docs/tutorials/criar-perfil-de-acesso#criar-perfil-de-acesso-personalizado). Para criar ou editar um perfil, o administrador precisa ter o perfil **User Administrator - RESTRICTED** e também um perfil com recursos do mesmo produto.
 
 > ⚠️ Cada conta franquia criada é adicionada ao seu contrato e pode gerar cobrança.
->
 > Caso você não tenha acordado em contrato o valor de uma conta franquia, abra um ticket com o suporte e selecione **Comercial**.
 
 ## Como criar contas franquia
@@ -73,3 +74,5 @@ Se apenas algumas contas forem criadas, a janela **Parte das contas foi criada**
 - [Gerenciamento de sellers](/pt/docs/tutorials/gerenciamento-de-sellers)
 - [Adicionar seller](/pt/docs/tutorials/adicionar-seller)
 - [Contas e arquitetura](/pt/docs/tracks/contas-e-arquitetura)
+- [Perfis de acesso](/pt/docs/tutorials/perfis-de-acesso)
+- [Recursos do License Manager](/pt/docs/tutorials/recursos-do-license-manager)
