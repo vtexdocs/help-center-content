@@ -24,7 +24,7 @@ Por exemplo, você pode criar um subtemplate para o rodapé da loja e inseri-lo 
 Para criar um subtemplate, siga estas instruções:
 
 1. No Admin VTEX, acesse **Storefront > Layout > CMS** e clique na pasta **HTML Templates > Subtemplates**.
-2. Clique em `New subtemplate` (novo subtemplate).
+2. Clique em **new subtemplate** (novo subtemplate).
 3. Preencha o campo **Template Name** (nome do template).
 4. Cole seu código no campo **Template XHTML** (XHTML do template).
 5. Clique em `Save Template` (salvar).
