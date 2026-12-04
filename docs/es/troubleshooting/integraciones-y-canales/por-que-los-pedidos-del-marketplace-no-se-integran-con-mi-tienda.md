@@ -3,7 +3,7 @@ title: '¿Por qué los pedidos del marketplace no se integran con mi tienda?'
 id: 275YvF8dyry5KmfY9epoET
 status: PUBLISHED
 createdAt: 2024-06-21T14:24:48.621Z
-updatedAt: 2025-07-31T17:28:33.906Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt: 2025-07-31T17:28:33.906Z
 firstPublishedAt: 2024-06-21T14:48:49.434Z
 contentType: tutorial
@@ -32,6 +32,8 @@ Cuando se producen errores de integración de pedidos entre un marketplace y tu 
 
 Comprueba tanto el status de la integración de pedidos como los mensajes accediendo al Admin VTEX. **Marketplace > Conexiones > Pedidos** o ingresa **Pedidos** en la barra de búsqueda.
 
+> ℹ️ [VTEX Copilot](/es/docs/tutorials/vtex-copilot-en-el-admin-de-vtex) en el Admin VTEX investiga los errores de integración del lado de tu tienda: envíale el ID del SKU y el código postal de envío y Copilot detecta si hay un problema de precio, stock o envío que bloquea el pedido.
+
 ## Solución
 
 Consulta la tabla a continuación para comprender el significado del error y corregirlo:
@@ -39,7 +41,7 @@ Consulta la tabla a continuación para comprender el significado del error y cor
 | Tipo de error | Significado | Acción requerida |
 |---|---|---|
 | **Información de envío incompleta** | Los datos de envío están incompletos o rellenados incorrectamente. | Corregir o rellenar los datos solicitados como se indica en [Flujo y status de pedidos.](/es/docs/tutorials/flujo-y-status-de-pedidos) |
-| <br>**Divergencia de precios** | <br>El valor total del pedido pagado en el marketplace difiere del valor esperado por la tienda VTEX, y esta diferencia de precios supera el porcentaje aceptado por la tienda VTEX o la regla de divergencia de precios no está configurada.<br>**Ejemplo**<br>El valor total pagado por el pedido en el marketplace es de 311.77 USD, el valor esperado por la tienda es de 313.61 USD. Es decir, hay una diferencia de 1.84 USD. | [Reprocesar pedido](/es/tutorial/verificando-integracao-no-bridge#pedidos) o Configurar la [Regla de divergencia de precios](/es/docs/tutorials/regla-de-divergencia-de-precios). |
+| <br>**Divergencia de precios** | <br>El valor total del pedido pagado en el marketplace difiere del valor esperado por la tienda VTEX, y esta diferencia de precios supera el porcentaje aceptado por la tienda VTEX o la regla de divergencia de precios no está configurada.<br>**Ejemplo**<br>El valor total pagado por el pedido en el marketplace es de 311.77 USD, el valor esperado por la tienda es de 313.61 USD. Es decir, hay una diferencia de 1.84 USD. | [Reprocesar pedido](/es/docs/tutorials/como-verificar-la-integracion-en-bridge#pedidos) o Configurar la [Regla de divergencia de precios](/es/docs/tutorials/regla-de-divergencia-de-precios). |
 | **ID de SKU no válido** | Los ID de los productos registrados en la política comercial son diferentes de los ID registrados en el marketplace. | Cambiar los ID de los SKU en el marketplace para que tengan los mismos códigos que los productos en la política comercial. |
 | **Indisponibilidad de stock** | El SKU no se muestra en el marketplace. | Consulta el artículo del marketplace en el que ocurrió el error y aplica la corrección indicada: [Mercado Libre](/es/troubleshooting/errores-de-integracion-de-stock-con-mercado-libre), [Amazon](/es/troubleshooting/errores-de-integracion-de-stock-con-amazon), [Via](/es/troubleshooting/errores-de-integracion-de-stock-con-via), [Magazine Luiza](/es/troubleshooting/errores-de-integracion-de-stock-con-magazine-luiza), [Carrefour](/es/troubleshooting/errores-de-integracion-de-stock-con-carrefour) o [Netshoes](/es/troubleshooting/errores-de-integracion-de-stock-con-netshoes). |
 | **Status de Indisponibilidad** | El producto está disponible en tu tienda, pero el marketplace ha bloqueado el ítem en tu storefront. El status del pedido será **Unavailable.** | Ponte en contacto con el marketplace para liberar el pedido. |
