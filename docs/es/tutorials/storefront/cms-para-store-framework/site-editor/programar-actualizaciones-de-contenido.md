@@ -3,7 +3,7 @@ title: 'Programar actualizaciones de contenido'
 id: 5L93gED3wgSRoWpFJlJ2ns
 status: PUBLISHED
 createdAt: 2021-10-28T18:52:57.668Z
-updatedAt: 2023-03-27T13:53:54.461Z
+updatedAt: 2026-12-02T19:17:00.000Z
 publishedAt: 2023-03-27T13:53:54.461Z
 firstPublishedAt: 2021-12-16T17:04:14.266Z
 contentType: tutorial
