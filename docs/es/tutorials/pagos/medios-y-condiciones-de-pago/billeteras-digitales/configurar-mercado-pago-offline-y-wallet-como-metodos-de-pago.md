@@ -21,7 +21,7 @@ Mercado Pago cuenta con algunos medios de pago exclusivos, entre los que podemos
 
 Para utilizar las soluciones de Mercado Pago ponte en contacto con VTEX y solicita la instalación de la aplicación "Mercado Pago Payment APP". Si la aplicación no está instalada, tu cliente no verá la ventana emergente para completar la compra al final de la transacción.
 
-También debes asegurarte de que los subadquirentes MercadoPagoV1 o [MercadoPagoV2](/es/docs/tutorials/configurar-el-subadquirente-mercadopagov2) estén registrados en tu tienda.
+También debes registrar el proveedor [MercadoPagoV2](/es/docs/tutorials/configurar-el-subadquirente-mercadopagov2), que procesa ambos medios de pago. Si tu tienda aún utiliza MercadoPagoV1, migra a MercadoPagoV2, que reemplaza este conector legado, como se describe en el anuncio [Descontinuación de conectores de pago legados](/es/announcements/2024-03-15-descontinuacion-de-conectores-de-pago-legados).
 
 ## Configurar Mercado Pago Offline
 
@@ -51,7 +51,7 @@ Para configurar Mercado Pago Wallet sigue las instrucciones a continuación:
 3. Busca y haz clic en **MercadoPagoWallet**.
 4. En la parte superior de la página, ingresa un nombre en el campo **Nombre de la condición** para identificarla.
 5. A continuación haz clic en el botón de alternancia **Status** para activarla.
-6. En **Processar con proveedor**, selecciona una de las opciones: MercadoPagoV1 o MercadoPagoV2.
+6. En **Procesar con proveedor**, selecciona **MercadoPagoV2**.
 7. Si optas por utilizar el antifraude, activa la opción **Utilizar antifraude** y selecciona una de las opciones disponibles.
 8. Si lo deseas, también puedes [configurar condiciones especiales de pago](/es/docs/tutorials/condiciones-especiales).
 9. Haz clic en **Guardar**.

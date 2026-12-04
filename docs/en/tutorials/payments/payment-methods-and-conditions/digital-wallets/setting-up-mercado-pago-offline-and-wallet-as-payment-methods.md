@@ -21,7 +21,7 @@ Mercado Pago has some exclusive payment methods, among which we can highlight:
 
 To use Mercado Pago's solutions, contact VTEX and request the installation of the “Mercado Pago Payment APP” application. If the app isn't installed, your customer won't see the pop-up to complete the purchase at the end of the transaction.
 
-Also, make sure the MercadoPagoV1 or [MercadoPagoV2](/en/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) sub-acquirers are registered in your store.
+Also, register the [MercadoPagoV2](/en/docs/tutorials/setting-up-mercadopagov2-sub-acquirer) provider, which processes both payment methods. If your store still uses MercadoPagoV1, migrate to MercadoPagoV2, which replaces this legacy connector as described in the announcement [Discontinuation of legacy payment connectors](/en/announcements/2024-03-15-discontinuation-of-legacy-payment-connectors).
 
 ## Configuring Mercado Pago Offline
 
@@ -51,7 +51,7 @@ To configure Mercado Pago Wallet, follow the instructions below:
 3. Search for and click **MercadoPagoWallet**.
 4. At the top of the page, complete the **Condition Name** field with a name of your choice for identification.
 5. Below, click on the **Status** button to activate the rule.
-6. In **Process with provider**, select one of the options: _MercadoPagoV1_ or _MercadoPagoV2_.
+6. In **Process with provider**, select **MercadoPagoV2**.
 7. If you choose to use an anti-fraud solution, enable the **Use anti-fraud solution** option and choose one of the available anti-fraud solutions.
 8. You can also configure [special payment conditions](/en/docs/tutorials/special-conditions).
 9. Click **Save**.
