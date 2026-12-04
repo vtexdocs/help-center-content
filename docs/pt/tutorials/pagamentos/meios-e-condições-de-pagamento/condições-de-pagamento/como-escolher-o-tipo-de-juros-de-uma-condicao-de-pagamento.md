@@ -13,17 +13,17 @@ Na hora de configurar uma [condição de pagamento parcelado com juros](/pt/docs
 
 ## A diferença entre juros simples e compostos
 
-Os __juros simples__ são cobrados sobre o preço total do pedido, enquanto os __juros compostos__ incidem no valor total e no montante de juros acumulados a cada parcela. As fórmulas usadas para calcular as parcelas com juros compostos estão em [Como é feito o cálculo do parcelado com juros compostos?](/pt/docs/tutorials/como-e-feito-o-calculo-do-parcelado-com-juros-compostos).
+Os **juros simples** são cobrados sobre o preço total do pedido, enquanto os **juros compostos** incidem no valor total e no montante de juros acumulados a cada parcela. As fórmulas usadas para calcular as parcelas com juros compostos estão em [Como é feito o cálculo do parcelado com juros compostos?](/pt/docs/tutorials/como-e-feito-o-calculo-do-parcelado-com-juros-compostos).
 
 ## Como definir o tipo de juros
 
 1. No Admin VTEX, acesse **Configurações da loja** > **Pagamentos** > **Configurações**, ou digite **Configurações** na barra de busca no topo da página.
-2. Clique na aba __Condições de pagamento__.
+2. Clique na aba **Condições de pagamento**.
 3. Clique na condição de pagamento que deseja editar ou [crie uma nova](/pt/docs/tutorials/condicoes-de-pagamento#parcelado-com-juros).
-4. No campo __À vista ou parcelado?__, selecione __Parcelado__.
-5. No campo __Total de parcelas__, informe a quantidade de parcelas que deseja oferecer na sua loja, caso ainda não tenha preenchido.
+4. No campo **À vista ou parcelado?**, selecione **Parcelado**.
+5. No campo **Total de parcelas**, informe a quantidade de parcelas que deseja oferecer na sua loja, caso ainda não tenha preenchido.
 6. Clique em `Adicionar juros`.
-7. Em __Juros(%)__, informe a taxa de juros de cada quantidade de parcelas.
+7. Em **Juros(%)**, informe a taxa de juros de cada quantidade de parcelas.
 8. Ao fim da lista de parcelas, ao lado da mensagem que informa o tipo de juros aplicado, clique em `Alterar`.
 9. Selecione o tipo de juros que deseja usar.
 10. (Opcional) Configure [condições especiais de pagamento](/pt/docs/tutorials/condicoes-especiais).
