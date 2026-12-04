@@ -70550,6 +70550,21 @@
             },
             {
               "name": {
+                "en": "PDP served from CDN cache ignores skuId",
+                "es": "El PDP servido desde la caché de CDN ignora el skuId.",
+                "pt": "O PDP servido a partir do cache da CDN ignora o skuId."
+              },
+              "slug": {
+                "en": "pdp-served-from-cdn-cache-ignores-skuid",
+                "es": "el-pdp-servido-desde-la-cache-de-cdn-ignora-el-skuid",
+                "pt": "o-pdp-servido-a-partir-do-cache-da-cdn-ignora-o-skuid"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "PLP with “Show More” renders blank after browser back navigation from Checkout",
                 "es": "PLP con \"Mostrar más\" se muestra en blanco después de la navegación de vuelta de Checkout",
                 "pt": "O PLP com \"Show More\" é renderizado em branco após a navegação de retorno do navegador a partir do Checkout"
