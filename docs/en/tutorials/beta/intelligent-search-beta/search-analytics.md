@@ -46,7 +46,7 @@ The top section of the page shows the aggregated performance of searches made in
 
 The continuous line represents the currently selected period, while the dotted line represents the comparison period.
 
-![general-metrics-gif](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/intelligent-search-beta/analytics-da-busca_1.gif)
+![general-metrics-gif](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/beta/intelligent-search-beta/search-analytics_1.gif)
 
 Click each metric to view its corresponding chart. The chart shows the evolution of the selected metric over the period. Hover over a specific date on the chart to view the corresponding data.
 
@@ -71,7 +71,7 @@ The information displayed is:
 
 An order's value is attributed to the last term searched by the buyer. The table shows the individual performance of each term searched in the store. Data varies based on the [selected period](#selecting-the-analysis-period) and the [defined filters](#filtering-information).
 
-![metrics-by-term](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/intelligent-search-beta/analytics-da-busca_2.png)
+![metrics-by-term](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/beta/intelligent-search-beta/search-analytics_2.png)
 
 The page displays the following information about each searched term in a table:
 
@@ -107,7 +107,7 @@ If not changed, the comparison period will automatically be set to the immediate
 
 When the selected period is short enough, the chart's X axis displays hours instead of days.
 
-![select-period](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/intelligent-search-beta/analytics-da-busca_3.gif)
+![select-period](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/beta/intelligent-search-beta/search-analytics_3.gif)
 
 ## Filtering information
 
@@ -131,7 +131,7 @@ You can combine the available filters.
 
 To remove a filter, repeat steps 1 and 2 and click `Clear`.
 
-![filter-information](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/intelligent-search-beta/analytics-da-busca_4.gif)
+![filter-information](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/beta/intelligent-search-beta/search-analytics_4.gif)
 
 ## Troubleshooting
 

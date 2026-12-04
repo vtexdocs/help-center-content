@@ -46,7 +46,7 @@ La sección superior muestra el desempeño general de todas las búsquedas reali
 
 La línea continua representa el periodo actual seleccionado, mientras que la línea punteada representa el periodo de comparación.
 
-![metricas-generales-gif](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/intelligent-search-beta/analytics-da-busca_1.gif)
+![metricas-generales-gif](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/beta/intelligent-search-beta/analytics-de-la-busqueda_1.gif)
 
 Haz clic en cada métrica para ver el gráfico correspondiente. El gráfico muestra la evolución de la métrica seleccionada a lo largo del periodo. Al pasar el mouse sobre el gráfico en una fecha específica se muestran los datos de esa fecha.
 
@@ -71,7 +71,7 @@ La información presentada es:
 
 El valor de un pedido se atribuye al último término buscado por el comprador. La tabla muestra el desempeño individual de cada término buscado en la tienda. Los datos varían según el [periodo seleccionado](#seleccionar-periodo-de-analisis) y los [filtros definidos](#filtrar-informacion).
 
-![metricas-por-termino](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/intelligent-search-beta/analytics-da-busca_2.png)
+![metricas-por-termino](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/beta/intelligent-search-beta/analytics-de-la-busqueda_2.png)
 
 La página muestra la siguiente información sobre cada término buscado en una tabla:
 
@@ -107,7 +107,7 @@ Si no se modifica, el periodo de comparación se definirá automáticamente como
 
 Cuando el periodo seleccionado es lo suficientemente corto, el eje X del gráfico pasa a mostrar horas en vez de días.
 
-![seleccionar-periodo](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/intelligent-search-beta/analytics-da-busca_3.gif)
+![seleccionar-periodo](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/beta/intelligent-search-beta/analytics-de-la-busqueda_3.gif)
 
 ## Filtrar información
 
@@ -131,7 +131,7 @@ Puedes combinar los filtros disponibles.
 
 Para remover un filtro repite los pasos 1 y 2 y haz clic en `Limpiar`.
 
-![filtrar-informacion](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/beta/intelligent-search-beta/analytics-da-busca_4.gif)
+![filtrar-informacion](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/beta/intelligent-search-beta/analytics-de-la-busqueda_4.gif)
 
 ## Resolución de problemas
 
