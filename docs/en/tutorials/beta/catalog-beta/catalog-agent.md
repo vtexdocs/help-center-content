@@ -194,7 +194,7 @@ During the closed beta:
 
 ### Why wasn't my product included?
 
-In initiatives, the product might not meet the stock, revenue, or prioritization criteria. Each initiative includes up to 300 products. For requests made through chat, the product doesn't appear in the review when none of the requested fields needs a change.
+In initiatives, the product might not meet the stock, revenue, or prioritization criteria. Each initiative includes up to 300 products. For requests made through chat, the product doesn't appear in the review when none of the requested fields need a change.
 
 ### Why didn't the agent suggest a change for a field?
 
