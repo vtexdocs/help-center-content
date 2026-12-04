@@ -27,7 +27,7 @@ O agente sugere alterações em quatro campos:
 - **Título de SEO:** título que pode aparecer como um link para a página do produto em mecanismos de busca como o Google.
 - **Meta descrição de SEO:** resumo que pode aparecer abaixo desse link nos resultados de mecanismos de busca.
 
-ℹ️ > SEO significa search engine optimization (otimização para mecanismos de busca) e inclui práticas que ajudam páginas a aparecer nos resultados de busca.
+> ℹ️ SEO significa search engine optimization (otimização para mecanismos de busca) e inclui práticas que ajudam páginas a aparecer nos resultados de busca.
 
 Cada sugestão pode seguir as [diretrizes de conteúdo da sua loja](#configurando-as-diretrizes-de-conteudo), incluindo regras de escrita, tom de voz e restrições. Como o texto é gerado por inteligência artificial, avalie cada sugestão antes de aprová-la.
 
