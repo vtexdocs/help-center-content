@@ -23,11 +23,11 @@ Subtemplates are intended for small structures that could be reused in several P
 
 You can create an HTML block that you intend to reuse, and then insert a call inside a Page Template. To create a subtemplate:
 
-1. In the VTEX Admin, access **Storefront > Layout > CMS** and go to the **Page templates (Templates de Página) > Subtemplates** folder.
-2. Click on the **New subtemplate (Novo Subtemplate)** option.
-3. Fill in the `Template name (Nome do Template)` field.
-4. Paste your code on the `Template XHTML (XHTML do Template:)` field.
-5. Then, click on **Save (salvar)**.
+1. In the VTEX Admin, access **Storefront > Layout > CMS** and go to the **Templates de Página > Subtemplates** folder.
+2. Click on the **Novo Subtemplate** option.
+3. Fill in the `Nome do Template` field.
+4. Paste your code on the `XHTML do Template:`field.
+5. Then, click on **salvar**.
 
 In order to reference a Subtemplate inside a page Template, use the syntax below:
 
