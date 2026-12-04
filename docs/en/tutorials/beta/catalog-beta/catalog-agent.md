@@ -98,7 +98,7 @@ In AI Workspace, an initiative groups tasks created to correct a problem identif
 
 To identify these problems, the agent considers criteria such as clarity, amount of information, specificity, and consistency with the registered product data.
 
-To build an initiative, the agent analyzes in-stock products responsible for most of the store's recent revenue. It then prioritizes the highest-revenue products among those with the identified problem. Each initiative includes up to 20 products.
+To build an initiative, the agent analyzes in-stock products responsible for most of the store's recent revenue. It then prioritizes the highest-revenue products among those with the identified problem. Each initiative includes up to 300 products.
 
 Each task covers a single field and presents suggestions for the products in the initiative. When a task is awaiting your action, open the review and follow the instructions in [Reviewing and applying suggestions](#reviewing-and-applying-suggestions).
 
@@ -190,7 +190,7 @@ During the closed beta:
 
 ### Why wasn't my product included?
 
-In initiatives, the product might not meet the stock, revenue, or prioritization criteria. Each initiative includes up to 20 products. For requests made through chat, the product doesn't appear in the review when none of the requested fields needs a change.
+In initiatives, the product might not meet the stock, revenue, or prioritization criteria. Each initiative includes up to 300 products. For requests made through chat, the product doesn't appear in the review when none of the requested fields needs a change.
 
 ### Why didn't the agent suggest a change for a field?
 
