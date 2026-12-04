@@ -11,11 +11,9 @@ hidden: true
 
 O VTEX Discovery é o conjunto de soluções da VTEX para ajudar seus clientes a encontrar produtos na loja. Ele reúne funcionalidades de [**Intelligent Search**](https://help.vtex.com/pt/docs/tutorials/intelligent-search-visao-geral), [**Recomendações de produtos**](https://help.vtex.com/pt/docs/tutorials/recomendacoes-de-produtos-beta) e [**Ads**](https://help.vtex.com/pt/docs/tracks/vtex-ads-primeiros-passos) e está disponível em dois planos: **Discovery Pro** e **Discovery Max**.
 
-> ℹ️ Para mais informações, acesse a [página do VTEX Discovery](https://www.vtex.com/en-us/products/discovery).
-
 Neste artigo, você encontra o que cada plano inclui e os links para a documentação de cada funcionalidade.
 
-> ⚠️ O VTEX Discovery está disponível apenas para contas selecionadas. Taxas adicionais se aplicam.
+> ⚠️ O VTEX Discovery está disponível apenas para contas selecionadas. Taxas adicionais se aplicam. Se você tem interesse em contratar, acesse a [página do VTEX Discovery](https://www.vtex.com/en-us/products/discovery).
 
 ## Discovery Pro
 
