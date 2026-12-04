@@ -27,7 +27,7 @@ Para criar um subtemplate, siga estas instruções:
 2. Clique em **new subtemplate** (novo subtemplate).
 3. Preencha o campo **Template Name** (nome do template).
 4. Cole seu código no campo **Template XHTML** (XHTML do template).
-5. Clique em `Save Template` (salvar).
+5. Clique em `Save Template` (salvar template).
 
 Para referenciar um subtemplate dentro de um template de página, utilize a sintaxe a seguir:
 
