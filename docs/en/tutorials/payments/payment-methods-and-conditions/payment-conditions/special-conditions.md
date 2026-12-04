@@ -3,7 +3,7 @@ title: 'Configuring payment special conditions'
 id: tutorials_456
 status: PUBLISHED
 createdAt: 2017-04-27T22:03:58.783Z
-updatedAt: 2023-07-27T16:59:12.708Z
+updatedAt: 2026-12-03T00:00:00.000Z
 publishedAt: 2023-07-27T16:59:12.708Z
 firstPublishedAt: 2017-04-27T23:03:26.753Z
 contentType: tutorial
