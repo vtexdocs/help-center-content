@@ -1,18 +1,12 @@
 ---
 title: 'Configurar condiciones de pago'
-id: tutorials_455
-status: PUBLISHED
 createdAt: 2017-04-27T22:04:07.105Z
-updatedAt: 2026-07-03T00:00:00.000Z
-publishedAt: 2025-04-23T13:29:53.447Z
-firstPublishedAt: 2017-04-27T23:03:26.687Z
+updatedAt: 2026-12-02T00:00:00.000Z
 contentType: tutorial
 productTeam: Financial
-author: authors_84
 slugEN: how-to-configure-payment-conditions
-legacySlug: condiciones-de-pago
 locale: es
-subcategoryId: 3tDGibM2tqMyqIyukqmmMw
+hidden: false
 ---
 
 Las condiciones de pago son las formas de pago que se muestran en el sitio web para finalizar la compra. Con esta funcionalidad puedes configurar opciones como pagos en cuotas, intereses, condiciones especiales, etc.
