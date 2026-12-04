@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Muse, the Meta agent, in VTEX stores",
+                    "es": "Muse, el agente de Meta, en tiendas VTEX",
+                    "pt": "Muse, agente da Meta, nas lojas VTEX "
+                  },
+                  "slug": {
+                    "en": "2026-12-03-muse-the-meta-agent-in-vtex-stores",
+                    "es": "2026-12-03-muse-agente-de-meta-en-tiendas-vtex",
+                    "pt": "2026-12-03-muse-agente-da-meta-nas-lojas-vtex"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Credit wallet: transfer credit between companies in the same economic group",
                     "es": "Cartera de crédito: transfiere crédito entre empresas del mismo grupo económico",
                     "pt": "Carteira de crédito: transfira crédito entre empresas do mesmo grupo econômico"
@@ -100,9 +115,9 @@
                 },
                 {
                   "name": {
-                    "en": "Channel Activation Assistant for Mercado Libre in Closed Beta",
-                    "es": "Asistente de activación Mercado Libre en closed beta",
-                    "pt": "Assistente de ativação Mercado Livre em closed beta"
+                    "en": "Channel Activation Agent for Mercado Libre in Closed Beta",
+                    "es": "Agente de Activación de Canales para Mercado Libre en closed beta",
+                    "pt": "Agente de Ativação de Canais para Mercado Livre em closed beta"
                   },
                   "slug": {
                     "en": "2026-11-19-channel-activation-assistant-for-mercado-libre-in-closed-beta",
@@ -31522,21 +31537,6 @@
                   "children": [
                     {
                       "name": {
-                        "en": "Setting up Mercado Pago Offline and Wallet as payment methods",
-                        "es": "Configurar Mercado Pago Offline y Wallet como métodos de pago",
-                        "pt": "Configurar Mercado Pago Offline e Wallet como métodos de pagamentos"
-                      },
-                      "slug": {
-                        "en": "setting-up-mercado-pago-offline-and-wallet-as-payment-methods",
-                        "es": "configurar-mercado-pago-offline-y-wallet-como-metodos-de-pago",
-                        "pt": "configurar-mercado-pago-offline-e-wallet-como-metodos-de-pagamentos"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Apple Pay",
                         "es": "Configurar pagos con Apple Pay",
                         "pt": "Configurar pagamentos com Apple Pay"
@@ -31552,9 +31552,24 @@
                     },
                     {
                       "name": {
-                        "en": "Configuring Samsung Pay as a payment method",
-                        "es": "Configurar Samsung Pay como medio de pago",
-                        "pt": "Configurar Samsung Pay como meio de pagamento"
+                        "en": "Setting up payments with Mercado Pago Offline and Mercado Pago Wallet",
+                        "es": "Configurar pagos con Mercado Pago Offline y Mercado Pago Wallet",
+                        "pt": "Configurar pagamentos com Mercado Pago Offline e Wallet"
+                      },
+                      "slug": {
+                        "en": "setting-up-mercado-pago-offline-and-wallet-as-payment-methods",
+                        "es": "configurar-mercado-pago-offline-y-wallet-como-metodos-de-pago",
+                        "pt": "configurar-mercado-pago-offline-e-wallet-como-metodos-de-pagamentos"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Samsung Pay",
+                        "es": "Configurar pagos con Samsung Pay",
+                        "pt": "Configurar pagamentos com Samsung Pay"
                       },
                       "slug": {
                         "en": "configuring-samsung-pay-as-a-payment-method",
@@ -33513,6 +33528,21 @@
           "children": [
             {
               "name": {
+                "en": "Approving campaigns and creatives in VTEX Ads",
+                "es": "Aprobación de campañas y creatividades en VTEX Ads",
+                "pt": "Aprovação de campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-campaign-and-creative-approval",
+                "es": "aprobacion-de-campanas-y-creativos-en-vtex-ads",
+                "pt": "aprovacao-de-campanhas-e-criativos-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "VTEX Ads offsite campaigns",
                 "es": "Campañas offsite en VTEX Ads",
                 "pt": "Campanhas offsite no VTEX Ads"
@@ -33521,6 +33551,21 @@
                 "en": "vtex-ads-offsite-campaigns",
                 "es": "campanas-offsite-en-vtex-ads",
                 "pt": "campanhas-offsite-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "How to review and approve campaigns and creatives in VTEX Ads",
+                "es": "Cómo revisar y aprobar campañas y creatividades en VTEX Ads",
+                "pt": "Como revisar e aprovar campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-review-and-approve-campaigns-and-creatives",
+                "es": "como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads",
+                "pt": "como-revisar-e-aprovar-campanhas-e-criativos-no-vtex-ads"
               },
               "origin": "",
               "type": "markdown",
@@ -36520,6 +36565,21 @@
               "origin": "",
               "type": "markdown",
               "children": []
+            },
+            {
+              "name": {
+                "en": "VTEX Copilot in the VTEX Admin",
+                "es": "VTEX Copilot en el Admin VTEX",
+                "pt": "VTEX Copilot no Admin VTEX"
+              },
+              "slug": {
+                "en": "vtex-copilot-in-the-vtex-admin",
+                "es": "vtex-copilot-en-el-admin-de-vtex",
+                "pt": "vtex-copilot-no-admin-vtex"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
             }
           ]
         },
@@ -37297,6 +37357,21 @@
                 },
                 {
                   "name": {
+                    "en": "Search Agents",
+                    "es": "Agentes de Búsqueda",
+                    "pt": "Agentes de Busca"
+                  },
+                  "slug": {
+                    "en": "search-agents",
+                    "es": "agentes-de-busqueda",
+                    "pt": "agentes-de-busca"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "AI Workspace and Agents - Glossary",
                     "es": "AI Workspace y Agentes - Glosario",
                     "pt": "AI Workspace e Agentes - Glossário"
@@ -37428,6 +37503,37 @@
                     "en": "data-insights-agent",
                     "es": "data-insights-agent",
                     "pt": "data-insights-agent"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "en": "Intelligent Search Beta",
+                "es": "Intelligent Search Beta",
+                "pt": "Intelligent Search Beta"
+              },
+              "slug": {
+                "en": "intelligent-search-beta-subcategory",
+                "es": "intelligent-search-beta-subcategoria",
+                "pt": "intelligent-search-beta-subcategoria"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Search Analytics (Beta)",
+                    "es": "Analytics de la búsqueda (beta)",
+                    "pt": "Analytics da busca (Beta)"
+                  },
+                  "slug": {
+                    "en": "search-analytics",
+                    "es": "analytics-de-la-busqueda",
+                    "pt": "analytics-da-busca"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -42660,6 +42766,21 @@
                 "en": "changing-the-order-of-a-sku-specification-on-the-admin-could-make-the-page-not-work-correctly",
                 "es": "cambiar-el-orden-de-una-especificacion-de-sku-en-el-admin-podria-hacer-que-la-pagina-no-funcione-correctamente",
                 "pt": "alterar-a-ordem-de-uma-especificacao-de-sku-no-admin-pode-fazer-a-pagina-nao-funcionar-corretamente"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Changing an attachment name won't update it",
+                "es": "Cambiar el nombre de un archivo adjunto no lo actualizará.",
+                "pt": "Alterar o nome de um anexo não o atualizará."
+              },
+              "slug": {
+                "en": "changing-an-attachment-name-wont-update-it",
+                "es": "cambiar-el-nombre-de-un-archivo-adjunto-no-lo-actualizara",
+                "pt": "alterar-o-nome-de-um-anexo-nao-o-atualizara"
               },
               "origin": "",
               "type": "markdown",
@@ -54961,6 +55082,21 @@
             },
             {
               "name": {
+                "en": "Search result \"fetchMore\" skips products on the first page when \"maxItemsPerPage\" is greater than initial item limit",
+                "es": "El resultado de búsqueda \"fetchMore\" omite los productos de la primera página cuando \"maxItemsPerPage\" es mayor que el límite inicial de elementos.",
+                "pt": "O resultado da pesquisa \"fetchMore\" ignora produtos na primeira página quando \"maxItemsPerPage\" é maior que o limite inicial de itens."
+              },
+              "slug": {
+                "en": "search-result-fetchmore-skips-products-on-the-first-page-when-maxitemsperpage-is-greater-than-initial-item-limit",
+                "es": "el-resultado-de-busqueda-fetchmore-omite-los-productos-de-la-primera-pagina-cuando-maxitemsperpage-es-mayor-que-el-limite-inicial-de-elementos",
+                "pt": "o-resultado-da-pesquisa-fetchmore-ignora-produtos-na-primeira-pagina-quando-maxitemsperpage-e-maior-que-o-limite-inicial-de-itens"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Search result may not display the facet sellerName on multilanguage stores in additional locales",
                 "es": "Es posible que el resultado de la búsqueda no muestre la faceta sellerName en tiendas multilingües en otras configuraciones regionales.",
                 "pt": "O resultado da pesquisa pode não exibir a faceta sellerName em lojas multilíngues em locais adicionais"
@@ -64751,6 +64887,21 @@
             },
             {
               "name": {
+                "en": "Refunds of the same operation sent to the connector with the same requestId",
+                "es": "Reembolsos de la misma operación enviados al conector con el mismo requestId",
+                "pt": "Reembolsos da mesma operação enviados ao conector com o mesmo requestId"
+              },
+              "slug": {
+                "en": "refunds-of-the-same-operation-sent-to-the-connector-with-the-same-requestid",
+                "es": "reembolsos-de-la-misma-operacion-enviados-al-conector-con-el-mismo-requestid",
+                "pt": "reembolsos-da-mesma-operacao-enviados-ao-conector-com-o-mesmo-requestid"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Logs stating that there was a refund, but due to an error on the part of the acquirer, the reversal does not actually occur",
                 "es": "Registros que indican que hubo un reembolso, pero debido a un error por parte del adquirente, la anulación no se produce realmente",
                 "pt": "Registros declarando que houve um reembolso, mas devido a um erro por parte do comprador, a reversão não ocorre de fato"
@@ -70633,6 +70784,21 @@
                 "en": "pdp-does-not-load-when-special-characters-are-passed-on-the-link",
                 "es": "pdp-no-carga-cuando-se-pasan-caracteres-especiales-en-el-enlace",
                 "pt": "o-pdp-nao-carrega-quando-caracteres-especiais-sao-passados-no-link"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "PDP served from CDN cache ignores skuId",
+                "es": "El PDP servido desde la caché de CDN ignora el skuId.",
+                "pt": "O PDP servido a partir do cache da CDN ignora o skuId."
+              },
+              "slug": {
+                "en": "pdp-served-from-cdn-cache-ignores-skuid",
+                "es": "el-pdp-servido-desde-la-cache-de-cdn-ignora-el-skuid",
+                "pt": "o-pdp-servido-a-partir-do-cache-da-cdn-ignora-o-skuid"
               },
               "origin": "",
               "type": "markdown",
