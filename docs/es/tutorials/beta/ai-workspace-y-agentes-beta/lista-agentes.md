@@ -20,5 +20,6 @@ Esta es una lista de los [agentes de IA](https://help.vtex.com/es/docs/tutorials
 | Agente de Promociones | AI Workspace |
 | [Agente de Catálogo](https://help.vtex.com/es/docs/tutorials/agente-de-catalogo) | AI Workspace |
 | [Data Insights Agent](https://help.vtex.com/es/docs/tutorials/data-insights-agent) | AI Workspace |
-| Agente de Optimización de Búsqueda | Admin, AI Workspace |
+| [Agente de Monitoreo de Búsqueda](https://help.vtex.com/es/docs/tutorials/agentes-de-busqueda#agente-de-monitoreo-de-busqueda) | AI Workspace |
+| [Agente de Optimización de Búsqueda](https://help.vtex.com/es/docs/tutorials/agentes-de-busqueda#agente-de-optimizacion-de-busqueda) | AI Workspace |
 | Agente de Insights de Storefront | AI Workspace |
