@@ -37286,7 +37286,7 @@
                 {
                   "name": {
                     "en": "Search Analytics (Beta)",
-                    "es": "Analytics de la búsqueda (Beta)",
+                    "es": "Analytics de la búsqueda (beta)",
                     "pt": "Analytics da busca (Beta)"
                   },
                   "slug": {
@@ -40626,6 +40626,21 @@
             },
             {
               "name": {
+                "en": "Organization search by custom field fails when the custom field name has spaces",
+                "es": "La búsqueda de organizaciones por campo personalizado falla cuando el nombre del campo personalizado contiene espacios.",
+                "pt": "A pesquisa de organizações por campo personalizado falha quando o nome do campo personalizado contém espaços."
+              },
+              "slug": {
+                "en": "organization-search-by-custom-field-fails-when-the-custom-field-name-has-spaces",
+                "es": "la-busqueda-de-organizaciones-por-campo-personalizado-falla-cuando-el-nombre-del-campo-personalizado-contiene-espacios",
+                "pt": "a-pesquisa-de-organizacoes-por-campo-personalizado-falha-quando-o-nome-do-campo-personalizado-contem-espacos"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Search in Users tab in B2B Organization Details doesn't filter when there is no result",
                 "es": "La búsqueda en la pestaña Usuarios en Detalles de la organización B2B no filtra cuando no hay ningún resultado.",
                 "pt": "A pesquisa na guia Usuários em Detalhes da organização B2B não filtra quando não há nenhum resultado"
@@ -42525,6 +42540,36 @@
                 "en": "changing-the-order-of-a-sku-specification-on-the-admin-could-make-the-page-not-work-correctly",
                 "es": "cambiar-el-orden-de-una-especificacion-de-sku-en-el-admin-podria-hacer-que-la-pagina-no-funcione-correctamente",
                 "pt": "alterar-a-ordem-de-uma-especificacao-de-sku-no-admin-pode-fazer-a-pagina-nao-funcionar-corretamente"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Changing an attachment name won't update it",
+                "es": "Cambiar el nombre de un archivo adjunto no lo actualizará.",
+                "pt": "Alterar o nome de um anexo não o atualizará."
+              },
+              "slug": {
+                "en": "changing-an-attachment-name-wont-update-it",
+                "es": "cambiar-el-nombre-de-un-archivo-adjunto-no-lo-actualizara",
+                "pt": "alterar-o-nome-de-um-anexo-nao-o-atualizara"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Attachments linked to many SKUs can fail due to timeouts",
+                "es": "Los archivos adjuntos vinculados a múltiples SKU pueden fallar debido a tiempos de espera agotados.",
+                "pt": "Anexos vinculados a muitos SKUs podem falhar devido a tempos limite."
+              },
+              "slug": {
+                "en": "attachments-linked-to-many-skus-can-fail-due-to-timeouts",
+                "es": "los-archivos-adjuntos-vinculados-a-multiples-sku-pueden-fallar-debido-a-tiempos-de-espera-agotados",
+                "pt": "anexos-vinculados-a-muitos-skus-podem-falhar-devido-a-tempos-limite"
               },
               "origin": "",
               "type": "markdown",
@@ -44797,14 +44842,14 @@
             },
             {
               "name": {
-                "en": "Products can enter inactive state despite all skus being inactive",
-                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén inactivos.",
-                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam inativos."
+                "en": "Products can enter inactive state despite all skus being active",
+                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén activos.",
+                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam ativos."
               },
               "slug": {
-                "en": "products-can-enter-inactive-state-despite-all-skus-being-inactive",
-                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-inactivos",
-                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-inativos"
+                "en": "products-can-enter-inactive-state-despite-all-skus-being-active",
+                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-activos",
+                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-ativos"
               },
               "origin": "",
               "type": "markdown",
@@ -54804,6 +54849,21 @@
                 "en": "search-analytics-report-divergences-between-versions-withwithout-funnel-metrics",
                 "es": "el-informe-de-analisis-de-busquedas-muestra-las-diferencias-entre-las-versiones-con-y-sin-metricas-de-embudo",
                 "pt": "o-relatorio-de-analise-de-pesquisa-aponta-divergencias-entre-as-versoes-com-e-sem-metricas-de-funil"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Search result \"fetchMore\" skips products on the first page when \"maxItemsPerPage\" is greater than initial item limit",
+                "es": "El resultado de búsqueda \"fetchMore\" omite los productos de la primera página cuando \"maxItemsPerPage\" es mayor que el límite inicial de elementos.",
+                "pt": "O resultado da pesquisa \"fetchMore\" ignora produtos na primeira página quando \"maxItemsPerPage\" é maior que o limite inicial de itens."
+              },
+              "slug": {
+                "en": "search-result-fetchmore-skips-products-on-the-first-page-when-maxitemsperpage-is-greater-than-initial-item-limit",
+                "es": "el-resultado-de-busqueda-fetchmore-omite-los-productos-de-la-primera-pagina-cuando-maxitemsperpage-es-mayor-que-el-limite-inicial-de-elementos",
+                "pt": "o-resultado-da-pesquisa-fetchmore-ignora-produtos-na-primeira-pagina-quando-maxitemsperpage-e-maior-que-o-limite-inicial-de-itens"
               },
               "origin": "",
               "type": "markdown",
@@ -69200,6 +69260,21 @@
             },
             {
               "name": {
+                "en": "Failed SSR returns empty 200 cached with normal TTL and shared ETag",
+                "es": "El SSR fallido devuelve un código 200 vacío almacenado en caché con TTL normal y ETag compartido.",
+                "pt": "A falha na SSR retorna um código 200 vazio em cache com TTL normal e ETag compartilhado."
+              },
+              "slug": {
+                "en": "failed-ssr-returns-empty-200-cached-with-normal-ttl-and-shared-etag",
+                "es": "el-ssr-fallido-devuelve-un-codigo-200-vacio-almacenado-en-cache-con-ttl-normal-y-etag-compartido",
+                "pt": "a-falha-na-ssr-retorna-um-codigo-200-vazio-em-cache-com-ttl-normal-e-etag-compartilhado"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Telesales impersonation fails for specific customers in unified Profile System stores",
                 "es": "La suplantación de identidad en las ventas telefónicas falla para clientes específicos en las tiendas del sistema de perfiles unificado.",
                 "pt": "A falsificação de identidade em vendas por telefone falha para clientes específicos em lojas do Sistema de Perfil Unificado"
@@ -70033,6 +70108,21 @@
                 "en": "quantity-selector-component-doesnt-return-to-the-limit-value-when-user-quickly-clicks",
                 "es": "el-componente-selector-de-cantidad-no-vuelve-al-valor-limite-cuando-el-usuario-hace-clic-rapidamente",
                 "pt": "o-componente-seletor-de-quantidade-nao-retorna-ao-valor-limite-quando-o-usuario-clica-rapidamente"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Scheduled Site Editor content can take hours to appear on the storefront after its start date",
+                "es": "El contenido programado del editor del sitio puede tardar horas en aparecer en la tienda después de su fecha de inicio.",
+                "pt": "O conteúdo agendado do Editor do Site pode levar horas para aparecer na loja após a data de início."
+              },
+              "slug": {
+                "en": "scheduled-site-editor-content-can-take-hours-to-appear-on-the-storefront-after-its-start-date",
+                "es": "el-contenido-programado-del-editor-del-sitio-puede-tardar-horas-en-aparecer-en-la-tienda-despues-de-su-fecha-de-inicio",
+                "pt": "o-conteudo-agendado-do-editor-do-site-pode-levar-horas-para-aparecer-na-loja-apos-a-data-de-inicio"
               },
               "origin": "",
               "type": "markdown",
@@ -71522,6 +71612,21 @@
                 "en": "facebook-review-your-account-permission-on-facebook-error-requires-support-to-remove-the-integration-authentication",
                 "es": "facebook-el-error-revisa-los-permisos-de-tu-cuenta-en-facebook-requiere-asistencia-para-eliminar-la-autenticacion-de-integracion",
                 "pt": "facebook-o-erro-revise-as-permissoes-da-sua-conta-no-facebook-requer-suporte-para-remover-a-autenticacao-de-integracao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Facebook Out-of-stock products appear incomplete in the Facebook catalog",
+                "es": "Facebook Los productos agotados aparecen incompletos en el catálogo de Facebook.",
+                "pt": "Facebook Produtos fora de estoque aparecem incompletos no catálogo do Facebook"
+              },
+              "slug": {
+                "en": "facebook-outofstock-products-appear-incomplete-in-the-facebook-catalog",
+                "es": "facebook-los-productos-agotados-aparecen-incompletos-en-el-catalogo-de-facebook",
+                "pt": "facebook-produtos-fora-de-estoque-aparecem-incompletos-no-catalogo-do-facebook"
               },
               "origin": "",
               "type": "markdown",
