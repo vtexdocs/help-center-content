@@ -12,11 +12,11 @@ seeAlso:
   - /pt/docs/tutorials/agente-de-colecoes
 ---
 
-> ℹ️ O **Agente de Catálogo** está em fase beta, o que significa que estamos trabalhando para aprimorá-lo. Atualmente, a disponibilidade é somente para contas selecionadas. Em caso de dúvidas, entre em contato com nosso [Suporte](https://help.vtex.com/pt/docs/tutorials/opening-tickets-to-vtex-support).
+> ℹ️ O **Agente de Catálogo** está em fase beta, o que significa que estamos trabalhando para aprimorá-lo. Atualmente, a disponibilidade é somente para contas selecionadas. Em caso de dúvidas, entre em contato com nosso [Suporte](https://supporticket.vtex.com/support).
 
-O **Agente de Catálogo** é um agente de inteligência artificial no [AI Workspace](https://help.vtex.com/pt/docs/tutorials/ai-workspace-overview) que ajuda as equipes de catálogo a melhorar o conteúdo de vários produtos ao mesmo tempo. Isso permite corrigir textos e adicionar informações mais completas sem editar cada produto separadamente no Admin VTEX.
+O **Agente de Catálogo** é um agente de inteligência artificial no [AI Workspace](https://help.vtex.com/pt/docs/tutorials/ai-workspace-visao-geral) que ajuda as equipes de catálogo a melhorar o conteúdo de vários produtos ao mesmo tempo. Isso permite corrigir textos e adicionar informações mais completas sem editar cada produto separadamente no Admin VTEX.
 
-O agente está disponível no [AI Workspace](https://help.vtex.com/docs/tutorials/ai-workspace-overview) e é destinado a operadores de conteúdo e líderes de catálogo. É possível receber sugestões em [iniciativas](https://help.vtex.com/docs/tutorials/ai-workspace-initiatives) criadas pelo agente ou solicitar alterações pelo chat. Em ambos os casos, sua equipe avalia as sugestões antes de qualquer alteração ser aplicada ao catálogo.
+O agente está disponível no [AI Workspace](https://help.vtex.com/pt/docs/tutorials/ai-workspace-visao-geral) e é destinado a operadores de conteúdo e líderes de catálogo. É possível receber sugestões em [iniciativas](https://help.vtex.com/docs/tutorials/ai-workspace-initiatives) criadas pelo agente ou solicitar alterações pelo chat. Em ambos os casos, sua equipe avalia as sugestões antes de qualquer alteração ser aplicada ao catálogo.
 
 ## Como o Agente de Catálogo funciona
 
@@ -37,7 +37,7 @@ Cada sugestão pode seguir as [diretrizes de conteúdo da sua loja](#configurand
 
 Antes de trabalhar com o **Agente de Catálogo**, verifique os seguintes requisitos:
 
-- Sua conta precisa ter acesso à fase de beta fechada do [AI Workspace](https://help.vtex.com/docs/tutorials/ai-workspace-overview).
+- Sua conta precisa ter acesso à fase de beta fechada do [AI Workspace](https://help.vtex.com/pt/docs/tutorials/ai-workspace-visao-geral).
 - Para criar ou alterar diretrizes de conteúdo, seu usuário precisa ter a permissão de gerenciamento de diretrizes. Sem essa permissão, você pode apenas visualizar as diretrizes. Para solicitar essa permissão, entre em contato com o [Suporte VTEX](https://supporticket.vtex.com/support).
 - Para solicitar melhorias com base nas regras de escrita da sua loja, crie as diretrizes de conteúdo antes de iniciar a solicitação.
 
