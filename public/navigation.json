@@ -37418,6 +37418,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Catalog Agent",
+                    "es": "Agente de Catálogo",
+                    "pt": "Agente de Catálogo"
+                  },
+                  "slug": {
+                    "en": "catalog-agent",
+                    "es": "agente-de-catalogo",
+                    "pt": "agente-de-catalogo"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Collections Agent",
                     "es": "Agente de Colecciones",
                     "pt": "Agente de Coleções"
@@ -62375,6 +62390,21 @@
                 "en": "payment-cancellation-delayed-over-one-hour-after-antifraud-rejection-in-native-split-transactions",
                 "es": "la-cancelacion-del-pago-se-retraso-mas-de-una-hora-tras-el-rechazo-por-parte-del-sistema-antifraude-en-transacciones-divididas-nativas",
                 "pt": "cancelamento-de-pagamento-atrasado-em-mais-de-uma-hora-apos-rejeicao-antifraude-em-transacoes-nativas-divididas"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Partial cancellation not refunded after automatic capture",
+                "es": "Cancelación parcial no reembolsable tras captura automática",
+                "pt": "Cancelamentos parciais não são reembolsáveis ​​após a captura automática."
+              },
+              "slug": {
+                "en": "partial-cancellation-not-refunded-after-automatic-capture",
+                "es": "cancelacion-parcial-no-reembolsable-tras-captura-automatica",
+                "pt": "cancelamentos-parciais-nao-sao-reembolsaveis-apos-a-captura-automatica"
               },
               "origin": "",
               "type": "markdown",
