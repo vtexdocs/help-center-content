@@ -33,7 +33,7 @@ Não é necessário abrir um ticket. Para alterar o raio de pontos de retirada, 
     >ℹ️ Recomendamos configurar o menor raio que cobre a área atendida pela sua operação e ampliá-lo apenas se houver necessidade. Raios maiores aumentam o tempo de busca de pontos de retirada, o que pode impactar o tempo de resposta do checkout.
 3. Salve as alterações.
 
-Também é possível alterar o raio via API.
+Também é possível alterar o raio via API, com o endpoint [Update pickup point search radius](https://developers.vtex.com/docs/api-reference/logistics-api#put-/api/logistics/pvt/configuration/pickup-points/radius).
 
 >⚠️ Essa configuração é feita no nível da **conta**. Se você possui contas franquias, é necessário alterar a configuração em cada uma delas.
 

@@ -38,7 +38,8 @@ Puedes [configurar la cantidad](#como-configurar-puntos-de-recogida) de puntos d
 Ten en cuenta que:
 
 - Los puntos de recogida que se muestran al cliente en el checkout dependen de la disponibilidad de los ítems y del transporte hasta el punto de recogida.
-- VTEX limita la ubicación a un radio de hasta 1000 km entre el punto de recogida y la dirección del cliente. Este radio se puede configurar en el Admin VTEX en **Configuración de la tienda > Envío > Configuración**. Como la configuración se realiza a nivel de cuenta, las tiendas con cuentas franquicia deben modificarla en cada una de ellas.
+- El radio de recogida del Checkout puede ser configurado por el comercio hasta un máximo de 1000 km (predeterminado: 100 km), en el Admin VTEX en **Configuración de la tienda > Envío > Configuración** o por API con el endpoint [Update pickup point search radius](https://developers.vtex.com/docs/api-reference/logistics-api#put-/api/logistics/pvt/configuration/pickup-points/radius). Como la configuración se realiza a nivel de cuenta, las tiendas con cuentas franquicia deben modificarla en cada una de ellas. El filtro **Recogida** de Delivery Promise usa este mismo radio.
+- Independientemente del radio configurado, el punto de recogida solo se muestra al cliente si su dirección está dentro de los rangos de código postal registrados en la [política de envío](/es/docs/tutorials/politica-de-envio) asociada al punto.
 - En los casos en que hay transporte entre el [almacén](/es/docs/tutorials/almacen) y el punto de recogida, VTEX también toma en cuenta esa ruta para elegir el punto de recogida.
 
 > ℹ️ Mediante los puntos de recogida, VTEX también permite que el administrador de la tienda:

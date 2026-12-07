@@ -38,7 +38,8 @@ You can [set the number of pickup points](#how-to-set-up-pickup-points) displaye
 Keep in mind that:
 
 - The pickup points available to the customer at checkout depend on item availability and transportation to the pickup point.
-- VTEX limits the location to a radius of up to 1,000 km between the pickup point and the customer's address. This radius can be configured in the VTEX Admin under **Store settings > Shipping > Settings**. Since this setting is applied at the account level, stores with franchise accounts must change it for each account.
+- The Checkout pickup radius can be configured by the merchant up to a maximum of 1,000 km (default: 100 km), in the VTEX Admin under **Store settings > Shipping > Settings** or by API using the [Update pickup point search radius](https://developers.vtex.com/docs/api-reference/logistics-api#put-/api/logistics/pvt/configuration/pickup-points/radius) endpoint. Since this setting is applied at the account level, stores with franchise accounts must change it for each account. The Delivery Promise **Pickup** filter uses this same radius.
+- Regardless of the configured radius, a pickup point is only shown to the customer if their address is within the postal code ranges registered in the [shipping policy](/en/docs/tutorials/shipping-policy) associated with the pickup point.
 - In cases where transport between the [warehouse](/en/docs/tutorials/warehouse) and the pickup point is required, VTEX also considers this route when selecting the pickup point.
 
 > ℹ️ With pickup points, VTEX also allows merchants to:

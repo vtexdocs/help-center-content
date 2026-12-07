@@ -33,7 +33,7 @@ No es necesario abrir un ticket. Para cambiar el radio de puntos de recogida, si
    > ℹ️ Recomendamos configurar el radio más pequeño que cubra el área atendida por tu operación y ampliarlo solo si es necesario. Radios mayores aumentan el tiempo de búsqueda de puntos de recogida, lo que puede afectar el tiempo de respuesta del checkout.
 3. Guarda los cambios.
 
-También puedes cambiar el radio por API.
+También puedes cambiar el radio por API con el endpoint [Update pickup point search radius](https://developers.vtex.com/docs/api-reference/logistics-api#put-/api/logistics/pvt/configuration/pickup-points/radius).
 
 > ⚠️ Esta configuración se realiza a nivel de **cuenta**. Si tienes cuentas franquicia, debes cambiar la configuración en cada una de ellas.
 

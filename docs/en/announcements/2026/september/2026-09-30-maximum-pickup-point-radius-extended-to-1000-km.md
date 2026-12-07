@@ -33,7 +33,7 @@ You don't need to open a ticket. To change the pickup point radius, follow the s
    > ℹ️ We recommend setting the smallest radius that covers the area served by your operation and increasing it only if necessary. A larger radius increases the pickup point search time, which can affect checkout response time.
 3. Save changes.
 
-You can also change the radius by API.
+You can also change the radius by API using the [Update pickup point search radius](https://developers.vtex.com/docs/api-reference/logistics-api#put-/api/logistics/pvt/configuration/pickup-points/radius) endpoint.
 
 > ⚠️ This setting is applied at the **account** level. If you have franchise accounts, you must change the settings in each of them.
 
