@@ -1,7 +1,7 @@
 ---
 title: 'AI Workspace - Tasks'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-12-07T12:00:00.000Z
+updatedAt: 2026-12-10T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: ai-workspace-tasks
@@ -52,7 +52,7 @@ The task canvas has the following sections:
   - **Assigned to:** User or AI agent responsible for performing the task.
   - **Status:** Current state of the task. The status display varies according to the stage:
     - **Open:** Displays the **Run task** button.
-    - **Working:** Displays a loading animation along with **Planning...**, **Exploring...**, or **Analyzing...**.
+    - **Working:** Displays a loading animation.
     - **Awaiting action:** Displays **🔵 Needs attention**.
     - **Complete:** Displays **✔️ Completed**.
 - **Description:** Explanation of what the task does.

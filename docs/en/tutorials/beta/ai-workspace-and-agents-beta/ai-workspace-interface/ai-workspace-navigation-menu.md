@@ -1,7 +1,7 @@
 ---
 title: 'AI Workspace - Navigation menu'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-12-07T12:00:00.000Z
+updatedAt: 2026-12-10T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: ai-workspace-navigation-menu
@@ -27,6 +27,8 @@ The following items are available at the bottom of the side menu:
 
 - **🔍 Search:** Opens the search bar, allowing you to search across chats and initiatives.
 - **🔔 Notifications:** Opens a component with the list of notifications.
-- **Profile:** Circular icon with your profile picture. This component is also a button with the following options:
-  - **My profile:** Opens the profile settings panel.
-  - **Log out:** Logs out of your current AI Workspace session.
+- **Profile:** Circular icon with the first letter of your username. This component is also a button with the following options:
+  - **User:** Shows the username and email of your session.
+  - **Language:** Allows you to change the interface language.
+  - **Help Center:** Opens the VTEX Help Center in a new tab.
+  - **Log out:** Ends your current AI Workspace session.

@@ -1,7 +1,7 @@
 ---
 title: 'AI Workspace - Menu de navegação'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-12-07T12:00:00.000Z
+updatedAt: 2026-12-10T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: ai-workspace-navigation-menu
@@ -27,6 +27,8 @@ Na parte inferior do menu lateral, estão disponíveis os seguintes itens:
 
 - **🔍 Busca**: abre a barra de busca, que permite buscar em chats e iniciativas.
 - **🔔 Notificações**: abre um componente com a lista de notificações.
-- **Perfil:** ícone circular com sua foto de perfil. Este componente também é um botão com as seguintes opções:
-  - **Meu perfil:** abre o painel de configurações do perfil.
-  - **Sair:** desconexão do seu usuário com a sua seção atual do AI Workspace.
+- **Perfil:** ícone circular com a letra inicial do seu usuário. Este componente também é um botão com as seguintes opções:
+  - **Usuário:** mostra o nome de usuário e o email da sua sessão.
+  - **Idioma:** permite trocar o idioma da interface.
+  - **Help Center:** abre o VTEX Help Center em uma nova aba.
+  - **Sair:** encerra a sua sessão atual do AI Workspace.

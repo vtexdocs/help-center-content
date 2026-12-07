@@ -1,7 +1,7 @@
 ---
 title: 'AI Workspace - Tareas'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-12-07T12:00:00.000Z
+updatedAt: 2026-12-10T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: ai-workspace-tasks
@@ -52,7 +52,7 @@ El canvas de la tarea presenta las siguientes secciones:
   - **Asignada a:** usuario o agente de IA responsable de ejecutar la tarea.
   - **Status:** situación actual de la tarea. La visualización del status varía según la etapa:
     - **Abierta:** muestra el botón **Ejecutar tarea**.
-    - **Trabajando:** muestra una animación de carga acompañada de **Planificando...**, **Explorando...** o **Analizando...**.
+    - **Trabajando:** muestra una animación de carga.
     - **Esperando acción:** muestra **🔵 Requiere atención**.
     - **Completa:** muestra **✔️ Completado**.
 - **Descripción:** explicación de lo que realiza la tarea.
