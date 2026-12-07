@@ -6,21 +6,23 @@ contentType: updates
 productTeam: Post-purchase
 slugEN: 2026-09-30-maximum-pickup-point-radius-extended-to-1000-km
 locale: en
-announcementSynopsisPT: 'The maximum radius between the pickup point and the customer''s address has increased from 50 km to 1,000 km and can now be configured directly in the VTEX Admin, without opening a ticket.'
+announcementSynopsisPT: 'The maximum radius between the pickup point and the customer''s address has increased from 50 km to 1,000 km and can now be configured directly in the VTEX Admin or by API, without opening a ticket.'
 tags:
   - Improvement
   - Logistics
 ---
 
-The maximum search radius for pickup points has been extended from 50 km to 1,000 km. With this change, stores can adjust the radius themselves directly in the VTEX Admin, without opening a ticket with VTEX Support.
+The maximum search radius for pickup points has been extended from 50 km to 1,000 km. With this change, stores can adjust the radius themselves directly in the VTEX Admin or by API, without opening a ticket with VTEX Support.
 
 ## What has changed?
 
 Previously, the maximum radius between the pickup point and the customer's address was limited to 50 km. To use a different value, you had to open a ticket for review by the VTEX Support team.
 
-Now, you can set a radius of up to 1,000 km directly in the store's shipping settings.
+Now, you can set a radius of up to 1,000 km directly in the store's shipping settings or by API.
 
-This change doesn't affect the store's day-to-day operations. The change only affects the maximum value allowed for this setting.
+In addition, the default radius has changed from 50 km to 100 km. Stores that have never changed this setting automatically use the new default, which means pickup points between 50 km and 100 km from the customer's address may start being displayed at checkout. Stores that have already set their own value aren't affected.
+
+Regardless of the configured radius, a pickup point is only shown to the customer if their address is within the postal code ranges registered in the shipping policy associated with the pickup point.
 
 ## What needs to be done?
 
@@ -30,6 +32,8 @@ You don't need to open a ticket. To change the pickup point radius, follow the s
 2. Set the pickup point radius to the desired value, up to 1,000 km. Values above 1,000 km aren't applied, even if the interface allows you to enter them.
    > ℹ️ We recommend setting the smallest radius that covers the area served by your operation and increasing it only if necessary. A larger radius increases the pickup point search time, which can affect checkout response time.
 3. Save changes.
+
+You can also change the radius by API.
 
 > ⚠️ This setting is applied at the **account** level. If you have franchise accounts, you must change the settings in each of them.
 
