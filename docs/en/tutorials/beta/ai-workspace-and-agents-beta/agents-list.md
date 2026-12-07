@@ -18,7 +18,8 @@ This is a list of VTEX [AI agents](https://help.vtex.com/en/docs/tutorials/ai-wo
 | [Contract Manager Agent](https://help.vtex.com/en/docs/tutorials/contract-manager-agent) | Admin |
 | Buyer Organization Agent | Admin |
 | Promotions Agent | AI Workspace |
-| Catalog Agent | AI Workspace |
+| [Catalog Agent](https://help.vtex.com/en/docs/tutorials/catalog-agent) | AI Workspace |
 | [Data Insights Agent](https://help.vtex.com/en/docs/tutorials/data-insights-agent) | AI Workspace |
-| Search Optimization Agent | Admin, AI Workspace |
+| [Search Monitoring Agent](https://help.vtex.com/en/docs/tutorials/search-agents#search-monitoring-agent) | AI Workspace |
+| [Search Optimizer Agent](https://help.vtex.com/en/docs/tutorials/search-agents#search-optimizer-agent) | AI Workspace |
 | Storefront Insights Agent | AI Workspace |

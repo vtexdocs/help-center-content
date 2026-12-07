@@ -3,7 +3,7 @@ title: 'VTEX Shield'
 id: 2CVk6H9eY2CBtHjtDI7BFh
 status: PUBLISHED
 createdAt: 2024-04-25T00:31:01.895Z
-updatedAt: 2026-10-13T19:34:16.000Z
+updatedAt: 2026-12-01T21:51:17.000Z
 publishedAt: 2025-05-21T23:32:42.108Z
 firstPublishedAt: 2024-04-25T01:19:00.025Z
 contentType: tutorial
@@ -51,7 +51,7 @@ Solo las tiendas con VTEX Shield que opten por este recurso pueden solicitar la 
 
 [Data Protection Plus](https://developers.vtex.com/docs/guides/data-protection-plus) es una arquitectura de datos que proporciona una capa adicional de protección para datos personales. En esta arquitectura, todos los datos de información de identificación personal (PII, Personally Identifiable Information) se almacenan en [Profile System](https://developers.vtex.com/docs/guides/profile-system), un servicio desarrollado específicamente para procesar PII siguiendo un [conjunto de reglas y procesos](https://developers.vtex.com/docs/guides/pii-data-architecture-specifications) apropiado para este objetivo.
 
-Otros módulos de la plataforma, como Pedidos y Checkout, solamente almacenan datos anonimizados asociados con un token de Profile System, lo que aumenta la seguridad de esta información.
+Otros módulos de la plataforma, como Pedidos y Checkout, solamente almacenan datos seudonimizados asociados con un token de Profile System, lo que aumenta la seguridad de esta información.
 
 Consulta el conjunto de guías de la categoría [Data Protection Plus](https://developers.vtex.com/docs/guides/data-protection-plus) en el Developer Portal para obtener más detalles y especificaciones sobre esta arquitectura.
 
