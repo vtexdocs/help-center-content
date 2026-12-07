@@ -19,7 +19,7 @@ A nova versão da lista de pedidos no Admin da VTEX agora está disponível para
 
 ## Por que fizemos essa mudança?
 
-A interface redesenhada para visualizar e gerenciar pedidos no módulo **Pedidos** oferece uma experiência mais moderna e consistente do Admin. Por isso, atualizamos a interface para todas as contas do Admin da VTEX.
+A interface redesenhada para visualizar e gerenciar pedidos no módulo **Pedidos** oferece uma experiência mais moderna e consistente do Admin VTEX. Por isso, atualizamos a interface para as contas de todas as regiões.
 
 ## O que precisa ser feito?
 
