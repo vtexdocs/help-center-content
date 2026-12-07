@@ -1,10 +1,10 @@
 ---
 title: 'Pickup points: Maximum radius extended to 1,000 km'
-createdAt: '2026-09-30T00:00:00.000Z'
-updatedAt: '2026-09-30T00:00:00.000Z'
+createdAt: '2026-12-10T00:00:00.000Z'
+updatedAt: '2026-12-10T00:00:00.000Z'
 contentType: updates
 productTeam: Post-purchase
-slugEN: 2026-09-30-maximum-pickup-point-radius-extended-to-1000-km
+slugEN: 2026-12-10-maximum-pickup-point-radius-extended-to-1000-km
 locale: en
 announcementSynopsisPT: 'The maximum radius between the pickup point and the customer''s address has increased from 50 km to 1,000 km and can now be configured directly in the VTEX Admin or by API, without opening a ticket.'
 tags:

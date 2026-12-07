@@ -1,10 +1,10 @@
 ---
 title: 'Pontos de retirada: Raio máximo ampliado para 1.000 km'
-createdAt: '2026-09-30T00:00:00.000Z'
-updatedAt: '2026-09-30T00:00:00.000Z'
+createdAt: '2026-12-10T00:00:00.000Z'
+updatedAt: '2026-12-10T00:00:00.000Z'
 contentType: updates
 productTeam: Post-purchase
-slugEN: 2026-09-30-maximum-pickup-point-radius-extended-to-1000-km
+slugEN: 2026-12-10-maximum-pickup-point-radius-extended-to-1000-km
 locale: pt
 announcementSynopsisPT: 'O limite de raio entre o ponto de retirada e o endereço do cliente passou de 50 km para até 1.000 km, e agora pode ser configurado diretamente no Admin ou via API, sem necessidade de abrir um ticket.'
 tags:

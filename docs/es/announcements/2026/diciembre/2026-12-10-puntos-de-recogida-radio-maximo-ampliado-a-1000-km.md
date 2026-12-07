@@ -1,10 +1,10 @@
 ---
 title: 'Puntos de recogida: radio máximo ampliado a 1000 km'
-createdAt: '2026-09-30T00:00:00.000Z'
-updatedAt: '2026-09-30T00:00:00.000Z'
+createdAt: '2026-12-10T00:00:00.000Z'
+updatedAt: '2026-12-10T00:00:00.000Z'
 contentType: updates
 productTeam: Post-purchase
-slugEN: 2026-09-30-maximum-pickup-point-radius-extended-to-1000-km
+slugEN: 2026-12-10-maximum-pickup-point-radius-extended-to-1000-km
 locale: es
 announcementSynopsisPT: 'El límite de radio entre el punto de recogida y la dirección del cliente cambió de 50 km a 1000 km, y ahora se puede configurar directamente en el Admin VTEX o por API sin necesidad de abrir un ticket.'
 tags:
