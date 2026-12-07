@@ -40266,6 +40266,37 @@
               "children": []
             }
           ]
+        },
+        {
+          "name": {
+            "en": "VTEX discovery",
+            "es": "VTEX discovery",
+            "pt": "VTEX discovery"
+          },
+          "slug": {
+            "en": "vtex-discovery-category",
+            "es": "vtex-discovery-category",
+            "pt": "vtex-discovery-category"
+          },
+          "origin": "",
+          "type": "category",
+          "children": [
+            {
+              "name": {
+                "en": "VTEX Discovery",
+                "es": "VTEX Discovery",
+                "pt": "VTEX Discovery"
+              },
+              "slug": {
+                "en": "vtex-discovery",
+                "es": "vtex-discovery",
+                "pt": "vtex-discovery"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            }
+          ]
         }
       ]
     },
