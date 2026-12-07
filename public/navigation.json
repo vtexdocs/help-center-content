@@ -64528,6 +64528,21 @@
             },
             {
               "name": {
+                "en": "Payment back to Authorizing after authorization timeout",
+                "es": "Reembolso a Authorizing después de que expire el tiempo de autorización.",
+                "pt": "Pagamento devolvido após o tempo limite de autorização."
+              },
+              "slug": {
+                "en": "payment-back-to-authorizing-after-authorization-timeout",
+                "es": "reembolso-a-authorizing-despues-de-que-expire-el-tiempo-de-autorizacion",
+                "pt": "pagamento-devolvido-apos-o-tempo-limite-de-autorizacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "NULL payment when converting Payment Rules during the transaction creation process",
                 "es": "Pago «NULL» al convertir las reglas de pago durante el proceso de creación de la transacción",
                 "pt": "Pagamento NULL ao converter regras de pagamento durante o processo de criação da transação"
