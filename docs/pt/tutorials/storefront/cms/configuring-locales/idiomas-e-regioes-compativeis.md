@@ -1,7 +1,7 @@
 ---
 title: "Regiões e idiomas suportados"
 createdAt: 2026-03-27T17:08:52.219Z
-updatedAt: 2026-04-01T17:08:52.219Z
+updatedAt: 2026-12-07T20:27:54.000Z
 contentType: tutorial
 productTeam: CMS
 slugEN: supported-languages-and-regions
@@ -25,6 +25,7 @@ Você pode configurar localidades usando os idiomas abaixo:
 
 * Alemão (de)  
 * Búlgaro (bg)  
+* Catalão (ca)  
 * Chinês (zh)  
 * Coreano (ko)  
 * Croata (hr)  
