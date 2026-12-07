@@ -86,6 +86,37 @@
             },
             {
               "name": {
+                "en": "Dezembro",
+                "es": "Dezembro",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "dezembro",
+                "es": "dezembro",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Assinaturas: instalação do app VTEX Subscriptions agora é feita pela App Store",
+                    "es": "Assinaturas: instalação do app VTEX Subscriptions agora é feita pela App Store",
+                    "pt": "Assinaturas: instalação do app VTEX Subscriptions agora é feita pela App Store"
+                  },
+                  "slug": {
+                    "en": "",
+                    "es": "",
+                    "pt": "2026-12-18-assinaturas-instalacao-do-app-vtex-subscriptions-agora-e-feita-pela-app-store"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
@@ -64521,6 +64552,21 @@
                 "en": "customer-credit-payment-denied-in-sales-app-when-a-closed-account-exists-for-the-same-document",
                 "es": "pago-con-credito-del-cliente-rechazado-en-la-aplicacion-de-ventas-cuando-existe-una-cuenta-cerrada-para-el-mismo-documento",
                 "pt": "pagamento-de-credito-ao-cliente-recusado-no-aplicativo-de-vendas-quando-existe-uma-conta-encerrada-para-o-mesmo-documento"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Payment back to Authorizing after authorization timeout",
+                "es": "Reembolso a Authorizing después de que expire el tiempo de autorización.",
+                "pt": "Pagamento devolvido após o tempo limite de autorização."
+              },
+              "slug": {
+                "en": "payment-back-to-authorizing-after-authorization-timeout",
+                "es": "reembolso-a-authorizing-despues-de-que-expire-el-tiempo-de-autorizacion",
+                "pt": "pagamento-devolvido-apos-o-tempo-limite-de-autorizacao"
               },
               "origin": "",
               "type": "markdown",
