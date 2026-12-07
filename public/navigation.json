@@ -130,7 +130,7 @@
                 },
                 {
                   "name": {
-                    "en": "Desk Copilot: suggestions for human representatives in Live Desk",
+                    "en": "Desk Copilot: Suggestions for human representatives in Live Desk",
                     "es": "Desk Copilot: sugerencias para representantes humanos en Live Desk",
                     "pt": "Desk Copilot: sugestões para atendentes humanos no Live Desk"
                   },
@@ -31537,21 +31537,6 @@
                   "children": [
                     {
                       "name": {
-                        "en": "Setting up Mercado Pago Offline and Wallet as payment methods",
-                        "es": "Configurar Mercado Pago Offline y Wallet como métodos de pago",
-                        "pt": "Configurar Mercado Pago Offline e Wallet como métodos de pagamentos"
-                      },
-                      "slug": {
-                        "en": "setting-up-mercado-pago-offline-and-wallet-as-payment-methods",
-                        "es": "configurar-mercado-pago-offline-y-wallet-como-metodos-de-pago",
-                        "pt": "configurar-mercado-pago-offline-e-wallet-como-metodos-de-pagamentos"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Apple Pay",
                         "es": "Configurar pagos con Apple Pay",
                         "pt": "Configurar pagamentos com Apple Pay"
@@ -31567,9 +31552,24 @@
                     },
                     {
                       "name": {
-                        "en": "Configuring Samsung Pay as a payment method",
-                        "es": "Configurar Samsung Pay como medio de pago",
-                        "pt": "Configurar Samsung Pay como meio de pagamento"
+                        "en": "Setting up payments with Mercado Pago Offline and Mercado Pago Wallet",
+                        "es": "Configurar pagos con Mercado Pago Offline y Mercado Pago Wallet",
+                        "pt": "Configurar pagamentos com Mercado Pago Offline e Wallet"
+                      },
+                      "slug": {
+                        "en": "setting-up-mercado-pago-offline-and-wallet-as-payment-methods",
+                        "es": "configurar-mercado-pago-offline-y-wallet-como-metodos-de-pago",
+                        "pt": "configurar-mercado-pago-offline-e-wallet-como-metodos-de-pagamentos"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Samsung Pay",
+                        "es": "Configurar pagos con Samsung Pay",
+                        "pt": "Configurar pagamentos com Samsung Pay"
                       },
                       "slug": {
                         "en": "configuring-samsung-pay-as-a-payment-method",
@@ -33528,6 +33528,21 @@
           "children": [
             {
               "name": {
+                "en": "Approving campaigns and creatives in VTEX Ads",
+                "es": "Aprobación de campañas y creatividades en VTEX Ads",
+                "pt": "Aprovação de campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-campaign-and-creative-approval",
+                "es": "aprobacion-de-campanas-y-creativos-en-vtex-ads",
+                "pt": "aprovacao-de-campanhas-e-criativos-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "VTEX Ads offsite campaigns",
                 "es": "Campañas offsite en VTEX Ads",
                 "pt": "Campanhas offsite no VTEX Ads"
@@ -33536,6 +33551,21 @@
                 "en": "vtex-ads-offsite-campaigns",
                 "es": "campanas-offsite-en-vtex-ads",
                 "pt": "campanhas-offsite-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "How to review and approve campaigns and creatives in VTEX Ads",
+                "es": "Cómo revisar y aprobar campañas y creatividades en VTEX Ads",
+                "pt": "Como revisar e aprovar campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-review-and-approve-campaigns-and-creatives",
+                "es": "como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads",
+                "pt": "como-revisar-e-aprovar-campanhas-e-criativos-no-vtex-ads"
               },
               "origin": "",
               "type": "markdown",
@@ -35290,8 +35320,8 @@
                   "children": [
                     {
                       "name": {
-                        "en": "Using Desk Copilot to support agents in Live Desk",
-                        "es": "Uso de Desk Copilot para apoyar a los agentes en Live Desk",
+                        "en": "Using Desk Copilot to support representatives in Live Desk",
+                        "es": "Uso de Desk Copilot para apoyar a los representantes en Live Desk",
                         "pt": "Usando o Desk Copilot para apoiar atendentes no Live Desk"
                       },
                       "slug": {
@@ -37388,6 +37418,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Catalog Agent",
+                    "es": "Agente de Catálogo",
+                    "pt": "Agente de Catálogo"
+                  },
+                  "slug": {
+                    "en": "catalog-agent",
+                    "es": "agente-de-catalogo",
+                    "pt": "agente-de-catalogo"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Collections Agent",
                     "es": "Agente de Colecciones",
                     "pt": "Agente de Coleções"
@@ -37473,6 +37518,37 @@
                     "en": "data-insights-agent",
                     "es": "data-insights-agent",
                     "pt": "data-insights-agent"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "en": "Intelligent Search Beta",
+                "es": "Intelligent Search Beta",
+                "pt": "Intelligent Search Beta"
+              },
+              "slug": {
+                "en": "intelligent-search-beta-subcategory",
+                "es": "intelligent-search-beta-subcategoria",
+                "pt": "intelligent-search-beta-subcategoria"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Search Analytics (Beta)",
+                    "es": "Analytics de la búsqueda (beta)",
+                    "pt": "Analytics da busca (Beta)"
+                  },
+                  "slug": {
+                    "en": "search-analytics",
+                    "es": "analytics-de-la-busqueda",
+                    "pt": "analytics-da-busca"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -60894,14 +60970,14 @@
             },
             {
               "name": {
-                "en": "Orders stuck in “Verifying Invoice”",
-                "es": "Pedidos atascados en “Verificando factura”",
-                "pt": "Pedidos presos em “Verificando fatura”"
+                "en": "Orders stuck in “Verifying Invoice” or \"Cancel\" and Seller Invoiced",
+                "es": "Pedidos atascados en “Verificando factura” o “Cancelar” y facturado por el vendedor",
+                "pt": "Pedidos presos em “Verificando fatura” ou “Cancelar” e o vendedor já foi faturado."
               },
               "slug": {
-                "en": "orders-stuck-in-verifying-invoice",
-                "es": "pedidos-atascados-en-verificando-factura",
-                "pt": "pedidos-presos-em-verificando-fatura"
+                "en": "orders-stuck-in-verifying-invoice-or-cancel-and-seller-invoiced",
+                "es": "pedidos-atascados-en-verificando-factura-o-cancelar-y-facturado-por-el-vendedor",
+                "pt": "pedidos-presos-em-verificando-fatura-ou-cancelar-e-o-vendedor-ja-foi-faturado"
               },
               "origin": "",
               "type": "markdown",
@@ -62345,6 +62421,21 @@
                 "en": "payment-cancellation-delayed-over-one-hour-after-antifraud-rejection-in-native-split-transactions",
                 "es": "la-cancelacion-del-pago-se-retraso-mas-de-una-hora-tras-el-rechazo-por-parte-del-sistema-antifraude-en-transacciones-divididas-nativas",
                 "pt": "cancelamento-de-pagamento-atrasado-em-mais-de-uma-hora-apos-rejeicao-antifraude-em-transacoes-nativas-divididas"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Partial cancellation not refunded after automatic capture",
+                "es": "Cancelación parcial no reembolsable tras captura automática",
+                "pt": "Cancelamentos parciais não são reembolsáveis ​​após a captura automática."
+              },
+              "slug": {
+                "en": "partial-cancellation-not-refunded-after-automatic-capture",
+                "es": "cancelacion-parcial-no-reembolsable-tras-captura-automatica",
+                "pt": "cancelamentos-parciais-nao-sao-reembolsaveis-apos-a-captura-automatica"
               },
               "origin": "",
               "type": "markdown",
@@ -64850,6 +64941,21 @@
                 "en": "incorrect-refund-for-purchases-with-3-payment-methods-one-of-them-being-gc",
                 "es": "reembolso-incorrecto-de-las-compras-con-3-metodos-de-pago-uno-de-ellos-es-gc",
                 "pt": "reembolso-incorreto-para-compras-com-3-metodos-de-pagamento-um-deles-e-gc"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Refunds of the same operation sent to the connector with the same requestId",
+                "es": "Reembolsos de la misma operación enviados al conector con el mismo requestId",
+                "pt": "Reembolsos da mesma operação enviados ao conector com o mesmo requestId"
+              },
+              "slug": {
+                "en": "refunds-of-the-same-operation-sent-to-the-connector-with-the-same-requestid",
+                "es": "reembolsos-de-la-misma-operacion-enviados-al-conector-con-el-mismo-requestid",
+                "pt": "reembolsos-da-mesma-operacao-enviados-ao-conector-com-o-mesmo-requestid"
               },
               "origin": "",
               "type": "markdown",
@@ -70739,6 +70845,21 @@
                 "en": "pdp-does-not-load-when-special-characters-are-passed-on-the-link",
                 "es": "pdp-no-carga-cuando-se-pasan-caracteres-especiales-en-el-enlace",
                 "pt": "o-pdp-nao-carrega-quando-caracteres-especiais-sao-passados-no-link"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "PDP served from CDN cache ignores skuId",
+                "es": "El PDP servido desde la caché de CDN ignora el skuId.",
+                "pt": "O PDP servido a partir do cache da CDN ignora o skuId."
+              },
+              "slug": {
+                "en": "pdp-served-from-cdn-cache-ignores-skuid",
+                "es": "el-pdp-servido-desde-la-cache-de-cdn-ignora-el-skuid",
+                "pt": "o-pdp-servido-a-partir-do-cache-da-cdn-ignora-o-skuid"
               },
               "origin": "",
               "type": "markdown",
