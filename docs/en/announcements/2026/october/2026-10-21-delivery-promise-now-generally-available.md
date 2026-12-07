@@ -49,6 +49,6 @@ To enable the feature, follow the instructions in the [Activating Delivery Promi
 - [Delivery Promise](/en/docs/tutorials/delivery-promise)
 - [Activating Delivery Promise](/en/docs/tutorials/activate-delivery-promise)
 - [Delivery Promise: FAQ](/en/docs/tutorials/delivery-promise-faq)
-- [Setting up Delivery Promise components (Beta)](https://developers.vtex.com/docs/guides/setting-up-delivery-promise-components)
+- [Setting up Delivery Promise components](https://developers.vtex.com/docs/guides/setting-up-delivery-promise-components)
 - [Delivery Promise for FastStore](https://developers.vtex.com/docs/guides/faststore/features-delivery-promise)
-- [Delivery Promise for headless stores (Beta)](https://developers.vtex.com/docs/guides/delivery-promise-for-headless-stores)
+- [Delivery Promise for headless stores](https://developers.vtex.com/docs/guides/delivery-promise-for-headless-stores)

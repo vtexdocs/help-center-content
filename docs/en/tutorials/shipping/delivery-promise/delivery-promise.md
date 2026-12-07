@@ -86,6 +86,6 @@ If your account meets these conditions, you can activate Delivery Promise direct
 
 - [Activating Delivery Promise](https://help.vtex.com/en/docs/tutorials/activate-delivery-promise)
 - [Delivery Promise: FAQ](https://help.vtex.com/en/docs/tutorials/delivery-promise-faq)  
-- [Setting up Delivery Promise components (Beta)](https://developers.vtex.com/docs/guides/setting-up-delivery-promise-components) (Store Framework)  
-- [Delivery promise for headless stores (Beta)](https://developers.vtex.com/docs/guides/delivery-promise-for-headless-stores)  
+- [Setting up Delivery Promise components](https://developers.vtex.com/docs/guides/setting-up-delivery-promise-components) (Store Framework)  
+- [Delivery promise for headless stores](https://developers.vtex.com/docs/guides/delivery-promise-for-headless-stores)  
 - [Implementing Delivery Promise (FastStore)](https://developers.vtex.com/docs/guides/faststore/delivery-promise-implementation)
