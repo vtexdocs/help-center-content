@@ -36,7 +36,8 @@ Muitas lojas já têm um processo próprio de separação e empacotamento e prec
 
 Para usar o Last Mile sem o Pick and Pack, siga os passos abaixo:
 
-1. Verifique se a loja tem ao menos uma transportadora ativa e se as configurações do Last Mile estão completas, incluindo os dados da loja usados como remetente dos envios.
-2. Implemente a integração seguindo os passos disponíveis no guia [Implementing Last Mile without VTEX Pick and Pack](https://developers.vtex.com/docs/guides/implementing-last-mile-without-vtex-pick-and-pack).
+1. Integre ao menos uma transportadora ao Last Mile e ative-a. Saiba como em [Integrações](/pt/docs/tutorials/vtex-pick-and-pack-last-mile#integracoes).
+2. Verifique se as configurações do Last Mile estão completas, incluindo os dados da loja usados como remetente dos envios.
+3. Implemente a integração seguindo os passos disponíveis no guia [Implementing Last Mile without VTEX Pick and Pack](https://developers.vtex.com/docs/guides/implementing-last-mile-without-vtex-pick-and-pack).
 
 >⚠️ Nunca exponha a chave de API em navegadores, aplicativos móveis ou repositórios de código públicos. Envie as requisições à API apenas a partir do backend.
