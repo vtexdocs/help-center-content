@@ -130,7 +130,7 @@
                 },
                 {
                   "name": {
-                    "en": "Desk Copilot: suggestions for human representatives in Live Desk",
+                    "en": "Desk Copilot: Suggestions for human representatives in Live Desk",
                     "es": "Desk Copilot: sugerencias para representantes humanos en Live Desk",
                     "pt": "Desk Copilot: sugestões para atendentes humanos no Live Desk"
                   },
@@ -35320,8 +35320,8 @@
                   "children": [
                     {
                       "name": {
-                        "en": "Using Desk Copilot to support agents in Live Desk",
-                        "es": "Uso de Desk Copilot para apoyar a los agentes en Live Desk",
+                        "en": "Using Desk Copilot to support representatives in Live Desk",
+                        "es": "Uso de Desk Copilot para apoyar a los representantes en Live Desk",
                         "pt": "Usando o Desk Copilot para apoiar atendentes no Live Desk"
                       },
                       "slug": {
