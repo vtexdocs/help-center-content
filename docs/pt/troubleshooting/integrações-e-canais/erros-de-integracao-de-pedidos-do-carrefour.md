@@ -3,7 +3,7 @@ title: 'Erros de integração de pedidos do Carrefour'
 id: 7d64msl56pE98MVMKfvRM
 status: PUBLISHED
 createdAt: 2021-08-10T19:41:36.567Z
-updatedAt: 2026-10-07T22:36:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T23:40:49.189Z
 firstPublishedAt: 2021-08-10T19:48:48.112Z
 contentType: tutorial
@@ -22,7 +22,7 @@ symptomFilters:
   - Configuração incorreta
 ---
 
-Quando ocorre um erro de integração de pedidos entre o **Carrefour** e uma loja, uma mensagem de erro é informada em cada pedido. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Pedidos** ou digite **Pedidos** na barra de busca.
+Quando ocorre um erro de integração de pedidos entre o **Carrefour** e uma loja, uma mensagem de erro é informada em cada pedido. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.
 
 Os erros mais comuns de integração de pedidos do Carrefour são:
 

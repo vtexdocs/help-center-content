@@ -3,7 +3,7 @@ title: 'Configurar regra de Divergência de valores'
 id: 1ivH7sJoS771wZFMkaFdpt
 status: PUBLISHED
 createdAt: 2022-01-05T16:18:22.558Z
-updatedAt: 2024-03-27T20:43:18.424Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-03-27T20:43:18.424Z
 firstPublishedAt: 2022-01-05T16:22:48.459Z
 contentType: trackArticle
@@ -25,4 +25,4 @@ A regra de Divergência de valores é composta de uma ou mais regras de autoriza
 
 > ⚠️ Uma vez que você configure a regra de Divergência de valores, ela passa a valer para todos os marketplaces nos quais você atue como seller. Podem ser marketplaces VTEX, marketplaces externos, [conectores certificados (parceiros)](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-certificado-parceiro) ou outros [conectores nativos](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-nativo-vtex) além do Mercado Livre.
 
-É recomendável que a configuração da regra de Divergência de valores seja feita antes de você seguir para a próxima etapa da configuração da integração com o Mercado Livre. Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ficarão retidos até a criação da regra de Divergência de valores. Será possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Pedidos**.
+É recomendável que a configuração da regra de Divergência de valores seja feita antes de você seguir para a próxima etapa da configuração da integração com o Mercado Livre. Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ficarão retidos até a criação da regra de Divergência de valores. Será possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Central de sincronização**, na aba **Pedidos**.

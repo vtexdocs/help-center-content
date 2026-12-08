@@ -3,7 +3,7 @@ title: 'Meu pedido foi fechado com o preço errado'
 id: 5an0m7uLMwxWRlJlsyKxvl
 status: PUBLISHED
 createdAt: 2025-05-07T13:03:46.201Z
-updatedAt: 2026-11-27T00:00:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-08-14T22:08:07.983Z
 firstPublishedAt: 2025-05-07T13:25:11.579Z
 contentType: tutorial
@@ -22,7 +22,7 @@ symptomFilters:
   - Configuração incorreta
 ---
 
-No Admin VTEX, em **Marketplace > Conexões > Pedidos**, são informados os status dos pedidos fechados por marketplaces certificados. Pedidos fechados com o preço errado apresentam status **Processado com erro**.
+No Admin VTEX, em **Marketplace > Conexões > Central de sincronização**, na aba **Pedidos**, são informados os status dos pedidos fechados por marketplaces certificados. Pedidos fechados com o preço errado apresentam status **Erro**.
 
 > ℹ️ Para evitar que o pedido seja fechado com o preço errado, você pode criar [Regras de Divergência de Valores](/pt/docs/tutorials/regra-de-divergencia-de-valores).
 
@@ -45,9 +45,9 @@ Ocorre quando há algum empecilho ao enviar o preço da VTEX para o marketplace.
 
 Nesse caso, você deve reprocessar o pedido ignorando a divergência. Para isso, siga as instruções abaixo:
 
-1. No Admin VTEX, acesse **Marketplace > Conexões > Pedidos**, ou digite **Pedidos** na barra de busca no topo da página.
-2. Clique no botão `Ações`.
-3. Selecione `Ignorar divergência e reprocessar`.
+1. No Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.
+2. Na linha do pedido, clique no menu de ações.
+3. Selecione **Ignorar divergência e reprocessar**.
 4. Acesse a aba de **Pedidos** e clique em `Todos os pedidos`.
 5. Entre na página do pedido reprocessado.
 6. Na parte superior, clique em `Aprovar`.
@@ -64,9 +64,9 @@ Além disso, mesmo que a sua loja tenha optado por usar o cálculo de frete da V
 
 Nesse caso, você deve reprocessar o pedido. Para isso, siga as instruções abaixo:
 
-1. No Admin VTEX, acesse **Marketplace > Conexões > Pedidos**, ou digite **Pedidos** na barra de busca no topo da página.
-2. Clique no botão `Ações`.
-3. Selecione `Reprocessar`.
+1. No Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.
+2. Na linha do pedido, clique no menu de ações.
+3. Selecione **Reprocessar**.
 
 ## Preço do SKU alterado antes da integração do pedido
 
@@ -76,6 +76,6 @@ Ocorre quando o pedido é fechado e, logo após, a loja altera o preço de um SK
 
 Nesse caso, você deve reprocessar o pedido. Para isso, siga as instruções abaixo:
 
-1. No Admin VTEX, acesse **Marketplace > Conexões > Pedidos**, ou digite **Pedidos** na barra de busca no topo da página.
-2. Clique em `Ações`.
-3. Selecione `Reprocessar`.
+1. No Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.
+2. Na linha do pedido, clique no menu de ações.
+3. Selecione **Reprocessar**.
