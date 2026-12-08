@@ -3,7 +3,7 @@ title: 'Gerenciar conteúdo de página e template'
 id: 3tMbx6HXy4Fy5r9EhboG37
 status: PUBLISHED
 createdAt: 2021-05-07T03:32:03.808Z
-updatedAt: 2026-11-26T14:16:47.344Z
+updatedAt: 2026-12-08T15:50:00.000Z
 publishedAt: 2023-03-24T22:17:48.424Z
 firstPublishedAt: 2021-05-07T06:03:50.121Z
 contentType: tutorial
@@ -50,8 +50,10 @@ Com o bloco selecionado, siga os passos abaixo para criar um novo conteúdo:
     > ℹ️ Você pode definir apenas uma data de início, sem data de término, ou definir ambas as datas. Se você marcar apenas `Definir uma data de término`, a opção `Ativar agora` é marcada automaticamente. Saiba mais sobre o recurso **Visibilidade** em [Agendando atualizações de conteúdo](/pt/docs/tutorials/agendando-atualizacoes-de-conteudo).
 
 5. Em **Aplicar para**, selecione onde o conteúdo será exibido:
-    - `esta URL`: o conteúdo fica visível apenas na URL em que você salvou as alterações. Quanto mais específica for a URL, ou seja, quanto mais parâmetros e *querystrings* ela tiver, mais restrita será a exibição do conteúdo.
-    - `este template`: o conteúdo fica visível em todas as páginas do template, incluindo a URL em que você está.
+    - `esta URL`: o conteúdo fica visível apenas na URL em que você salvou as alterações. Quanto mais específica for a URL, ou seja, quanto mais parâmetros e *querystrings* ela tiver, mais restrita será a exibição do conteúdo. Nas páginas de categoria, essa opção aparece como `esta categoria`.
+    - `este template`: o conteúdo fica visível em todas as páginas do template, incluindo a URL em que você está. No Site Editor, o template corresponde à rota da página. Por isso, o conteúdo vale para todas as URLs atendidas pela mesma rota. Por exemplo, em uma página de categoria, o conteúdo vale para todas as categorias. Em blocos do rodapé, o conteúdo aparece em todas as páginas da loja.
+
+    Cada página criada em **Storefront > Páginas** é uma rota própria, mesmo que use o mesmo template de outras páginas. Para replicar o conteúdo entre elas, repita a configuração em cada página ou altere o padrão no aplicativo Store Theme.
 
   > ℹ️ O Site Editor aplica configurações de conteúdo de acordo com a hierarquia de parâmetros da URL. Ao criar conteúdo para uma URL, o Site Editor o aplica a todas as páginas sob o mesmo parâmetro pai. Considere uma URL de uma categoria específica, por exemplo. Ao criar conteúdo para ela, todas as URLs das páginas de produto cujo parâmetro pai é a categoria também serão atualizadas.
 
@@ -71,7 +73,7 @@ Com o bloco selecionado, siga os passos abaixo para editar um conteúdo:
 
 ## Excluir ou redefinir conteúdo
 
-Para excluir ou redefinir um conteúdo, [acesse o bloco](#acessar-o-bloco) no Site Editor e siga os passos abaixo:
+Para excluir ou redefinir um conteúdo, [acesse o bloco](#acessar-o-bloco-de-conteudo) no Site Editor e siga os passos abaixo:
 
 1. Clique em **VERSÕES**. A versão ativa aparece no topo da lista.
 2. Clique no ícone `⋮` da versão que você quer excluir ou redefinir.
