@@ -267,7 +267,7 @@ São apresentados a seguir os requisitos para cada tema:
   - [Cadastrar estratégia de envio](/pt/docs/tutorials/estrategia-de-envio)
   - [Relacionar estratégia de envio e estoque com a doca](/pt/docs/tutorials/gerenciar-doca)
 - Payments
-  - [Configurar o conector Promissórias](/pt/docs/tutorials/configurar-o-conector-promissorias)
+  - [Configurar pagamentos com promissória](/pt/docs/tutorials/configurar-pagamentos-com-promissoria)
   - [Cadastrar afiliações de gateway](/pt/docs/tutorials/afiliacoes-de-gateway)
 - Aumentar o desempenho da loja usando as ferramentas de [tecnologia](https://developers.vtex.com/docs/guides/faststore/managing-performance-overview) adequadas.
 - [SEO](https://developers.vtex.com/docs/guides/faststore/seo-overview)
@@ -311,7 +311,7 @@ São apresentados a seguir os requisitos para cada tema:
   - [Cadastrar estratégia de envio](/pt/docs/tutorials/estrategia-de-envio)
   - [Relacionar estratégia de envio e estoque com doca](/pt/docs/tutorials/gerenciar-doca)
 - Pagamentos
-  - [Configurar o conector Promissórias](/pt/docs/tutorials/configurar-o-conector-promissorias)
+  - [Configurar pagamentos com promissória](/pt/docs/tutorials/configurar-pagamentos-com-promissoria)
   - [Cadastrar afiliações de gateway](/pt/docs/tutorials/afiliacoes-de-gateway)
 - Performance
   - Aumentar o desempenho do site da loja usando ferramentas de [otimização de desempenho](https://developers.vtex.com/docs/guides/vtex-io-documentation-best-practices-for-optimizing-performance)
