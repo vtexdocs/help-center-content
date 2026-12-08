@@ -31613,36 +31613,6 @@
                     },
                     {
                       "name": {
-                        "en": "How to configure the Caixa Virtual Debit Card",
-                        "es": "Cómo configurar la Tarjeta de Débito Virtual de Caixa",
-                        "pt": "Como configurar o Cartão de Débito Virtual da Caixa"
-                      },
-                      "slug": {
-                        "en": "how-to-configure-the-caixa-virtual-debit-card",
-                        "es": "como-configurar-la-tarjeta-de-debito-virtual-de-caixa",
-                        "pt": "como-configurar-o-cartao-de-debito-virtual-da-caixa"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "How to set up Visa Debit",
-                        "es": "Cómo configurar Visa Débito",
-                        "pt": "Como configurar Visa Débito"
-                      },
-                      "slug": {
-                        "en": "how-to-set-up-visa-debit",
-                        "es": "como-configurar-visa-debito",
-                        "pt": "como-configurar-visa-debito"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "How to integrate an external Gift Card provider with VTEX",
                         "es": "Cómo integrar un proveedor externo de Tarjeta de Regalo a VTEX",
                         "pt": "Como integrar um provedor de Gift Card externo à VTEX"
@@ -31651,21 +31621,6 @@
                         "en": "how-to-integrate-an-external-gift-card-provider-with-vtex",
                         "es": "como-configurar-pago-con-gift-card",
                         "pt": "como-integrar-um-provedor-de-gift-card-externo-a-vtex"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Set up Alelo payment method for Cielo V3",
-                        "es": "Configurar el medio de pago Alelo para Cielo V3",
-                        "pt": "Configurar meio de pagamento Alelo para Cielo V3"
-                      },
-                      "slug": {
-                        "en": "set-up-alelo-payment-method-for-cielo-v3",
-                        "es": "configurar-el-medio-de-pago-alelo-para-cielo-v3",
-                        "pt": "configurar-meio-de-pagamento-alelo-para-cielo-v3"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31772,21 +31727,6 @@
                         "en": "how-to-configure-payment-conditions",
                         "es": "condiciones-de-pago",
                         "pt": "condicoes-de-pagamento"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up offline payment conditions using MercadoPago (Latin America)",
-                        "es": "Configurar condiciones de pago offline mediante MercadoPago (América Latina)",
-                        "pt": "Configurar condições de pagamento offline usando MercadoPago (América Latina)"
-                      },
-                      "slug": {
-                        "en": "setting-up-offline-payment-conditions-using-mercadopago",
-                        "es": "configurar-condiciones-de-pago-offline-mediante-mercadopago",
-                        "pt": "configurar-condicoes-de-pagamento-offline-usando-mercadopago-latam"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31908,21 +31848,6 @@
                         "en": "setting-up-payments-with-notes-payable",
                         "es": "configurar-pagos-con-pagare",
                         "pt": "configurar-pagamentos-com-promissoria"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up customized payments using MercadoPago (Latin America)",
-                        "es": "Configurar pagos personalizados utilizando MercadoPago (América Latina)",
-                        "pt": "Configurar pagamentos customizados usando MercadoPago (América Latina)"
-                      },
-                      "slug": {
-                        "en": "setting-up-customized-payments-using-mercadopago-latin-america",
-                        "es": "configurar-pagos-personalizados-utilizando-mercadopago-latam",
-                        "pt": "configurar-pagamentos-customizados-usando-mercadopago-latam"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -43060,13 +42985,13 @@
             {
               "name": {
                 "en": "Offers Management sku's interactions are not stable",
-                "es": "Ofertas Las interacciones de sku's de gestión no son estables",
-                "pt": "As interações do Sku de Gestão de Ofertas não são estáveis"
+                "es": "Las interacciones de los SKU de Gestión de Ofertas no son estables.",
+                "pt": "As interações entre os SKUs de gerenciamento de ofertas não são estáveis."
               },
               "slug": {
-                "en": "offers-management-sku-status-is-not-reliable-in-vtexvtex-integrations",
-                "es": "el-estado-de-la-sku-de-gestion-de-ofertas-no-es-fiable-en-las-integraciones-vtexvtex",
-                "pt": "o-status-do-sku-de-gerenciamento-de-ofertas-nao-e-confiavel-nas-integracoes-vtexvtex"
+                "en": "offers-management-skus-interactions-are-not-stable",
+                "es": "las-interacciones-de-los-sku-de-gestion-de-ofertas-no-son-estables",
+                "pt": "as-interacoes-entre-os-skus-de-gerenciamento-de-ofertas-nao-sao-estaveis"
               },
               "origin": "",
               "type": "markdown",
@@ -47389,6 +47314,21 @@
                 "en": "shipping-options-are-not-shown-in-the-cart-when-there-is-scheduled-delivery-and-lean-shipping-activated",
                 "es": "las-opciones-de-envio-no-se-muestran-en-el-carrito-cuando-hay-una-entrega-programada-y-la-funcion-lean-shipping-esta-activada",
                 "pt": "as-opcoes-de-envio-nao-sao-exibidas-no-carrinho-quando-ha-entrega-programada-e-o-lean-shipping-esta-ativado"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Installments Options persistence after items removal even with cart value 0",
+                "es": "Las opciones de pago a plazos se mantienen después de eliminar artículos, incluso con un valor de carrito de 0.",
+                "pt": "As opções de parcelamento permanecem válidas mesmo após a remoção de itens, mesmo com o valor do carrinho zerado."
+              },
+              "slug": {
+                "en": "installments-options-persistence-after-items-removal-even-with-cart-value-0",
+                "es": "las-opciones-de-pago-a-plazos-se-mantienen-despues-de-eliminar-articulos-incluso-con-un-valor-de-carrito-de-0",
+                "pt": "as-opcoes-de-parcelamento-permanecem-validas-mesmo-apos-a-remocao-de-itens-mesmo-com-o-valor-do-carrinho-zerado"
               },
               "origin": "",
               "type": "markdown",
@@ -64528,6 +64468,21 @@
             },
             {
               "name": {
+                "en": "Payment back to Authorizing after authorization timeout",
+                "es": "Reembolso a Authorizing después de que expire el tiempo de autorización.",
+                "pt": "Pagamento devolvido após o tempo limite de autorização."
+              },
+              "slug": {
+                "en": "payment-back-to-authorizing-after-authorization-timeout",
+                "es": "reembolso-a-authorizing-despues-de-que-expire-el-tiempo-de-autorizacion",
+                "pt": "pagamento-devolvido-apos-o-tempo-limite-de-autorizacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "NULL payment when converting Payment Rules during the transaction creation process",
                 "es": "Pago «NULL» al convertir las reglas de pago durante el proceso de creación de la transacción",
                 "pt": "Pagamento NULL ao converter regras de pagamento durante o processo de criação da transação"
@@ -65511,6 +65466,21 @@
                 "en": "transactions-stuck-in-pending-authorization-after-approval",
                 "es": "transacciones-bloqueadas-en-autorizacion-pendiente-tras-su-aprobacion",
                 "pt": "transacoes-retidas-em-autorizacao-pendente-apos-aprovacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Negative split amount after partial cancellation in multi-card payments",
+                "es": "Importe dividido negativo tras cancelación parcial en pagos con varias tarjetas",
+                "pt": "Valor negativo dividido após cancelamento parcial em pagamentos com vários cartões."
+              },
+              "slug": {
+                "en": "negative-split-amount-after-partial-cancellation-in-multicard-payments",
+                "es": "importe-dividido-negativo-tras-cancelacion-parcial-en-pagos-con-varias-tarjetas",
+                "pt": "valor-negativo-dividido-apos-cancelamento-parcial-em-pagamentos-com-varios-cartoes"
               },
               "origin": "",
               "type": "markdown",
