@@ -49,7 +49,7 @@ The description of each step is the following:
 
 The request to cancel an order can be made by the marketplace, or by the customer via **My Account.** When made directly through [My account](/en/docs/tutorials/how-my-account-works), the customer receives a confirmation message that the request was successfully submitted.
 
-After that, the order will remain in the [order status](/en/docs/tutorials/order-flow-and-status) `cancellation requested` for the marketplace and `waiting for seller decision` for the seller until the seller takes action, and accepts or declines the request.
+After that, the order will remain in the [order status](/en/docs/tutorials/order-flow-and-status) `waiting for seller decision` for the marketplace and `cancellation requested` for the seller until the seller takes action, and accepts or declines the request.
 
 > ⚠️ If within 30 days the seller takes no action regarding a cancellation order request, the order is automatically canceled by the VTEX platform.
 
