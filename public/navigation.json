@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Channel Activation Agent for Mercado Libre in open beta",
+                    "es": "Agente de Activación de Canales para Mercado Libre en open beta",
+                    "pt": "Agente de Ativação de Canais para Mercado Livre em open beta"
+                  },
+                  "slug": {
+                    "en": "2026-12-08-channel-activation-agent-for-mercado-libre-in-open-beta",
+                    "es": "2026-12-08-agente-de-activacion-de-canales-para-mercado-libre-en-open-beta",
+                    "pt": "2026-12-08-agente-de-ativacao-de-canais-para-mercado-livre-em-open-beta"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Muse, the Meta agent, in VTEX stores",
                     "es": "Muse, el agente de Meta, en tiendas VTEX",
                     "pt": "Muse, agente da Meta, nas lojas VTEX "
@@ -64521,6 +64536,21 @@
                 "en": "customer-credit-payment-denied-in-sales-app-when-a-closed-account-exists-for-the-same-document",
                 "es": "pago-con-credito-del-cliente-rechazado-en-la-aplicacion-de-ventas-cuando-existe-una-cuenta-cerrada-para-el-mismo-documento",
                 "pt": "pagamento-de-credito-ao-cliente-recusado-no-aplicativo-de-vendas-quando-existe-uma-conta-encerrada-para-o-mesmo-documento"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Payment back to Authorizing after authorization timeout",
+                "es": "Reembolso a Authorizing después de que expire el tiempo de autorización.",
+                "pt": "Pagamento devolvido após o tempo limite de autorização."
+              },
+              "slug": {
+                "en": "payment-back-to-authorizing-after-authorization-timeout",
+                "es": "reembolso-a-authorizing-despues-de-que-expire-el-tiempo-de-autorizacion",
+                "pt": "pagamento-devolvido-apos-o-tempo-limite-de-autorizacao"
               },
               "origin": "",
               "type": "markdown",
