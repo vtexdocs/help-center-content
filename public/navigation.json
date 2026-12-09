@@ -47380,6 +47380,21 @@
             },
             {
               "name": {
+                "en": "Installments Options persistence after items removal even with cart value 0",
+                "es": "Las opciones de pago a plazos se mantienen después de eliminar artículos, incluso con un valor de carrito de 0.",
+                "pt": "As opções de parcelamento permanecem válidas mesmo após a remoção de itens, mesmo com o valor do carrinho zerado."
+              },
+              "slug": {
+                "en": "installments-options-persistence-after-items-removal-even-with-cart-value-0",
+                "es": "las-opciones-de-pago-a-plazos-se-mantienen-despues-de-eliminar-articulos-incluso-con-un-valor-de-carrito-de-0",
+                "pt": "as-opcoes-de-parcelamento-permanecem-validas-mesmo-apos-a-remocao-de-itens-mesmo-com-o-valor-do-carrinho-zerado"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Pickup point options in the checkout shows even inactive or invalid options",
                 "es": "Las opciones del punto de recogida en la caja muestran incluso las opciones inactivas o no válidas",
                 "pt": "As opções de pontos de retirada na caixa mostram até mesmo opções inativas ou inválidas"
@@ -48918,6 +48933,21 @@
                 "en": "buyer-unintentionally-purchases-from-two-different-pickup-points",
                 "es": "el-comprador-realiza-compras-involuntariamente-en-dos-puntos-de-recogida-diferentes",
                 "pt": "o-comprador-sem-intencao-efetua-compras-em-dois-pontos-de-coleta-diferentes"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Loyalty credit includes only one cumulative reward value promotion (values overwritten, not summed)",
+                "es": "El crédito de fidelidad incluye solo una promoción de valor de recompensa acumulativo (los valores se sobrescriben, no se suman).",
+                "pt": "O crédito de fidelidade inclui apenas uma promoção de recompensa cumulativa (os valores são sobrescritos, não somados)."
+              },
+              "slug": {
+                "en": "loyalty-credit-includes-only-one-cumulative-reward-value-promotion-values-overwritten-not-summed",
+                "es": "el-credito-de-fidelidad-incluye-solo-una-promocion-de-valor-de-recompensa-acumulativo-los-valores-se-sobrescriben-no-se-suman",
+                "pt": "o-credito-de-fidelidade-inclui-apenas-uma-promocao-de-recompensa-cumulativa-os-valores-sao-sobrescritos-nao-somados"
               },
               "origin": "",
               "type": "markdown",
@@ -65510,6 +65540,21 @@
                 "en": "transactions-stuck-in-pending-authorization-after-approval",
                 "es": "transacciones-bloqueadas-en-autorizacion-pendiente-tras-su-aprobacion",
                 "pt": "transacoes-retidas-em-autorizacao-pendente-apos-aprovacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Negative split amount after partial cancellation in multi-card payments",
+                "es": "Importe dividido negativo tras cancelación parcial en pagos con varias tarjetas",
+                "pt": "Valor negativo dividido após cancelamento parcial em pagamentos com vários cartões."
+              },
+              "slug": {
+                "en": "negative-split-amount-after-partial-cancellation-in-multicard-payments",
+                "es": "importe-dividido-negativo-tras-cancelacion-parcial-en-pagos-con-varias-tarjetas",
+                "pt": "valor-negativo-dividido-apos-cancelamento-parcial-em-pagamentos-com-varios-cartoes"
               },
               "origin": "",
               "type": "markdown",
