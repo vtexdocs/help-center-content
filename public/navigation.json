@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Last Mile available for stores without VTEX Pick and Pack",
+                    "es": "Last Mile disponible para tiendas sin VTEX Pick and Pack",
+                    "pt": "Last Mile disponível para lojas sem VTEX Pick and Pack"
+                  },
+                  "slug": {
+                    "en": "2026-12-21-last-mile-available-for-stores-without-vtex-pick-and-pack",
+                    "es": "2026-12-21-last-mile-disponible-para-tiendas-sin-vtex-pick-and-pack",
+                    "pt": "2026-12-21-last-mile-disponivel-para-lojas-sem-vtex-pick-and-pack"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Muse, the Meta agent, in VTEX stores",
                     "es": "Muse, el agente de Meta, en tiendas VTEX",
                     "pt": "Muse, agente da Meta, nas lojas VTEX "
@@ -48874,6 +48889,21 @@
                 "en": "buyer-unintentionally-purchases-from-two-different-pickup-points",
                 "es": "el-comprador-realiza-compras-involuntariamente-en-dos-puntos-de-recogida-diferentes",
                 "pt": "o-comprador-sem-intencao-efetua-compras-em-dois-pontos-de-coleta-diferentes"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Loyalty credit includes only one cumulative reward value promotion (values overwritten, not summed)",
+                "es": "El crédito de fidelidad incluye solo una promoción de valor de recompensa acumulativo (los valores se sobrescriben, no se suman).",
+                "pt": "O crédito de fidelidade inclui apenas uma promoção de recompensa cumulativa (os valores são sobrescritos, não somados)."
+              },
+              "slug": {
+                "en": "loyalty-credit-includes-only-one-cumulative-reward-value-promotion-values-overwritten-not-summed",
+                "es": "el-credito-de-fidelidad-incluye-solo-una-promocion-de-valor-de-recompensa-acumulativo-los-valores-se-sobrescriben-no-se-suman",
+                "pt": "o-credito-de-fidelidade-inclui-apenas-uma-promocao-de-recompensa-cumulativa-os-valores-sao-sobrescritos-nao-somados"
               },
               "origin": "",
               "type": "markdown",
