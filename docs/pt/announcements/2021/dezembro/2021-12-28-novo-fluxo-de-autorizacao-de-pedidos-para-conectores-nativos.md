@@ -15,6 +15,8 @@ announcementImageID: 'undefined'
 announcementSynopsisPT: 'Pedidos com erro de divergência de valores de conectores nativos agora são processados pelo Gerenciamento de pedidos.'
 ---
 
+> ℹ️ As páginas de logs em **Marketplace > Conexões** foram unificadas na **Central de sincronização**. Saiba mais no announcement [Central de sincronização: nova experiência para os logs de integração](/pt/announcements/2026-12-09-central-de-sincronizacao-nova-experiencia-para-os-logs-de-integracao).
+
 Quando o preço definido por um seller é diferente do preço oferecido pelo marketplace, pedidos realizados em marketplaces podem não ser processados corretamente. Na VTEX, o fluxo de Autorização de pedidos permite o controle e a aprovação automática desses pedidos, a partir da configuração que o seller faz de uma [regra de Divergência de valores](/pt/docs/tutorials/regra-de-divergencia-de-valores).
 
 Essa funcionalidade tinha alcance global para marketplaces VTEX, marketplaces externos e [conectores certificados (parceiros)](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-certificado-parceiro), mas estava em fase Beta para [conectores nativos](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-nativo-vtex). Agora, ela vale para todas as integrações com conectores nativos, com exceção do [Zoom](/pt/docs/tutorials/integrando-com-zoom).

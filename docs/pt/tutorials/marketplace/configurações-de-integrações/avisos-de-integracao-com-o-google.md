@@ -3,7 +3,7 @@ title: 'Avisos de integração com o Google'
 id: 4BC0Epit2hACKbkBSqDR2A
 status: PUBLISHED
 createdAt: 2024-07-01T15:16:46.324Z
-updatedAt: 2025-09-04T18:55:19.225Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-09-04T18:55:19.225Z
 firstPublishedAt: 2024-07-01T16:13:33.089Z
 contentType: tutorial
@@ -21,24 +21,24 @@ Ao realizar a integração de uma loja VTEX com o Google shopping, o seller prec
 
 O status de integração é uma mensagem informativa sobre a situação dos produtos do seller com a integração do Google Shopping. É possível encontrar três categorias de mensagens, **mensagens de erro, mensagens de aviso e mensagens de sucesso.** 
 
-Para verificar o status de integração de um produto, acesse no Admin VTEX o menu **Marketplace > Produtos** ou digite **Produtos** na barra de busca.  
+Para verificar o status de integração de um produto, acesse no Admin VTEX **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Produtos**.  
 
 Veja na tabela quais mensagens pertencem a qual status:  
 
 | Status | Mensagem | Detalhes | Qual o impacto no anúncio |
 |---|---|---|---|
-| **Processado com erro** | `SKU from accountName was not integrated` e `We noticed some problems`| `Product or SKU inactive`, `Invalid price` e `SKU out of stock`. |   Caso não sejam realizados os ajustes, os produtos não serão integrados. |
-| **Processado com aviso** | `SKU from accountName integrated`, `See offer` e `But we noticed some missing data` | `EAN/UPC and manufacturer code`, `Size`, `Color`, `Gender` e `Age Group`. |   Se aplicável ao produto e não preenchido os dados faltantes, o anúncio pode ficar com baixa visibilidade ou ser reprovado. |
-| **Processado com sucesso** | `SKU from accountName integrated`, `See offer` e `Add following data to increase offer visibility`. | [Product Highlights](https://support.google.com/merchants/answer/7052112?hl=pt-BR#zippy=%2Coutros-requisitos%2Ccomo-formatar-os-dados-do-produto:~:text=produtos%20s%C3%A3o%20veiculados.-,Opcional%3A,-envie%20o%20atributo) | Se aplicável e preenchido os atributos opcionais indicados pelo Google, o anúncio pode melhorar a  visibilidade. |
+| **Erro** | `SKU from accountName was not integrated` e `We noticed some problems`| `Product or SKU inactive`, `Invalid price` e `SKU out of stock`. |   Caso não sejam realizados os ajustes, os produtos não serão integrados. |
+| **Atenção** | `SKU from accountName integrated`, `See offer` e `But we noticed some missing data` | `EAN/UPC and manufacturer code`, `Size`, `Color`, `Gender` e `Age Group`. |   Se aplicável ao produto e não preenchido os dados faltantes, o anúncio pode ficar com baixa visibilidade ou ser reprovado. |
+| **Sucesso** | `SKU from accountName integrated`, `See offer` e `Add following data to increase offer visibility`. | [Product Highlights](https://support.google.com/merchants/answer/7052112?hl=pt-BR#zippy=%2Coutros-requisitos%2Ccomo-formatar-os-dados-do-produto:~:text=produtos%20s%C3%A3o%20veiculados.-,Opcional%3A,-envie%20o%20atributo) | Se aplicável e preenchido os atributos opcionais indicados pelo Google, o anúncio pode melhorar a  visibilidade. |
 
 ## Preenchendo campos obrigatórios para o Google
 
-Quando um produto apresenta o status **Processado com erro ou Processado com aviso**, significa que um ou mais dos dados obrigatórios para a integração do catálogo com o Google shopping não foram preenchidos ou configurados.  
+Quando um produto apresenta o status **Erro** ou **Atenção**, significa que um ou mais dos dados obrigatórios para a integração do catálogo com o Google shopping não foram preenchidos ou configurados.  
 
 A seguir saiba em que situação ele é obrigatório e como preencher cada campo:  
 
 - **Price:** é um campo obrigatório e deve ser preenchido informando com qual tipo de preço deseja apresentar no Google shopping.
-- Para identificar o erro de integração do preço do SKU com o Google, leia a documentação [Verificando integrações](/pt/docs/tutorials/verificando-integracao-no-bridge/#preco).   
+- Para identificar o erro de integração do preço do SKU com o Google, leia a documentação [Central de sincronização](/pt/docs/tutorials/verificando-integracao-no-bridge/#preco).   
 - **Availability ou Disponibilidade:** é um campo obrigatório. Caso a integração de um SKU apresente erro, confira as documentações de [Gerenciamento de inventário](/pt/docs/tutorials/gerenciar-itens-em-estoque) e [Estoque](/pt/docs/tutorials/estoque).  
 - **EAN/UPC:** é um campo obrigatório, existente no [módulo de Catálogo](/pt/docs/tutorials/catalogo-visao-geral) e deve ser preenchido com o código de identificação único do SKU (código de barras), aceita até 13 caracteres numéricos.  
 - **Manufacturer code ou Código do fabricante:** é um campo obrigatório, existente no [módulo de Catálogo](/pt/docs/tutorials/catalogo-visao-geral) e deve ser preenchido com o código fornecido pelo fabricante para identificar seu produto. Caso algum produto tenha um código específico, esse campo deve se preenchido.  

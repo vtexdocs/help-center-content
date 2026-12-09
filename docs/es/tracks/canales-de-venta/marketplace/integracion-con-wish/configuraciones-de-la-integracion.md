@@ -3,7 +3,7 @@ title: 'Configuraciones de la integración'
 id: 6EYEy1jRiAj465WOnhiczD
 status: PUBLISHED
 createdAt: 2019-11-18T13:39:42.709Z
-updatedAt: 2022-04-08T20:49:56.270Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2020-02-13T15:01:19.456Z
 firstPublishedAt: 2019-11-19T17:28:38.037Z
 contentType: trackArticle

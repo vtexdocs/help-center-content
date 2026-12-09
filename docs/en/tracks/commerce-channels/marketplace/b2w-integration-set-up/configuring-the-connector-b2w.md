@@ -3,7 +3,7 @@ title: 'Configuring the connector'
 id: 40eYElt1qwIqGeIeum2W4M
 status: PUBLISHED
 createdAt: 2018-09-27T22:25:49.315Z
-updatedAt: 2024-07-02T19:23:01.065Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-07-02T19:23:01.065Z
 firstPublishedAt: 2018-09-27T22:41:30.135Z
 contentType: trackArticle

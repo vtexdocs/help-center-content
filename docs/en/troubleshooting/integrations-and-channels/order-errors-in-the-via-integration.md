@@ -3,7 +3,7 @@ title: 'Order errors in the Via integration'
 id: 4JYKSqNNBO6OsSCylw3fAO
 status: PUBLISHED
 createdAt: 2021-08-17T21:03:43.699Z
-updatedAt: 2026-10-07T22:36:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T23:10:37.741Z
 firstPublishedAt: 2021-08-17T21:15:23.028Z
 contentType: tutorial

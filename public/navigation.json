@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Sync Center: new experience for integration logs",
+                    "es": "Centro de sincronización: nueva experiencia para los logs de integración",
+                    "pt": "Central de sincronização: nova experiência para os logs de integração"
+                  },
+                  "slug": {
+                    "en": "2026-12-09-sync-center-new-experience-for-integration-logs",
+                    "es": "2026-12-09-centro-de-sincronizacion-nueva-experiencia-para-los-logs-de-integracion",
+                    "pt": "2026-12-09-central-de-sincronizacao-nova-experiencia-para-os-logs-de-integracao"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Muse, the Meta agent, in VTEX stores",
                     "es": "Muse, el agente de Meta, en tiendas VTEX",
                     "pt": "Muse, agente da Meta, nas lojas VTEX "
@@ -24695,6 +24710,21 @@
                 },
                 {
                   "name": {
+                    "en": "Sync Center",
+                    "es": "Centro de sincronización",
+                    "pt": "Central de sincronização"
+                  },
+                  "slug": {
+                    "en": "checking-integrations-in-bridge",
+                    "es": "como-verificar-la-integracion-en-bridge",
+                    "pt": "verificando-integracao-no-bridge"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Find Sellers",
                     "es": "Encontrar sellers",
                     "pt": "Encontrar Sellers"
@@ -24793,21 +24823,6 @@
                     "en": "store-profile",
                     "es": "perfil-de-la-tienda",
                     "pt": "perfil-da-loja"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                },
-                {
-                  "name": {
-                    "en": "Integration status",
-                    "es": "Status de integraciones",
-                    "pt": "Status de integrações"
-                  },
-                  "slug": {
-                    "en": "checking-integrations-in-bridge",
-                    "es": "como-verificar-la-integracion-en-bridge",
-                    "pt": "verificando-integracao-no-bridge"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -48874,6 +48889,21 @@
                 "en": "buyer-unintentionally-purchases-from-two-different-pickup-points",
                 "es": "el-comprador-realiza-compras-involuntariamente-en-dos-puntos-de-recogida-diferentes",
                 "pt": "o-comprador-sem-intencao-efetua-compras-em-dois-pontos-de-coleta-diferentes"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Loyalty credit includes only one cumulative reward value promotion (values overwritten, not summed)",
+                "es": "El crédito de fidelidad incluye solo una promoción de valor de recompensa acumulativo (los valores se sobrescriben, no se suman).",
+                "pt": "O crédito de fidelidade inclui apenas uma promoção de recompensa cumulativa (os valores são sobrescritos, não somados)."
+              },
+              "slug": {
+                "en": "loyalty-credit-includes-only-one-cumulative-reward-value-promotion-values-overwritten-not-summed",
+                "es": "el-credito-de-fidelidad-incluye-solo-una-promocion-de-valor-de-recompensa-acumulativo-los-valores-se-sobrescriben-no-se-suman",
+                "pt": "o-credito-de-fidelidade-inclui-apenas-uma-promocao-de-recompensa-cumulativa-os-valores-sao-sobrescritos-nao-somados"
               },
               "origin": "",
               "type": "markdown",

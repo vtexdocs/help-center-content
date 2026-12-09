@@ -3,7 +3,7 @@ title: 'Controle de estoque mínimo para integrações'
 id: 5hvUNIiSeJ5QCaZQYpYf1D
 status: PUBLISHED
 createdAt: 2020-10-16T15:25:46.901Z
-updatedAt: 2024-09-13T19:35:42.177Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-09-13T19:35:42.177Z
 firstPublishedAt: 2020-10-16T17:29:32.622Z
 contentType: tutorial
@@ -31,7 +31,7 @@ Essa configuração está disponível nas seguintes integrações:
 
 ## Como funciona
 
-Quando o estoque mínimo é atingido, a integração envia para o marketplace uma atualização de estoque igual a zero, isso garante que não sejam vendidos mais produtos até que seja atualizado o estoque novamente. Para que o lojista fique ciente quando isso ocorre, um aviso é registrado na página de estoque que pode ser acessado em **Marketplace > Conexões > Inventário**.
+Quando o estoque mínimo é atingido, a integração envia para o marketplace uma atualização de estoque igual a zero, isso garante que não sejam vendidos mais produtos até que seja atualizado o estoque novamente. Para que o lojista fique ciente quando isso ocorre, um aviso é registrado na página de estoque que pode ser acessado em **Marketplace > Conexões > Central de sincronização**, na aba **Inventário**.
 
 ## Configuração
 
@@ -43,5 +43,5 @@ Para configurar o estoque mínimo da sua integração, siga os passos abaixo:
 3. No campo **Estoque mínimo,** digite o valor desejado.  
 4. Clique em `Salvar`.  
 
-Feito isso, o **estoque mínimo** estará ativo para todas as categorias cadastradas na integração que você escolheu. Para checar o estoque dos seus produtos, acesse o painel de estoque em **Marketplace > Conexões > Inventário.**  
+Feito isso, o **estoque mínimo** estará ativo para todas as categorias cadastradas na integração que você escolheu. Para checar o estoque dos seus produtos, acesse o painel de estoque em **Marketplace > Conexões > Central de sincronização**, na aba **Inventário**.  
 

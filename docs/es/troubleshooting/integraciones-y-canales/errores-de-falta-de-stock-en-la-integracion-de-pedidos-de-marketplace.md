@@ -3,7 +3,7 @@ title: 'Errores de falta de stock en la integración de pedidos de marketplace'
 id: s1i5OCcPFslrMkZJLDnfP
 status: PUBLISHED
 createdAt: 2021-07-28T19:50:13.475Z
-updatedAt: 2026-10-07T22:21:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-28T14:41:11.666Z
 firstPublishedAt: 2021-07-28T19:55:21.464Z
 contentType: tutorial
