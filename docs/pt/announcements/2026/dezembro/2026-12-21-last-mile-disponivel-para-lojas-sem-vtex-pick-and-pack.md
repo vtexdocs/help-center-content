@@ -1,10 +1,10 @@
 ---
 title: 'Last Mile disponível para lojas sem VTEX Pick and Pack'
-createdAt: 2026-12-04T00:00:00.000Z
-updatedAt: 2026-12-04T00:00:00.000Z
+createdAt: 2026-12-21T00:00:00.000Z
+updatedAt: 2026-12-21T00:00:00.000Z
 contentType: updates
 productTeam: Pick and Pack
-slugEN: 2026-12-04-last-mile-available-for-stores-without-vtex-pick-and-pack
+slugEN: 2026-12-21-last-mile-available-for-stores-without-vtex-pick-and-pack
 locale: pt
 announcementSynopsisPT: 'Lojas que não usam o VTEX Pick and Pack agora podem criar entregas e retiradas de pedidos do OMS com as transportadoras do Last Mile por meio da nova Pick and Pack Headless Shipment API.'
 tags:
