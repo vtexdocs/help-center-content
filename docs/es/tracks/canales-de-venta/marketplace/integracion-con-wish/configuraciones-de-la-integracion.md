@@ -3,7 +3,7 @@ title: 'Configuraciones de la integración'
 id: 6EYEy1jRiAj465WOnhiczD
 status: PUBLISHED
 createdAt: 2019-11-18T13:39:42.709Z
-updatedAt: 2022-04-08T20:49:56.270Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2020-02-13T15:01:19.456Z
 firstPublishedAt: 2019-11-19T17:28:38.037Z
 contentType: trackArticle
@@ -63,7 +63,7 @@ Es el precio específico para cada una de las subregiones de un país. De esta m
 
 _Ej.: el precio de envío a Rio de Janeiro (región metropolitana) es de R$ 10,00, mientras que para Rio de Janeiro (interior) es de R$ 15,00._
 
-> ℹ️ OBS: el envío por región está disponible apenas para sellers que usan **Wish Express** [(sepa más aquí).](https://merchantfaq.wish.com/hc/pt/articles/360018939394-Como-enviar-usando-o-Wish-Express-Brasil-) Para configurar Wish Express, basta seguir [estos pasos.](https://merchantfaq.wish.com/hc/pt/articles/232047747-Wish-Express-Fluxo-de-Inscri%C3%A7%C3%A3o)
+> ℹ️ El envío por región está disponible apenas para sellers que usan **Wish Express** [(sepa más aquí).](https://merchantfaq.wish.com/hc/pt/articles/360018939394-Como-enviar-usando-o-Wish-Express-Brasil-) Para configurar Wish Express, basta seguir [estos pasos.](https://merchantfaq.wish.com/hc/pt/articles/232047747-Wish-Express-Fluxo-de-Inscri%C3%A7%C3%A3o)
   
 Indique en la configuración si va a utilizar Wish Express. Si no es así, puede pasar al siguiente paso.
 
@@ -76,13 +76,13 @@ _Ej.: la transportadora X tiene en su tabla de fletes el precio de R$ 7,00 para 
 Para indicar cuál transportadora de su tienda corresponde a las [transportadoras  aceptadas por Wish](https://merchant.wish.com/documentation/shippingproviders), será necesario  realizar un de/para en la configuración.
 
   1. Indique en el primer selector (_dropdown_) cuál es la transportadora en Wish.
-  2. Indique en el segundo dropdown cuál es el [tipo de transportadora](/es/tutorial/como-funciona-o-tipo-de-entrega) en VTEX que corresponderá a la transportadora seleccionada en el paso anterior.
+  2. Indique en el segundo dropdown cuál es el [tipo de transportadora](/es/docs/tutorials/como-se-maneja-el-tipo-de-entrega) en VTEX que corresponderá a la transportadora seleccionada en el paso anterior.
 
   _Ej.: Imagine que utiliza el Servicio de Correos (PAC) como transportadora y que su Tipo de Transportadora en el panel logístico de VTEX se llama "Convencional". Entonces, usted debe escribir en el campo nombre "Convencional". Recuerde que la palabra debe ser exactamente igual a la registrada en la logística._
 
   3. Haga clic en el botón “Guardar” para finalizar.
 
-> ℹ️ OBS: si se mapea alguna transportadora no certificada por Wish, los pedidos no podrán ser rastreados y, consecuentemente, **no habrá** transferencia de comisión. Por lo tanto, es necesario ser muy cuidadoso en esta etapa.
+> ℹ️ Si se mapea alguna transportadora no certificada por Wish, los pedidos no podrán ser rastreados y, consecuentemente, **no habrá** transferencia de comisión. Por lo tanto, es necesario ser muy cuidadoso en esta etapa.
 
 ## Tasa de divergencia de precios
  
@@ -90,7 +90,7 @@ Cualquier pedido que tenga una diferencia entre el precio de venta del _marketpl
 
 En este campo se debe colocar el valor (en porcentaje) de hasta cuánto el valor del pedido puede ser divergente del valor original.
 
-_Ej.: la tasa definida es del 10%. El valor original del pedido debería ser de R$ 100,00, pero llegó de Wish como R$ 109,00. Entonces, considerando la tasa definida, el pedido será integrado. Sin embargo, si el pedido hubiera llegado con R$ 150,00, entonces hubiera sido bloqueado y mostrado en la [pestaña de pedidos (dentro de la sección integraciones en el Admin)](/es/tutorial/verificando-integracao-no-bridge)._
+_Ej.: la tasa definida es del 10%. El valor original del pedido debería ser de R$ 100,00, pero llegó de Wish como R$ 109,00. Entonces, considerando la tasa definida, el pedido será integrado. Sin embargo, si el pedido hubiera llegado con R$ 150,00, entonces hubiera sido bloqueado y mostrado en la [pestaña de pedidos (dentro de la sección integraciones en el Admin)](/es/docs/tutorials/como-verificar-la-integracion-en-bridge)._
 
 ## Conversión de moneda 
 

@@ -3,7 +3,7 @@ title: 'Configurar a integração da Amazon'
 id: 5J9CWPIbYQdAegJJWGsxan
 status: PUBLISHED
 createdAt: 2019-02-28T23:11:28.346Z
-updatedAt: 2023-09-22T20:17:01.064Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-09-22T20:17:01.064Z
 firstPublishedAt: 2019-02-28T23:12:37.347Z
 contentType: trackArticle
@@ -34,7 +34,7 @@ Uma vez terminadas as etapas de preparo da sua loja na VTEX e na Amazon, é nece
 - __Não enviar preço para a Amazon:__ a Amazon dá a possibilidade de usar o próprio sistema deles para parametrização de preços nos produtos. Para utilizar este serviço, marque a opção *ON* para que a integração não envie os preços da VTEX. Pois, se os preços forem enviados via integração, eles irão sobrescrever os preços do sistema da Amazon.
 - **Enviar KIT*:** ao escolher *Não*, SKUs [cadastrados como kit](/pt/docs/tutorials/cadastrar-kit) não são enviados para a Amazon. Ao habilitar *Sim*, todos os itens da sua política comercial são enviados para o marketplace, inclusive SKUs cadastrados como kit. Mudanças na configuração do conector podem ser feitas a qualquer momento, sem que isso afete SKUs que já tenham sido enviados. Por exemplo, se você mudasse sua configuração de *Sim* para *Não*, SKUs enviados anteriormente para a Amazon não seriam removidos nem sofreriam qualquer alteração.
 
-> ℹ️ Com a opção *Não* ativada, tentativas de envio para a Amazon de SKUs cadastrados como kit resultarão no seguinte aviso: “o conector está configurado para não enviar SKUs do tipo Kit”. Esta mensagem pode ser visualizada no Admin VTEX, no módulo **MARKETPLACE > Integrações > Produtos**, ao se clicar sobre o SKU.
+> ℹ️ Com a opção *Não* ativada, tentativas de envio para a Amazon de SKUs cadastrados como kit resultarão no seguinte aviso: “o conector está configurado para não enviar SKUs do tipo Kit”. Esta mensagem pode ser visualizada no Admin VTEX, no módulo **Marketplace > Conexões > Central de sincronização**, na aba **Produtos**, ao se clicar sobre o SKU.
 
 - **Notificar por e-mail se ocorrer um erro em um pedido:** preencher com o e-mail do responsável técnico. Caso ocorra algum erro na integração do pedido, será enviada uma mensagem para o e-mail cadastrado.
 

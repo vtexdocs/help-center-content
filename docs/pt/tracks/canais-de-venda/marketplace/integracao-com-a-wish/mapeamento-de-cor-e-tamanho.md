@@ -33,7 +33,7 @@ Siga o passo a passo, preenchendo os campos da planilha de mapeamento conforme a
 
 Dadas essas informações, continue o preenchimento da planilha seguindo as orientações abaixo:
 
-  1. **VTEXField**: é o nome do [campo de SKU](/pt/tutorial/criando-campo-de-sku) usado na sua loja na VTEX.
+  1. **VTEXField**: é o nome do [campo de SKU](/pt/docs/tutorials/cadastrar-especificacoes-ou-campos-de-sku) usado na sua loja na VTEX.
 _Ex: campos como "Tamanho", "Cor"._
 
   2. **WishField**: é o nome da especificação na Wish, que corresponde ao campo de SKU que você usou no campo VTEXField.
@@ -58,7 +58,7 @@ Repare que na VTEX o nome dos campos é "Cores" e "Tamanhos", mas a Wish chama d
 Na VTEX, os produtos dessa categoria possuem duas cores possíveis: vermelho e gelo. 
 Deve-se escolher a cor disponível mais próxima que, no caso da Wish, "Gelo" poderia ser "White/Ice Glaze" (baseado na [lista de cores aceitas](https://merchant.wish.com/documentation/colors)). E "Vermelho" poderia ser "Red".
 
-> ℹ️ OBS: o cabeçalho da tabela deve ser preenchida exatamente como está no exemplo abaixo. Lembre-se de não adicionar caracteres especiais como enter ou espaço no preenchimento dessa tabela.
+> ℹ️ O cabeçalho da tabela deve ser preenchida exatamente como está no exemplo abaixo. Lembre-se de não adicionar caracteres especiais como enter ou espaço no preenchimento dessa tabela.
 
 ![PT - Tabela Wish](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tracks/canais-de-venda/marketplace/integracao-com-a-wish/mapeamento-de-cor-e-tamanho_1.png)
 

@@ -3,7 +3,7 @@ title: 'Intelligent Search - Analytics'
 id: 6qRMAHDL9hvv3oE0bh8mA1
 status: PUBLISHED
 createdAt: 2024-06-27T16:53:32.304Z
-updatedAt: 2024-10-31T20:52:06.594Z
+updatedAt: 2026-11-23T12:00:00.000Z
 publishedAt: 2024-10-31T20:52:06.594Z
 firstPublishedAt: 2024-06-27T16:54:23.587Z
 contentType: tutorial
@@ -14,6 +14,8 @@ legacySlug: analytics
 locale: es
 subcategoryId: l3DubpOCHBfKyF2ueg2Vs
 ---
+
+> ℹ️ Este artículo se refiere a la versión anterior de la página **Analytics de la búsqueda**. Una nueva versión está en fase Beta cerrada, con acceso restringido a clientes seleccionados. Para más información, consulta [Analytics de la búsqueda (Beta)](https://help.vtex.com/es/docs/tutorials/analytics-de-la-busqueda).
 
 **Analytics** es una pantalla en el VTEX Intelligent Search que organiza los datos relacionados con las búsquedas realizadas en la tienda y permite exportar esos datos en un archivo .csv.
 

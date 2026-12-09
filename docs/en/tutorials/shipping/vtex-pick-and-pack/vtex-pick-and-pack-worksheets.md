@@ -44,10 +44,10 @@ Orders are displayed in cards with the following information:
 | **Start date**           | Date and time when item picking started.                                                      |
 | **Deadline**             | Deadline with date and time to complete the handling of the worksheet.                        |
 | **Picker**               | Picker assigned to the worksheet.                                                             |
-| **Fulfillment location** | [Fulfillment location](/docs/tutorials/managing-warehouses) where the worksheet is processed. |
+| **Fulfillment location** | [Fulfillment location](/en/docs/tutorials/managing-warehouses) where the worksheet is processed. |
 | **Picked** or **Packed** | Progress of the current stage, in processed units out of the expected total.                  |
 
-![Worksheet card](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/envio/vtex-pick-and-pack/vtex-pick-and-pack-ordens-de-servico_2.png)
+![Worksheet card](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/shipping/vtex-pick-and-pack/vtex-pick-and-pack-worksheets_2.png)
 
 To view the complete data of a worksheet, click the corresponding card. For more information, see [Viewing worksheet details](#viewing-worksheet-details).
 
@@ -86,9 +86,9 @@ When creating a worksheet, you can define the orders to be picked together and w
 5. Enable the **Pin new worksheets** option to display the created worksheet in the **Pinned** column.
 6. Click `Create`.
 
-![Action to create the worksheet](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/shipping/vtex-pick-and-pack/vtex-pick-and-pack-service-orders_3.png)
+![Action to create the worksheet](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/shipping/vtex-pick-and-pack/vtex-pick-and-pack-worksheets_3.png)
 
-> ℹ️ The number of orders per worksheet depends on the options: **Single order** and **Multiple orders**, which can be defined on the [Settings](/docs/tutorials/vtex-pick-and-pack-settings) page.
+> ℹ️ The number of orders per worksheet depends on the options: **Single order** and **Multiple orders**, which can be defined on the [Settings](/en/docs/tutorials/vtex-pick-and-pack-settings) page.
 
 ## Viewing worksheet details
 
@@ -96,7 +96,7 @@ To open the details panel, click to expand the desired worksheet. The panel head
 
 | Information              | Description                                                                                                   |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------- |
-| **Fulfillment location** | [Fulfillment location](/docs/tutorials/managing-warehouses) where the worksheet is processed. |
+| **Fulfillment location** | [Fulfillment location](/en/docs/tutorials/managing-warehouses) where the worksheet is processed. |
 | **Created date**         | Date and time when the worksheet was created.                                                 |
 | **Start date**           | Date and time when item picking started.                                                      |
 | **Orders**               | Number of orders grouped in the worksheet.                                                    |
@@ -105,13 +105,13 @@ To open the details panel, click to expand the desired worksheet. The panel head
 | **Deadline**             | Deadline with date and time to complete the handling of the worksheet.                        |
 | **Packed/Picked**        | Progress of packing or picking, in units out of the expected total.                           |
 
-![Worksheet details](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/envio/vtex-pick-and-pack/vtex-pick-and-pack-ordens-de-servico_4.png)
+![Worksheet details](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/shipping/vtex-pick-and-pack/vtex-pick-and-pack-worksheets_4.png)
 
 ### Adding tags
 
 Tags identify worksheets with common characteristics, such as the type of operation they relate to. To add a tag, click `+` in the details panel and select the desired tag. You can use the **Search tags** field to find a tag by name.
 
-> ℹ️ Available tags are added in the **Worksheet tags** field, on the [Settings](/docs/tutorials/vtex-pick-and-pack-settings) page.
+> ℹ️ Available tags are added in the **Worksheet tags** field, on the [Settings](/en/docs/tutorials/vtex-pick-and-pack-settings) page.
 
 ### Orders
 
@@ -122,13 +122,13 @@ The **Orders** tab lists the orders in the worksheet. To find an order, enter th
 - **SKU:** Identifier of the item on the platform.
 - **Categories:** Catalog categories the item is associated with.
 
-![Tab in the worksheet details modal](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/shipping/vtex-pick-and-pack/vtex-pick-and-pack-service-orders_5.png)
+![Tab in the worksheet details modal](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/shipping/vtex-pick-and-pack/vtex-pick-and-pack-worksheets_5.png)
 
 ### Approvals
 
 The **Approvals** tab displays requests from pickers that require admin authorization for item picking to continue.
 
-> ℹ️ The **Approvals** tab is only displayed when the **Enable approval flow** option is enabled on the [Settings](/docs/tutorials/vtex-pick-and-pack-settings#picking) page.
+> ℹ️ The **Approvals** tab is only displayed when the **Enable approval flow** option is enabled on the [Settings](/en/docs/tutorials/vtex-pick-and-pack-settings#picking) page.
 
 ## Managing worksheets
 
@@ -141,7 +141,7 @@ In the details panel, click the menu icon <i class="fas fa-ellipsis-v" aria-hidd
 
 ![Action menu of the details panel](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/shipping/vtex-pick-and-pack/vtex-pick-and-pack-worksheets_6.png)
 
-> ℹ️ The content of the picking list is defined on the [Settings](/docs/tutorials/vtex-pick-and-pack-settings) page, in the **Enable picking list** option.
+> ℹ️ The content of the picking list is defined on the [Settings](/en/docs/tutorials/vtex-pick-and-pack-settings) page, in the **Enable picking list** option.
 
 ### Adding notes
 
@@ -185,6 +185,6 @@ The **Inbox** organizes conversations with pickers by worksheet. The **Needs sup
 
 To reply to a picker, click the desired conversation and write the message. You can also upload files, locations, and audio messages.
 
-![Inbox screen with the list of conversations by worksheet](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/shipping/vtex-pick-and-pack/vtex-pick-and-pack-ordens-de-servico_7.png)
+![Inbox screen with the list of conversations by worksheet](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/shipping/vtex-pick-and-pack/vtex-pick-and-pack-worksheets_7.png)
 
 > ℹ️ The **Inbox** depends on the **Allow support chat** option, enabled on the [Settings](/en/docs/tutorials/vtex-pick-and-pack-settings) page.

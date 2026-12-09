@@ -3,7 +3,7 @@ title: 'Configurações da integração'
 id: 6EYEy1jRiAj465WOnhiczD
 status: PUBLISHED
 createdAt: 2019-11-18T13:39:42.709Z
-updatedAt: 2022-04-08T20:49:56.270Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2020-02-13T15:01:19.456Z
 firstPublishedAt: 2019-11-19T17:28:38.037Z
 contentType: trackArticle
@@ -63,7 +63,7 @@ _Ex: o preço de envio para todo o Brasil é R$ 20,00 enquanto que para a Argent
 
 _Ex: o preço de envio para Rio de Janeiro (região metropolitana) é de R$ 10,00, enquanto que para o Rio de Janeiro (interior) é de R$ 15,00._
 
-> ℹ️ OBS: o envio por região está disponível apenas para sellers que usam **Wish Express** [(saiba mais aqui).](https://merchantfaq.wish.com/hc/pt/articles/360018939394-Como-enviar-usando-o-Wish-Express-Brasil-) Para configurar a Wish Express, basta seguir [estes passos.](https://merchantfaq.wish.com/hc/pt/articles/232047747-Wish-Express-Fluxo-de-Inscri%C3%A7%C3%A3o)
+> ℹ️ O envio por região está disponível apenas para sellers que usam **Wish Express** [(saiba mais aqui).](https://merchantfaq.wish.com/hc/pt/articles/360018939394-Como-enviar-usando-o-Wish-Express-Brasil-) Para configurar a Wish Express, basta seguir [estes passos.](https://merchantfaq.wish.com/hc/pt/articles/232047747-Wish-Express-Fluxo-de-Inscri%C3%A7%C3%A3o)
   
 Indique no setup se você usará Wish Express. Caso não use, pode pular para o passo seguinte.
 
@@ -76,13 +76,13 @@ _Ex: a transportadora X possui em sua tabela de frete o preço de R$ 7,00 para S
 Para indicar qual transportadora da sua loja corresponde às [transportadoras aceitas pela Wish](https://merchant.wish.com/documentation/shippingproviders), será necessário realizar um de/para na configuração.
 
   1. Indique no primeiro seletor (_dropdown_) qual a transportadora na Wish;
-  2. Indique no segundo dropdown qual o [tipo de transportadora](/pt/tutorial/como-funciona-o-tipo-de-entrega) na VTEX corresponderá à transportadora selecionada no passo anterior;
+  2. Indique no segundo dropdown qual o [tipo de transportadora](/pt/docs/tutorials/como-funciona-o-tipo-de-envio) na VTEX corresponderá à transportadora selecionada no passo anterior;
 
   _Ex: Imagine que você usa o Correios (PAC) como transportadora e seu Tipo de Transportadora no painel logístico da VTEX se chama "Convencional". Então, você deve escrever no campo o nome "Convencional". Lembre-se que a palavra deve ser exatamente igual à cadastrada na logística._
 
   3. Clique no botão “Salvar” para concluir.
 
-> ℹ️ OBS: caso seja mapeada alguma transportadora não-certificada pela Wish, os pedidos não poderão ser rastreados e, consequentemente, **não haverá** repasse da comissão. Então é necessário ser bem cauteloso nesta etapa.
+> ℹ️ Caso seja mapeada alguma transportadora não-certificada pela Wish, os pedidos não poderão ser rastreados e, consequentemente, **não haverá** repasse da comissão. Então é necessário ser bem cauteloso nesta etapa.
 
 ## Taxa de divergência de preço
  
@@ -90,7 +90,7 @@ Qualquer pedido que possua uma diferença entre o preço de venda do _marketplac
 
 Neste campo deve ser colocado o valor (em percentual) de até quanto o valor do pedido pode ser divergente do valor original.
 
-_Ex: a taxa definida é de 10%. O valor original do pedido deveria ser de R$ 100,00, mas ele veio da Wish como R$ 109,00, então, considerando a taxa definida, o pedido será integrado. Porém, se o pedido tivesse vindo com R$ 150,00, então ele teria sido barrado e exibido na [aba de pedidos (dentro da seção de integrações no Admin)](/pt/docs/tutorials/verificando-integracao-no-bridge)._
+_Ex: a taxa definida é de 10%. O valor original do pedido deveria ser de R$ 100,00, mas ele veio da Wish como R$ 109,00, então, considerando a taxa definida, o pedido será integrado. Porém, se o pedido tivesse vindo com R$ 150,00, então ele teria sido barrado e exibido na [aba **Pedidos** da Central de sincronização](/pt/docs/tutorials/verificando-integracao-no-bridge)._
 
 ## Conversão de moeda
 
