@@ -3,7 +3,7 @@ title: 'Implementing the search in your store frontend'
 id: 9BRHYNfuS6bP4WG4pOmgb
 status: PUBLISHED
 createdAt: 2024-09-06T20:20:32.084Z
-updatedAt: 2024-09-06T20:26:56.567Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-09-06T20:26:56.567Z
 firstPublishedAt: 2024-09-06T20:26:56.567Z
 contentType: trackArticle

@@ -3,7 +3,7 @@ title: 'Intelligent Search - Información general'
 id: 3qgT47zY08biLP3d5os3DG
 status: PUBLISHED
 createdAt: 2020-03-05T14:47:05.068Z
-updatedAt: 2024-09-06T20:31:00.380Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-09-06T20:31:00.380Z
 firstPublishedAt: 2020-03-05T19:53:38.701Z
 contentType: trackArticle

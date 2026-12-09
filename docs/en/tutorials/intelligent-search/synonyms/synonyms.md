@@ -3,7 +3,7 @@ title: 'Synonyms'
 id: um0MRK7KMbE4RZEEbblFJ
 status: PUBLISHED
 createdAt: 2024-08-14T18:10:16.284Z
-updatedAt: 2024-10-29T19:41:49.081Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-10-29T19:41:49.081Z
 firstPublishedAt: 2024-08-14T18:12:53.564Z
 contentType: tutorial

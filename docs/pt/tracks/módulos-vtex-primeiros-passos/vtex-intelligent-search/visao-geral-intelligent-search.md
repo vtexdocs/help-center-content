@@ -31,5 +31,7 @@ Antes de começar a utilizar o Intelligent Search, confira se sua loja atende ao
 
   > ℹ️ O requisito acima não se aplica a cenários de implementação headless, em que a tecnologia de frontend não é oferecida pela VTEX. Nesses casos, as impressões e cliques de busca precisam ser rastreados manualmente usando o Activity Flow. Para detalhes de implementação, consulte [Tracking search analytics events in headless web stores](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-headless-web-stores) e [Tracking search analytics events in mobile apps](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-mobile-apps).
 
+  > ℹ️ A nova página de [Analytics](https://help.vtex.com/pt/docs/tutorials/analytics-da-busca) não é ativada automaticamente. Para ativá-la, abra um ticket com o [VTEX Support](https://help.vtex.com/pt/support). Os eventos rastreados via Activity Flow aparecem apenas nessa página.
+
 * A loja deve ter [produtos e SKUs cadastrados no Catálogo](/pt/docs/tracks/cadastrar-produto) e ativos.
 

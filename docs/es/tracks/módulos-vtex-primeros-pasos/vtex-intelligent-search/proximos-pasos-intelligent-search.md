@@ -3,7 +3,7 @@ title: 'Próximos pasos'
 id: 70STcbJCGfgNlBQbhp6y7o
 status: PUBLISHED
 createdAt: 2024-09-06T20:27:17.630Z
-updatedAt: 2024-09-06T20:34:12.359Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-09-06T20:34:12.359Z
 firstPublishedAt: 2024-09-06T20:29:24.695Z
 contentType: trackArticle
