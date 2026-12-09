@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Last Mile available for stores without VTEX Pick and Pack",
+                    "es": "Last Mile disponible para tiendas sin VTEX Pick and Pack",
+                    "pt": "Last Mile disponível para lojas sem VTEX Pick and Pack"
+                  },
+                  "slug": {
+                    "en": "2026-12-21-last-mile-available-for-stores-without-vtex-pick-and-pack",
+                    "es": "2026-12-21-last-mile-disponible-para-tiendas-sin-vtex-pick-and-pack",
+                    "pt": "2026-12-21-last-mile-disponivel-para-lojas-sem-vtex-pick-and-pack"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Muse, the Meta agent, in VTEX stores",
                     "es": "Muse, el agente de Meta, en tiendas VTEX",
                     "pt": "Muse, agente da Meta, nas lojas VTEX "
@@ -77,37 +92,6 @@
                     "en": "2026-12-01-indeva-lista-da-vez-app-deprecation",
                     "es": "2026-12-01-descontinuacion-de-la-aplicacion-indeva-lista-da-vez",
                     "pt": "2026-12-01-descontinuacao-do-aplicativo-indeva-lista-da-vez"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                }
-              ]
-            },
-            {
-              "name": {
-                "en": "Dezembro",
-                "es": "Dezembro",
-                "pt": "Dezembro"
-              },
-              "slug": {
-                "en": "dezembro",
-                "es": "dezembro",
-                "pt": "2026-dezembro"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "Last Mile disponível para lojas sem VTEX Pick and Pack",
-                    "es": "Last Mile disponível para lojas sem VTEX Pick and Pack",
-                    "pt": "Last Mile disponível para lojas sem VTEX Pick and Pack"
-                  },
-                  "slug": {
-                    "en": "",
-                    "es": "",
-                    "pt": "2026-12-04-last-mile-disponivel-para-lojas-sem-vtex-pick-and-pack"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -43060,13 +43044,13 @@
             {
               "name": {
                 "en": "Offers Management sku's interactions are not stable",
-                "es": "Ofertas Las interacciones de sku's de gestión no son estables",
-                "pt": "As interações do Sku de Gestão de Ofertas não são estáveis"
+                "es": "Las interacciones de los SKU de Gestión de Ofertas no son estables.",
+                "pt": "As interações entre os SKUs de gerenciamento de ofertas não são estáveis."
               },
               "slug": {
-                "en": "offers-management-sku-status-is-not-reliable-in-vtexvtex-integrations",
-                "es": "el-estado-de-la-sku-de-gestion-de-ofertas-no-es-fiable-en-las-integraciones-vtexvtex",
-                "pt": "o-status-do-sku-de-gerenciamento-de-ofertas-nao-e-confiavel-nas-integracoes-vtexvtex"
+                "en": "offers-management-skus-interactions-are-not-stable",
+                "es": "las-interacciones-de-los-sku-de-gestion-de-ofertas-no-son-estables",
+                "pt": "as-interacoes-entre-os-skus-de-gerenciamento-de-ofertas-nao-sao-estaveis"
               },
               "origin": "",
               "type": "markdown",
@@ -47396,6 +47380,21 @@
             },
             {
               "name": {
+                "en": "Installments Options persistence after items removal even with cart value 0",
+                "es": "Las opciones de pago a plazos se mantienen después de eliminar artículos, incluso con un valor de carrito de 0.",
+                "pt": "As opções de parcelamento permanecem válidas mesmo após a remoção de itens, mesmo com o valor do carrinho zerado."
+              },
+              "slug": {
+                "en": "installments-options-persistence-after-items-removal-even-with-cart-value-0",
+                "es": "las-opciones-de-pago-a-plazos-se-mantienen-despues-de-eliminar-articulos-incluso-con-un-valor-de-carrito-de-0",
+                "pt": "as-opcoes-de-parcelamento-permanecem-validas-mesmo-apos-a-remocao-de-itens-mesmo-com-o-valor-do-carrinho-zerado"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Pickup point options in the checkout shows even inactive or invalid options",
                 "es": "Las opciones del punto de recogida en la caja muestran incluso las opciones inactivas o no válidas",
                 "pt": "As opções de pontos de retirada na caixa mostram até mesmo opções inativas ou inválidas"
@@ -48934,6 +48933,21 @@
                 "en": "buyer-unintentionally-purchases-from-two-different-pickup-points",
                 "es": "el-comprador-realiza-compras-involuntariamente-en-dos-puntos-de-recogida-diferentes",
                 "pt": "o-comprador-sem-intencao-efetua-compras-em-dois-pontos-de-coleta-diferentes"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Loyalty credit includes only one cumulative reward value promotion (values overwritten, not summed)",
+                "es": "El crédito de fidelidad incluye solo una promoción de valor de recompensa acumulativo (los valores se sobrescriben, no se suman).",
+                "pt": "O crédito de fidelidade inclui apenas uma promoção de recompensa cumulativa (os valores são sobrescritos, não somados)."
+              },
+              "slug": {
+                "en": "loyalty-credit-includes-only-one-cumulative-reward-value-promotion-values-overwritten-not-summed",
+                "es": "el-credito-de-fidelidad-incluye-solo-una-promocion-de-valor-de-recompensa-acumulativo-los-valores-se-sobrescriben-no-se-suman",
+                "pt": "o-credito-de-fidelidade-inclui-apenas-uma-promocao-de-recompensa-cumulativa-os-valores-sao-sobrescritos-nao-somados"
               },
               "origin": "",
               "type": "markdown",
@@ -64528,6 +64542,21 @@
             },
             {
               "name": {
+                "en": "Payment back to Authorizing after authorization timeout",
+                "es": "Reembolso a Authorizing después de que expire el tiempo de autorización.",
+                "pt": "Pagamento devolvido após o tempo limite de autorização."
+              },
+              "slug": {
+                "en": "payment-back-to-authorizing-after-authorization-timeout",
+                "es": "reembolso-a-authorizing-despues-de-que-expire-el-tiempo-de-autorizacion",
+                "pt": "pagamento-devolvido-apos-o-tempo-limite-de-autorizacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "NULL payment when converting Payment Rules during the transaction creation process",
                 "es": "Pago «NULL» al convertir las reglas de pago durante el proceso de creación de la transacción",
                 "pt": "Pagamento NULL ao converter regras de pagamento durante o processo de criação da transação"
@@ -65511,6 +65540,21 @@
                 "en": "transactions-stuck-in-pending-authorization-after-approval",
                 "es": "transacciones-bloqueadas-en-autorizacion-pendiente-tras-su-aprobacion",
                 "pt": "transacoes-retidas-em-autorizacao-pendente-apos-aprovacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Negative split amount after partial cancellation in multi-card payments",
+                "es": "Importe dividido negativo tras cancelación parcial en pagos con varias tarjetas",
+                "pt": "Valor negativo dividido após cancelamento parcial em pagamentos com vários cartões."
+              },
+              "slug": {
+                "en": "negative-split-amount-after-partial-cancellation-in-multicard-payments",
+                "es": "importe-dividido-negativo-tras-cancelacion-parcial-en-pagos-con-varias-tarjetas",
+                "pt": "valor-negativo-dividido-apos-cancelamento-parcial-em-pagamentos-com-varios-cartoes"
               },
               "origin": "",
               "type": "markdown",
