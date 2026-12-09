@@ -8,9 +8,7 @@ slugEN: cms-overview
 locale: en
 ---
 
-<div style="background-color:#EBF5FB; border-left: 2px solid #3498DB; border-top-left-radius: 2px; border-bottom-left-radius: 2px; padding: 15px; margin-bottom: 10px">
- The CMS is available for FastStore stores from v3 and above, and Headless Stores. If your store uses FastStore v1 or v2, refer to <a href="/en/docs/tutorials/headless-cms-overview">Headless CMS (Legacy)</a>.
-</div>
+> ⚠️ The CMS is available for FastStore stores from v3 and above, and Headless Stores. If your store uses FastStore v1 or v2, refer to [Headless CMS (Legacy)](/en/docs/tutorials/headless-cms-overview)
 
 The Content Management System (CMS) provides merchants with the flexibility and control needed to manage and structure their storefront content independently. It allows business teams and content editors to create multiple versions of content, collaborate on details, review for quality, and schedule publishing. To access the CMS, open the VTEX Admin and go to **Storefront > Content > Content**.
 
@@ -34,6 +32,7 @@ After completing these requirements, follow these steps to start working with th
 2. **Create a branch and edit content.** Work in an isolated branch, preview your changes, and merge them into `main` now or on a scheduled date. Learn more in [Versions and branches](/en/docs/tutorials/managing-versions-and-branches) and [Collaboration workflows](/en/docs/tutorials/collaboration-workflows).
 3. **Restore earlier work if needed.** See [Version history](/en/docs/tutorials/cms-version-history).
 4. **Translate your content.** Set up locales and fallback behavior. Learn more in [Configuring locales](/en/docs/tutorials/configuring-locales), [Localizing content](/en/docs/tutorials/localizing-content), and [Understanding locale fallback rules](/en/docs/tutorials/understanding-locale-fallback-rules).
+5. **Reuse content.** Add references to manage shared content in one place. Learn more in [Reusing content with references](/en/docs/tutorials/reusing-content-with-references). To reuse content from another store or account, see [Sharing referenced content across stores and accounts](/en/docs/tutorials/sharing-referenced-content-across-stores-and-accounts).
 
 > ℹ️ Developers can find the technical side of the CMS, such as environment setup and schema declarations, in the [Developer Portal](https://developers.vtex.com/docs/guides/getting-started-with-cms).
 
