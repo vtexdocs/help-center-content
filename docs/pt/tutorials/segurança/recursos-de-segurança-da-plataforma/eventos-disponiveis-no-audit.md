@@ -84,9 +84,20 @@ Confira a seguir a lista dos possíveis eventos disponíveis no [Audit](/pt/docs
 |---|---|---|
 | Carrier Create | Criação de transportadora. | ID da transportadora. |
 | Carrier Update | Atualização de transportadora. | ID da transportadora. |
+| Carrier Delete | Exclusão de transportadora. | ID da transportadora. |
+| Carrier Activate | Ativação de transportadora. | ID da transportadora. |
+| Carrier Deactivate | Desativação de transportadora. | ID da transportadora. |
 | Dock Create | Criação de doca. | ID da doca. |
 | Dock Update | Atualização de doca. | ID da doca. |
+| Dock Delete | Exclusão de doca. | ID da doca. |
+| Dock Activate | Ativação de doca. | ID da doca. |
+| Dock Deactivate | Desativação de doca. | ID da doca. |
+| Warehouse Create | Criação de estoque. | ID do estoque. |
 | Warehouse Update | Atualização de estoque. | ID do estoque. |
+| Warehouse Delete | Exclusão de estoque. | ID do estoque. |
+| warehouse deactivate | Desativação de estoque. | ID do estoque. |
+| Warehouse Activate | Ativação de estoque. | ID do estoque. |
+| Warehouse Deactivate | Desativação de estoque. | ID do estoque. |
 | warehouse deactivate | Desativação de estoque. | ID do estoque. |
 | Pickup Point Save | Criação ou alteração de ponto de retirada. | ID do ponto de retirada. |
 | UPDATE-ITEM-AVAILABILITY | Edição de disponibilidade de um item. | Quantidade anterior e nova do item, ID do SKU e ID do estoque. Exemplo: `The quantity of 17_andreia-estoque-sp was updated from 30.0 to 200.0.` |
@@ -96,6 +107,9 @@ Confira a seguir a lista dos possíveis eventos disponíveis no [Audit](/pt/docs
 | Carrier New Freight Values | Edição de planilha de frete. | ID da política de envio. |
 | Holiday Update | Edição de feriado. | ID do feriado. |
 | Polygon Create | Criação de polígono. | ID do polígono. |
+| Polygon Delete | Exclusão de polígono. | ID do polígono. |
+| Polygon Activate | Ativação de polígono. | ID do polígono. |
+| Polygon Deactivate | Desativação de polígono. | ID do polígono. |
 | Holiday Create | Criação de feriado. | ID do feriado. |
 | Holiday Delete | Exclusão de feriado. | ID do feriado. |
 | Reservation Create | Criação de reserva de SKU. | Quantidade do item, ID do SKU e ID do estoque. Exemplo: `A quantity of 1.0 from 1_1_1 was reserved.` |
