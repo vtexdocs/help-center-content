@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Bid Monitor now GA and available for Network campaigns in VTEX Ads",
+                    "es": "Bid Monitor en GA y disponible para campañas Network en VTEX Ads",
+                    "pt": "Bid Monitor em GA e disponível para campanhas Network no VTEX Ads"
+                  },
+                  "slug": {
+                    "en": "2026-12-14-bid-monitor-now-ga-and-available-for-network-campaigns-in-vtex-ads",
+                    "es": "2026-12-14-bid-monitor-en-ga-y-disponible-para-campanas-network-en-vtex-ads",
+                    "pt": "2026-12-14-bid-monitor-em-ga-e-disponivel-para-campanhas-network-no-vtex-ads"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Sync Center: new experience for integration logs",
                     "es": "Centro de sincronización: nueva experiencia para los logs de integración",
                     "pt": "Central de sincronização: nova experiência para os logs de integração"
