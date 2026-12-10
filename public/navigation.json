@@ -23858,6 +23858,21 @@
                         },
                         {
                           "name": {
+                            "en": "Migrating offers to the Product Family model on Mercado Libre",
+                            "es": "Migrar anuncios al modelo de Familia de Productos en Mercado Libre",
+                            "pt": "Migrar anúncios para o modelo de Família de Produtos no Mercado Livre"
+                          },
+                          "slug": {
+                            "en": "migrating-offers-to-product-family-model-mercado-libre",
+                            "es": "migrar-anuncios-al-modelo-de-familia-de-productos-mercado-libre",
+                            "pt": "migrar-anuncios-para-familia-de-produtos-mercado-livre"
+                          },
+                          "origin": "",
+                          "type": "markdown",
+                          "children": []
+                        },
+                        {
+                          "name": {
                             "en": "Refurbished products on Mercado Libre",
                             "es": "Productos reacondicionados en Mercado Libre",
                             "pt": "Produtos recondicionados no Mercado Livre"
