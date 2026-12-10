@@ -34193,6 +34193,37 @@
               "children": [
                 {
                   "name": {
+                    "en": "Detalhes da organização",
+                    "es": "Detalhes da organização",
+                    "pt": "Detalhes da organização"
+                  },
+                  "slug": {
+                    "en": "detalhes-da-organizacao",
+                    "es": "detalhes-da-organizacao",
+                    "pt": "detalhes-da-organização-subcategoria"
+                  },
+                  "origin": "",
+                  "type": "category",
+                  "children": [
+                    {
+                      "name": {
+                        "en": "Custom fields when adding an organization (B2B Suite)",
+                        "es": "Campos personalizados en el registro de organizaciones (B2B Suite)",
+                        "pt": "Campos personalizados no cadastro de organização (B2B Suite)"
+                      },
+                      "slug": {
+                        "en": "custom-fields-when-adding-an-organization",
+                        "es": "campos-personalizados-en-el-registro-de-organizaciones",
+                        "pt": "campos-personalizados-no-cadastro-de-organizacao"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": {
                     "en": "B2B Organizations",
                     "es": "Organizaciones B2B",
                     "pt": "Organizações B2B"
@@ -34306,21 +34337,6 @@
                         "en": "b2b-sales-channels-overview",
                         "es": "vista-general-de-las-politicas-comerciales-en-b2b",
                         "pt": "visao-geral-da-politica-comercial-no-b2b"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Custom fields when adding an organization (B2B Suite)",
-                        "es": "Campos personalizados en el registro de organizaciones (B2B Suite)",
-                        "pt": "Campos personalizados no cadastro de organização (B2B Suite)"
-                      },
-                      "slug": {
-                        "en": "custom-fields-when-adding-an-organization",
-                        "es": "campos-personalizados-en-el-registro-de-organizaciones",
-                        "pt": "campos-personalizados-no-cadastro-de-organizacao"
                       },
                       "origin": "",
                       "type": "markdown",
