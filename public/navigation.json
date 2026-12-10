@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Pickup points: Maximum radius extended to 1,000 km",
+                    "es": "Puntos de recogida: radio máximo ampliado a 1000 km",
+                    "pt": "Pontos de retirada: Raio máximo ampliado para 1.000 km"
+                  },
+                  "slug": {
+                    "en": "2026-12-10-maximum-pickup-point-radius-extended-to-1000-km",
+                    "es": "2026-12-10-puntos-de-recogida-radio-maximo-ampliado-a-1000-km",
+                    "pt": "2026-12-10-raio-maximo-de-pontos-de-retirada-ampliado-para-1000-km"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Sync Center: new experience for integration logs",
                     "es": "Centro de sincronización: nueva experiencia para los logs de integración",
                     "pt": "Central de sincronização: nova experiência para os logs de integração"
