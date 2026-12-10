@@ -42698,6 +42698,36 @@
             },
             {
               "name": {
+                "en": "Changing an attachment name won't update it",
+                "es": "Cambiar el nombre de un archivo adjunto no lo actualizará.",
+                "pt": "Alterar o nome de um anexo não o atualizará."
+              },
+              "slug": {
+                "en": "changing-an-attachment-name-wont-update-it",
+                "es": "cambiar-el-nombre-de-un-archivo-adjunto-no-lo-actualizara",
+                "pt": "alterar-o-nome-de-um-anexo-nao-o-atualizara"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Attachments linked to many SKUs can fail due to timeouts",
+                "es": "Los archivos adjuntos vinculados a múltiples SKU pueden fallar debido a tiempos de espera agotados.",
+                "pt": "Anexos vinculados a muitos SKUs podem falhar devido a tempos limite."
+              },
+              "slug": {
+                "en": "attachments-linked-to-many-skus-can-fail-due-to-timeouts",
+                "es": "los-archivos-adjuntos-vinculados-a-multiples-sku-pueden-fallar-debido-a-tiempos-de-espera-agotados",
+                "pt": "anexos-vinculados-a-muitos-skus-podem-falhar-devido-a-tempos-limite"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Exporting SKU images for accounts starting with 'h','t' or 'p' get this character cut in the \"Image URL\" rows.",
                 "es": "Al exportar imágenes de SKU para cuentas que empiezan por «h», «t» o «p», este carácter aparece truncado en las filas de «URL de la imagen».",
                 "pt": "Ao exportar imagens de SKUs para contas que começam com \"h\", \"t\" ou \"p\", esse caractere é cortado nas linhas \"URL da imagem\"."
@@ -42909,13 +42939,13 @@
             {
               "name": {
                 "en": "Offers Management sku's interactions are not stable",
-                "es": "Ofertas Las interacciones de sku's de gestión no son estables",
-                "pt": "As interações do Sku de Gestão de Ofertas não são estáveis"
+                "es": "Las interacciones de los SKU de Gestión de Ofertas no son estables.",
+                "pt": "As interações entre os SKUs de gerenciamento de ofertas não são estáveis."
               },
               "slug": {
-                "en": "offers-management-sku-status-is-not-reliable-in-vtexvtex-integrations",
-                "es": "el-estado-de-la-sku-de-gestion-de-ofertas-no-es-fiable-en-las-integraciones-vtexvtex",
-                "pt": "o-status-do-sku-de-gerenciamento-de-ofertas-nao-e-confiavel-nas-integracoes-vtexvtex"
+                "en": "offers-management-skus-interactions-are-not-stable",
+                "es": "las-interacciones-de-los-sku-de-gestion-de-ofertas-no-son-estables",
+                "pt": "as-interacoes-entre-os-skus-de-gerenciamento-de-ofertas-nao-sao-estaveis"
               },
               "origin": "",
               "type": "markdown",
@@ -44963,14 +44993,14 @@
             },
             {
               "name": {
-                "en": "Products can enter inactive state despite all skus being inactive",
-                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén inactivos.",
-                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam inativos."
+                "en": "Products can enter inactive state despite all skus being active",
+                "es": "Los productos pueden entrar en estado inactivo a pesar de que todos los SKU estén activos.",
+                "pt": "Os produtos podem entrar em estado inativo mesmo que todos os SKUs estejam ativos."
               },
               "slug": {
-                "en": "products-can-enter-inactive-state-despite-all-skus-being-inactive",
-                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-inactivos",
-                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-inativos"
+                "en": "products-can-enter-inactive-state-despite-all-skus-being-active",
+                "es": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-activos",
+                "pt": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-ativos"
               },
               "origin": "",
               "type": "markdown",
@@ -47245,14 +47275,14 @@
             },
             {
               "name": {
-                "en": "Pickup point options in the checkout shows even inactive or invalid options",
-                "es": "Las opciones del punto de recogida en la caja muestran incluso las opciones inactivas o no válidas",
-                "pt": "As opções de pontos de retirada na caixa mostram até mesmo opções inativas ou inválidas"
+                "en": "Installments Options persistence after items removal even with cart value 0",
+                "es": "Las opciones de pago a plazos se mantienen después de eliminar artículos, incluso con un valor de carrito de 0.",
+                "pt": "As opções de parcelamento permanecem válidas mesmo após a remoção de itens, mesmo com o valor do carrinho zerado."
               },
               "slug": {
-                "en": "pickup-point-options-in-the-checkout-shows-even-inactive-or-invalid-options",
-                "es": "las-opciones-del-punto-de-recogida-en-la-caja-muestran-incluso-las-opciones-inactivas-o-no-validas",
-                "pt": "as-opcoes-de-pontos-de-retirada-na-caixa-mostram-ate-mesmo-opcoes-inativas-ou-invalidas"
+                "en": "installments-options-persistence-after-items-removal-even-with-cart-value-0",
+                "es": "las-opciones-de-pago-a-plazos-se-mantienen-despues-de-eliminar-articulos-incluso-con-un-valor-de-carrito-de-0",
+                "pt": "as-opcoes-de-parcelamento-permanecem-validas-mesmo-apos-a-remocao-de-itens-mesmo-com-o-valor-do-carrinho-zerado"
               },
               "origin": "",
               "type": "markdown",
@@ -47966,13 +47996,13 @@
             {
               "name": {
                 "en": "Inconsistency in the quantity of items with assembly options in the cart",
-                "es": "Inconsistencia en la cantidad de ítems con Assembly options en el carrito",
-                "pt": "Inconsistência na quantidade de itens com Assembly options no carrinho"
+                "es": "Incoherencia en la cantidad de artículos con opciones de montaje en el carrito",
+                "pt": "Inconsistência na quantidade de itens com opções de montagem no carrinho"
               },
               "slug": {
                 "en": "inconsistency-in-the-quantity-of-items-with-assembly-options-in-the-cart",
-                "es": "inconsistencia-en-la-cantidad-de-items-con-assembly-options-en-el-carrito",
-                "pt": "inconsistencia-na-quantidade-de-itens-com-assembly-options-no-carrinho"
+                "es": "incoherencia-en-la-cantidad-de-articulos-con-opciones-de-montaje-en-el-carrito",
+                "pt": "inconsistencia-na-quantidade-de-itens-com-opcoes-de-montagem-no-carrinho"
               },
               "origin": "",
               "type": "markdown",
@@ -48333,6 +48363,21 @@
                 "en": "alert-freight-value-has-changed-appears-even-when-the-value-remains-the-same",
                 "es": "la-alerta-el-valor-del-flete-ha-cambiado-aparece-incluso-cuando-el-valor-permanece-igual",
                 "pt": "o-alerta-o-valor-do-frete-foi-alterado-aparece-mesmo-quando-o-valor-permanece-o-mesmo"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Benefit with restricted number of installments displays discount in other installments in the combo box",
+                "es": "La ventaja de un número limitado de cuotas muestra el descuento en las demás cuotas en el cuadro combinado",
+                "pt": "O benefício com número limitado de parcelas exibe o desconto nas demais parcelas na caixa de combinação"
+              },
+              "slug": {
+                "en": "benefit-with-restricted-number-of-installments-displays-discount-in-other-installments-in-the-combo-box",
+                "es": "la-ventaja-de-un-numero-limitado-de-cuotas-muestra-el-descuento-en-las-demas-cuotas-en-el-cuadro-combinado",
+                "pt": "o-beneficio-com-numero-limitado-de-parcelas-exibe-o-desconto-nas-demais-parcelas-na-caixa-de-combinacao"
               },
               "origin": "",
               "type": "markdown",
@@ -48783,6 +48828,21 @@
                 "en": "buyer-unintentionally-purchases-from-two-different-pickup-points",
                 "es": "el-comprador-realiza-compras-involuntariamente-en-dos-puntos-de-recogida-diferentes",
                 "pt": "o-comprador-sem-intencao-efetua-compras-em-dois-pontos-de-coleta-diferentes"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Loyalty credit includes only one cumulative reward value promotion (values overwritten, not summed)",
+                "es": "El crédito de fidelidad incluye solo una promoción de valor de recompensa acumulativo (los valores se sobrescriben, no se suman).",
+                "pt": "O crédito de fidelidade inclui apenas uma promoção de recompensa cumulativa (os valores são sobrescritos, não somados)."
+              },
+              "slug": {
+                "en": "loyalty-credit-includes-only-one-cumulative-reward-value-promotion-values-overwritten-not-summed",
+                "es": "el-credito-de-fidelidad-incluye-solo-una-promocion-de-valor-de-recompensa-acumulativo-los-valores-se-sobrescriben-no-se-suman",
+                "pt": "o-credito-de-fidelidade-inclui-apenas-uma-promocao-de-recompensa-cumulativa-os-valores-sao-sobrescritos-nao-somados"
               },
               "origin": "",
               "type": "markdown",
@@ -49848,21 +49908,6 @@
                 "en": "problems-adding-items-to-cart-in-io-that-have-attachments",
                 "es": "problemas-para-anadir-articulos-al-carrito-en-io-que-tienen-adjuntos",
                 "pt": "problemas-em-adicionar-itens-com-tem-anexos-ao-carrinho-do-io"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Benefit with restricted number of installments displays discount in other installments in the combo box",
-                "es": "Promoción con restricción de número de parcelas muestra descuento en otras parcelas en el combo box",
-                "pt": "Promoção com restrição de número de parcelas exibe desconto em demais parcelas no combo de seleção"
-              },
-              "slug": {
-                "en": "benefit-with-restricted-number-of-installments-displays-discount-in-other-installments-in-the-combo-box",
-                "es": "promocion-con-restriccion-de-numero-de-parcelas-muestra-descuento-en-otras-parcelas-en-el-combo-box",
-                "pt": "promocao-com-restricao-de-numero-de-parcelas-exibe-desconto-em-demais-parcelas-no-combo-de-selecao"
               },
               "origin": "",
               "type": "markdown",
@@ -54977,6 +55022,21 @@
             },
             {
               "name": {
+                "en": "Search result \"fetchMore\" skips products on the first page when \"maxItemsPerPage\" is greater than initial item limit",
+                "es": "El resultado de búsqueda \"fetchMore\" omite los productos de la primera página cuando \"maxItemsPerPage\" es mayor que el límite inicial de elementos.",
+                "pt": "O resultado da pesquisa \"fetchMore\" ignora produtos na primeira página quando \"maxItemsPerPage\" é maior que o limite inicial de itens."
+              },
+              "slug": {
+                "en": "search-result-fetchmore-skips-products-on-the-first-page-when-maxitemsperpage-is-greater-than-initial-item-limit",
+                "es": "el-resultado-de-busqueda-fetchmore-omite-los-productos-de-la-primera-pagina-cuando-maxitemsperpage-es-mayor-que-el-limite-inicial-de-elementos",
+                "pt": "o-resultado-da-pesquisa-fetchmore-ignora-produtos-na-primeira-pagina-quando-maxitemsperpage-e-maior-que-o-limite-inicial-de-itens"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Search result may not display the facet sellerName on multilanguage stores in additional locales",
                 "es": "Es posible que el resultado de la búsqueda no muestre la faceta sellerName en tiendas multilingües en otras configuraciones regionales.",
                 "pt": "O resultado da pesquisa pode não exibir a faceta sellerName em lojas multilíngues em locais adicionais"
@@ -55864,6 +55924,21 @@
             },
             {
               "name": {
+                "en": "Pickup point options in the checkout shows even inactive or invalid options",
+                "es": "Las opciones de punto de recogida en el proceso de pago muestran incluso opciones inactivas o no válidas.",
+                "pt": "As opções de ponto de coleta no checkout mostram até mesmo opções inativas ou inválidas."
+              },
+              "slug": {
+                "en": "pickup-point-options-in-the-checkout-shows-even-inactive-or-invalid-options",
+                "es": "las-opciones-de-punto-de-recogida-en-el-proceso-de-pago-muestran-incluso-opciones-inactivas-o-no-validas",
+                "pt": "as-opcoes-de-ponto-de-coleta-no-checkout-mostram-ate-mesmo-opcoes-inativas-ou-invalidas"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Pickup point tags continue to be displayed in the shipping policy after deletion.",
                 "es": "Las etiquetas de punto de recogida se siguen mostrando en la política de envíos tras la eliminación.",
                 "pt": "As tags de ponto de coleta continuam a ser exibidas na política de remessa após a exclusão."
@@ -56328,21 +56403,6 @@
           "origin": "",
           "type": "category",
           "children": [
-            {
-              "name": {
-                "en": "Price range disregards sales policy",
-                "es": "El rango de precios no tiene en cuenta la política de ventas",
-                "pt": "A faixa de preço não leva em conta a política de vendas"
-              },
-              "slug": {
-                "en": "price-range-disregards-sales-policy",
-                "es": "el-rango-de-precios-no-tiene-en-cuenta-la-politica-de-ventas",
-                "pt": "a-faixa-de-preco-nao-leva-em-conta-a-politica-de-vendas"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
             {
               "name": {
                 "en": "Ordering of product fields and SKUs is not saved",
@@ -57710,21 +57770,6 @@
             },
             {
               "name": {
-                "en": "When a component of the kit look is out of stock, the kit is shown as sold out on searching",
-                "es": "Cuando un componente del conjunto está agotado, el conjunto aparece como «agotado» en los resultados de búsqueda",
-                "pt": "Quando um item do conjunto está em falta, o conjunto aparece como esgotado na pesquisa"
-              },
-              "slug": {
-                "en": "when-a-component-of-the-kit-look-is-out-of-stock-the-kit-is-shown-as-sold-out-on-searching",
-                "es": "cuando-un-componente-del-conjunto-esta-agotado-el-conjunto-aparece-como-agotado-en-los-resultados-de-busqueda",
-                "pt": "quando-um-item-do-conjunto-esta-em-falta-o-conjunto-aparece-como-esgotado-na-pesquisa"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
                 "en": "When a schedule price expires, the fixed price is not reenabled",
                 "es": "Cuando un precio agendado vence, no reactiva el precio fijo",
                 "pt": "Quando um preço agendado é atingido, não reativa o preço fixo"
@@ -58845,21 +58890,6 @@
                 "en": "form-ordering-does-not-insert-field-in-indexer",
                 "es": "ordenacion-de-formulario-no-coloca-campo-en-el-indizador",
                 "pt": "ordenacao-de-formulario-nao-coloca-campo-no-indexador"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Problems with triggers that contain attachments",
-                "es": "Problemas con los disparadores que contienen archivos adjuntos",
-                "pt": "Problemas com gatilhos que contêm anexos"
-              },
-              "slug": {
-                "en": "problems-with-triggers-that-contain-attachments",
-                "es": "problemas-con-los-disparadores-que-contienen-archivos-adjuntos",
-                "pt": "problemas-com-gatilhos-que-contem-anexos"
               },
               "origin": "",
               "type": "markdown",
@@ -60804,14 +60834,14 @@
             },
             {
               "name": {
-                "en": "Orders stuck in “Verifying Invoice”",
-                "es": "Pedidos atascados en “Verificando factura”",
-                "pt": "Pedidos presos em “Verificando fatura”"
+                "en": "Orders stuck in “Verifying Invoice” or \"Cancel\" and Seller Invoiced",
+                "es": "Pedidos atascados en “Verificando factura” o “Cancelar” y facturado por el vendedor",
+                "pt": "Pedidos presos em “Verificando fatura” ou “Cancelar” e o vendedor já foi faturado."
               },
               "slug": {
-                "en": "orders-stuck-in-verifying-invoice",
-                "es": "pedidos-atascados-en-verificando-factura",
-                "pt": "pedidos-presos-em-verificando-fatura"
+                "en": "orders-stuck-in-verifying-invoice-or-cancel-and-seller-invoiced",
+                "es": "pedidos-atascados-en-verificando-factura-o-cancelar-y-facturado-por-el-vendedor",
+                "pt": "pedidos-presos-em-verificando-fatura-ou-cancelar-e-o-vendedor-ja-foi-faturado"
               },
               "origin": "",
               "type": "markdown",
@@ -62255,6 +62285,21 @@
                 "en": "payment-cancellation-delayed-over-one-hour-after-antifraud-rejection-in-native-split-transactions",
                 "es": "la-cancelacion-del-pago-se-retraso-mas-de-una-hora-tras-el-rechazo-por-parte-del-sistema-antifraude-en-transacciones-divididas-nativas",
                 "pt": "cancelamento-de-pagamento-atrasado-em-mais-de-uma-hora-apos-rejeicao-antifraude-em-transacoes-nativas-divididas"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Partial cancellation not refunded after automatic capture",
+                "es": "Cancelación parcial no reembolsable tras captura automática",
+                "pt": "Cancelamentos parciais não são reembolsáveis ​​após a captura automática."
+              },
+              "slug": {
+                "en": "partial-cancellation-not-refunded-after-automatic-capture",
+                "es": "cancelacion-parcial-no-reembolsable-tras-captura-automatica",
+                "pt": "cancelamentos-parciais-nao-sao-reembolsaveis-apos-a-captura-automatica"
               },
               "origin": "",
               "type": "markdown",
@@ -64347,6 +64392,21 @@
             },
             {
               "name": {
+                "en": "Payment back to Authorizing after authorization timeout",
+                "es": "Reembolso a Authorizing después de que expire el tiempo de autorización.",
+                "pt": "Pagamento devolvido após o tempo limite de autorização."
+              },
+              "slug": {
+                "en": "payment-back-to-authorizing-after-authorization-timeout",
+                "es": "reembolso-a-authorizing-despues-de-que-expire-el-tiempo-de-autorizacion",
+                "pt": "pagamento-devolvido-apos-o-tempo-limite-de-autorizacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "NULL payment when converting Payment Rules during the transaction creation process",
                 "es": "Pago «NULL» al convertir las reglas de pago durante el proceso de creación de la transacción",
                 "pt": "Pagamento NULL ao converter regras de pagamento durante o processo de criação da transação"
@@ -64760,6 +64820,21 @@
                 "en": "incorrect-refund-for-purchases-with-3-payment-methods-one-of-them-being-gc",
                 "es": "reembolso-incorrecto-de-las-compras-con-3-metodos-de-pago-uno-de-ellos-es-gc",
                 "pt": "reembolso-incorreto-para-compras-com-3-metodos-de-pagamento-um-deles-e-gc"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Refunds of the same operation sent to the connector with the same requestId",
+                "es": "Reembolsos de la misma operación enviados al conector con el mismo requestId",
+                "pt": "Reembolsos da mesma operação enviados ao conector com o mesmo requestId"
+              },
+              "slug": {
+                "en": "refunds-of-the-same-operation-sent-to-the-connector-with-the-same-requestid",
+                "es": "reembolsos-de-la-misma-operacion-enviados-al-conector-con-el-mismo-requestid",
+                "pt": "reembolsos-da-mesma-operacao-enviados-ao-conector-com-o-mesmo-requestid"
               },
               "origin": "",
               "type": "markdown",
@@ -65322,6 +65397,21 @@
             },
             {
               "name": {
+                "en": "Negative split amount after partial cancellation in multi-card payments",
+                "es": "Importe dividido negativo tras cancelación parcial en pagos con varias tarjetas",
+                "pt": "Valor negativo dividido após cancelamento parcial em pagamentos com vários cartões."
+              },
+              "slug": {
+                "en": "negative-split-amount-after-partial-cancellation-in-multicard-payments",
+                "es": "importe-dividido-negativo-tras-cancelacion-parcial-en-pagos-con-varias-tarjetas",
+                "pt": "valor-negativo-dividido-apos-cancelamento-parcial-em-pagamentos-com-varios-cartoes"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Wrong values in recipients of a transaction split with partial cancellation.",
                 "es": "Valores erróneos en los destinatarios de una transacción dividida con cancelación parcial.",
                 "pt": "Valores errados nos destinatários de uma transação dividida com cancelamento parcial."
@@ -65768,6 +65858,21 @@
                 "en": "redirects-export-from-cms-url-builder-limted-to-65536-records",
                 "es": "la-exportacion-de-redireccionamientos-desde-el-generador-de-url-del-cms-esta-limitada-a-65-536-registros",
                 "pt": "a-exportacao-de-redirecionamentos-do-cms-url-builder-esta-limitada-a-65536-registros"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Price range disregards sales policy",
+                "es": "El rango de precios no tiene en cuenta la política de ventas",
+                "pt": "A faixa de preço não leva em conta a política de vendas"
+              },
+              "slug": {
+                "en": "price-range-disregards-sales-policy",
+                "es": "el-rango-de-precios-no-tiene-en-cuenta-la-politica-de-ventas",
+                "pt": "a-faixa-de-preco-nao-leva-em-conta-a-politica-de-vendas"
               },
               "origin": "",
               "type": "markdown",
@@ -66413,6 +66518,21 @@
                 "en": "boolean-videoaudio-html-properties-not-being-validated-on-legacy-cms",
                 "es": "las-propiedades-html-booleanas-de-videoaudio-no-se-validan-en-el-cms-heredado",
                 "pt": "propriedades-booleanas-de-videoaudio-html-nao-validadas-no-cms-legacy"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "When a component of the kit look is out of stock, the kit is shown as sold out on searching",
+                "es": "Cuando un componente del conjunto está agotado, el conjunto aparece como «agotado» en los resultados de búsqueda",
+                "pt": "Quando um item do conjunto está em falta, o conjunto aparece como esgotado na pesquisa"
+              },
+              "slug": {
+                "en": "when-a-component-of-the-kit-look-is-out-of-stock-the-kit-is-shown-as-sold-out-on-searching",
+                "es": "cuando-un-componente-del-conjunto-esta-agotado-el-conjunto-aparece-como-agotado-en-los-resultados-de-busqueda",
+                "pt": "quando-um-item-do-conjunto-esta-em-falta-o-conjunto-aparece-como-esgotado-na-pesquisa"
               },
               "origin": "",
               "type": "markdown",
@@ -68779,21 +68899,6 @@
             },
             {
               "name": {
-                "en": "Products in the 'product-list' that have an 'itemAttachment' duplicate when the quantity is increased",
-                "es": "Los productos de la 'product-list' que tienen un 'itemAttachment' se duplican al aumentar la cantidad",
-                "pt": "Produtos na 'product-list' que têm um 'itemAttachment' duplicado quando a quantidade é aumentada"
-              },
-              "slug": {
-                "en": "products-in-the-productlist-that-have-an-itemattachment-duplicate-when-the-quantity-is-increased",
-                "es": "los-productos-de-la-productlist-que-tienen-un-itemattachment-se-duplican-al-aumentar-la-cantidad",
-                "pt": "produtos-na-productlist-que-tem-um-itemattachment-duplicado-quando-a-quantidade-e-aumentada"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
                 "en": "Incorrect apportionment of kit value when discount is applied",
                 "es": "Rateo incorrecto del valor del kit cuando se aplica un descuento",
                 "pt": "Rateio incorreto do valor do kit quando desconto é aplicado"
@@ -69298,6 +69403,21 @@
                 "en": "pickup-points-not-indexed-in-master-data",
                 "es": "puntos-de-recogida-no-indexados-en-los-datos-maestros",
                 "pt": "pontos-de-coleta-nao-indexados-nos-dados-mestre"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Problems with triggers that contain attachments",
+                "es": "Problemas con los disparadores que contienen archivos adjuntos",
+                "pt": "Problemas com gatilhos que contêm anexos"
+              },
+              "slug": {
+                "en": "problems-with-triggers-that-contain-attachments",
+                "es": "problemas-con-los-disparadores-que-contienen-archivos-adjuntos",
+                "pt": "problemas-com-gatilhos-que-contem-anexos"
               },
               "origin": "",
               "type": "markdown",
@@ -70656,6 +70776,21 @@
             },
             {
               "name": {
+                "en": "PDP served from CDN cache ignores skuId",
+                "es": "El PDP servido desde la caché de CDN ignora el skuId.",
+                "pt": "O PDP servido a partir do cache da CDN ignora o skuId."
+              },
+              "slug": {
+                "en": "pdp-served-from-cdn-cache-ignores-skuid",
+                "es": "el-pdp-servido-desde-la-cache-de-cdn-ignora-el-skuid",
+                "pt": "o-pdp-servido-a-partir-do-cache-da-cdn-ignora-o-skuid"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "PLP with “Show More” renders blank after browser back navigation from Checkout",
                 "es": "PLP con \"Mostrar más\" se muestra en blanco después de la navegación de vuelta de Checkout",
                 "pt": "O PLP com \"Show More\" é renderizado em branco após a navegação de retorno do navegador a partir do Checkout"
@@ -71069,6 +71204,21 @@
                 "en": "product-with-show-when-out-of-stock-set-as-false-returns-200-instead-of-404",
                 "es": "producto-con-mostrar-si-no-hay-existencias-configurado-como-falso-devuelve-200-en-lugar-de-404",
                 "pt": "produto-com-show-when-out-of-stock-definido-como-falso-retorna-200-em-vez-de-404"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Products in the 'product-list' that have an 'itemAttachment' duplicate when the quantity is increased",
+                "es": "Los productos de la 'product-list' que tienen un 'itemAttachment' se duplican al aumentar la cantidad",
+                "pt": "Produtos na 'product-list' que têm um 'itemAttachment' duplicado quando a quantidade é aumentada"
+              },
+              "slug": {
+                "en": "products-in-the-productlist-that-have-an-itemattachment-duplicate-when-the-quantity-is-increased",
+                "es": "los-productos-de-la-productlist-que-tienen-un-itemattachment-se-duplican-al-aumentar-la-cantidad",
+                "pt": "produtos-na-productlist-que-tem-um-itemattachment-duplicado-quando-a-quantidade-e-aumentada"
               },
               "origin": "",
               "type": "markdown",
