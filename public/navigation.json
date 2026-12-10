@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Pickup points: Maximum radius extended to 1,000 km",
+                    "es": "Puntos de recogida: radio máximo ampliado a 1000 km",
+                    "pt": "Pontos de retirada: Raio máximo ampliado para 1.000 km"
+                  },
+                  "slug": {
+                    "en": "2026-12-10-maximum-pickup-point-radius-extended-to-1000-km",
+                    "es": "2026-12-10-puntos-de-recogida-radio-maximo-ampliado-a-1000-km",
+                    "pt": "2026-12-10-raio-maximo-de-pontos-de-retirada-ampliado-para-1000-km"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Sync Center: new experience for integration logs",
                     "es": "Centro de sincronización: nueva experiencia para los logs de integración",
                     "pt": "Central de sincronização: nova experiência para os logs de integração"
@@ -47,6 +62,21 @@
                     "en": "2026-12-09-sync-center-new-experience-for-integration-logs",
                     "es": "2026-12-09-centro-de-sincronizacion-nueva-experiencia-para-los-logs-de-integracion",
                     "pt": "2026-12-09-central-de-sincronizacao-nova-experiencia-para-os-logs-de-integracao"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Channel Activation Agent for Mercado Libre in open beta",
+                    "es": "Agente de Activación de Canales para Mercado Libre en open beta",
+                    "pt": "Agente de Ativação de Canais para Mercado Livre em open beta"
+                  },
+                  "slug": {
+                    "en": "2026-12-08-channel-activation-agent-for-mercado-libre-in-open-beta",
+                    "es": "2026-12-08-agente-de-activacion-de-canales-para-mercado-libre-en-open-beta",
+                    "pt": "2026-12-08-agente-de-ativacao-de-canais-para-mercado-livre-em-open-beta"
                   },
                   "origin": "",
                   "type": "markdown",
