@@ -12,7 +12,7 @@ locale: pt
 
 O sistema de **Assinaturas** é um aplicativo desenvolvido pela VTEX para facilitar as vendas recorrentes. Funciona como um agendador automático, repetindo um pedido na frequência desejada pelo cliente da sua loja.
 
-Seu cliente pode indicar a periodicidade que deseja repetir a compra de um determinado produto e o sistema vai refazer o pedido de compra automaticamente a cada período agendado, de forma recorrente.
+Seu cliente pode indicar a periodicidade com que deseja repetir a compra de um determinado produto e o sistema vai refazer o pedido de compra automaticamente a cada período agendado, de forma recorrente.
 
 Essa compra é feita automaticamente, a cada período agendado, com as mesmas características configuradas no pedido original. A assinatura é uma forma simples de poupar o tempo de seu cliente, trazendo mais um fluxo programado de vendas para a sua loja.
 
