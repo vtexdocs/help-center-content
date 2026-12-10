@@ -3,7 +3,7 @@ title: 'Configuring register the Casas Bahia Marketplace integration'
 id: 1okse2MybWk04AQoueu88O
 status: PUBLISHED
 createdAt: 2018-09-24T18:45:21.544Z
-updatedAt: 2024-09-13T19:22:23.725Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-09-13T19:22:23.725Z
 firstPublishedAt: 2018-09-27T22:12:25.372Z
 contentType: trackArticle
