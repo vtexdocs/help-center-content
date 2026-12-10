@@ -24,7 +24,7 @@ Essa escolha ocorre em função do acordo comercial que sua loja realizou com o 
 Os modos de envio podem ser de dois tipos:
 
 - [Mercado Envios 1 (ME1)](#mercado-envios-1-me1)
-- [Mercado Envios (ME2)](#mercado-envios-2-me2)
+- [Mercado Envios 2 (ME2)](#mercado-envios-2-me2)
 
 > ⚠️ Independente do modo de envio que sua loja utiliza, é necessário ter um SLA configurado na VTEX, caso contrário os pedidos realizados no Mercado Livre não serão integrados na plataforma da VTEX.
 

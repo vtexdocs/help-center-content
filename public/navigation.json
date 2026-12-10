@@ -23934,6 +23934,21 @@
                         },
                         {
                           "name": {
+                            "en": "Choosing a shipping model on Mercado Livre",
+                            "es": "Qué modelo de envío elegir en Mercado Libre",
+                            "pt": "Choosing a shipping model on Mercado Livre"
+                          },
+                          "slug": {
+                            "en": "choosing-a-mercado-livre-shipping-model",
+                            "es": "que-modelo-de-envio-elegir-en-mercado-libre",
+                            "pt": ""
+                          },
+                          "origin": "",
+                          "type": "markdown",
+                          "children": []
+                        },
+                        {
+                          "name": {
                             "en": "Mercado Libre Envios",
                             "es": "Envíos de Mercado Libre",
                             "pt": "Mercado Livre Envios"
