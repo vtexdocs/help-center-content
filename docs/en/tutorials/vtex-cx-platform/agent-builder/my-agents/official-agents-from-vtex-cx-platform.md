@@ -49,7 +49,7 @@ Official agent templates:
 
 | System | MCP (Model Context Protocol) | Description | Required credentials |
 | --- | --- | --- | --- |
-| -- | -- | Logs unanswered questions or out-of-scope questions and generates data for reports in the [**Analytics**](https://help.vtex.com/en/docs/tutorials/intelligent-search-analytics). | -- |
+| -- | -- | Logs unanswered questions or out-of-scope questions and generates data for reports in the [**Analytics**](https://help.vtex.com/en/docs/tutorials/search-analytics). | -- |
 
 ## Order Cancellation
 

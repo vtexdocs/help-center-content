@@ -23,6 +23,8 @@ It provides insights into the performance of search results and [Autocomplete](/
 
 > ℹ️ If your store uses a headless web store or a mobile app built with Flutter or React Native, search impressions and clicks must be tracked manually using Activity Flow for this data to be collected. For implementation details, see [Tracking search analytics events in headless web stores](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-headless-web-stores) and [Tracking search analytics events in mobile apps](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-mobile-apps).
 
+> ℹ️ This page will be replaced by the new [Search Analytics](https://help.vtex.com/en/docs/tutorials/search-analytics) page. To activate it, open a ticket with [VTEX Support](https://help.vtex.com/en/support).
+
 Follow the steps below to access the page:
 
 1. In the VTEX Admin, go to **Storefront**, or type **Storefront** in the search bar at the top of the page.

@@ -77,6 +77,6 @@ The Intelligent Search section is where you define general settings for intellig
 - [Synonyms](/en/docs/tutorials/creating-synonyms)
 - [Indexing Status](/en/docs/tutorials/indexing-history)
 - [Relevance Rules](/en/docs/tracks/overview-intelligent-search)
-- [Analytics](/en/docs/tutorials/intelligent-search-analytics)
+- [Analytics](https://help.vtex.com/en/docs/tutorials/search-analytics)
 - [Redirects](/en/docs/tutorials/configuring-redirects)
 

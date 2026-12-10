@@ -21,6 +21,8 @@ Ponte en contacto con el equipo de desarrolladores de tu tienda para personaliza
 
 > ℹ️ Esta etapa no aplica a escenarios de implementación headless, donde la tecnología frontend no la proporciona VTEX. En estos casos, las impresiones y los clics de búsqueda deben rastrearse manualmente utilizando Activity Flow. Para conocer los detalles de implementación, consulta [Tracking search analytics events in headless web stores](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-headless-web-stores) y [Tracking search analytics events in mobile apps](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-mobile-apps).
 
+> ℹ️ La nueva página de [Search Analytics](https://help.vtex.com/es/docs/tutorials/search-analytics) no se activa automáticamente. Para activarla, abre un ticket con [VTEX Support](https://help.vtex.com/es/support). Los eventos rastreados mediante Activity Flow aparecen solo en esta página.
+
 ## Store Framework
 
 Si tu tienda ha sido desarrollada con [Store Framework](https://developers.vtex.com/docs/guides/store-framework), utiliza los componentes siguientes para implementar la búsqueda:
