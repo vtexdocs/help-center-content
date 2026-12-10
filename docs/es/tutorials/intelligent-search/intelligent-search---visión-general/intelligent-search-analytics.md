@@ -23,7 +23,7 @@ Con esta información, podrá ver el desempeño de los resultados de la búsqued
 
 > ℹ️ Si tu tienda es headless o una aplicación móvil desarrollada en Flutter o React Native, las impresiones y los clics de búsqueda deben rastrearse manualmente usando Activity Flow para que estos datos se recopilen. Para más detalles de implementación, consulta [Tracking search analytics events in headless web stores](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-headless-web-stores) y [Tracking search analytics events in mobile apps](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-mobile-apps) (en inglés).
 
-> ℹ️ Esta página será reemplazada por la nueva página de [Search Analytics](https://help.vtex.com/es/docs/tutorials/search-analytics). Para activarla, abre un ticket con [VTEX Support](https://help.vtex.com/es/support).
+> ℹ️ Esta página será reemplazada por la nueva página de [Search Analytics](https://help.vtex.com/es/docs/tutorials/analytics-de-la-busqueda). Para activarla, abre un ticket con [VTEX Support](https://help.vtex.com/es/support).
 
 A continuación se indican los pasos necesarios para acceder a la página:
 
