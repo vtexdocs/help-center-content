@@ -16612,6 +16612,37 @@
         },
         {
           "name": {
+            "en": "Merchandising e busca",
+            "es": "Merchandising e busca",
+            "pt": "Merchandising e busca"
+          },
+          "slug": {
+            "en": "merchandising-e-busca",
+            "es": "merchandising-e-busca",
+            "pt": "merchandising-e-busca"
+          },
+          "origin": "",
+          "type": "category",
+          "children": [
+            {
+              "name": {
+                "en": "Não consigo inativar filtros da loja",
+                "es": "Não consigo inativar filtros da loja",
+                "pt": "Não consigo inativar filtros da loja"
+              },
+              "slug": {
+                "en": "cant-deactivate-store-filters",
+                "es": "cant-deactivate-store-filters",
+                "pt": "nao-consigo-inativar-filtros-da-loja"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": {
             "en": "Orders and fulfillment",
             "es": "Pedidos y fulfillment",
             "pt": "Pedidos e fulfillment"
