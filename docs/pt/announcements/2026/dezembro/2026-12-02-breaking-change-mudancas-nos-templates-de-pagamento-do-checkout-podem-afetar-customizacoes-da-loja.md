@@ -49,7 +49,7 @@ Se a sua loja não customiza templates de pagamento, nenhuma ação é necessár
 Se a sua loja tem CSS ou JavaScript customizado no Checkout, peça à equipe ou agência responsável pelo desenvolvimento da loja para:
 
 1. Revisar as customizações existentes e identificar aquelas aplicadas aos templates de pagamento.
-2. Adaptar as customizações até [DATA], seguindo o guia [Migrating CSS and JavaScript customizations to the new payment template model](https://developers.vtex.com/docs/guides/migrating-customizations-to-the-new-payment-template-model) (em inglês).
+2. Adaptar as customizações até [DATA], seguindo o guia [Migrating CSS and JavaScript customizations to the new payment template model](https://developers.vtex.com/docs/guides/migrating-customizations-to-the-new-payment-template-model).
 3. Testar as alterações em uma conta de teste com o novo formato ativado. Para ativá-lo, abra um chamado com o [suporte](https://supporticket.vtex.com/support).
 
 Em caso de dúvidas, entre em contato com o [suporte](https://supporticket.vtex.com/support).
