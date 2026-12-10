@@ -1,7 +1,7 @@
 ---
 title: 'Agente de Catálogo'
 createdAt: 2026-12-04T00:00:00.000Z
-updatedAt: 2026-12-04T00:00:00.000Z
+updatedAt: 2026-12-07T00:00:00.000Z
 contentType: tutorial
 productTeam: Catalog
 slugEN: catalog-agent
