@@ -3,7 +3,7 @@ title: 'Configurar cadastro do conector da Casas Bahia Marketplace'
 id: 1okse2MybWk04AQoueu88O
 status: PUBLISHED
 createdAt: 2018-09-24T18:45:21.544Z
-updatedAt: 2026-11-04T17:45:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-09-13T19:22:23.725Z
 firstPublishedAt: 2018-09-27T22:12:25.372Z
 contentType: trackArticle
@@ -31,7 +31,7 @@ O cadastro do conector é feito no Admin da VTEX. Para realizá-lo, siga as inst
 - **Estoque mínimo*:** determina o valor mínimo de estoque de segurança. Se a quantidade de itens de um produto em estoque estiver abaixo do valor escolhido, seu anúncio é pausado para evitar que sejam feitas vendas sem estoque durante o tempo de atualização da Casas Bahia Marketplace pela VTEX. O valor de estoque mínimo é aplicado a todos os produtos, portanto verifique se algum produto deixaria de ser anunciado devido ao seu estoque inicial.
 - **Enviar KIT*:** ao escolher `Não`, SKUs [cadastrados como kit](/pt/docs/tutorials/cadastrar-kit) não são enviados para a Casas Bahia Marketplace. Ao habilitar `Sim`, todos os itens da sua política comercial são enviados para o marketplace, sem filtrar SKUs cadastrados como kit. Mudanças na configuração do conector podem ser feitas a qualquer momento, sendo que isso não afeta SKUs que já tenham sido enviados. Por exemplo, se você mudasse sua configuração de `Sim` para `Não`, SKUs enviados anteriormente para a Casas Bahia Marketplace não seriam removidos ou sofreriam qualquer alteração.
 
-> ℹ️ Com a opção *Não* ativada, tentativas de envio para a Casas Bahia Marketplace de SKUs cadastrados como kit resultarão no seguinte aviso: *O conector está configurado para não enviar SKUs do tipo Kit*. Esta mensagem pode ser visualizada no Admin, no módulo **MARKETPLACE > Integrações > Produtos**, ao se clicar sobre o SKU.
+> ℹ️ Com a opção *Não* ativada, tentativas de envio para a Casas Bahia Marketplace de SKUs cadastrados como kit resultarão no seguinte aviso: *O conector está configurado para não enviar SKUs do tipo Kit*. Esta mensagem pode ser visualizada no Admin, no módulo **Marketplace > Conexões > Central de sincronização**, na aba **Produtos**, ao se clicar sobre o SKU.
 
 - **E-mails Para Notificação de Pedidos Não Integrados*:** preencher com o e-mail do responsável técnico. Caso ocorra algum erro na integração do pedido, será enviada uma mensagem para o e-mail cadastrado.
 

@@ -3,7 +3,7 @@ title: 'Erros de integração de pedidos do Magazine Luiza'
 id: 7j5iw0eqtZOfC5LDgSnkBa
 status: PUBLISHED
 createdAt: 2021-08-10T21:10:16.895Z
-updatedAt: 2026-10-07T22:36:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T23:39:16.700Z
 firstPublishedAt: 2021-08-10T21:29:47.059Z
 contentType: tutorial
@@ -22,7 +22,7 @@ symptomFilters:
   - Configuração incorreta
 ---
 
-Quando ocorre um erro de integração de pedidos entre o **Magazine Luiza** e uma loja, uma mensagem de erro é informada em cada pedido. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Pedidos** ou digite **Pedidos** na barra de busca.
+Quando ocorre um erro de integração de pedidos entre o **Magazine Luiza** e uma loja, uma mensagem de erro é informada em cada pedido. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.
 
 Os erros mais comuns de integração de pedidos do Magazine Luiza são:
 

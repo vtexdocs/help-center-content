@@ -3,7 +3,7 @@ title: 'Pedidos com a Amazon apresentam erros de integração'
 id: 1ukX1Gw4fVUs62IIpGgsZF
 status: PUBLISHED
 createdAt: 2024-09-12T16:05:45.774Z
-updatedAt: 2026-11-27T00:00:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-11-08T18:29:42.178Z
 firstPublishedAt: 2024-09-12T16:24:22.283Z
 contentType: tutorial
@@ -22,7 +22,7 @@ symptomFilters:
   - Configuração incorreta
 ---
 
-Quando ocorre um erro de integração em pedidos entre a **Amazon** e uma loja, uma mensagem de erro é informada em cada pedido. Para verificar se um pedido contém erros de integração, no Admin VTEX, acesse **Marketplace > Conexões > Pedidos** ou digite **Pedidos** na barra de busca.
+Quando ocorre um erro de integração em pedidos entre a **Amazon** e uma loja, uma mensagem de erro é informada em cada pedido. Para verificar se um pedido contém erros de integração, no Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.
 
 Os erros mais comuns em pedidos realizados na Amazon são:
 

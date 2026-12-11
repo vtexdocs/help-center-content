@@ -3,7 +3,7 @@ title: 'Configuring Price Divergence rule'
 id: awAKP0sS5J8jgLs2g7pPe
 status: PUBLISHED
 createdAt: 2021-12-03T01:24:41.194Z
-updatedAt: 2024-08-13T20:39:38.157Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-08-13T20:39:38.157Z
 firstPublishedAt: 2021-12-03T01:31:08.666Z
 contentType: tutorial

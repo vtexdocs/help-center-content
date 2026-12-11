@@ -3,7 +3,7 @@ title: 'Order errors in the Carrefour integration'
 id: 7d64msl56pE98MVMKfvRM
 status: PUBLISHED
 createdAt: 2021-08-10T19:41:36.567Z
-updatedAt: 2026-10-07T22:36:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T23:40:49.189Z
 firstPublishedAt: 2021-08-10T19:48:48.112Z
 contentType: tutorial
