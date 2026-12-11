@@ -42,9 +42,7 @@ Para contratar o VTEX Discovery, acesse o Admin da VTEX e vá em **Storefront** 
 
 ![página inicial do VTEX Discovery no Admin](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_1.png)
 
-Clique em **Ver planos** para abrir a página de assinatura.
-
-![navegação até a página de planos do VTEX Discovery](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_2.png)
+Clique em cada card para ver uma breve explicação sobre a funcionalidade. Depois, clique em **Ver planos** para abrir a página de assinatura.
 
 Na página de assinatura, siga estes passos:
 
