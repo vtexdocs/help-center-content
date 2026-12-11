@@ -74,7 +74,8 @@ To find a specific record, type the order or SKU ID in the tab's search bar.
 You can also filter the table by **Status** and **Channel**. Each filter shows the number of records for each option, which helps identify where the errors are even before opening the records, and you can combine search and filters. To filter the table, follow the steps below:
 
 1. Click **Status** or **Channel**.
-2. Select the desired options.
+2. Select the desired option. Each filter accepts one option at a time.
+3. Click `Apply`. To remove the filter, click `Clear`.
 
 The records displayed on each tab can be exported. To download the records of the open tab, click `Export`.
 
