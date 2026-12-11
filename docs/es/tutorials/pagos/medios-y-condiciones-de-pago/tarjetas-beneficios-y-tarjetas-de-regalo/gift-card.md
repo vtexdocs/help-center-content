@@ -51,7 +51,7 @@ Para crear una nueva tarjeta de regalo desde el Admin VTEX sigue las instruccion
    - **Código de moneda**: moneda en la que se creará la tarjeta de regalo. Las opciones disponibles para selección se presentan de acuerdo con las políticas comerciales de cada tienda.
    - **Fecha de vencimiento** (obligatorio): es la fecha de vigencia de uso de la tarjeta de regalo.
    - **Doc. de identificación**: dato que identifica al cliente al que se destina la tarjeta de regalo.
-   - **Colección**: no disponible en este momento. Este campo debería limitar la tarjeta de regalo a los productos de una colección, pero la restricción no se aplica en el checkout, según se describe en el problema conocido [Collection functionality doesn't work on Giftcard](https://help.vtex.com/known-issues/collection-functionality-doesnt-work-on-giftcard).
+   - **Colección**: no disponible en este momento. Este campo debería limitar la tarjeta de regalo a los productos de una colección, pero la restricción no se aplica en el checkout, según se describe en el problema conocido [Collection functionality doesn't work on Giftcard](https://help.vtex.com/es/known-issues/collection-functionality-doesnt-work-on-giftcard).
 4. (Opcional) Marca las opciones de configuración deseadas:
    - **Restringido**: solo el cliente que ingrese el documento de identificación en el campo **Documento de identificación** podrá usar esta tarjeta de regalo.
    - **Recargable**: mientras esta tarjeta de regalo esté disponible su saldo puede ser modificado.

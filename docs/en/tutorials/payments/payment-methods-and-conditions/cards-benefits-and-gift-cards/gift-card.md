@@ -4,7 +4,7 @@ createdAt: 2017-04-27T21:57:54.816Z
 updatedAt: 2026-11-19T00:00:00.000Z
 contentType: tutorial
 productTeam: Financial
-slugEN: configuring-gift-cards
+slugEN: gift-card
 locale: en
 hidden: false
 ---

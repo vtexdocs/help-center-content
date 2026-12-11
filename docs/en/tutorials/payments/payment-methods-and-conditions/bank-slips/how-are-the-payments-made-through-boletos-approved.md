@@ -4,7 +4,7 @@ createdAt: 2019-01-24T20:45:53.873Z
 updatedAt: 2026-11-19T00:00:00.000Z
 contentType: tutorial
 productTeam: Financial
-slugEN: how-are-boleto-payments-approved
+slugEN: how-are-the-payments-made-through-boletos-approved
 locale: en
 hidden: false
 ---
@@ -23,6 +23,6 @@ In this setup, the store or another system must notify VTEX that the payment was
 
 ## Through an external gateway
 
-In this case, the registered gateway must notify VTEX of the payment, as it does for credit card payments, for example. If the boleto has already been paid and the order is still in the **Payment Pending** status, check the transaction logs for a communication failure with the gateway, as explained in [Checking errors or problems in a transaction](/en/docs/tutorials/checking-errors-or-problems-in-a-transaction), and contact the gateway to resolve it.
+In this case, the registered gateway must notify VTEX of the payment, as it does for credit card payments, for example. If the boleto has already been paid and the order is still in the **Payment Pending** status, check the transaction logs for a communication failure with the gateway, as explained in [Checking errors or problems in a transaction](/en/docs/tutorials/checking-for-errors-or-problems-in-a-transaction), and contact the gateway to resolve it.
 
 You can also approve the payment manually in **Orders > Transactions**, as described in [Approving boleto payments](/en/docs/tutorials/approving-payment-of-the-bank-payment-slip/). In this case, the warning and permission described in [Directly through VTEX](#directly-through-vtex) also apply.
