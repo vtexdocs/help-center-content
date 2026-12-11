@@ -461,6 +461,21 @@
                 },
                 {
                   "name": {
+                    "en": "VTEX Ads passa a exibir métricas de Novos Compradores da Marca (NCM)",
+                    "es": "VTEX Ads passa a exibir métricas de Novos Compradores da Marca (NCM)",
+                    "pt": "Métricas de Novos Compradores da Marca (NCM)"
+                  },
+                  "slug": {
+                    "en": "2026-10-08-new-to-brand-metrics-in-vtex-ads",
+                    "es": "2026-10-08-metricas-de-nuevos-compradores-de-la-marca-en-vtex-ads",
+                    "pt": "2026-10-08-metricas-de-novos-compradores-da-marca-no-vtex-ads"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Black Friday 2026: Get your store ready with our best practices guide",
                     "es": "Black Friday 2026: prepara tu tienda con nuestra guía de buenas prácticas",
                     "pt": "Black Friday 2026: prepare sua loja com nosso guia de boas práticas"
@@ -33536,6 +33551,36 @@
                 "en": "vtex-ads-review-and-approve-campaigns-and-creatives",
                 "es": "como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads",
                 "pt": "como-revisar-e-aprovar-campanhas-e-criativos-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Mapear produtos e marcas no catálogo do VTEX Ads",
+                "es": "Mapear produtos e marcas no catálogo do VTEX Ads",
+                "pt": "Mapear produtos e marcas no catálogo do VTEX Ads"
+              },
+              "slug": {
+                "en": "map-products-and-brands-in-vtex-ads-catalog",
+                "es": "mapear-productos-y-marcas-en-el-catalogo-de-vtex-ads",
+                "pt": "mapear-produtos-e-marcas-no-catalogo-do-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Métricas de Novos Compradores da Marca (NCM) no VTEX Ads",
+                "es": "Métricas de Novos Compradores da Marca (NCM) no VTEX Ads",
+                "pt": "Métricas de Novos Compradores da Marca (NCM) no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-new-to-brand-metrics",
+                "es": "metricas-de-nuevos-compradores-de-la-marca-en-vtex-ads",
+                "pt": "metricas-de-novos-compradores-da-marca-no-vtex-ads"
               },
               "origin": "",
               "type": "markdown",
