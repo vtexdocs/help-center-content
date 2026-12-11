@@ -37223,8 +37223,8 @@
             {
               "name": {
                 "en": "AI Workspace and agents - Overview",
-                "es": "AI Workspace y Agentes - Información general",
-                "pt": "AI Workspace e Agentes - Visão geral"
+                "es": "AI Workspace y agentes - Información general",
+                "pt": "AI Workspace e agentes - Visão geral"
               },
               "slug": {
                 "en": "ai-workspace-overview",
@@ -37359,7 +37359,7 @@
                   "name": {
                     "en": "VTEX agents list",
                     "es": "Lista de agentes VTEX",
-                    "pt": "Lista de Agentes da VTEX"
+                    "pt": "Lista de agentes da VTEX"
                   },
                   "slug": {
                     "en": "agents-list",
