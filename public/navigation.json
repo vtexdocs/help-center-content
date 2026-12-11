@@ -31521,8 +31521,8 @@
                     },
                     {
                       "name": {
-                        "en": "How are the payments made through Boletos approved?",
-                        "es": "¿Cómo se hace la aprobación de  pago del boleto?",
+                        "en": "How are boleto payments approved?",
+                        "es": "¿Cómo se realiza el pago de boletos?",
                         "pt": "Como é feita a aprovação de pagamento do boleto?"
                       },
                       "slug": {
@@ -31703,9 +31703,9 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up Gift cards",
-                        "es": "Configurar Tarjeta de regalo",
-                        "pt": "Configurar Vale-presente"
+                        "en": "Configuring gift cards",
+                        "es": "Configurar tarjeta de regalo",
+                        "pt": "Configurar vale-presente"
                       },
                       "slug": {
                         "en": "gift-card",
@@ -43014,21 +43014,6 @@
             },
             {
               "name": {
-                "en": "Catalog Search inconsistencies may not return products due to an indexing issue",
-                "es": "Es posible que la búsqueda en el catálogo no devuelva los productos debido a un problema de indexación.",
-                "pt": "As inconsistências da Pesquisa de catálogo podem não retornar produtos devido a um problema de indexação"
-              },
-              "slug": {
-                "en": "catalog-search-inconsistencies-may-not-return-products-due-to-an-indexing-issue",
-                "es": "es-posible-que-la-busqueda-en-el-catalogo-no-devuelva-los-productos-debido-a-un-problema-de-indexacion",
-                "pt": "as-inconsistencias-da-pesquisa-de-catalogo-podem-nao-retornar-produtos-devido-a-um-problema-de-indexacao"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
                 "en": "Offers Management sku's interactions are not stable",
                 "es": "Las interacciones de los SKU de Gestión de Ofertas no son estables.",
                 "pt": "As interações entre os SKUs de gerenciamento de ofertas não são estáveis."
@@ -44109,6 +44094,21 @@
             },
             {
               "name": {
+                "en": "Catalog Search inconsistencies may not return products due to an indexing issue",
+                "es": "Las inconsistencias en la búsqueda del catálogo pueden impedir que se muestren los productos debido a un problema de indexación.",
+                "pt": "Inconsistências na busca do catálogo podem impedir a exibição de produtos devido a um problema de indexação."
+              },
+              "slug": {
+                "en": "catalog-search-inconsistencies-may-not-return-products-due-to-an-indexing-issue",
+                "es": "las-inconsistencias-en-la-busqueda-del-catalogo-pueden-impedir-que-se-muestren-los-productos-debido-a-un-problema-de-indexacion",
+                "pt": "inconsistencias-na-busca-do-catalogo-podem-impedir-a-exibicao-de-produtos-devido-a-um-problema-de-indexacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Incorrect/Lacking indexings for accounts where the accountname is different from the one registered on the fulfillmentEndpoint",
                 "es": "Indexaciones incorrectas/faltantes para cuentas en las que el nombre de cuenta es diferente del registrado en el fulfillmentEndpoint.",
                 "pt": "Indexações incorretas/faltas para contas em que o nome da conta é diferente do registrado no fulfillmentEndpoint"
@@ -45047,6 +45047,21 @@
                 "en": "diacritics-are-removed-on-catalogapi",
                 "es": "los-diacriticos-se-eliminan-en-catalogapi",
                 "pt": "os-diacriticos-sao-removidos-no-catalogapi"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Admin filters stuck on error query",
+                "es": "Los filtros de administración se quedan atascados en una consulta de error.",
+                "pt": "Os filtros administrativos estão travados em uma consulta de erro."
+              },
+              "slug": {
+                "en": "admin-filters-stuck-on-error-query",
+                "es": "los-filtros-de-administracion-se-quedan-atascados-en-una-consulta-de-error",
+                "pt": "os-filtros-administrativos-estao-travados-em-uma-consulta-de-erro"
               },
               "origin": "",
               "type": "markdown",
@@ -64536,6 +64551,21 @@
                 "en": "payment-received-while-transaction-approved",
                 "es": "pago-recibido-con-transaccion-aprobada",
                 "pt": "pagamento-recebido-durante-a-aprovacao-da-transacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Approved payments cancelled after redirect when Checkout cannot read the transaction (intermittent ConnectionRefused to Payment Gateway)",
+                "es": "Pagos aprobados cancelados tras redirección cuando Checkout no puede leer la transacción (ConnectionRefused intermitente a Payment Gateway).",
+                "pt": "Pagamentos aprovados cancelados após redirecionamento quando o Checkout não consegue ler a transação (conexão recusada intermitente ao gateway de pagamento)."
+              },
+              "slug": {
+                "en": "approved-payments-cancelled-after-redirect-when-checkout-cannot-read-the-transaction-intermittent-connectionrefused-to-payment-gateway",
+                "es": "pagos-aprobados-cancelados-tras-redireccion-cuando-checkout-no-puede-leer-la-transaccion-connectionrefused-intermitente-a-payment-gateway",
+                "pt": "pagamentos-aprovados-cancelados-apos-redirecionamento-quando-o-checkout-nao-consegue-ler-a-transacao-conexao-recusada-intermitente-ao-gateway-de-pagamento"
               },
               "origin": "",
               "type": "markdown",
