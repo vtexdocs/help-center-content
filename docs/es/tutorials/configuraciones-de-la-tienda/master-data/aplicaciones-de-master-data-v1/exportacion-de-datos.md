@@ -32,8 +32,8 @@ Siga las instrucciones que se indican a continuación para exportar un informe c
 2. Asegúrate de que se encuentra en la pestaña **Aplicaciones**.
 3. Haz clic en el icono de lista <i class="fas fa-bars"></i> junto al formulario deseado.
 4. Haz clic en el botón `Exportar XLS`.
-5. Selecciona los campos que desea recibir en el informe.
-6. Rellena el email al que desea enviar el informe (el campo se rellena automáticamente con el correo electrónico del usuario logado, pero puede ser cambiado).
+5. Selecciona los campos que deseas recibir en el informe.
+6. Rellena el email al que deseas enviar el informe (el campo se rellena automáticamente con el email del usuario que inició sesión, pero puede ser cambiado).
 7. Haz clic en el botón `Exportar`. Cuando el informe esté listo, recibirás un email con el enlace de descarga.
 8. Antes de abrir el enlace de descarga enviado por email, accede a `https://{nombredelacuenta}.ds.vtexcrm.com.br`, sustituyendo `{nombredelacuenta}` por el nombre de tu cuenta VTEX, e inicia sesión.
 9. Vuelve al email y haz clic en el enlace para descargar el informe.

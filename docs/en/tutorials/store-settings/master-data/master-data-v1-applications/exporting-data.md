@@ -33,9 +33,9 @@ Follow the instructions below to export a report with data from documents of a f
 3. Click the list icon <i class="fas fa-bars"></i> next to the desired form.
 4. Click on the `Export XLS` button.
 5. Select the fields that you want to see in the report.
-6. Inform the email to which the report will be sent (by default, the system will show the email of the user who is logged in, but this can be changed).
+6. Enter the email address to which the report will be sent (by default, the system will show the email of the user who is logged in, but this can be changed).
 7. Click on `Export`. When the report is ready, you will receive an email with the download link.
-8. Before opening the download link sent by email, access `https://{accountname}.ds.vtexcrm.com.br`, replacing `{accountname}` with your VTEX account name, and log in.
+8. Before opening the download link sent by email, go to `https://{accountname}.ds.vtexcrm.com.br`, replacing `{accountname}` with your VTEX account name, and log in.
 9. Go back to the email and click the link to download the report.
 
 > ⚠️ You must be logged in at `https://{accountname}.ds.vtexcrm.com.br` to download Master Data exports. Otherwise, the link opens a page with the message `{"Message": "Unauthorized"}` (401 error). If this happens, log in and click the link again.
