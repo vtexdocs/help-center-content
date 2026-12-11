@@ -3,7 +3,7 @@ title: 'Configurar regla de Divergencia de precios'
 id: 7wPUgeKAXnXSTt3YPizuSp
 status: PUBLISHED
 createdAt: 2022-01-04T21:43:40.170Z
-updatedAt: 2022-01-04T21:48:20.492Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2022-01-04T21:48:20.492Z
 firstPublishedAt: 2022-01-04T21:48:20.492Z
 contentType: trackArticle

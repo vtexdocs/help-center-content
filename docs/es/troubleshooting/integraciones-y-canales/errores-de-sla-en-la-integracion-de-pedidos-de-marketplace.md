@@ -3,7 +3,7 @@ title: 'Errores de SLA en la integración de pedidos de marketplace'
 id: X8lSfxT44OyxkxwvnRk1X
 status: PUBLISHED
 createdAt: 2021-08-02T22:55:49.181Z
-updatedAt: 2026-10-07T22:36:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T23:48:42.116Z
 firstPublishedAt: 2021-08-02T23:29:49.747Z
 contentType: tutorial

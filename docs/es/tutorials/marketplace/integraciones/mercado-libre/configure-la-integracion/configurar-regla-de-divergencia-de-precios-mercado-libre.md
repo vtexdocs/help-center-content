@@ -3,7 +3,7 @@ title: 'Configurar regla de Divergencia de precios'
 id: 1ivH7sJoS771wZFMkaFdpt
 status: PUBLISHED
 createdAt: 2022-01-05T16:18:22.558Z
-updatedAt: 2024-03-27T20:43:18.424Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-03-27T20:43:18.424Z
 firstPublishedAt: 2022-01-05T16:22:48.459Z
 contentType: trackArticle
@@ -15,7 +15,7 @@ trackSlugEN: configurar-integracion-con-mercado-libre
 order: 5
 ---
 
-> ℹ️ Prueba el nuevo agente de activación de canales para integrar tu tienda a Mercado Libre y empezar a vender más rápido, con un paso a paso guiado y respuestas a todas tus dudas. Para participar de las pruebas, ponte en contacto con el equipo de [soporte VTEX](https://supporticket.vtex.com/support).
+> ℹ️ El **Agente de Activación de Canales** está en open beta para integrar tu tienda a Mercado Libre y empezar a vender más rápido, con un paso a paso guiado y respuestas a todas tus dudas. Consulta el [anuncio](https://help.vtex.com/es/announcements/2026-12-08-channel-activation-agent-for-mercado-libre-in-open-beta).
 
 Cuando se utiliza una integración con _marketplaces_ como Mercado Libre, a veces se produce una variación entre el precio fijado por el vendedor y el ofrecido por el _marketplace_, lo que resulta en pedidos con valores diferentes a los esperados. Esto puede resultar en pedidos con errores de divergencia de precios.
 

@@ -3,7 +3,7 @@ title: 'Precios inteligentes de Mercado Libre'
 id: 3J8t9EFFaaxmOloOqzU5Hz
 status: PUBLISHED
 createdAt: 2025-09-29T19:04:19.374Z
-updatedAt: 2025-10-17T20:20:24.067Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-10-17T20:20:24.067Z
 firstPublishedAt: 2025-09-29T19:25:29.346Z
 contentType: tutorial

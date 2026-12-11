@@ -139,7 +139,7 @@ Actualmente, la plataforma VTEX cuenta con los siguientes marketplaces certifica
 - [Renner](/es/docs/tutorials/integracion-con-renner-y-camicado)  
 - [Enjoei](/es/docs/tutorials/integracion-con-enjoei)  
 - [Wish](/es/tracks/integracao-com-a-wish--50hbG4bzhSIhjz1lzqI1g4)  
-- [Shopee](/es/tutorial/integracao-com-a-shopee-beta--5OV9idUY6fHu3P8grnCnqj)  
+- [Shopee](/es/docs/tracks/resumen-de-integracion-shopee)  
 - [Facebook](/es/tracks/integracao-com-o-facebook--7h8KvIC4DbRRc8VlyJ8PFc)  
 - [Google Shopping](/es/tracks/configurar-integracao-com-o-google-shopping--25Sl7iOqq58PGfVfTAo8Xw)  
 - [Google Shopping Ads](/es/tracks/como-fazer-campanhas-atraves-do-google-ads--47kz5PRQPK0IEaqGqiIuA)  

@@ -1,22 +1,22 @@
 ---
-title: 'Asistente de activación Mercado Libre en closed beta'
+title: 'Agente de Activación de Canales para Mercado Libre en closed beta'
 createdAt: 2026-11-19T12:00:00.000Z
 updatedAt: 2026-11-19T12:00:00.000Z
 contentType: updates
 productTeam: Channels
 slugEN: 2026-11-19-channel-activation-assistant-for-mercado-libre-in-closed-beta
 locale: es
-announcementSynopsisES: 'El Channel Activation Assistant guía a los retailers en la activación del canal Mercado Libre, directamente en el Admin VTEX, y está disponible en closed beta.'
+announcementSynopsisES: 'El Agente de Activación de Canales guía a los retailers en la activación del canal Mercado Libre, directamente en el Admin VTEX, y está disponible en closed beta.'
 tags:
   - Nueva funcionalidad
   - Marketplace
 ---
 
-Lanzamos el closed beta del **Asistente de activación de canal**, el asistente de VTEX que guía a los retailers en la activación del canal Mercado Libre, directamente en el Admin VTEX, para que puedas empezar a vender más rápido. A cambio, los retailers que participen de la fase de prueba deben aportar comentarios para ayudar a evolucionar el producto.
+Lanzamos el closed beta del **Agente de Activación de Canales**, el agente de VTEX que guía a los retailers en la activación del canal Mercado Libre, directamente en el Admin VTEX, para que puedas empezar a vender más rápido. A cambio, los retailers que participen de la fase de prueba deben aportar comentarios para ayudar a evolucionar el producto.
 
-## ¿Por qué desarrollamos el asistente?
+## ¿Por qué desarrollamos el agente?
 
-El asistente conduce la activación del canal en el Admin VTEX. Es posible realizar las siguientes acciones:
+El agente conduce la activación del canal en el Admin VTEX. Es posible realizar las siguientes acciones:
 
 - **Configuración guiada:** conduce la activación en cinco pasos, integración de Mercado Libre activa, política comercial, preferencias de anuncio (título y descripción), estrategia de stock y estrategia de envío.
 - **Orden claro:** muestra lo que está bloqueado y libera cada paso cuando el anterior queda validado.

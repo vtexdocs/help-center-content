@@ -1,10 +1,10 @@
 ---
 title: 'Por que o pedido não fatura no marketplace?'
-excerpt: "A nota pode estar na VTEX enquanto o marketplace ainda mostra um status anterior. Veja os logs do Bridge e envie a chave de acesso da NF, se for exigida."
+excerpt: "A nota pode estar na VTEX enquanto o marketplace ainda mostra um status anterior. Veja os logs na Central de sincronização e envie a chave de acesso da NF, se for exigida."
 id: frequentlyAskedQuestions_715
 status: PUBLISHED
 createdAt: 2017-04-27T22:28:23.898Z
-updatedAt: 2020-05-11T15:48:16.337Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2020-05-11T15:48:16.337Z
 firstPublishedAt: 2017-04-27T23:02:33.970Z
 contentType: frequentlyAskedQuestion
@@ -17,11 +17,13 @@ legacySlug: por-que-o-pedido-nao-fatura-no-marketplace
 
 Este cenário é caracterizado pela inserção da nota fiscal e a fatura do pedido na VTEX, mas a permanência do status anterior no marketplace.
 
-## Verifique o Bridge
+> ℹ️ O [VTEX Copilot](/pt/docs/tutorials/vtex-copilot-no-admin-vtex), no Admin VTEX, verifica o pedido do lado da VTEX: envie o número do pedido e ele confirma o status e as notas fiscais registradas. O que acontece no marketplace deve ser [conferido na Central de sincronização](#verifique-a-central-de-sincronizacao).
 
-Como em qualquer passo da compra, algo pode ocorrer com a integração. Porém, isso sempre estará logado no bridge, para ajudar a entender e saber como corrigir.
+## Verifique a Central de sincronização
 
-[Saiba como analisar erros de integração no Bridge.](/pt/docs/tutorials/verificando-integracao-no-bridge)
+Como em qualquer passo da compra, algo pode ocorrer com a integração. Porém, isso sempre estará registrado na Central de sincronização, para ajudar a entender e saber como corrigir.
+
+[Saiba como analisar erros de integração na Central de sincronização.](/pt/docs/tutorials/verificando-integracao-no-bridge)
 
 ## Insira a chave de acesso com a nota fiscal
 

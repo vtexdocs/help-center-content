@@ -25,6 +25,112 @@
           "children": [
             {
               "name": {
+                "en": "December",
+                "es": "Diciembre",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "2026-december",
+                "es": "2026-diciembre",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Pickup points: Maximum radius extended to 1,000 km",
+                    "es": "Puntos de recogida: radio máximo ampliado a 1000 km",
+                    "pt": "Pontos de retirada: Raio máximo ampliado para 1.000 km"
+                  },
+                  "slug": {
+                    "en": "2026-12-10-maximum-pickup-point-radius-extended-to-1000-km",
+                    "es": "2026-12-10-puntos-de-recogida-radio-maximo-ampliado-a-1000-km",
+                    "pt": "2026-12-10-raio-maximo-de-pontos-de-retirada-ampliado-para-1000-km"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Sync Center: new experience for integration logs",
+                    "es": "Centro de sincronización: nueva experiencia para los logs de integración",
+                    "pt": "Central de sincronização: nova experiência para os logs de integração"
+                  },
+                  "slug": {
+                    "en": "2026-12-09-sync-center-new-experience-for-integration-logs",
+                    "es": "2026-12-09-centro-de-sincronizacion-nueva-experiencia-para-los-logs-de-integracion",
+                    "pt": "2026-12-09-central-de-sincronizacao-nova-experiencia-para-os-logs-de-integracao"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Channel Activation Agent for Mercado Libre in open beta",
+                    "es": "Agente de Activación de Canales para Mercado Libre en open beta",
+                    "pt": "Agente de Ativação de Canais para Mercado Livre em open beta"
+                  },
+                  "slug": {
+                    "en": "2026-12-08-channel-activation-agent-for-mercado-libre-in-open-beta",
+                    "es": "2026-12-08-agente-de-activacion-de-canales-para-mercado-libre-en-open-beta",
+                    "pt": "2026-12-08-agente-de-ativacao-de-canais-para-mercado-livre-em-open-beta"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Muse, the Meta agent, in VTEX stores",
+                    "es": "Muse, el agente de Meta, en tiendas VTEX",
+                    "pt": "Muse, agente da Meta, nas lojas VTEX "
+                  },
+                  "slug": {
+                    "en": "2026-12-03-muse-the-meta-agent-in-vtex-stores",
+                    "es": "2026-12-03-muse-agente-de-meta-en-tiendas-vtex",
+                    "pt": "2026-12-03-muse-agente-da-meta-nas-lojas-vtex"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Credit wallet: transfer credit between companies in the same economic group",
+                    "es": "Cartera de crédito: transfiere crédito entre empresas del mismo grupo económico",
+                    "pt": "Carteira de crédito: transfira crédito entre empresas do mesmo grupo econômico"
+                  },
+                  "slug": {
+                    "en": "2026-12-02-credit-wallet-transfer-credit-between-companies-in-the-same-economic-group",
+                    "es": "2026-12-02-cartera-de-credito-transfiere-credito-entre-empresas-del-mismo-grupo-economico",
+                    "pt": "2026-12-02-carteira-de-credito-transfira-credito-entre-empresas-do-mesmo-grupo-economico"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Indeva: Deprecation of the Lista da Vez app",
+                    "es": "Indeva: Descontinuación de la aplicación Lista da Vez",
+                    "pt": "Indeva: Descontinuação do aplicativo Lista da Vez"
+                  },
+                  "slug": {
+                    "en": "2026-12-01-indeva-lista-da-vez-app-deprecation",
+                    "es": "2026-12-01-descontinuacion-de-la-aplicacion-indeva-lista-da-vez",
+                    "pt": "2026-12-01-descontinuacao-do-aplicativo-indeva-lista-da-vez"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
@@ -54,9 +160,9 @@
                 },
                 {
                   "name": {
-                    "en": "Channel Activation Assistant for Mercado Libre in Closed Beta",
-                    "es": "Asistente de activación Mercado Libre en closed beta",
-                    "pt": "Assistente de ativação Mercado Livre em closed beta"
+                    "en": "Channel Activation Agent for Mercado Libre in Closed Beta",
+                    "es": "Agente de Activación de Canales para Mercado Libre en closed beta",
+                    "pt": "Agente de Ativação de Canais para Mercado Livre em closed beta"
                   },
                   "slug": {
                     "en": "2026-11-19-channel-activation-assistant-for-mercado-libre-in-closed-beta",
@@ -69,7 +175,7 @@
                 },
                 {
                   "name": {
-                    "en": "Desk Copilot: suggestions for human representatives in Live Desk",
+                    "en": "Desk Copilot: Suggestions for human representatives in Live Desk",
                     "es": "Desk Copilot: sugerencias para representantes humanos en Live Desk",
                     "pt": "Desk Copilot: sugestões para atendentes humanos no Live Desk"
                   },
@@ -17350,12 +17456,27 @@
                       "name": {
                         "en": "Credit wallet",
                         "es": "Cartera de crédito",
-                        "pt": "Carteira de Crédito"
+                        "pt": "Carteira de crédito"
                       },
                       "slug": {
                         "en": "credit-wallet",
                         "es": "cartera-de-credito",
                         "pt": "carteira-de-credito"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "How credit transfer between companies works",
+                        "es": "Cómo funciona la transferencia de crédito entre empresas",
+                        "pt": "Como funciona a transferência de crédito entre empresas"
+                      },
+                      "slug": {
+                        "en": "how-credit-transfer-between-companies-works",
+                        "es": "como-funciona-la-transferencia-de-credito-entre-empresas",
+                        "pt": "como-funciona-a-transferencia-de-credito-entre-empresas"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -17371,6 +17492,21 @@
                         "en": "checking-credit-wallet",
                         "es": "consultar-cartera-de-credito",
                         "pt": "consultar-carteira-de-credito"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Transferring credit between companies in the same economic group",
+                        "es": "Transferir crédito entre empresas del mismo grupo económico",
+                        "pt": "Transferir crédito entre empresas do mesmo grupo econômico"
+                      },
+                      "slug": {
+                        "en": "transferring-credit-between-companies-in-the-same-economic-group",
+                        "es": "transferir-credito-entre-empresas-del-mismo-grupo-economico",
+                        "pt": "transferir-credito-entre-empresas-do-mesmo-grupo-economico"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -24604,6 +24740,21 @@
                 },
                 {
                   "name": {
+                    "en": "Sync Center",
+                    "es": "Centro de sincronización",
+                    "pt": "Central de sincronização"
+                  },
+                  "slug": {
+                    "en": "checking-integrations-in-bridge",
+                    "es": "como-verificar-la-integracion-en-bridge",
+                    "pt": "verificando-integracao-no-bridge"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Find Sellers",
                     "es": "Encontrar sellers",
                     "pt": "Encontrar Sellers"
@@ -24702,21 +24853,6 @@
                     "en": "store-profile",
                     "es": "perfil-de-la-tienda",
                     "pt": "perfil-da-loja"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                },
-                {
-                  "name": {
-                    "en": "Integration status",
-                    "es": "Status de integraciones",
-                    "pt": "Status de integrações"
-                  },
-                  "slug": {
-                    "en": "checking-integrations-in-bridge",
-                    "es": "como-verificar-la-integracion-en-bridge",
-                    "pt": "verificando-integracao-no-bridge"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -27161,6 +27297,21 @@
             },
             {
               "name": {
+                "en": "Intelligent Search: Semantic search",
+                "es": "Intelligent Search: Búsqueda semántica",
+                "pt": "Intelligent Search: Busca semântica"
+              },
+              "slug": {
+                "en": "intelligent-search-semantic-search",
+                "es": "intelligent-search-busqueda-semantica",
+                "pt": "intelligent-search-busca-semantica"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "VTEX Intelligent Search: Multilanguage settings",
                 "es": "VTEX Intelligent Search: configuración Multidioma",
                 "pt": "VTEX Intelligent Search: configurações Multi-idioma"
@@ -27659,6 +27810,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with adyen-payment-provider-v3-v2",
+                        "es": "Configurar pago con adyen-payment-provider-v3-v2",
+                        "pt": "Configurar pagamento com adyen-payment-provider-v3-v2"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-adyen-payment-provider-v3-v2",
+                        "es": "configurar-pago-con-adyen-payment-provider-v3-v2",
+                        "pt": "configurar-pagamento-com-adyen-payment-provider-v3-v2"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with AdyenV2",
                         "es": "Configurar pago con AdyenV2",
                         "pt": "Configurar pagamento com AdyenV2"
@@ -27697,6 +27863,21 @@
                         "en": "setting-up-payments-with-almacenessi",
                         "es": "configurar-pago-con-almacenessi",
                         "pt": "configurar-pagamento-com-almacenessi"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Aplazame",
+                        "es": "Configurar pago con Aplazame",
+                        "pt": "Configurar pagamento com Aplazame"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-aplazame",
+                        "es": "configurar-pago-con-aplazame",
+                        "pt": "configurar-pagamento-com-aplazame"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -27944,6 +28125,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with Belpay",
+                        "es": "Configurar pago con Belpay",
+                        "pt": "Configurar pagamento com Belpay"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-belpay",
+                        "es": "configurar-pago-con-belpay",
+                        "pt": "configurar-pagamento-com-belpay"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with Bizum",
                         "es": "Configurar pago con Bizum",
                         "pt": "Configurar pagamento com Bizum"
@@ -28177,6 +28373,21 @@
                         "en": "setting-up-payments-with-conekta",
                         "es": "configurar-pago-con-conekta",
                         "pt": "configurar-pagamento-com-conekta"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Convênios Clamed",
+                        "es": "Configurar pago con Convênios Clamed",
+                        "pt": "Configurar pagamento com Convênios Clamed"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-convenios-clamed",
+                        "es": "configurar-pago-con-convenios-clamed",
+                        "pt": "configurar-pagamento-com-convenios-clamed"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28673,6 +28884,21 @@
                         "en": "setting-up-payments-with-evopayments",
                         "es": "configurar-pago-con-evopayments",
                         "pt": "configurar-pagamento-com-evopayments"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with FACv2",
+                        "es": "Configurar pago con FACv2",
+                        "pt": "Configurar pagamento com FACv2"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-facv2",
+                        "es": "configurar-pago-con-facv2",
+                        "pt": "configurar-pagamento-com-facv2"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -30648,6 +30874,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with StripeConnector",
+                        "es": "Configurar pago con StripeConnector",
+                        "pt": "Configurar pagamento com StripeConnector"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-stripeconnector",
+                        "es": "configurar-pago-con-stripeconnector",
+                        "pt": "configurar-pagamento-com-stripeconnector"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with StripeV2",
                         "es": "Configurar pago con StripeV2",
                         "pt": "Configurar pagamento com StripeV2"
@@ -31341,21 +31582,6 @@
                   "children": [
                     {
                       "name": {
-                        "en": "Setting up Mercado Pago Offline and Wallet as payment methods",
-                        "es": "Configurar Mercado Pago Offline y Wallet como métodos de pago",
-                        "pt": "Configurar Mercado Pago Offline e Wallet como métodos de pagamentos"
-                      },
-                      "slug": {
-                        "en": "setting-up-mercado-pago-offline-and-wallet-as-payment-methods",
-                        "es": "configurar-mercado-pago-offline-y-wallet-como-metodos-de-pago",
-                        "pt": "configurar-mercado-pago-offline-e-wallet-como-metodos-de-pagamentos"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Apple Pay",
                         "es": "Configurar pagos con Apple Pay",
                         "pt": "Configurar pagamentos com Apple Pay"
@@ -31371,9 +31597,24 @@
                     },
                     {
                       "name": {
-                        "en": "Configuring Samsung Pay as a payment method",
-                        "es": "Configurar Samsung Pay como medio de pago",
-                        "pt": "Configurar Samsung Pay como meio de pagamento"
+                        "en": "Setting up payments with Mercado Pago Offline and Mercado Pago Wallet",
+                        "es": "Configurar pagos con Mercado Pago Offline y Mercado Pago Wallet",
+                        "pt": "Configurar pagamentos com Mercado Pago Offline e Wallet"
+                      },
+                      "slug": {
+                        "en": "setting-up-mercado-pago-offline-and-wallet-as-payment-methods",
+                        "es": "configurar-mercado-pago-offline-y-wallet-como-metodos-de-pago",
+                        "pt": "configurar-mercado-pago-offline-e-wallet-como-metodos-de-pagamentos"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Samsung Pay",
+                        "es": "Configurar pagos con Samsung Pay",
+                        "pt": "Configurar pagamentos com Samsung Pay"
                       },
                       "slug": {
                         "en": "configuring-samsung-pay-as-a-payment-method",
@@ -31417,36 +31658,6 @@
                     },
                     {
                       "name": {
-                        "en": "How to configure the Caixa Virtual Debit Card",
-                        "es": "Cómo configurar la Tarjeta de Débito Virtual de Caixa",
-                        "pt": "Como configurar o Cartão de Débito Virtual da Caixa"
-                      },
-                      "slug": {
-                        "en": "how-to-configure-the-caixa-virtual-debit-card",
-                        "es": "como-configurar-la-tarjeta-de-debito-virtual-de-caixa",
-                        "pt": "como-configurar-o-cartao-de-debito-virtual-da-caixa"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "How to set up Visa Debit",
-                        "es": "Cómo configurar Visa Débito",
-                        "pt": "Como configurar Visa Débito"
-                      },
-                      "slug": {
-                        "en": "how-to-set-up-visa-debit",
-                        "es": "como-configurar-visa-debito",
-                        "pt": "como-configurar-visa-debito"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "How to integrate an external Gift Card provider with VTEX",
                         "es": "Cómo integrar un proveedor externo de Tarjeta de Regalo a VTEX",
                         "pt": "Como integrar um provedor de Gift Card externo à VTEX"
@@ -31455,21 +31666,6 @@
                         "en": "how-to-integrate-an-external-gift-card-provider-with-vtex",
                         "es": "como-configurar-pago-con-gift-card",
                         "pt": "como-integrar-um-provedor-de-gift-card-externo-a-vtex"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Set up Alelo payment method for Cielo V3",
-                        "es": "Configurar el medio de pago Alelo para Cielo V3",
-                        "pt": "Configurar meio de pagamento Alelo para Cielo V3"
-                      },
-                      "slug": {
-                        "en": "set-up-alelo-payment-method-for-cielo-v3",
-                        "es": "configurar-el-medio-de-pago-alelo-para-cielo-v3",
-                        "pt": "configurar-meio-de-pagamento-alelo-para-cielo-v3"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31576,21 +31772,6 @@
                         "en": "how-to-configure-payment-conditions",
                         "es": "condiciones-de-pago",
                         "pt": "condicoes-de-pagamento"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up offline payment conditions using MercadoPago (Latin America)",
-                        "es": "Configurar condiciones de pago offline mediante MercadoPago (América Latina)",
-                        "pt": "Configurar condições de pagamento offline usando MercadoPago (América Latina)"
-                      },
-                      "slug": {
-                        "en": "setting-up-offline-payment-conditions-using-mercadopago",
-                        "es": "configurar-condiciones-de-pago-offline-mediante-mercadopago",
-                        "pt": "configurar-condicoes-de-pagamento-offline-usando-mercadopago-latam"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31712,21 +31893,6 @@
                         "en": "setting-up-payments-with-notes-payable",
                         "es": "configurar-pagos-con-pagare",
                         "pt": "configurar-pagamentos-com-promissoria"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up customized payments using MercadoPago (Latin America)",
-                        "es": "Configurar pagos personalizados utilizando MercadoPago (América Latina)",
-                        "pt": "Configurar pagamentos customizados usando MercadoPago (América Latina)"
-                      },
-                      "slug": {
-                        "en": "setting-up-customized-payments-using-mercadopago-latin-america",
-                        "es": "configurar-pagos-personalizados-utilizando-mercadopago-latam",
-                        "pt": "configurar-pagamentos-customizados-usando-mercadopago-latam"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -33410,6 +33576,21 @@
           "children": [
             {
               "name": {
+                "en": "Approving campaigns and creatives in VTEX Ads",
+                "es": "Aprobación de campañas y creatividades en VTEX Ads",
+                "pt": "Aprovação de campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-campaign-and-creative-approval",
+                "es": "aprobacion-de-campanas-y-creativos-en-vtex-ads",
+                "pt": "aprovacao-de-campanhas-e-criativos-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "VTEX Ads offsite campaigns",
                 "es": "Campañas offsite en VTEX Ads",
                 "pt": "Campanhas offsite no VTEX Ads"
@@ -33418,6 +33599,21 @@
                 "en": "vtex-ads-offsite-campaigns",
                 "es": "campanas-offsite-en-vtex-ads",
                 "pt": "campanhas-offsite-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "How to review and approve campaigns and creatives in VTEX Ads",
+                "es": "Cómo revisar y aprobar campañas y creatividades en VTEX Ads",
+                "pt": "Como revisar e aprovar campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-review-and-approve-campaigns-and-creatives",
+                "es": "como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads",
+                "pt": "como-revisar-e-aprovar-campanhas-e-criativos-no-vtex-ads"
               },
               "origin": "",
               "type": "markdown",
@@ -34669,6 +34865,21 @@
                 },
                 {
                   "name": {
+                    "en": "Analytics: Configuring Handled by AI criteria",
+                    "es": "Analytics: Configurar criterios de Atendido por IA",
+                    "pt": "Analytics: Configurar critérios de Atendido por IA"
+                  },
+                  "slug": {
+                    "en": "analytics-configuring-handled-by-ai-criteria",
+                    "es": "analytics-configurar-criterios-de-atendido-por-ia",
+                    "pt": "analytics-configurar-criterios-de-atendido-por-ia"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Analytics: Create custom dashboard",
                     "es": "Analytics: Crear dashboard personalizado",
                     "pt": "Analytics: Criar dashboard personalizado"
@@ -34705,12 +34916,12 @@
                     "pt": "Meus agentes"
                   },
                   "slug": {
-                    "en": "my-agents-subcategory",
-                    "es": "mis-agentes-subcategoria",
-                    "pt": "meus-agentes-subcategoria"
+                    "en": "agent-builder-my-agents",
+                    "es": "agent-builder-mis-agentes",
+                    "pt": "agent-builder-meus-agentes"
                   },
                   "origin": "",
-                  "type": "category",
+                  "type": "markdown",
                   "children": [
                     {
                       "name": {
@@ -34722,6 +34933,21 @@
                         "en": "official-agents-from-vtex-cx-platform",
                         "es": "agentes-oficiales-de-vtex-cx-platform",
                         "pt": "agentes-oficiais-da-vtex-cx-platform"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Assigning and testing agents in Agent Builder",
+                        "es": "Asignar y probar agentes en Agent Builder",
+                        "pt": "Atribuir e testar agentes no Agent Builder"
+                      },
+                      "slug": {
+                        "en": "assigning-and-testing-agents-in-agent-builder",
+                        "es": "asignar-y-probar-agentes",
+                        "pt": "atribuir-e-testar-agentes-no-agent-builder"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -34741,38 +34967,8 @@
                       "origin": "",
                       "type": "markdown",
                       "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "My agents",
-                        "es": "Mis agentes",
-                        "pt": "Meus agentes"
-                      },
-                      "slug": {
-                        "en": "assigning-and-testing-agents-in-agent-builder",
-                        "es": "asignar-y-probar-agentes",
-                        "pt": "atribuir-e-testar-agentes"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
                     }
                   ]
-                },
-                {
-                  "name": {
-                    "en": "Meus agentes",
-                    "es": "Meus agentes",
-                    "pt": "Meus agentes"
-                  },
-                  "slug": {
-                    "en": "",
-                    "es": "",
-                    "pt": "agent-builder-meus-agentes"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
                 },
                 {
                   "name": {
@@ -35127,13 +35323,13 @@
                 },
                 {
                   "name": {
-                    "en": "Base de conhecimento",
-                    "es": "Base de conhecimento",
+                    "en": "Knowledge base",
+                    "es": "Base de conocimiento",
                     "pt": "Base de conhecimento"
                   },
                   "slug": {
-                    "en": "",
-                    "es": "",
+                    "en": "knowledge-base",
+                    "es": "base-de-conocimiento",
                     "pt": "base-de-conhecimento"
                   },
                   "origin": "",
@@ -35172,8 +35368,8 @@
                   "children": [
                     {
                       "name": {
-                        "en": "Using Desk Copilot to support agents in Live Desk",
-                        "es": "Uso de Desk Copilot para apoyar a los agentes en Live Desk",
+                        "en": "Using Desk Copilot to support representatives in Live Desk",
+                        "es": "Uso de Desk Copilot para apoyar a los representantes en Live Desk",
                         "pt": "Usando o Desk Copilot para apoiar atendentes no Live Desk"
                       },
                       "slug": {
@@ -36417,6 +36613,21 @@
               "origin": "",
               "type": "markdown",
               "children": []
+            },
+            {
+              "name": {
+                "en": "VTEX Copilot in the VTEX Admin",
+                "es": "VTEX Copilot en el Admin VTEX",
+                "pt": "VTEX Copilot no Admin VTEX"
+              },
+              "slug": {
+                "en": "vtex-copilot-in-the-vtex-admin",
+                "es": "vtex-copilot-en-el-admin-de-vtex",
+                "pt": "vtex-copilot-no-admin-vtex"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
             }
           ]
         },
@@ -37194,6 +37405,21 @@
                 },
                 {
                   "name": {
+                    "en": "Search Agents",
+                    "es": "Agentes de Búsqueda",
+                    "pt": "Agentes de Busca"
+                  },
+                  "slug": {
+                    "en": "search-agents",
+                    "es": "agentes-de-busqueda",
+                    "pt": "agentes-de-busca"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "AI Workspace and Agents - Glossary",
                     "es": "AI Workspace y Agentes - Glosario",
                     "pt": "AI Workspace e Agentes - Glossário"
@@ -37238,6 +37464,21 @@
               "origin": "",
               "type": "category",
               "children": [
+                {
+                  "name": {
+                    "en": "Catalog Agent",
+                    "es": "Agente de Catálogo",
+                    "pt": "Agente de Catálogo"
+                  },
+                  "slug": {
+                    "en": "catalog-agent",
+                    "es": "agente-de-catalogo",
+                    "pt": "agente-de-catalogo"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
                 {
                   "name": {
                     "en": "Collections Agent",
@@ -37348,14 +37589,14 @@
               "children": [
                 {
                   "name": {
-                    "en": "Intelligent Search: Semantic search (Beta)",
-                    "es": "Intelligent Search: Búsqueda semántica (beta)",
-                    "pt": "Intelligent Search: Busca semântica (Beta)"
+                    "en": "Search Analytics (Beta)",
+                    "es": "Analytics de la búsqueda (beta)",
+                    "pt": "Analytics da busca (Beta)"
                   },
                   "slug": {
-                    "en": "intelligent-search-semantic-search-beta",
-                    "es": "intelligent-search-busqueda-semantica-beta",
-                    "pt": "intelligent-search-busca-semantica-beta"
+                    "en": "search-analytics",
+                    "es": "analytics-de-la-busqueda",
+                    "pt": "analytics-da-busca"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -39088,21 +39329,6 @@
                   "origin": "",
                   "type": "markdown",
                   "children": []
-                },
-                {
-                  "name": {
-                    "en": "Approved tablets and kiosk usage with the Indeva app",
-                    "es": "Tablets homologados y uso de tótems con la app Indeva",
-                    "pt": "Tablets homologados e uso de totens com o aplicativo Indeva"
-                  },
-                  "slug": {
-                    "en": "approved-tablets-use-totems-indeva-app",
-                    "es": "tablets-homologadas-uso-totems-aplicacion-indeva",
-                    "pt": "tablets-homologados-uso-totens-aplicativo-indeva"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
                 }
               ]
             },
@@ -40082,6 +40308,37 @@
                 "en": "budget-pacing",
                 "es": "budget-pacing-es",
                 "pt": "budget-pacing-pt"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "VTEX discovery",
+            "es": "VTEX discovery",
+            "pt": "VTEX discovery"
+          },
+          "slug": {
+            "en": "vtex-discovery-category",
+            "es": "vtex-discovery-category",
+            "pt": "vtex-discovery-category"
+          },
+          "origin": "",
+          "type": "category",
+          "children": [
+            {
+              "name": {
+                "en": "VTEX Discovery",
+                "es": "VTEX Discovery",
+                "pt": "VTEX Discovery"
+              },
+              "slug": {
+                "en": "vtex-discovery",
+                "es": "vtex-discovery",
+                "pt": "vtex-discovery"
               },
               "origin": "",
               "type": "markdown",
