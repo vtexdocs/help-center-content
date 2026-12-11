@@ -1,54 +1,53 @@
 ---
-title: 'Setting up Private Label payments'
-id: 428FgVdSGQUeAOoogkaIw4
-status: PUBLISHED
+title: 'Configuring private label card payments'
 createdAt: 2018-06-28T21:20:09.875Z
-updatedAt: 2023-03-26T21:19:26.897Z
-publishedAt: 2023-03-26T21:19:26.897Z
-firstPublishedAt: 2018-07-02T18:04:41.389Z
+updatedAt: 2026-11-27T00:00:00.000Z
 contentType: tutorial
 productTeam: Financial
-author: 245tA425AIeioKAk2eaiwS
 slugEN: setting-up-private-label-payments
-legacySlug: setting-up-private-label-payments
 locale: en
-subcategoryId: 3tDGibM2tqMyqIyukqmmMw
+hidden: false
 ---
 
-At VTEX, your store can receive payments with __private label (self card brand)__. For this, you will first need to register a [gateway affiliation](/en/docs/tutorials/registering-gateway-affiliations#) that can process this payment method.
+On VTEX, your store can accept payments with a **store card (private label)**. Before you start, [add a payment provider](/en/docs/tutorials/registering-gateway-affiliations) that can process this payment method. To find out whether a provider processes private label cards, see its setup tutorial in the [List of Payment Providers by Country](/en/docs/tutorials/list-of-payment-providers-by-country).
 
-Then, two setting steps must be performed.
+Once the provider is added, setup has two steps:
 
-## Setting up the self brand
+- [Configuring the private label card](#configuring-the-private-label-card): Create the custom payment with the card details.
+- [Configuring the payment condition](#configuring-the-payment-condition): Activate the card as a payment option and choose the provider to process it.
 
-With one of the above gateway affiliations successfully registered, you must set up the __private label__ custom payment.
+## Configuring the private label card
 
-1. In the VTEX Admin, go to **Store Settings** > **Payment** > **Settings**, or type **Settings** in the search bar at the top of the page.
-2. On the main screen, go to the __Custom Payments__ tab.
-3. Each custom payment type allows up to 5 different settings. In the section reserved for private label, click on one of the configuration boxes.
-4. You will be redirected to a form. In the __Name__ field, fill in the name of the card.
-5. In the __Description__ field, write the text that will give more details about the payment condition.
-6. In __BIN ranges__, enter the BIN codes of the cards so that they are validated by the system. You can insert a range of BINs (by inserting the first and last code of the sequence, separated by hyphen) or several (separating each one by comma and without spaces).
-7. In __Acquirer payment code__, indicate the code to be sent and processed by the acquirer you have hired.
-8. In the __Use card holder's name__ field, set whether the user will need to enter the name that is printed on the card at the time of purchase.
-9. In __Number of CVV digits__, inform how many numbers the CVV user will need to fill at the time of purchase (in Brazil, the most common are 3-digit codes). You can also choose not to ask for this information.
-10. In __Use the card's expiration date?__, inform if the user will need to fill the expiration date of the card at the time of purchase (the fill-in format is MM/YY).
-11. In __Use billing address?__, set whether the user will need to fill in a billing address at the time of purchase.
-12. In the __Card mask__ field, choose the symbols that will represent the 16-digit card at the time of purchase. This is meant to protect your customer's card number. You can choose the characters you prefer by separating them into four groups of four and using spaces.
-13. In __Payment expiration date__, inform the maximum period (number of days) that the payment can be made. After this time, in case of non-payment, the order will be cancelled.
-14. In the __Automatic authorization__ field, inform whether you want to automatically authorize payments.
-15. In __Split payment (if the payment processing provider supports this function)__, indicate whether you want to activate the receivables split solution. If so, when the sale involves orders with multiple merchants, the promissory notes will be divided between the sellers and the marketplace. For more information, see [Split Payment](/en/docs/tutorials/split-payment).
-16. Click __Save__.
+In this step, you create the **private label card** custom payment. Each [custom payment](/en/docs/tutorials/how-to-configure-custom-payments) category supports up to 20 configurations, with a separate form for each one.
 
-## Setting up the payment condition
+1. In the VTEX Admin, go to **Store Settings > Payment > Settings**, or type **Settings** in the search bar at the top of the page.
+2. On the main screen, go to the **Custom Payments** tab.
+3. In the **private label cards** section, click one of the configuration cards.
+4. In **Name**, enter a name for the card, such as "My Store Card".
+5. In **Description**, enter a description with more details about the payment condition.
+6. In **BIN ranges**, enter the BIN ranges used to validate the card, with a hyphen between the minimum and maximum values of each range, as in `100000-999999`. To add more ranges, separate them with commas and no spaces.
 
-After clicking __Save__, you will be redirected to the payment condition configuration page.
+   > ⚠️ When the customer enters a card whose BIN is outside the ranges in this field, the checkout displays the message "Check your card number. We couldn't confirm that the number you entered is correct". If the number is correct, the customer can click `Yes, the number is correct` to continue with checkout.
 
-1. Click the __Status__ button to enable this payment condition.
-2. Under __Process with affiliation__, choose the connector that will process your private label payments (one of the gateway affiliations you registered in the first step of this tutorial).
-3. If there's an anti-fraud set up in your store, you can enable it for this payment condition by checking the __Use Anti-Fraud__ box.
-4. Choose whether the payments will be cash or installments.
-5. You can also set up [special payment conditions](/en/docs/tutorials/special-conditions).
-5. Click __Save__.
+7. In **Acquirer payment code (optional)**, enter the code that your acquirer will receive and process.
+8. In **Use cardholder name**, choose **Yes** if the customer doesn't need to enter the cardholder name at checkout.
+9. In **Number of CVV digits**, choose how many CVV digits the customer needs to enter at checkout (in Brazil, 3-digit codes are the most common). You can also choose not to request this information.
+10. In **Use card expiration date?**, set whether the customer needs to enter the card expiration date at checkout (format: MM/YY).
+11. In **Use billing address?**, set whether the customer needs to enter a billing address at checkout.
+12. In **Card mask**, use the digit 9 and spaces to define how the 16 card digits are displayed at checkout, as in `9999 9999 9999 9999`.
+13. In **Payment expiration date**, enter the maximum number of days the customer has to make the payment. If the payment isn't made within this period, the order is canceled.
+14. In **Automatic authorization**, choose whether payments are authorized automatically. This option only applies when the integrator is Default.
+15. In **Split payment**, choose whether to use the [split payment](/en/docs/tutorials/split-payment) solution. If the provider supports this feature and you activate it, private label card receivables are split between the sellers and the marketplace when the sale involves marketplace stores.
+16. Click `Save`.
 
-After following the steps indicated above, your private label will appear at your store checkout as a payment option.
+## Configuring the payment condition
+
+After you click `Save`, the Admin opens the payment condition setup page.
+
+1. Activate the condition in the **Status** field.
+2. In **Process with provider**, choose the provider to process private label card payments (one of the providers you added before you started).
+3. If you want to use an anti-fraud solution, select the **Use anti-fraud solution** option.
+4. You can also set up [special payment conditions](/en/docs/tutorials/special-conditions).
+5. Click `Save`.
+
+Once you complete these steps, the **private label card** appears as a payment option in your store checkout. To confirm, place a test order with a card whose BIN is within the ranges you entered in the first step. If the private label card doesn't appear among the payment options, check that the payment condition is active in `Status`. When the card BIN is outside these ranges, the checkout shows the customer a warning but doesn't block the card.
