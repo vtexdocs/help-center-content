@@ -15,7 +15,7 @@ locale: pt
 subcategoryId: 23WdCYqmn2V2Z7SDlc14DF
 ---
 
-> ℹ️ A Busca semântica está disponível para contas com mais de 200 mil SKUs, com ativação em minutos mediante a contratação do [VTEX Discovery](https://help.vtex.com/pt/docs/tutorials/vtex-discovery).
+> ℹ️ A Busca semântica está disponível para contas com mais de 200 mil SKUs, com ativação em minutos mediante a contratação do [VTEX Discovery](https://www.vtex.com/en-us/products/discovery). Saiba mais na [documentação do VTEX Discovery](https://help.vtex.com/pt/docs/tutorials/vtex-discovery).
 
 O Intelligent Search combina a precisão das técnicas lexicais com a inteligência dos modelos semânticos de busca para oferecer uma experiência relevante, fluida e adaptada à intenção do usuário.
 
