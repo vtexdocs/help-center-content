@@ -1,7 +1,7 @@
 ---
 title: 'Configurar pagos con Pagaré'
 createdAt: 2018-06-21T20:20:24.484Z
-updatedAt: 2026-11-23T00:00:00.000Z
+updatedAt: 2026-12-08T00:00:00.000Z
 contentType: tutorial
 productTeam: Financial
 slugEN: setting-up-payments-with-notes-payable

@@ -31855,21 +31855,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up the Notes Payable conector",
-                        "es": "Configurar el conector Pagarés",
-                        "pt": "Configurar o conector Promissórias"
-                      },
-                      "slug": {
-                        "en": "setting-up-the-notes-payable-conector",
-                        "es": "configurar-conector-pagares",
-                        "pt": "configurar-o-conector-promissorias"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "How to configure a custom payment",
                         "es": "Configurar pago personalizado",
                         "pt": "Configurar pagamento customizado"
@@ -31887,7 +31872,7 @@
                       "name": {
                         "en": "Setting up payments with Notes Payable",
                         "es": "Configurar pagos con Pagaré",
-                        "pt": "Configurar pagamentos com Promissória"
+                        "pt": "Configurar pagamentos com promissória"
                       },
                       "slug": {
                         "en": "setting-up-payments-with-notes-payable",
