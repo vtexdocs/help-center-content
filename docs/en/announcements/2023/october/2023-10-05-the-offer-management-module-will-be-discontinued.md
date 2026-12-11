@@ -15,6 +15,8 @@ announcementImageID: 'undefined'
 announcementSynopsisEN: 'The Offer management module will be available only for integration with Mercado Livre.'
 ---
 
+> ℹ️ The log pages under **Marketplace > Connections** have been unified into the **Sync Center**. Learn more in the [Sync Center: new experience for integration logs](/en/announcements/2026-12-09-sync-center-new-experience-for-integration-logs) announcement.
+
 Aiming to offer the best experience to our clients, we announce the deprecation of the VTEX Admin Offer Management module.
  
 The offers sent to the marketplaces will not be affected, and you can still view the status of each one in the VTEX Admin under **Marketplace > Connections > Products.**
@@ -22,7 +24,7 @@ The offers sent to the marketplaces will not be affected, and you can still view
 ## What has changed?
 
 We have removed the option of monitoring the status and synchronization of offers sent to a marketplace from the Offers Management module.  
-The [Moderation](/en/tutorial/gerenciamento-de-anuncios-moderacao-e-qualidade-dos-anuncios-do-mercado--xSbPzA41jiWPAorlBCEA4?&utm_source=autocomplete#moderacao), [Offer Quality](/en/tutorial/gerenciamento-de-anuncios-moderacao-e-qualidade-dos-anuncios-do-mercado--xSbPzA41jiWPAorlBCEA4?&utm_source=autocomplete#qualidade), and [MeLi Catalog Opportunities](/en/tutorial/anuncios-enviados-oportunidades-de-buybox--1hO9eI1th47EGxQoTzGewC) features will remain available until December 15, 2023, only for offers linked to the [Mercado Libre integration](/en/docs/tracks/mercado-libre-marketplace) through **Marketplace > Mercado Libre > Offer Management.**  
+The [Moderation](/en/docs/tutorials/offer-management-moderation-and-quality-of-mercado-libre?&utm_source=autocomplete#moderacao), [Offer Quality](/en/docs/tutorials/offer-management-moderation-and-quality-of-mercado-libre?&utm_source=autocomplete#qualidade), and [MeLi Catalog Opportunities](/en/tutorial/anuncios-enviados-oportunidades-de-buybox--1hO9eI1th47EGxQoTzGewC) features will remain available until December 15, 2023, only for offers linked to the [Mercado Libre integration](/en/docs/tutorials/mercado-libre) through **Marketplace > Mercado Libre > Offer Management.**  
  
 ## What needs to be done?
 

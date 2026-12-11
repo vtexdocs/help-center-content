@@ -3,7 +3,7 @@ title: 'Filters'
 id: k24mQQa9SjmhNWSwdqIMB
 status: PUBLISHED
 createdAt: 2024-06-27T16:43:43.811Z
-updatedAt: 2024-06-27T16:44:34.723Z
+updatedAt: 2026-12-02T19:00:07.000Z
 publishedAt: 2024-06-27T16:44:34.723Z
 firstPublishedAt: 2024-06-27T16:44:34.723Z
 contentType: tutorial
@@ -40,5 +40,3 @@ The Filters feature allows you to:
    - Price field: Allows entering the full price and discounted price for filtering results.
 
 Check out the [Search Result](https://developers.vtex.com/docs/apps/vtex.search-result#:~:text=%7D-,filter%2Dnavigator.v3%20block,-This%20block%20renders) guide on the Developer Portal for more technical details on using filters.
-
-> ⚠️ While regionalized stores display only products available in a certain region on the product list page, filters do not take regionalization into account. This means that store customers may select filter values that result in products not being available in their region.

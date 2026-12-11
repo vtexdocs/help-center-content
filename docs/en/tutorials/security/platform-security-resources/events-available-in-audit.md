@@ -1,7 +1,7 @@
 ---
 title: 'Events available in Audit'
 createdAt: 2022-06-22T16:05:16.214Z
-updatedAt: 2026-09-17T00:00:00.000Z
+updatedAt: 2026-12-04T00:00:00.000Z
 contentType: tutorial
 productTeam: Master Data
 author: 1malnhMX0vPThsaJaZMYm2
@@ -39,6 +39,7 @@ Below, you will find a list of the potential events available in [Audit](/en/doc
 * [Delivery Options](#delivery-options)
 * [Search Optimizer Agent](#search-optimizer-agent)
 * [Authenticator](#authenticator)
+* [Contract Management](#contract-management)
 
 > ℹ️ In case you encounter an event in Audit which has not been included in this list, please inform us through the [documentation feedback page](https://docs.google.com/forms/d/e/1FAIpQLSfmnotPvPjw-SjiE7lt2Nt3RQgNUe10ixXZmuO2v9enOJReoQ/viewform).
 
@@ -124,6 +125,8 @@ Below, you will find a list of the potential events available in [Audit](/en/doc
 | SKU Seller Binding Inactivation | SKU binding inactivation. | SKU ID in seller and seller ID. |
 | GiftCard Create | Creation of a native gift card. | Gift card ID and action author ID. |
 | GiftCard List All Paged | Query for listing gift cards. | Action author ID and gift card IDs. |
+| Create Sales Channel | Sales channel creation. | Sales channel ID. |
+| Update Sales Channel | Sales channel update. | Sales channel ID. |
 
 ## Catalog (Control Plane)
 
@@ -345,6 +348,10 @@ Below, you will find a list of the potential events available in [Audit](/en/doc
 | Create Storefront Custom Role | Creation of a storefront custom role. | Storefront custom role created. |
 | Delete Storefront Custom Role | Deletion of a storefront custom role. | Storefront custom role deleted. |
 | Update Storefront Custom Role | Update of a storefront custom role. | Storefront custom role updated. |
+| DeleteApiKey | Deletion of an API key. | API key ID and deleted roles. |
+| Change Account Status | Change of account status. | Account name, previous status, and new status. |
+| Go Live | Account transition to production (live) status. | Account name and user ID. |
+| Admin Roles Report | Generation of a report of administrative roles across all tenants of the main account. | Main account name and user ID. |
 
 ## VTEX ID
 
@@ -355,6 +362,13 @@ Below, you will find a list of the potential events available in [Audit](/en/doc
 | UserLogin | User login to the VTEX Admin. | User ID, user login, IP address, audience, whether the user is an admin, identity provider, whether MFA was used, host, X-Forwarded-For header, user agent, and referer. |
 | UserLogout | User logout from the VTEX Admin. | User ID, user login, audience, whether the user is an admin, host, X-Forwarded-For header, user agent, and referer. |
 | IdentityProviderChanged | Identity provider configuration change. For example: Creating a customized OAuth integration and changing information in an existing OAuth configuration. | Identity provider. |
+| DeleteApiToken | Deletion of an API token or its one-time access link. | API key name, API key user ID, author, IP address, host, and whether the token or one-time link was removed. |
+| RenewApiToken | Renewal of an API token, generating a new token for the API key. | API key name, author, IP address, and host. |
+| DeleteOldApiToken | Deletion of the previous API token after completing an API token renewal. | API key name, author, IP address, and host. |
+| RollbackApiTokenRenewal | Rollback of an API token renewal, discarding the new token and keeping the previous one. | API key name, author, IP address, and host. |
+| Visit API token view link | Access to the one-time access link to view an API token. | API key user ID, Referer header, user agent, X-Forwarded-For header, and X-Real-IP header. |
+| AddUserToOrganizationUnit | Addition of a user to an organizational unit. | User ID, organizational unit ID, and author. |
+| ApiTokenExpirationChanged | Change of the API token expiration reminder period for the account. | Previous period, new period, and author. |
 
 ## Master Data
 
@@ -470,7 +484,7 @@ In the **Action** column, all Headless CMS (Legacy) events also display the foll
 
 ## Delivery Options
 
-> ℹ️ [Delivery Options](/en/docs/tutorials/delivery-options-beta) is in open beta and appears as **Shipping Options** in the Audit filter options. These events are only recorded in accounts that use Delivery Options. In other accounts, searching for this application returns no results.
+> ℹ️ [Delivery Options](/en/docs/tutorials/delivery-options) is in open beta and appears as **Shipping Options** in the Audit filter options. These events are only recorded in accounts that use Delivery Options. In other accounts, searching for this application returns no results.
 
 | Action | Event description | Event details |
 |---|---|---|
@@ -492,6 +506,8 @@ In the **Action** column, all Headless CMS (Legacy) events also display the foll
 | ActivateSynonymRule | Activation of a synonym rule. | Rule ID. |
 | DeactivateSynonymRule | Deactivation of a synonym rule. | Rule ID. |
 | CreateRedirect | Creation of a search redirect rule. | Redirect ID, source terms, destination path, conjunction, match mode, locales, and whether the redirect is active. |
+| CreateMerchandisingRule | Creation of a merchandising rule. | Rule ID, rule name, conditions, actions, period, locales, and whether the rule is active. |
+| DeactivateMerchandisingRule | Deactivation of a merchandising rule. | Rule ID, rule name, trigger terms, period, locales, and whether the rule is active. |
 
 ## Authenticator
 
@@ -502,4 +518,33 @@ In the **Action** column, all Headless CMS (Legacy) events also display the foll
 | DelegationRevoked | Revocation of a delegation before its end date. | Delegation ID. |
 | ImpersonationSuccess | Successful impersonation of a user through an on-behalf-of (OBO) token exchange. | Original user ID, delegate user ID, impersonation type, delegation ID, and organizational unit ID. |
 | ImpersonationFailed | Failed attempt to impersonate a user through an on-behalf-of (OBO) token exchange. | Original user ID, delegate user ID, impersonation type, delegation ID, organizational unit ID, and failure reason. |
+
+## Contract Management
+
+> ℹ️ These events cover creates, updates, and deletes of a contract and of the records attached to it. The same actions include changes made in Contract Management and changes committed by the Contracts Management Agent. `DENIED_ATTEMPT` records a write that was refused because the user lacked permission. It does not mean the record was changed, and it does not include field values.
+
+| Action | Event description | Event details |
+|---|---|---|
+| CREATE_CONTRACT | Creation of a contract. | Contract ID and the fields saved on the contract. |
+| UPDATE_CONTRACT | Update of a contract. | Contract ID and each changed field, with the value before and after the change. |
+| DELETE_CONTRACT | Deletion of a contract. | Contract ID and the field values immediately before deletion. |
+| CREATE_ADDRESS | Creation of an address on a contract. | Contract ID and the fields saved on the address. |
+| UPDATE_ADDRESS | Update of an address on a contract. | Contract ID, address ID, and each changed field, with the value before and after the change. |
+| DELETE_ADDRESS | Deletion of an address on a contract. | Contract ID, address ID, and the field values immediately before deletion. |
+| CREATE_LOCATION | Creation of a delivery location on a contract address. | Contract ID and the fields saved on the location. |
+| UPDATE_LOCATION | Update of a delivery location on a contract address. | Contract ID, location ID, and each changed field, with the value before and after the change. |
+| DELETE_LOCATION | Deletion of a delivery location on a contract address. | Contract ID, location ID, and the field values immediately before deletion. |
+| CREATE_RECIPIENT | Creation of a recipient on a contract. | Contract ID and the fields saved on the recipient. |
+| UPDATE_RECIPIENT | Update of a recipient on a contract. | Contract ID, recipient ID, and each changed field, with the value before and after the change. |
+| DELETE_RECIPIENT | Deletion of a recipient on a contract. | Contract ID, recipient ID, and the field values immediately before deletion. |
+| CREATE_PAYMENT_METHOD | Creation of a payment method or payment group on a contract. | Contract ID and the fields saved on the record. |
+| UPDATE_PAYMENT_METHOD | Update of a payment method or payment group on a contract. | Contract ID, record ID, and each changed field, with the value before and after the change. |
+| DELETE_PAYMENT_METHOD | Deletion of a payment method or payment group on a contract. | Contract ID, record ID, and the field values immediately before deletion. |
+| CREATE_ASSORTMENT | Creation of an assortment or collection on a contract. | Contract ID and the fields saved on the record. |
+| UPDATE_ASSORTMENT | Update of an assortment or collection on a contract. | Contract ID, record ID, and each changed field, with the value before and after the change. |
+| DELETE_ASSORTMENT | Deletion of an assortment or collection on a contract. | Contract ID, record ID, and the field values immediately before deletion. |
+| CREATE_PRICE_TABLE | Creation of a price table on a contract. | Contract ID and the fields saved on the price table. |
+| UPDATE_PRICE_TABLE | Update of a price table on a contract. | Contract ID, price table ID, and each changed field, with the value before and after the change. |
+| DELETE_PRICE_TABLE | Deletion of a price table on a contract. | Contract ID, price table ID, and the field values immediately before deletion. |
+| DENIED_ATTEMPT | Attempt to create, update, or delete a Contract Management record that was refused because the user lacked permission. | Contract ID, the attempted operation, the denial reason, and the names of the fields in the request. Field values are not recorded. |
 

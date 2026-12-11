@@ -3,7 +3,7 @@ title: 'Configuring Dafiti connector'
 id: 3PV2OACP2E4O4uOKKW2sMg
 status: PUBLISHED
 createdAt: 2018-09-27T17:57:53.647Z
-updatedAt: 2024-07-02T19:17:57.983Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-07-02T19:17:57.983Z
 firstPublishedAt: 2018-09-27T20:41:13.133Z
 contentType: trackArticle

@@ -3,7 +3,7 @@ title: 'Configurar regra de Divergência de valores'
 id: 4rGMP9mEVOKCZCM71yzxnj
 status: PUBLISHED
 createdAt: 2022-01-05T16:09:05.484Z
-updatedAt: 2023-08-11T18:26:09.918Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-08-11T18:26:09.918Z
 firstPublishedAt: 2022-01-05T16:11:57.454Z
 contentType: trackArticle
@@ -23,4 +23,4 @@ A regra de Divergência de valores é composta de uma ou mais regras de autoriza
 
 > ⚠️ Para que a regra de Divergência de valores seja válida, após a conﬁguração é necessário enviar o campo `isCreatedAsync` na API [Place fulfillment order](https://developers.vtex.com/docs/api-reference/marketplace-protocol-external-marketplace-orders#post-/api/fulfillment/pvt/orders), independente do tipo de conector utilizado, seja ele, marketplace externo, [conector certificado (parceiro)](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-certificado-parceiro) ou outros [conectores nativos](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-nativo-vtex) além da Dafiti.  
 
-É recomendável que a configuração da regra de Divergência de valores seja feita antes de você seguir para a próxima etapa da configuração da integração com a Dafiti. Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ficarão retidos até a criação da regra de Divergência de valores. Será possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Pedidos,** ou digite **Pedidos** na barra de busca.
+É recomendável que a configuração da regra de Divergência de valores seja feita antes de você seguir para a próxima etapa da configuração da integração com a Dafiti. Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ficarão retidos até a criação da regra de Divergência de valores. Será possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.

@@ -3,7 +3,7 @@ title: 'Configurar rappi regla de Divergencia de precios'
 id: VoIvBSldeT2A4MuRVMMi1
 status: PUBLISHED
 createdAt: 2024-05-31T20:36:17.323Z
-updatedAt: 2024-09-04T13:50:40.248Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-09-04T13:50:40.248Z
 firstPublishedAt: 2024-05-31T20:51:50.382Z
 contentType: trackArticle

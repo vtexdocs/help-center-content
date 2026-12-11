@@ -3,7 +3,7 @@ title: 'Mi transportadora no se muestra en el checkout'
 id:
 status: PUBLISHED
 createdAt: 2026-02-20T00:00:00.199Z
-updatedAt: 2026-02-20T00:00:00.199Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt: 2026-02-20T00:00:00.199Z
 firstPublishedAt: 2026-02-20T00:00:00.199Z
 contentType: tutorial
@@ -23,7 +23,9 @@ symptomFilters:
 
 En algunas situaciones, la transportadora puede que no se muestre como una opción de envío en el checkout al finalizar un pedido en VTEX. Este artículo reúne los principales escenarios que causan este comportamiento y presenta las soluciones recomendadas para cada caso.
 
-> ℹ️ Antes de continuar, asegúrate de que todas las [transportadoras estén registradas](https://help.vtex.com/es/docs/tutorials/transportadoras-na-vtex) correctamente en la plataforma.
+> ℹ️ Antes de continuar, asegúrate de que todas las [transportadoras estén registradas](https://help.vtex.com/es/docs/tutorials/transportadoras-en-vtex) correctamente en la plataforma.
+
+> ℹ️ [VTEX Copilot](/es/docs/tutorials/vtex-copilot-en-el-admin-de-vtex) en el Admin VTEX investiga por qué la transportadora no se muestra: envíale el ID del SKU y el código postal y Copilot simula el envío y revisa las políticas de envío, rangos de código postal, muelles y almacenes para identificar la causa.
 
 ## Soluciones
 
@@ -56,7 +58,7 @@ Si el peso total de los ítems del pedido excede el peso máximo registrado para
 1. Accede a la configuración de la transportadora en **Configuración de la tienda > Envío > Configuración**.
 2. Comprueba que el peso máximo configurado para la transportadora se corresponde con el límite real que puede transportar.
 3. Cambia los valores en los campos `weightStart` y `weightEnd` en la [plantilla de envío](https://help.vtex.com/es/docs/tutorials/plantilla-de-flete).
-4. Importa la [Plantilla de Envío](https://help.vtex.com/pt/tutorial/importar-planilha-de-frete) nuevamente a la plataforma.
+4. Importa la [Plantilla de Envío](https://help.vtex.com/es/tutorial/importar-planilha-de-frete) nuevamente a la plataforma.
 
 ### División de paquetes no permitida
 

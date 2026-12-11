@@ -4,7 +4,7 @@ excerpt: "O checkout esconde a transportadora quando docas, políticas comerciai
 id: frequentlyAskedQuestions_165
 status: PUBLISHED
 createdAt: 2017-04-27T22:39:09.470Z
-updatedAt: 2023-08-25T15:13:42.026Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt: 2023-08-25T15:13:42.026Z
 firstPublishedAt: 2017-04-27T23:01:43.444Z
 contentType: frequentlyAskedQuestion
@@ -21,9 +21,11 @@ Eventualmente, uma transportadora pode não ser exibida no checkout. Separamos s
 
 Vale ressaltar que antes de prosseguir a leitura desse artigo, é preciso garantir que todas as [transportadoras estão cadastradas](/pt/docs/tutorials/transportadoras-na-vtex) corretamente na plataforma. Além disso, todas as soluções são feitas no módulo [Envio](/pt/docs/tutorials/fulfillment-logistica-vtex). 
 
+> ℹ️ Antes de seguir os passos abaixo, peça ao [VTEX Copilot](/pt/docs/tutorials/vtex-copilot-no-admin-vtex), no Admin VTEX, para investigar: com o ID do SKU e o CEP, ele simula o frete, verifica se cada política de envio atende esse CEP e revisa docas e armazéns para achar a falha.
+
 ## Concorrência entre transportadoras do mesmo tipo
 
-No momento de cadastro de uma transportadora, é preciso incluir o [método de envio](/pt/tutorial/como-funciona-o-tipo-de-entrega/) desta transportadora. No checkout, são exibidos os _métodos de envio_ e não o nome das transportadoras.
+No momento de cadastro de uma transportadora, é preciso incluir o [método de envio](/pt/docs/tutorials/como-funciona-o-tipo-de-envio) desta transportadora. No checkout, são exibidos os _métodos de envio_ e não o nome das transportadoras.
 
 O checkout exibe sempre a transportadora mais rápida/barata entre as opções de um mesmo métodos de envio. Assim, uma transportadora não aparece no checkout quando outra do mesmo tipo tem menor prazo/custo cadastrado.
 
