@@ -35,3 +35,32 @@ Discovery Max incluye todo lo que está en Discovery Pro y las siguientes funcio
 | :-- | :-- | :-- |
 | Agente de Optimización de Búsqueda | Agente que apoya la optimización de las configuraciones y reglas de búsqueda de la tienda, ayudando a mejorar la relevancia de los resultados que se muestran a los clientes. | [Agente de Optimización de Búsqueda](https://help.vtex.com/es/docs/tutorials/agentes-de-busqueda#agente-de-optimizacion-de-busqueda) |
 | Recomendaciones de productos | Estanterías de productos personalizadas para cada cliente. | [Recomendaciones de productos](https://help.vtex.com/es/docs/tutorials/recomendaciones-de-productos-beta), [Recommendation Shelf (FastStore)](https://developers.vtex.com/docs/guides/faststore/storefront-features-displaying-product-recommendations-with-recommendation-shelf) |
+
+## Cómo suscribirse
+
+Para contratar VTEX Discovery, accede al Admin de VTEX y ve a **Storefront** > **VTEX Discovery** > **Suscripción**.
+
+![página de inicio de VTEX Discovery en el Admin](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/vtex-discovery/vtex-discovery_1.png)
+
+Haz clic en cada card para ver una breve explicación de la funcionalidad. Luego, haz clic en **Ver planes** para abrir la página de suscripción.
+
+En la página de suscripción, sigue estos pasos:
+
+1. Elige el plan que atiende a tu tienda: **Discovery Pro** o **Discovery Max**.
+2. Ingresa tus volúmenes mensuales de búsquedas y sesiones, en millones. Con estos datos, la página muestra el precio del plan.
+3. Si lo deseas, marca **Agregar VTEX Ads** para generar ingresos con anuncios en la búsqueda y en los estantes, sin costo. Obtén más información en el track [VTEX Ads: primeros pasos](https://help.vtex.com/es/docs/tracks/vtex-ads-primeros-pasos).
+4. Haz clic en **Revisar y suscribirse** y confirma la contratación.
+
+![página de suscripción de VTEX Discovery con los planes y el onboarding](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/vtex-discovery/vtex-discovery_2.png)
+
+![pantalla de revisión de la suscripción de VTEX Discovery con el plan, los volúmenes y el contrato](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/vtex-discovery/vtex-discovery_3.png)
+
+Para resolver dudas antes de suscribirte, haz clic en **Comunicarse con Ventas**, en la esquina superior derecha de la página de suscripción.
+
+### Cómo funciona el onboarding
+
+- **Hoy:** te suscribes y recibes un correo de confirmación con los primeros pasos. El equipo de VTEX se pone en contacto contigo para configurar tus productos.
+- **Primeros 60 días:** el plan no tiene cobro. Usas el plan con el equipo de VTEX a tu lado. Para cancelar en este período, consulta con el equipo de ventas. No se cobra nada.
+- **Después de 60 días:** el plan comienza, con contrato anual. Las condiciones de precio siguen el plan seleccionado.
+
+Los detalles de facturación, cancelación y renovación están en los Términos y Condiciones de VTEX, en el pie de página de la página de suscripción.

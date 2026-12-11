@@ -35,3 +35,32 @@ Discovery Max includes everything in Discovery Pro plus the following features:
 | :-- | :-- | :-- |
 | Search Optimization Agent | Agent that supports the optimization of the store's search settings and rules, helping improve the relevance of the results shown to customers. | [Search Optimization Agent](https://help.vtex.com/en/docs/tutorials/search-agents#search-optimization-agent) |
 | Product recommendations | Personalized product shelves for each customer. | [Product recommendations](https://help.vtex.com/en/docs/tutorials/product-recommendations-beta), [Recommendation Shelf (FastStore)](https://developers.vtex.com/docs/guides/faststore/storefront-features-displaying-product-recommendations-with-recommendation-shelf) |
+
+## How to subscribe
+
+To purchase VTEX Discovery, go to the VTEX Admin and go to **Storefront** > **VTEX Discovery** > **Subscription**.
+
+![VTEX Discovery home page in the Admin](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/vtex-discovery/vtex-discovery_1.png)
+
+Click each card to see a brief explanation of the feature. Then, click **View plans** to open the subscription page.
+
+On the subscription page, follow these steps:
+
+1. Choose the plan that fits your store: **Discovery Pro** or **Discovery Max**.
+2. Enter your monthly search and session volumes, in millions. Based on this data, the page displays the plan price.
+3. (Optional) Select **Add VTEX Ads** to generate revenue with ads in search and shelves, at no extra cost. Learn more in the [VTEX Ads: First steps](https://help.vtex.com/en/docs/tracks/vtex-ads-first-steps) track.
+4. Click **Review and subscribe** and confirm the purchase.
+
+![VTEX Discovery subscription page with the plans and onboarding](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/vtex-discovery/vtex-discovery_2.png)
+
+![VTEX Discovery review screen with the plan, volumes, and contract](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/vtex-discovery/vtex-discovery_3.png)
+
+To ask questions before subscribing, click **Contact Sales** in the top-right corner of the subscription page.
+
+### How onboarding works
+
+- **Today:** You subscribe to the plan and receive a confirmation email with the first steps. The VTEX team contacts you to set up your products.
+- **First 60 days:** The plan has no charges. You use the plan with support from the VTEX team. To cancel during this period, contact the sales team. Nothing is charged.
+- **After 60 days:** The plan starts, with an annual contract. Pricing conditions follow the selected plan.
+
+Billing, cancellation, and renewal details are available in the VTEX Terms and Conditions, in the footer of the subscription page.
