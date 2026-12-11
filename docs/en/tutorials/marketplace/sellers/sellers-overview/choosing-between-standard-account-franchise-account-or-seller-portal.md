@@ -128,7 +128,7 @@ See below for comparisons explaining how the Seller Portal, standard accounts an
 
 | Aspect | Seller Portal | Standard account | Franchise account |
 |---------- | ---------- | ---------- | ---------- |
-| Integrating with an [external marketplace](/en/docs/tutorials/marketplace-strategies-at-vtex#integrating-with-an-external-marketplace) | No. | Yes. | A franchise account cannot integrate with an external marketplace. However, franchise accounts can sell in external marketplaces using the [Multilevel Omnichannel Inventory](/en/docs/tutorials/multilevel-omnichannel-inventory) feature. |
+| Integrating with an [external marketplace](/en/docs/tutorials/marketplace-strategies-at-vtex#integrating-with-an-external-marketplace) | No. | Yes. | A franchise account cannot integrate with an external marketplace. The [Multilevel Omnichannel Inventory](/en/docs/tutorials/multilevel-omnichannel-inventory) feature is available only between VTEX marketplaces and VTEX sellers, and has been discontinued for external marketplaces. |
 | Integrating with multiple VTEX marketplaces | Each Seller Portal environment is connected to a single VTEX marketplace. | Yes. | Franchise accounts selling on the VTEX marketplace of the main account cannot integrate with other marketplaces. However, they can sell products on VTEX marketplaces that use the [Multilevel Omnichannel Inventory](/en/docs/tutorials/multilevel-omnichannel-inventory) feature. |
 
 ## ERP

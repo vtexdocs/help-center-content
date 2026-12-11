@@ -3,7 +3,7 @@ title: 'Precificação inteligente do Mercado Livre'
 id: 3J8t9EFFaaxmOloOqzU5Hz
 status: PUBLISHED
 createdAt: 2025-09-29T19:04:19.374Z
-updatedAt: 2025-10-17T20:20:24.067Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-10-17T20:20:24.067Z
 firstPublishedAt: 2025-09-29T19:25:29.346Z
 contentType: tutorial
@@ -29,9 +29,9 @@ Para ativar as **Sugestões de preços,** siga os passos abaixo:
 2. Na seção **Sugestões de preços,** clique no botão <i class="ph ph-play-circle"></i>, um pop-up de confirmação aparecerá.
 3. Clique no botão `Confirmar`.  
 
-Após ativar a funcionalidade, o seller deve acompanhar as sugestões geradas, no [módulo de preços](/pt/tracks/precos-101--6f8pwCns3PJHqMvQSugNfP) que pode ser acessado no Admin VTEX clicando em **Marketplace > Conexões > Preços**.
+Após ativar a funcionalidade, o seller deve acompanhar as sugestões geradas, no [módulo de preços](/pt/tracks/precos-101--6f8pwCns3PJHqMvQSugNfP) que pode ser acessado no Admin VTEX clicando em **Marketplace > Conexões > Central de sincronização**, na aba **Preço**.
 
-Todas as sugestões de preços podem ser identificadas no módulo Preços através do **ID** que segue a seguinte estrutura, `186-Automation`, conforme imagem abaixo:
+Todas as sugestões de preços podem ser identificadas na aba **Preço** da Central de sincronização através do **ID** que segue a seguinte estrutura, `186-Automation`, conforme imagem abaixo:
 
 ![Precificação inteligente do Mercado Livre](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/marketplace/integracoes/mercado-livre/estoque-preco-e-frete/precificacao-inteligente-mercado-livre_1.png)
 

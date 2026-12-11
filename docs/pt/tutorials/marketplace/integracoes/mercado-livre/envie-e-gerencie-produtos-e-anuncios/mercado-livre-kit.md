@@ -3,7 +3,7 @@ title: 'Mercado Livre Kit'
 id: 
 status: PUBLISHED
 createdAt: 2026-05-27T00:00:00.000Z
-updatedAt: 2026-05-27T00:00:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2026-05-27T00:00:00.000Z
 firstPublishedAt: 2026-05-27T00:00:00.000Z
 contentType: tutorial
@@ -75,5 +75,5 @@ Após cadastrar os kits no catálogo VTEX seguindo o tutorial [Cadastrar kit](ht
 1. No Admin VTEX vá em **Marketplace > Conexões > Mercado Livre > Preferências** ou sigite **Preferências** na barra de busca.
 2. Na seção **Kits no Mercado Livre,** ative o toogle <label class="toggle-switch">.
 3. Clique no botão `Ativar sincronização`.
-4. Acompanhe a sincronização dos kits em **Marketplace > Conexões > Produtos**.
+4. Acompanhe a sincronização dos kits em **Marketplace > Conexões > Central de sincronização**, na aba **Produtos**.
 

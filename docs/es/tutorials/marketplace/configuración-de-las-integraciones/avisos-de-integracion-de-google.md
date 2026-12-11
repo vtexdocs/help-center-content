@@ -3,7 +3,7 @@ title: 'Avisos de integración de Google'
 id: 4BC0Epit2hACKbkBSqDR2A
 status: PUBLISHED
 createdAt: 2024-07-01T15:16:46.324Z
-updatedAt: 2025-09-04T18:55:19.225Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-09-04T18:55:19.225Z
 firstPublishedAt: 2024-07-01T16:13:33.089Z
 contentType: tutorial

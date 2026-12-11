@@ -3,7 +3,7 @@ title: 'Configuração da regra de Divergência de valores'
 id: awAKP0sS5J8jgLs2g7pPe
 status: PUBLISHED
 createdAt: 2021-12-03T01:24:41.194Z
-updatedAt: 2024-08-13T20:39:38.157Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-08-13T20:39:38.157Z
 firstPublishedAt: 2021-12-03T01:31:08.666Z
 contentType: tutorial
@@ -25,7 +25,7 @@ Quando nenhuma regra de Divergência de preços for criada, a plataforma VTEX te
 
 Para utilizar o fluxo de Autorização de pedidos, em casos de divergência de preços é necessário enviar o campo `isCreatedAsync`  na API de [Place Fulfillment order](https://developers.vtex.com/docs/api-reference/marketplace-protocol-external-marketplace-orders#post-/api/fulfillment/pvt/orders) , independentemente do tipo de conector utilizado. Esse cenário é válido para marketplaces VTEX, marketplaces externos, [conectores certificados](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-certificado-parceiro) (parceiros), ou [conectores nativos](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-nativo-vtex)
 
-Quando um seller está integrado a um conector nativo, como o Mercado Livre ou a B2W, mas não configurou uma regra de Divergência de valores, pedidos com erro por diferença de preço ficam pendentes até a criação da regra. É possível acompanhá-los no seu Admin VTEX, em **MARKETPLACE > Conexões > Pedidos**.
+Quando um seller está integrado a um conector nativo, como o Mercado Livre ou a B2W, mas não configurou uma regra de Divergência de valores, pedidos com erro por diferença de preço ficam pendentes até a criação da regra. É possível acompanhá-los no seu Admin VTEX, em **Marketplace > Conexões > Central de sincronização**, na aba **Pedidos**.
 
 É aconselhável que o seller crie a regra de Divergência de valores antes de configurar a integração com um conector nativo. Descumprir essa recomendação não impede que a integração seja concluída, no entanto, pedidos com divergência de valores ficam represados até a criação da regra de Divergência de valores.
 
