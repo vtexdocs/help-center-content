@@ -3,7 +3,7 @@ title: 'Erros de integração de pedidos da Via'
 id: 4JYKSqNNBO6OsSCylw3fAO
 status: PUBLISHED
 createdAt: 2021-08-17T21:03:43.699Z
-updatedAt: 2026-10-07T22:36:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T23:10:37.741Z
 firstPublishedAt: 2021-08-17T21:15:23.028Z
 contentType: tutorial
@@ -22,7 +22,7 @@ symptomFilters:
   - Configuração incorreta
 ---
 
-Quando ocorre um erro de integração de pedidos entre a **Via** e uma loja, uma mensagem de erro é informada em cada pedido. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Pedidos** ou digite **Pedidos** na barra de busca.
+Quando ocorre um erro de integração de pedidos entre a **Via** e uma loja, uma mensagem de erro é informada em cada pedido. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.
 
 Os erros mais comuns de integração de pedidos da Via são:
 

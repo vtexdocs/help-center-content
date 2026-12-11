@@ -15,7 +15,7 @@ locale: es
 subcategoryId: 6riYYNZCpO8wyksi8Ksgyq
 ---
 
-> ℹ️ Prueba el nuevo agente de activación de canales para integrar tu tienda a Mercado Libre y empezar a vender más rápido, con un paso a paso guiado y respuestas a todas tus dudas. Para participar de las pruebas, ponte en contacto con el equipo de [soporte VTEX](https://supporticket.vtex.com/support).
+> ℹ️ El **Agente de Activación de Canales** está en open beta para integrar tu tienda a Mercado Libre y empezar a vender más rápido, con un paso a paso guiado y respuestas a todas tus dudas. Consulta el [anuncio](https://help.vtex.com/es/announcements/2026-12-08-channel-activation-agent-for-mercado-libre-en-open-beta).
 
 Mercado Libre ha realizado una actualización que permite la inclusión de más de un artículo diferente en el carrito. El llamado __carrito con múltiples artículos__ trajo una nueva lógica de tratamiento de la identificación de pedidos y productos, lo que hizo que fuera necesario cambiar la forma en que VTEX trabaja con esos datos.
 

@@ -1,7 +1,7 @@
 ---
 title: 'Eventos disponibles en Audit'
 createdAt: 2022-06-22T16:05:16.214Z
-updatedAt: 2026-09-17T00:00:00.000Z
+updatedAt: 2026-12-04T00:00:00.000Z
 contentType: tutorial
 productTeam: Master Data
 author: 1malnhMX0vPThsaJaZMYm2
@@ -125,6 +125,8 @@ A continuación, verás la lista de posibles eventos disponibles en [Audit](/es/
 | SKU Seller Binding Inactivation | Inactivación de vinculación de SKU. |  ID del SKU en seller y ID del seller. |
 | GiftCard Create | Creación de una tarjeta de regalo nativa. | ID de la tarjeta de regalo e ID del autor de la acción. |
 | GiftCard List All Paged | Consulta del listado de tarjetas de regalo. | ID del autor de la acción y los IDs de las tarjetas de regalo. |
+| Create Sales Channel | Creación de canal de ventas. | ID del canal de ventas. |
+| Update Sales Channel | Actualización de canal de ventas. | ID del canal de ventas. |
 
 ## Catálogo (Control Plane)
 
@@ -347,6 +349,10 @@ A continuación, verás la lista de posibles eventos disponibles en [Audit](/es/
 | Create Storefront Custom Role | Creación de role personalizado de frente de tienda. | Role personalizado de frente de tienda creado. |
 | Delete Storefront Custom Role | Eliminación de role personalizado de frente de tienda. | Role personalizado de frente de tienda eliminado. |
 | Update Storefront Custom Role | Actualización de role personalizado de frente de tienda. | Role personalizado de frente de tienda actualizado. |
+| DeleteApiKey | Eliminación de una clave de API. | ID de la clave de API y roles eliminados. |
+| Change Account Status | Cambio del estado de la cuenta. | Nombre de la cuenta, estado anterior y nuevo estado. |
+| Go Live | Transición de la cuenta al estado de producción (en operación). | Nombre de la cuenta e ID de usuario. |
+| Admin Roles Report | Generación de un informe de roles administrativos de todos los tenants de la cuenta principal. | Nombre de la cuenta principal e ID de usuario. |
 
 ## VTEX ID
 
@@ -357,6 +363,13 @@ A continuación, verás la lista de posibles eventos disponibles en [Audit](/es/
 | UserLogin | Inicio de sesión del usuario en el Admin VTEX. | ID de usuario, login de usuario, dirección IP, audience, si el usuario es administrador, proveedor de identidad, si se utilizó MFA, host, encabezado X-Forwarded-For, agente de usuario y referer. |
 | UserLogout | Cierre de sesión del usuario en el Admin VTEX. | ID de usuario, login de usuario, audience, si el usuario es administrador, host, encabezado X-Forwarded-For, agente de usuario y referer. |
 | IdentityProviderChanged | Cambios en la configuración del proveedor de identidad. Por ejemplo, cuando se crea una integración OAuth personalizada, o se modifica la información de una configuración OAuth existente. | Proveedor de identidad. |
+| DeleteApiToken | Eliminación de un token de API o de su enlace de acceso único. | Nombre de la clave de API, ID de usuario de la clave de API, autor, dirección IP, host e indicación de si se eliminó el token o el enlace de acceso único. |
+| RenewApiToken | Renovación de un token de API, generando un nuevo token para la clave de API. | Nombre de la clave de API, autor, dirección IP y host. |
+| DeleteOldApiToken | Eliminación del token de API anterior tras completar la renovación de un token de API. | Nombre de la clave de API, autor, dirección IP y host. |
+| RollbackApiTokenRenewal | Reversión de la renovación de un token de API, descartando el nuevo token y manteniendo el anterior. | Nombre de la clave de API, autor, dirección IP y host. |
+| Visit API token view link | Acceso al enlace de acceso único para visualizar un token de API. | ID de usuario de la clave de API, encabezado Referer, agente de usuario, encabezado X-Forwarded-For y encabezado X-Real-IP. |
+| AddUserToOrganizationUnit | Adición de un usuario a una unidad organizativa. | ID de usuario, ID de la unidad organizativa y autor. |
+| ApiTokenExpirationChanged | Cambio del período de recordatorio de expiración de tokens de API de la cuenta. | Período anterior, nuevo período y autor. |
 
 ## Master Data
 
@@ -494,6 +507,8 @@ En la columna **Acción**, todos los eventos de Headless CMS (Legacy) también m
 | ActivateSynonymRule | Activación de una regla de sinónimo. | ID de la regla. |
 | DeactivateSynonymRule | Desactivación de una regla de sinónimo. | ID de la regla. |
 | CreateRedirect | Creación de una regla de redireccionamiento de búsqueda. | ID del redireccionamiento, términos de origen, ruta de destino, conjunción, modo de coincidencia, locales y si el redireccionamiento está activo. |
+| CreateMerchandisingRule | Creación de una regla de merchandising. | ID de la regla, nombre de la regla, condiciones, acciones, período, locales y si la regla está activa. |
+| DeactivateMerchandisingRule | Desactivación de una regla de merchandising. | ID de la regla, nombre de la regla, términos de activación, período, locales y si la regla está activa. |
 
 ## Autenticador
 

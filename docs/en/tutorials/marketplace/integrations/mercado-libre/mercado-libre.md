@@ -3,7 +3,7 @@ title: 'Mercado Libre'
 id: 3cKjnItfjyqauWWcMkOqC0
 status: PUBLISHED
 createdAt: 2018-09-06T15:36:57.140Z
-updatedAt: 2026-11-12T18:47:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2022-06-07T22:58:01.177Z
 firstPublishedAt: 2018-09-17T15:45:39.870Z
 contentType: tutorial

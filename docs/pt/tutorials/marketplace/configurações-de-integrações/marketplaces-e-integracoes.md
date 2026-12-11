@@ -116,5 +116,5 @@ Veja a lista de tutoriais disponíveis para a integração com os marketplaces:
 - [SkyHub/B2W](/pt/docs/tutorials/como-funciona-a-integracao-da-skyhub)  
 - [Enjoei](/pt/docs/tutorials/integracao-com-enjoei)  
 - [Farmácias App](/pt/docs/tutorials/integrando-com-farmacias-app)   
-- [Shopee](/pt/tutorial/integracao-com-a-shopee-beta--5OV9idUY6fHu3P8grnCnqj)  
+- [Shopee](/pt/docs/tracks/visao-geral-da-integracao-shopee)  
 - [Wish ](/pt/tracks/integracao-com-a-wish--50hbG4bzhSIhjz1lzqI1g4) 

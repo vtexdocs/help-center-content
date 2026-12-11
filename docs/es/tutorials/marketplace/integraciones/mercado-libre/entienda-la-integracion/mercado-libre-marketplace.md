@@ -15,7 +15,7 @@ trackSlugEN: configurar-integracion-con-mercado-libre
 order: 1
 ---
 
-> ℹ️ Prueba el nuevo agente de activación de canales para integrar tu tienda a Mercado Libre y empezar a vender más rápido, con un paso a paso guiado y respuestas a todas tus dudas. Para participar de las pruebas, ponte en contacto con el equipo de [soporte VTEX](https://supporticket.vtex.com/support).
+> ℹ️ El **Agente de Activación de Canales** está en open beta para integrar tu tienda a Mercado Libre y empezar a vender más rápido, con un paso a paso guiado y respuestas a todas tus dudas. Consulta el [anuncio](https://help.vtex.com/es/announcements/2026-12-08-channel-activation-agent-for-mercado-libre-en-open-beta).
 
 [Mercado Libre](https://mercadolibre.com/) es uno de los líderes del comercio electrónico en América Latina, ofreciendo soluciones de comercio electrónico para que personas y empresas puedan comprar, vender, pagar, publicitar y enviar productos a través de Internet.
 
