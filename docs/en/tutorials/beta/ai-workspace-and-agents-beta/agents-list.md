@@ -1,16 +1,16 @@
 ---
-title: 'VTEX Agents list'
+title: 'VTEX agents list'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-11-25T00:00:00.000Z
+updatedAt: 2026-12-11T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: agents-list
 locale: en
 ---
 
-> ⚠️ AI Workspace is only available for selected accounts.
+> ⚠️ AI Workspace is available only for selected accounts.
 
-This is a list of VTEX [AI agents](https://help.vtex.com/en/docs/tutorials/ai-workspace-overview#agents) and where they're available:
+This is a list of the [AI agents](https://help.vtex.com/en/docs/tutorials/ai-workspace-overview#agents) available in VTEX and where you can access them:
 
 | Agent | Availability |
 | :- | :- |

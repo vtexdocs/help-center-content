@@ -1,7 +1,7 @@
 ---
-title: 'Lista de Agentes da VTEX'
+title: 'Lista de agentes da VTEX'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-11-25T00:00:00.000Z
+updatedAt: 2026-12-11T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: agents-list
