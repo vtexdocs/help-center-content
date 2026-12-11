@@ -1,5 +1,5 @@
 ---
-title: 'AI Workspace e Agentes - Visão geral'
+title: 'AI Workspace e agentes - Visão geral'
 createdAt: 2026-11-24T12:00:00.000Z
 updatedAt: 2026-12-11T12:00:00.000Z
 contentType: tutorial
