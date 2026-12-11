@@ -45054,6 +45054,21 @@
             },
             {
               "name": {
+                "en": "Admin filters stuck on error query",
+                "es": "Los filtros de administración se quedan atascados en una consulta de error.",
+                "pt": "Os filtros administrativos estão travados em uma consulta de erro."
+              },
+              "slug": {
+                "en": "admin-filters-stuck-on-error-query",
+                "es": "los-filtros-de-administracion-se-quedan-atascados-en-una-consulta-de-error",
+                "pt": "os-filtros-administrativos-estao-travados-em-uma-consulta-de-erro"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Products with sku variations approved on Received Skus are being created with duplicated skus on the Catalog.",
                 "es": "Los productos con variaciones de SKU aprobadas en «SKU recibidos» se están creando con SKU duplicados en el catálogo.",
                 "pt": "Os produtos com variações de SKU aprovadas em \"SKUs recebidos\" estão sendo criados com SKUs duplicados no Catálogo."
@@ -64536,6 +64551,21 @@
                 "en": "payment-received-while-transaction-approved",
                 "es": "pago-recibido-con-transaccion-aprobada",
                 "pt": "pagamento-recebido-durante-a-aprovacao-da-transacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Approved payments cancelled after redirect when Checkout cannot read the transaction (intermittent ConnectionRefused to Payment Gateway)",
+                "es": "Pagos aprobados cancelados tras redirección cuando Checkout no puede leer la transacción (ConnectionRefused intermitente a Payment Gateway).",
+                "pt": "Pagamentos aprovados cancelados após redirecionamento quando o Checkout não consegue ler a transação (conexão recusada intermitente ao gateway de pagamento)."
+              },
+              "slug": {
+                "en": "approved-payments-cancelled-after-redirect-when-checkout-cannot-read-the-transaction-intermittent-connectionrefused-to-payment-gateway",
+                "es": "pagos-aprobados-cancelados-tras-redireccion-cuando-checkout-no-puede-leer-la-transaccion-connectionrefused-intermitente-a-payment-gateway",
+                "pt": "pagamentos-aprovados-cancelados-apos-redirecionamento-quando-o-checkout-nao-consegue-ler-a-transacao-conexao-recusada-intermitente-ao-gateway-de-pagamento"
               },
               "origin": "",
               "type": "markdown",
