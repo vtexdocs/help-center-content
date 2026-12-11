@@ -40,19 +40,29 @@ O Discovery Max inclui tudo o que está no Discovery Pro e as funcionalidades a 
 
 Para contratar o VTEX Discovery, acesse o Admin da VTEX e vá em **Storefront** > **VTEX Discovery** > **Assinatura**.
 
+![página inicial do VTEX Discovery no Admin](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_1.png)
+
+Clique em **Ver planos** para abrir a página de assinatura.
+
+![navegação até a página de planos do VTEX Discovery](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_2.png)
+
 Na página de assinatura, siga estes passos:
 
 1. Escolha o plano que atende à sua loja: **Discovery Pro** ou **Discovery Max**.
 2. Informe seus volumes mensais de buscas e sessões, em milhões. Com esses dados, a página mostra o preço do plano.
-3. Se quiser, marque **Adicionar o VTEX Ads** para gerar receita com anúncios na busca e nas vitrines, sem custo.
+3. Se quiser, marque **Adicionar o VTEX Ads** para gerar receita com anúncios na busca e nas vitrines, sem custo. Saiba mais na trilha [VTEX Ads: primeiros passos](https://help.vtex.com/pt/docs/tracks/vtex-ads-primeiros-passos).
 4. Clique em **Revisar e assinar** e confirme a contratação.
 
-Para tirar dúvidas antes de assinar, fale com a equipe de vendas pela própria página de assinatura.
+![tela de revisão da assinatura do VTEX Discovery com o plano, os volumes e o contrato](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_4.png)
+
+![página de assinatura do VTEX Discovery com os planos e o onboarding](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_3.png)
+
+Para tirar dúvidas antes de assinar, clique em **Fale com a equipe de vendas**, no canto superior direito da página de assinatura.
 
 ### Como funciona o onboarding
 
-- **Hoje:** você assina o plano e recebe um e-mail de confirmação com os primeiros passos. A equipe da VTEX entra em contato para configurar seus produtos.
+- **Hoje:** você assina o plano e recebe um email de confirmação com os primeiros passos. A equipe da VTEX entra em contato para configurar seus produtos.
 - **Primeiros 60 dias:** o plano fica sem cobrança. Você usa o plano com a equipe da VTEX ao seu lado. Para cancelar nesse período, fale com a equipe de vendas. Nada é cobrado.
 - **Após 60 dias:** o plano começa, com contrato anual. As condições de preço seguem o plano selecionado.
 
-Os detalhes de cobrança, cancelamento e renovação estão nos Termos e Condições da VTEX.
+Os detalhes de cobrança, cancelamento e renovação estão nos Termos e Condições da VTEX, no rodapé da página de assinatura.
