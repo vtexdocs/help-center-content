@@ -1,7 +1,7 @@
 ---
 title: 'Mapear produtos e marcas no catálogo do VTEX Ads'
 createdAt: 2026-09-10T00:00:00.000Z
-updatedAt: 2026-12-10T00:00:00.000Z
+updatedAt: 2026-12-11T00:00:00.000Z
 contentType: tutorial
 productTeam: Ads
 slugEN: map-products-and-brands-in-vtex-ads-catalog
@@ -68,7 +68,7 @@ Cada produto pode ter no máximo uma marca. Ao vincular um produto a outra marca
 
 > ℹ️ Na tela **Marcas**, a coluna **Produtos** mostra quantos produtos estão vinculados a cada marca. Clique nessa quantidade, por exemplo `12 produtos`, para abrir a tela **Meus produtos** filtrada pela marca e conferir os vínculos.
 
-### Vincular vários produtos de uma vez
+### Vincular vários produtos à mesma marca
 
 Para vincular vários produtos à mesma marca, siga estes passos:
 
@@ -95,27 +95,31 @@ A plataforma sugere marcas para os produtos de **Meus produtos** que ainda não 
 2. No modal **Sugestões de marcas para produtos**, confira a marca sugerida para cada produto na coluna **Marca sugerida**. Se necessário, selecione outra marca.
 3. Clique em `Aplicar marcas (X)`, em que `X` é a quantidade de produtos que serão vinculados.
 
+Se houver muitos produtos sem marca, as sugestões aparecem em lotes. Depois de aplicar um lote, clique em `Sugerir marcas` de novo para revisar o próximo.
+
 Se preferir seguir com o mapeamento manual, clique em `Dispensar` no aviso.
 
 ### Vincular marcas por planilha
 
-Para vincular vários produtos a marcas de uma vez usando uma planilha, siga estes passos:
+Para vincular produtos a marcas diferentes de uma vez, use uma planilha. Siga estes passos:
 
 1. No **VTEX Ads**, acesse **Catálogo de produtos** > **Meus produtos** no menu lateral.
 2. Clique em `Mais ações` > `Vincular marcas por planilha`.
 3. Se precisar de um modelo, clique em `Baixar modelo`.
 4. Arraste o arquivo para a área indicada ou clique nela para selecioná-lo. Você também pode colar o conteúdo da planilha no campo **Ou cole o conteúdo**.
 5. Clique em `Enviar`.
-6. Na etapa de revisão, clique em `Aplicar (X)`, em que `X` é a quantidade de vínculos que serão criados.
+6. Na etapa de revisão, confira a coluna **Status** de cada linha. Linhas com erro, como `EAN fora do catálogo` ou `EAN inválido`, não são vinculadas. Para corrigi-las, ajuste a planilha, clique em `Voltar` e envie o arquivo de novo.
+7. Clique em `Aplicar (X)`, em que `X` é a quantidade de vínculos que serão criados. Se houver linhas com erro, apenas as linhas válidas são vinculadas.
 
 A planilha deve atender a estes requisitos:
 
 - **Colunas:** apenas `EAN` e `Marca`. O vínculo é feito pelo EAN.
 - **Linhas:** até 5.000.
 - **Formato:** arquivo CSV ou TSV, ou conteúdo colado na tela. Arquivos XLSX não são aceitos.
-- **Produtos e marcas existentes:** cada EAN precisa já estar em **Meus produtos**, e cada valor da coluna `Marca` precisa corresponder a uma marca já criada na tela **Marcas**. A planilha não cria produtos nem marcas.
+- **EAN:** o produto precisa existir no catálogo de pelo menos um publisher. Se ele ainda não estiver em **Meus produtos**, é adicionado ao aplicar a planilha.
+- **Marca:** cada valor da coluna `Marca` precisa corresponder a uma marca já criada na tela **Marcas**. A planilha não cria marcas.
 
-> ⚠️ Se o EAN ou a marca de uma linha não existir no catálogo, o vínculo dessa linha falha, e a plataforma não informa quais linhas falharam. Antes de enviar a planilha, confira se todos os produtos e marcas já estão cadastrados. Depois do envio, confira se os produtos ficaram vinculados às marcas esperadas.
+> ⚠️ Se a marca de uma linha não existir na tela **Marcas**, o vínculo dessa linha falha. Depois de aplicar a planilha, um aviso informa quantos vínculos foram criados e quantas linhas foram ignoradas. Se a etapa de revisão mostrar as linhas como `Não verificado`, a plataforma não conseguiu verificar a planilha antes do envio. Nesse caso, depois de aplicar, confira na tela **Meus produtos** se os produtos ficaram vinculados às marcas esperadas.
 
 ## O que acontece depois
 
