@@ -1,7 +1,7 @@
 ---
-title: 'AI Workspace and Agents - Overview'
+title: 'AI Workspace and agents - Overview'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-11-24T12:00:00.000Z
+updatedAt: 2026-12-11T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: ai-workspace-overview
@@ -9,41 +9,41 @@ locale: en
 categoryCover: true
 ---
 
-> ⚠️ AI Workspace is only available for selected accounts.
+> ⚠️ AI Workspace is available only for selected accounts.
 
-**AI Workspace** is the VTEX AI-powered work environment. In it, people and AI agents collaborate to track store performance, identify opportunities, and carry out operational activities.
+**AI Workspace** is VTEX's artificial intelligence work environment. In it, people and AI agents collaborate to track store performance, identify opportunities, and execute operational activities.
 
-In a single environment, you can analyze indicators and recommendations, organize initiatives and tasks, delegate activities, and chat with specialized agents. When a decision requires human intervention, you can check the context, review the results, and define how the work should proceed.
+In a single environment, you can analyze indicators and recommendations, organize initiatives and tasks, delegate activities, and chat with specialized agents. When a decision requires human intervention, you can review the context, assess the results, and determine how the work should proceed.
 
 ## Agents
 
-At VTEX, an **agent** is an entity based on large language models (LLMs), designed to perform specific commerce tasks in the VTEX ecosystem. It works as an interaction layer between users and platform services, turning goals expressed in natural language and proactively identified improvement points into concrete system actions.
+On VTEX, an **agent** is an entity based on large language models (LLMs) that is designed to execute specific commerce tasks within the VTEX ecosystem. It serves as an interaction layer between users and platform services, transforming goals expressed in natural language and proactively identified opportunities for improvement into concrete system actions.
 
-Agents can run multistep workflows, recognize when an activity is complete, correct their actions when necessary, and stop or delegate the work in case of failure. To do so, they use tools that allow them to interact with VTEX services and external systems.
+Agents can conduct multi-step workflows, recognize when a task is complete, correct their actions when needed, and stop or delegate work if a failure occurs. To do this, they use tools that allow them to interact with VTEX services and external systems.
 
 The main properties of an agent are:
 
 - **Results-oriented:** Acts on clearly defined tasks and goals.
 - **Triggering and interaction:** Can be triggered by natural language chats or by tasks, performing the corresponding operations in VTEX services.
-- **Autonomy:** Runs multistep workflows, subject to human approval, and adjusts its actions according to the results obtained.
-- **Tool use:** Selects the most suitable resources for each step of the workflow.
+- **Autonomy:** Conducts multi-step workflows conditioned on human approval and adjusts its actions based on the results obtained.
+- **Tool usage:** Selects the most suitable resources for each step of the flow.
 - **Controlled operation:** Follows the platform's behavior and security guidelines.
 
 ## How work is organized
 
-AI Workspace structures the collaboration between people and agents around three main concepts:
+AI Workspace structures collaboration between people and agents around three core concepts:
 
 - **Initiatives:** Represent problems found in the store, along with the diagnosis and suggested tasks to resolve the identified issue. An initiative can have one or more tasks, always within the same context.
-- **Tasks:** Units of work with a narrow goal and scope. Each task has an assignee, who can be a person or an agent.
-- **Chats:** Allow you to request information, delegate activities, track executions, review results, and approve actions. This structure combines the autonomous execution of agents with human oversight during the planning, execution, and validation of the work.
+- **Tasks:** Work units with a defined objective and limited scope. Each task has an assignee, which can be a person or an agent.
+- **Chats:** Allow you to request information, delegate activities, track executions, review results, and approve actions. This structure combines autonomous agent execution with human oversight during planning, execution, and work validation.
 
 ## AI Workspace features
 
-Check out the articles about each area of AI Workspace:
+See the articles about each area of AI Workspace:
 
 - **[My assistant](https://help.vtex.com/en/docs/tutorials/ai-workspace-my-assistant):** Track performance indicators and recommended initiatives.
-- **[Initiatives](https://help.vtex.com/en/docs/tutorials/ai-workspace-initiatives):** View and manage the goals of your operation.
-- **[Tasks](https://help.vtex.com/en/docs/tutorials/ai-workspace-tasks):** Track units of work, their assignees, details, and status.
-- **[Chat](https://help.vtex.com/en/docs/tutorials/ai-workspace-chat):** Exchange messages, perform quick actions, and interact with the results displayed in the canvas.
+- **[Initiatives](https://help.vtex.com/en/docs/tutorials/ai-workspace-initiatives):** View and manage operation objectives.
+- **[Tasks](https://help.vtex.com/en/docs/tutorials/ai-workspace-tasks):** Track work units, their assignees, details, and respective statuses.
+- **[Chat](https://help.vtex.com/en/docs/tutorials/ai-workspace-chat):** Exchange messages, run quick actions, and interact with the results displayed on the canvas.
 
-For more details about each term, see [AI Workspace and Agents - Glossary](https://help.vtex.com/en/docs/tutorials/ai-workspace-glossary).
+For more details on each term, see [AI Workspace and Agents - Glossary](https://help.vtex.com/en/docs/tutorials/ai-workspace-glossary).
