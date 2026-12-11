@@ -15,7 +15,7 @@ locale: en
 subcategoryId: 23WdCYqmn2V2Z7SDlc14DF
 ---
 
-> ℹ️ Semantic search is available for accounts with more than 200k SKUs, with activation in minutes through [VTEX Discovery](https://www.vtex.com/en-us/products/discovery). Learn more in the [VTEX Discovery documentation](https://help.vtex.com/en/docs/tutorials/vtex-discovery).
+> ℹ️ Semantic search is available for accounts with more than 200,000 SKUs, with activation in minutes through [VTEX Discovery](https://www.vtex.com/en-us/products/discovery). Learn more in the [VTEX Discovery documentation](https://help.vtex.com/en/docs/tutorials/vtex-discovery).
 
 Intelligent Search combines the precision of lexical techniques with the intelligence of Semantic search models to provide a relevant and seamless experience that aligns with user intent.
 
