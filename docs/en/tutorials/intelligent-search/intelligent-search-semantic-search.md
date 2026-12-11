@@ -15,7 +15,7 @@ locale: en
 subcategoryId: 23WdCYqmn2V2Z7SDlc14DF
 ---
 
-> ℹ️ This feature is in early access, which means only selected customers have access to it at this time. If you're a VTEX client and want to adopt Semantic search for your business, contact [Commercial Support](https://help.vtex.com/en/docs/tracks/commercial-support). Additional fees may apply. If you're not a VTEX client but are interested in this solution, complete our [contact form](https://vtex.com/en-us/contact/).
+> ℹ️ Semantic search supports catalogs with more than 200k SKUs, with activation in minutes through [VTEX Discovery](https://www.vtex.com/en-us/products/discovery). Learn more in the [VTEX Discovery documentation](https://help.vtex.com/en/docs/tutorials/vtex-discovery).
 
 Intelligent Search combines the precision of lexical techniques with the intelligence of Semantic search models to provide a relevant and seamless experience that aligns with user intent.
 
