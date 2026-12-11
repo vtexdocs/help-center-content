@@ -1,7 +1,7 @@
 ---
-title: 'Métricas de Novos Compradores da Marca (NCM) no VTEX Ads'
+title: 'Métricas de novos compradores da marca (NCM) no VTEX Ads'
 createdAt: 2026-09-10T00:00:00.000Z
-updatedAt: 2026-12-09T00:00:00.000Z
+updatedAt: 2026-12-10T00:00:00.000Z
 contentType: tutorial
 productTeam: Ads
 slugEN: vtex-ads-new-to-brand-metrics
@@ -79,31 +79,33 @@ A alteração pode ser feita a qualquer momento.
 
 ## Janela de medição de 30 dias
 
-O **% NCM Mensal** não é calculado sobre o número de **Conversões** exibido na tela. Ele é calculado sobre os compradores dos últimos 30 dias da campanha até a data final selecionada, independentemente do período filtrado no dashboard.
+As quatro métricas de NCM são calculadas sobre uma janela fixa de 30 dias que termina na data final selecionada no dashboard, independentemente da data inicial.
 
 Do seletor de datas, as métricas de NCM usam apenas a data final. Alterar a data inicial não muda essas métricas. Alterar a data final desloca a janela de 30 dias e pode mudá-las.
 
-As métricas **Conversões** e **NCM Mensal** usam bases de cálculo diferentes:
+Por isso, o **% NCM Mensal** não é calculado sobre o número de **Conversões** exibido na tela. As métricas **Conversões** e **NCM Mensal** usam bases de cálculo diferentes:
 
 - **Conversões:** conversões atribuídas dentro do período filtrado no dashboard. Se o filtro selecionado é de sete dias, as conversões refletem esses sete dias. Os prazos de atribuição de cada formato estão descritos em [Janela de atribuição](/pt/docs/tutorials/metricas-e-atribuicao-do-vtex-ads#janela-de-atribuicao).
-- **NCM Mensal:** dos compradores com compra atribuída nos últimos 30 dias da campanha até a data final selecionada, quantos não compraram a marca dentro da janela de lookback.
+- **NCM Mensal:** dos compradores com compra atribuída na janela de 30 dias que termina na data final selecionada, quantos não compraram a marca dentro da janela de lookback.
 
 ### Por que o NCM Mensal pode ser maior que as Conversões
 
-Como o **NCM Mensal** pode enxergar uma janela maior que o período filtrado, ele pode contar compradores que converteram antes do início desse período. Veja um exemplo com o período 20/08 a 27/08 selecionado no dashboard, ou seja, sete dias:
+Como o **NCM Mensal** pode enxergar uma janela maior que o período filtrado, ele pode contar compradores que converteram antes do início desse período. Veja um exemplo com o período 21/08 a 27/08 selecionado no dashboard, ou seja, sete dias. Suponha que cada comprador fez uma única compra e que todas as conversões do período vieram de novos compradores da marca:
 
 
 | Métrica na linha da campanha | Valor exibido | Período de cálculo              |
 | ---------------------------- | ------------- | ------------------------------- |
-| **Conversões**               | 6             | 20/08 a 27/08 (filtro aplicado) |
-| **NCM Mensal**               | 12            | 28/07 a 27/08 (30 dias fixos)   |
+| **Conversões**               | 6             | 21/08 a 27/08 (filtro aplicado) |
+| **NCM Mensal**               | 12            | 29/07 a 27/08 (30 dias fixos)   |
 
 
-Nos 30 dias que o **NCM Mensal** considera, 12 compradores compraram a marca pela primeira vez. Todos os 12 têm uma compra atribuída à campanha dentro da janela de 30 dias. Seis deles compraram entre 20/08 e 27/08 e, por isso, aparecem em **Conversões**. Os outros seis compraram antes de 20/08, dentro da janela de 30 dias do **NCM Mensal**, mas fora do período filtrado. Além disso, uma conversão é uma compra, e o **NCM Mensal** conta compradores. Por isso, o **NCM Mensal** não é uma parte das **Conversões**.
+Nos 30 dias que o **NCM Mensal** considera, 12 compradores compraram a marca pela primeira vez, todos com uma compra atribuída à campanha. Seis deles compraram entre 21/08 e 27/08, e são essas seis compras que aparecem em **Conversões**. Os outros seis compraram entre 29/07 e 20/08, dentro da janela de 30 dias do **NCM Mensal**, mas fora do período filtrado.
 
 Esse comportamento é esperado e não indica erro nos relatórios.
 
-> ℹ️ **Recomendação de análise:** para comparar o **NCM Mensal** com o total de **Conversões**, selecione um período de 30 dias no dashboard. Nesse caso, as bases de cálculo das duas métricas se aproximam, os números ficam mais comparáveis e o **NCM Mensal**, em geral, não supera as **Conversões**. O **NCM Mensal** é uma métrica mensal, mais útil na leitura mensal do que no acompanhamento diário.
+Além da diferença de janela, as duas métricas contam coisas diferentes: **Conversões** conta compras, e o **NCM Mensal** conta compradores únicos. Por isso, o **NCM Mensal** não é um subconjunto das **Conversões**.
+
+> ℹ️ **Recomendação de análise:** para comparar o **NCM Mensal** com o total de **Conversões**, selecione um período de 30 dias no dashboard. Nesse caso, as bases de cálculo das duas métricas se aproximam, os números ficam mais comparáveis e o **NCM Mensal**, em geral, não supera as **Conversões**. Como cada valor cobre 30 dias, o **NCM Mensal** é mais útil para leituras mensais do que para acompanhamento diário.
 
 
 
@@ -138,12 +140,12 @@ Nas abas em que estão disponíveis, as quatro colunas exibidas são **NCM Mensa
 Nas colunas de métricas de NCM, um traço (-) indica dado indisponível, e não erro. O dashboard do **VTEX Ads** pode exibir um traço nos seguintes casos:
 
 - A campanha não tem produtos vinculados a uma marca.
-- A campanha não estava ativa no período selecionado.
+- A campanha não estava ativa na [janela de medição de 30 dias](#janela-de-medicao-de-30-dias).
 - O dado ainda está em processamento.
 
 Nos cards, o traço também aparece quando há uma busca ativa por publisher, seller ou tag.
 
-Se a campanha tem produtos vinculados e estava ativa no período, o traço indica que o dado ainda está em processamento. Nesse caso, aguarde o próximo ciclo de atualização diária.
+Se a campanha tem produtos vinculados a uma marca e estava ativa na janela de medição de 30 dias, o traço indica que o dado ainda está em processamento. Nesse caso, aguarde o próximo ciclo de atualização diária.
 
 ## Campanhas multimarca
 

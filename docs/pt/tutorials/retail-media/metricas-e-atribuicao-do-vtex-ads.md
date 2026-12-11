@@ -1,7 +1,7 @@
 ---
 title: 'Métricas e atribuição do VTEX Ads'
 createdAt: '2026-07-01T10:00:00.000Z'
-updatedAt: '2026-12-09T00:00:00.000Z'
+updatedAt: '2026-12-10T00:00:00.000Z'
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-metrics-and-attribution
@@ -230,9 +230,17 @@ As métricas de **novos compradores da marca (NCM)**, em beta aberto, mostram qu
 | **% Receita NCM Mensal** | Proporção da receita atribuída que veio de novos compradores da marca.                                     | (Receita NCM Mensal / Receita total atribuída) × 100 |
 
 
-Para a definição de novo comprador da marca, as janelas de lookback disponíveis e a interpretação dos resultados, consulte [Métricas de Novos Compradores da Marca (NCM) no VTEX Ads](/pt/docs/tutorials/metricas-de-novos-compradores-da-marca-no-vtex-ads).
+Para a definição de novo comprador da marca, as janelas de lookback disponíveis e a interpretação dos resultados, consulte [Métricas de novos compradores da marca (NCM) no VTEX Ads](/pt/docs/tutorials/metricas-de-novos-compradores-da-marca-no-vtex-ads).
 
-> ℹ️ As métricas de **NCM** dependem do vínculo entre produtos e marcas no catálogo do **VTEX Ads**. Consulte [Mapear produtos e marcas no catálogo do VTEX Ads](/pt/docs/tutorials/mapear-produtos-e-marcas-no-catalogo-do-vtex-ads).
+> ℹ️ As métricas de **NCM** dependem do vínculo entre produtos e marcas no catálogo do **VTEX Ads**, que é diferente do [mapeamento de produtos](#mapeamento-de-produtos) de cada campanha. Para configurar esse vínculo, consulte [Mapear produtos e marcas no catálogo do VTEX Ads](/pt/docs/tutorials/mapear-produtos-e-marcas-no-catalogo-do-vtex-ads).
+
+### Janela de medição das métricas de NCM
+
+As quatro métricas de **NCM** são calculadas sobre uma janela fixa de 30 dias que termina na data final selecionada no dashboard, independentemente da data inicial. Já as **Conversões** refletem apenas o período filtrado.
+
+Por isso, em períodos menores que 30 dias, o **NCM Mensal** pode ser maior que as **Conversões**. Esse comportamento é esperado e não indica erro nos relatórios. Veja o exemplo detalhado em [Métricas de novos compradores da marca (NCM) no VTEX Ads](/pt/docs/tutorials/metricas-de-novos-compradores-da-marca-no-vtex-ads).
+
+> ℹ️ **Recomendação de análise:** para comparar o **NCM Mensal** com o total de **Conversões**, selecione um período de 30 dias no dashboard. Nesse caso, as bases de cálculo das duas métricas se aproximam e os números se tornam comparáveis.
 
 ## Comportamento em janelas de data mistas
 
@@ -249,14 +257,6 @@ Para obter resultados consistentes, selecione o período de análise de acordo c
 
 > ⚠️ Em janelas de análise que contêm 1º de julho de 2026, a taxa de conversão é calculada com a nova metodologia em todo o intervalo. As métricas com quebra por clique (**Conversões (clique)**, **Taxa de conversão por clique** e **ROAS por clique**) estão disponíveis apenas a partir de 1º de julho de 2026.
 
-### Janela de medição das métricas de NCM
-
-O **% NCM Mensal** não é calculado sobre o número de **Conversões** exibido na tela. Ele é calculado sobre os compradores dos últimos 30 dias da campanha até a data final selecionada, independentemente do período filtrado no dashboard. O **NCM Mensal** é contado nessa mesma janela de 30 dias, enquanto as **Conversões** refletem apenas o período filtrado.
-
-Por isso, em períodos menores que 30 dias, o **NCM Mensal** pode ser maior que as **Conversões**. Esse comportamento é esperado e não indica erro nos relatórios. Veja o exemplo detalhado em [Métricas de Novos Compradores da Marca (NCM) no VTEX Ads](/pt/docs/tutorials/metricas-de-novos-compradores-da-marca-no-vtex-ads).
-
-> ℹ️ **Recomendação de análise:** para comparar o **NCM Mensal** com o total de **Conversões**, selecione um período de 30 dias no dashboard. Nesse caso, as bases de cálculo das duas métricas se aproximam e os números se tornam comparáveis.
-
 ## Disponibilidade e acesso aos dados
 
 - As métricas base e de conversão estão disponíveis historicamente, sem restrição de data.
@@ -265,6 +265,6 @@ Por isso, em períodos menores que 30 dias, o **NCM Mensal** pode ser maior que 
 - Os cards e colunas opcionais das métricas de **percentual de impressões** seguem a mesma persistência de customização entre sessões.
 - Quando não há dados para uma métrica, o campo exibe zero.
 - As métricas de **NCM** são exclusivas de contas de anunciante. Contas de publisher não têm acesso a essas métricas. As métricas estão em beta aberto. Para habilitá-las na sua conta, entre em contato com o time do **VTEX Ads**.
-- As métricas de **NCM** estão disponíveis como cards opcionais e como colunas nas abas **Publishers**, **Campanhas** e **Anúncios**. Na aba **Publishers**, os cards aparecem em duas versões: **Todas as origens**, que considera todas as compras da marca, e **Via campanhas**, que considera apenas as compras atribuídas aos anúncios. Nas abas **Campanhas** e **Anúncios**, os cards mostram apenas a versão **Via campanhas**. Veja como ler cada versão em [Métricas de Novos Compradores da Marca (NCM) no VTEX Ads](/pt/docs/tutorials/metricas-de-novos-compradores-da-marca-no-vtex-ads).
-- As colunas de **NCM** exibem um traço (-), e não zero, quando o dado não está disponível. 
+- As métricas de **NCM** estão disponíveis como cards opcionais e como colunas nas abas **Publishers**, **Campanhas** e **Anúncios**. Para saber o que cada aba exibe, consulte [Disponibilidade por aba do dashboard](/pt/docs/tutorials/metricas-de-novos-compradores-da-marca-no-vtex-ads#disponibilidade-por-aba-do-dashboard).
+- As colunas de **NCM** exibem um traço (-), e não zero, quando o dado não está disponível.
 
