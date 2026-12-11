@@ -1,11 +1,7 @@
 ---
 title: 'Glosario de Retail Media'
-id: 60HoAleRC38rjrhHeDlDDE
-status: PUBLISHED
 createdAt: 2025-05-29T17:46:57.083Z
-updatedAt: 2026-11-18T00:00:00.000Z
-publishedAt: 2025-07-04T16:13:56.687Z
-firstPublishedAt: 2025-05-29T17:48:06.231Z
+updatedAt: 2026-12-10T00:00:00.000Z
 contentType: trackArticle
 productTeam: Others
 slugEN: retail-media-glossary
@@ -45,6 +41,7 @@ El glosario a continuación reúne los principales términos y conceptos relacio
 | **Retail media onsite** | Publicidad desplegada en medios propios del retailer, como su sitio web, aplicaciones o tienda física. Ejemplos: banners, cartelería digital, notificaciones vía CRM. |
 | **Retail media offsite** | Publicidad fuera de los canales propios de la tienda, como redes sociales, CTV y sitios web de terceros. |
 | **Publicidad programática** | Compra automatizada de espacios publicitarios basada en datos e información específica. Utiliza algoritmos para optimizar resultados en tiempo real. |
+| **Nuevos compradores de la marca (New to Brand, NTB)** | Comprador que no realizó ninguna compra de productos de la marca durante la ventana de lookback (tres, seis o 12 meses) anterior a la compra. El cálculo se realiza por marca, con atribución de último contacto. Más información en [Métricas de nuevos compradores de la marca (NTB) en VTEX Ads](/es/docs/tutorials/metricas-de-nuevos-compradores-de-la-marca-en-vtex-ads). |
 | **Omnichannel** | Estrategia que integra canales online y offline, ofreciendo una experiencia unificada al consumidor, independientemente del canal utilizado. |
 | **Productos patrocinados** | Anuncios de productos que se muestran de forma similar a los resultados orgánicos, pero con elementos destacados (como una etiqueta de "patrocinado"). Se activan por palabras clave, categorías o contexto. |
 | [**Retail de destino**](/es/docs/tutorials/retail-de-destino) | Tienda que recibe el tráfico de una campaña offsite y donde ocurre la compra. |
