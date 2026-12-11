@@ -1,30 +1,31 @@
 ---
 title: 'Diferença entre meios de pagamento e condições de pagamento'
-id: 3azJenhGFyUy2gsocms42Q
-status: PUBLISHED
 createdAt: 2018-02-23T12:28:37.517Z
-updatedAt: 2019-12-31T15:21:25.758Z
-publishedAt: 2019-12-31T15:21:25.758Z
-firstPublishedAt: 2018-02-23T15:30:45.363Z
+updatedAt: 2026-12-07T00:00:00.000Z
 contentType: tutorial
 productTeam: Financial
-author: 245tA425AIeioKAk2eaiwS
 slugEN: difference-between-payment-methods-and-payment-conditions
-legacySlug: diferenca-entre-meios-de-pagamento-e-condicoes-de-pagamento
 locale: pt
-subcategoryId: 2Xay1NOZKE2CSqKMwckOm8
+hidden: false
 ---
 
-A diferença entre esses dois conceitos é sutil, mas fundamental para entender as ações que você precisa realizar para começar a vender pela sua loja VTEX.
+Meios de pagamento e condições de pagamento são conceitos diferentes que você usa ao configurar os pagamentos da sua loja VTEX. Entender essa diferença é necessário para começar a vender, porque um meio de pagamento só fica disponível para o cliente depois que você cria uma condição de pagamento para ele.
 
-Os __meios de pagamento__ são as formas que podem ser usadas para o dinheiro trocar de mãos e, assim, viabilizar relações de compra e venda. A VTEX dá suporte a vários meios de pagamento, como cartões de crédito e de débito, boletos bancários, carteiras digitais, vales e muitos outros.
+Os __meios de pagamento__ são as formas que o cliente usa para pagar a compra. A VTEX dá suporte a vários meios de pagamento, como cartões de crédito e de débito, boletos bancários, carteiras digitais e vales, entre outros.
 
-Já as __condições de pagamentos__ são as regras que deverão ser seguidas por uma pessoa que deseja comprar na sua loja. Na prática, as condições de pagamento são as opções que aparecem na tela do usuário no momento da finalização da compra. 
+Já as __condições de pagamento__ são as regras com que cada meio de pagamento é oferecido na sua loja, e são elas que aparecem para o cliente como opções de pagamento na finalização da compra. Em cada condição de pagamento, você define:
 
-Na VTEX, um meio de pagamento só fica disponível no seu web site depois que você faz sua configuração no módulo de [Pagamentos](/pt/tutorial/pci-gateway-visao-geral), definindo as __condições__ em que o pagamento poderá ser feito. Em outras palavras, podemos entender as condições de pagamento como os meios de pagamento configurados.
+- O meio de pagamento e o provedor que vai processá-lo.
+- Se o pagamento é à vista ou parcelado e, no caso de parcelamento, o número de parcelas, o valor da parcela mínima e os juros.
+- Se a transação passa por uma solução antifraude.
+- [Condições especiais](/pt/docs/tutorials/condicoes-especiais), opcionais, que restringem a condição a critérios como banco emissor, política comercial ou período de validade.
 
-### Artigos relacionados
-- [Pagamentos - Visão geral](/pt/tutorial/pci-gateway-visao-geral)
+Por exemplo, para oferecer o meio de pagamento cartão de crédito Visa, você pode criar uma condição de pagamento que permite parcelar a compra em até 3x sem juros. Também é possível criar mais de uma condição para o mesmo meio de pagamento, como uma de até 3x sem juros e outra de até 12x com juros.
+
+Para configurar uma condição de pagamento no Admin VTEX, primeiro [cadastre o provedor de pagamento](/pt/docs/tutorials/afiliacoes-de-gateway) que vai processá-la em __Configurações da loja > Pagamentos > Provedores__ e, depois, crie a condição em __Configurações da loja > Pagamentos > Configurações__, na aba __Condições de Pagamentos__, como descrito em [Configurar condições de pagamento](/pt/docs/tutorials/condicoes-de-pagamento).
+
+## Artigos relacionados
+
+- [Como funciona o módulo de Pagamentos](/pt/docs/tracks/como-funciona-o-modulo-de-pagamentos)
 - [Configurar condições de pagamento](/pt/docs/tutorials/condicoes-de-pagamento)
-- [Cadastrar provedores de pagamento e antifraude](https://help.vtex.com/pt/docs/tutorials/afiliacoes-de-gateway)
-
+- [Cadastrar provedores de pagamento e antifraude](/pt/docs/tutorials/afiliacoes-de-gateway)
