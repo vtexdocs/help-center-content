@@ -5,7 +5,7 @@ createdAt: 2026-09-23T00:00:00.000Z
 updatedAt: 2026-09-23T00:00:00.000Z
 contentType: trackArticle
 productTeam: Shopping
-slugEN: technical-requirements-for-using-the-vtex-sales-app
+slugEN: technical-requirements-for-using-vtex-sales-app
 locale: en
 trackSlugEN: vtex-sales-app-getting-started-and-setting-up
 order: 2
