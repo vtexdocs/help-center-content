@@ -31521,6 +31521,21 @@
                     },
                     {
                       "name": {
+                        "en": "How are boleto payments approved?",
+                        "es": "¿Cómo se realiza el pago de boletos?",
+                        "pt": "Como é feita a aprovação de pagamento do boleto?"
+                      },
+                      "slug": {
+                        "en": "how-are-the-payments-made-through-boletos-approved",
+                        "es": "como-se-hace-la-aprobacion-de-pago-del-boleto",
+                        "pt": "como-e-feita-a-aprovacao-de-pagamento-do-boleto"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Configuring a boleto (for stores in Brazil)",
                         "es": "Configurar boleto (Brasil)",
                         "pt": "Configurar boleto bancário"
@@ -31544,21 +31559,6 @@
                         "en": "how-long-does-it-take-to-cancel-an-order-with-an-unpaid-boleto",
                         "es": "en-cuanto-tiempo-un-pedido-de-boleto-sin-pago-se-cancela",
                         "pt": "em-quanto-tempo-um-pedido-de-boleto-sem-pagamento-e-cancelado"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "How are boleto payments approved?",
-                        "es": "How are boleto payments approved?",
-                        "pt": "How are boleto payments approved?"
-                      },
-                      "slug": {
-                        "en": "how-are-the-payments-made-through-boletos-approved",
-                        "es": "",
-                        "pt": ""
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31704,13 +31704,13 @@
                     {
                       "name": {
                         "en": "Configuring gift cards",
-                        "es": "Configuring gift cards",
-                        "pt": "Configuring gift cards"
+                        "es": "Configurar tarjeta de regalo",
+                        "pt": "Configurar vale-presente"
                       },
                       "slug": {
                         "en": "gift-card",
-                        "es": "",
-                        "pt": ""
+                        "es": "gift-card",
+                        "pt": "gift-card"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31969,84 +31969,6 @@
                         "en": "pix-faq",
                         "es": "pix-faq",
                         "pt": "pix-faq"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": {
-                "en": "Medios y condiciones de pago",
-                "es": "Medios y condiciones de pago",
-                "pt": "Meios e condições de pagamento"
-              },
-              "slug": {
-                "en": "medios-y-condiciones-de-pago",
-                "es": "medios-y-condiciones-de-pago",
-                "pt": "meios-e-condicoes-de-pagamento"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "Boletos",
-                    "es": "Boletos",
-                    "pt": "Boleto"
-                  },
-                  "slug": {
-                    "en": "boletos",
-                    "es": "boletos",
-                    "pt": "boleto"
-                  },
-                  "origin": "",
-                  "type": "category",
-                  "children": [
-                    {
-                      "name": {
-                        "en": "¿Cómo se realiza el pago de boletos?",
-                        "es": "¿Cómo se realiza el pago de boletos?",
-                        "pt": "Como é feita a aprovação de pagamento do boleto?"
-                      },
-                      "slug": {
-                        "en": "",
-                        "es": "como-se-hace-la-aprobacion-de-pago-del-boleto",
-                        "pt": "como-e-feita-a-aprovacao-de-pagamento-do-boleto"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    }
-                  ]
-                },
-                {
-                  "name": {
-                    "en": "Tarjetas, beneficios y tarjetas de regalo",
-                    "es": "Tarjetas, beneficios y tarjetas de regalo",
-                    "pt": "Cartões, benefícios e vale-presente"
-                  },
-                  "slug": {
-                    "en": "tarjetas-beneficios-y-tarjetas-de-regalo",
-                    "es": "tarjetas-beneficios-y-tarjetas-de-regalo",
-                    "pt": "cartoes-beneficios-e-vale-presente"
-                  },
-                  "origin": "",
-                  "type": "category",
-                  "children": [
-                    {
-                      "name": {
-                        "en": "Configurar tarjeta de regalo",
-                        "es": "Configurar tarjeta de regalo",
-                        "pt": "Configurar vale-presente"
-                      },
-                      "slug": {
-                        "en": "",
-                        "es": "gift-card",
-                        "pt": "gift-card"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -64629,6 +64551,21 @@
                 "en": "payment-received-while-transaction-approved",
                 "es": "pago-recibido-con-transaccion-aprobada",
                 "pt": "pagamento-recebido-durante-a-aprovacao-da-transacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Approved payments cancelled after redirect when Checkout cannot read the transaction (intermittent ConnectionRefused to Payment Gateway)",
+                "es": "Pagos aprobados cancelados tras redirección cuando Checkout no puede leer la transacción (ConnectionRefused intermitente a Payment Gateway).",
+                "pt": "Pagamentos aprovados cancelados após redirecionamento quando o Checkout não consegue ler a transação (conexão recusada intermitente ao gateway de pagamento)."
+              },
+              "slug": {
+                "en": "approved-payments-cancelled-after-redirect-when-checkout-cannot-read-the-transaction-intermittent-connectionrefused-to-payment-gateway",
+                "es": "pagos-aprobados-cancelados-tras-redireccion-cuando-checkout-no-puede-leer-la-transaccion-connectionrefused-intermitente-a-payment-gateway",
+                "pt": "pagamentos-aprovados-cancelados-apos-redirecionamento-quando-o-checkout-nao-consegue-ler-a-transacao-conexao-recusada-intermitente-ao-gateway-de-pagamento"
               },
               "origin": "",
               "type": "markdown",
