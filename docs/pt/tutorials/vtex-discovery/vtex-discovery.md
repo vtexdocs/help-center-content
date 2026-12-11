@@ -36,7 +36,7 @@ O Discovery Max inclui tudo o que está no Discovery Pro e as funcionalidades a 
 | Agente de Otimização de Busca | Agente que apoia a otimização das configurações e regras de busca da loja, ajudando a melhorar a relevância dos resultados exibidos aos clientes. | [Agente de Otimização de Busca](https://help.vtex.com/pt/docs/tutorials/agentes-de-busca#agente-de-otimizacao-de-busca) |
 | Recomendações de produtos | Prateleiras de produtos personalizadas para cada cliente. | [Recomendações de produtos](https://help.vtex.com/pt/docs/tutorials/recomendacoes-de-produtos-beta), [Recommendation Shelf (FastStore)](https://developers.vtex.com/docs/guides/faststore/storefront-features-displaying-product-recommendations-with-recommendation-shelf) |
 
-## Como assinar
+## Assinar o VTEX Discovery
 
 Para contratar o VTEX Discovery, acesse o Admin da VTEX e vá em **Storefront** > **VTEX Discovery** > **Assinatura**.
 
@@ -49,7 +49,9 @@ Na página de assinatura, siga estes passos:
 1. Escolha o plano que atende à sua loja: **Discovery Pro** ou **Discovery Max**.
 2. Informe seus volumes mensais de buscas e sessões, em milhões. Com esses dados, a página mostra o preço do plano.
 3. Se quiser, marque **Adicionar o VTEX Ads** para gerar receita com anúncios na busca e nas vitrines, sem custo. Saiba mais na trilha [VTEX Ads: primeiros passos](https://help.vtex.com/pt/docs/tracks/vtex-ads-primeiros-passos).
-4. Clique em **Revisar e assinar** e confirme a contratação.
+4. Clique em **Revisar e assinar**.
+5. Clique em **Assinar Discovery Pro** ou **Assinar Discovery Max**, conforme o plano escolhido, para confirmar a contratação.
+6. Responda às perguntas rápidas sobre a sua loja e clique em **Continuar**. As perguntas marcadas com * são obrigatórias: onde você ouviu falar do VTEX Discovery, a arquitetura da loja (Store Framework, FastStore ou Headless) e se o Activity Flow está configurado. As demais são opcionais.
 
 ![página de assinatura do VTEX Discovery com os planos e o onboarding](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_2.png)
 
@@ -57,10 +59,68 @@ Na página de assinatura, siga estes passos:
 
 Para tirar dúvidas antes de assinar, clique em **Fale com a equipe de vendas**, no canto superior direito da página de assinatura.
 
-### Como funciona o onboarding
+### Onboarding
 
-- **Hoje:** você assina o plano e recebe um email de confirmação com os primeiros passos. A equipe da VTEX entra em contato para configurar seus produtos.
-- **Primeiros 60 dias:** o plano fica sem cobrança. Você usa o plano com a equipe da VTEX ao seu lado. Para cancelar nesse período, fale com a equipe de vendas. Nada é cobrado.
+Após a assinatura, o acompanhamento segue três fases:
+
+- **Hoje:** você assina o plano e recebe um email de confirmação com os primeiros passos. A lista de configuração fica disponível na página do VTEX Discovery. A equipe da VTEX entra em contato para configurar seus produtos.
+- **Primeiros 60 dias:** o plano fica sem cobrança. Você usa o plano com a equipe da VTEX ao seu lado. Para cancelar nesse período, faça a solicitação pela página do VTEX Discovery. Nada é cobrado.
 - **Após 60 dias:** o plano começa, com contrato anual. As condições de preço seguem o plano selecionado.
 
 Os detalhes de cobrança, cancelamento e renovação estão nos Termos e Condições da VTEX, no rodapé da página de assinatura.
+
+### Configurar o VTEX Discovery
+
+Depois de assinar, abra o checklist de configuração na página do VTEX Discovery. Primeiro, escolha a arquitetura da sua loja: [Store Framework](https://developers.vtex.com/docs/guides/store-framework), [FastStore](https://developers.vtex.com/docs/guides/faststore) ou [Headless](https://developers.vtex.com/docs/guides/store-architecture). Depois, siga as etapas de cada trilha (Busca, Filtros de entrega e Personalização) e marque cada uma como concluída. Algumas etapas são feitas pela VTEX, e outras pelo seu time.
+
+#### Busca
+
+| Ação | Descrição | Responsável | Saiba mais |
+| :-- | :-- | :-- | :-- |
+| **Ativação da busca semântica com IA** | A VTEX ativa a busca semântica em parte do seu tráfego e amplia depois de conferir os resultados com você. | VTEX | [Busca semântica](https://help.vtex.com/pt/docs/tutorials/intelligent-search-busca-semantica) |
+| **Registro de impressões e cliques da busca** | Confira se os componentes de busca da sua loja estão na versão mais recente. Se forem customizados, envie esses eventos. | Seu time | [Como registrar eventos de busca](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-headless-web-stores) |
+| **Regras de relevância** | Em Storefront > Intelligent Search, defina o peso de descontos, lançamentos, mais vendidos, popularidade e promoções no ranking. | Seu time | [Regras de relevância](https://help.vtex.com/pt/docs/tutorials/regras-de-relevancia) |
+
+#### Filtros de entrega
+
+| Ação | Descrição | Responsável | Saiba mais |
+| :-- | :-- | :-- | :-- |
+| **Ativar o Delivery Promise** | Se a loja ainda não tem, ative em Storefront > Delivery Promise e configure no seu storefront. Se já estiver em produção, basta marcar esta etapa. | Seu time | [Ativar o Delivery Promise](https://help.vtex.com/pt/docs/tutorials/ativar-delivery-promise), [Componentes do Delivery Promise](https://developers.vtex.com/docs/guides/setting-up-delivery-promise-components) |
+| **Bloco de filtros no tema** | Adicione o bloco filter-navigator.v3 aos layouts de busca e ative showDeliveryPromiseFacets. Antes, crie as Delivery Options em Storefront > Intelligent Search. | Seu time | [Opções de envio](https://help.vtex.com/pt/docs/tutorials/opcoes-de-envio), [Filtros de entrega](https://developers.vtex.com/docs/guides/search-delivery-filters) |
+
+#### Personalização
+
+Disponível apenas no Discovery Max.
+
+| Ação | Descrição | Responsável | Saiba mais |
+| :-- | :-- | :-- | :-- |
+| **Treinamento dos modelos** | A VTEX prepara o ambiente de recomendações da sua conta, sincroniza o catálogo e treina os modelos quando os dados dos clientes começarem a chegar. | VTEX | — |
+| **Listas de recomendação** | Em Storefront > Recomendações, crie uma lista para cada lugar em que a vitrine vai aparecer. Escolha a estratégia e defina filtros, boosts e testes A/B. Copie o ID de cada lista. | Seu time | [Criar lista de recomendações](https://help.vtex.com/pt/docs/tutorials/criar-lista-de-recomendacoes), [Recomendações de produtos](https://help.vtex.com/pt/docs/tutorials/recomendacoes-de-produtos-beta) |
+| **Recommendation Shelf** | Adicione o app ao seu tema e posicione o bloco na home, na lista de produtos, na página de produto e no minicart, cada um com o ID da sua lista. | Seu time | [App Recommendation Shelf](https://developers.vtex.com/docs/apps/vtex.recommendation-shelf) |
+
+### Gerenciar assinatura
+
+Na página do VTEX Discovery, a seção **Seu plano** mostra as informações atuais da sua assinatura:
+
+- O nome do plano.
+- A data em que a cobrança começa e o preço mensal, com uma estimativa com base nos seus volumes de buscas.
+- O período de carência, em que nada é cobrado.
+- O tipo de contrato, a data da assinatura e o link para os Termos e Condições.
+- Os recursos incluídos no plano e se o VTEX Ads está incluído.
+
+#### Atualizar plano
+
+Para trocar de plano, siga os passos abaixo.
+
+1. Clique em **Atualizar plano**.
+2. Revise as informações e clique em **Mudar para** o plano desejado, por exemplo, **Mudar para o Discovery Max**.
+
+O novo plano vale a partir da confirmação. A cobrança começa na data indicada na tela, pelo preço do novo plano.
+
+#### Cancelar assinatura
+
+Para encerrar a assinatura, siga os passos abaixo.
+
+1. Clique em **Cancelar assinatura**.
+2. Preencha as informações solicitadas. O motivo e os comentários são opcionais.
+3. Clique em **Fale com a equipe de vendas**. A equipe entrará em contato para encerrar sua assinatura.
