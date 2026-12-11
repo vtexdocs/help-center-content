@@ -20803,6 +20803,36 @@
                   "origin": "",
                   "type": "markdown",
                   "children": []
+                },
+                {
+                  "name": {
+                    "en": "Reusing content with references",
+                    "es": "Reusing content with references",
+                    "pt": "Reusing content with references"
+                  },
+                  "slug": {
+                    "en": "reusing-content-with-references",
+                    "es": "",
+                    "pt": ""
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Sharing referenced content across stores and accounts",
+                    "es": "Sharing referenced content across stores and accounts",
+                    "pt": "Sharing referenced content across stores and accounts"
+                  },
+                  "slug": {
+                    "en": "sharing-referenced-content-across-stores-and-accounts",
+                    "es": "",
+                    "pt": ""
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
                 }
               ]
             },
