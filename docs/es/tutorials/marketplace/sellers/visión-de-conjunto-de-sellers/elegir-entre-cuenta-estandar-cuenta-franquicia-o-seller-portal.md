@@ -128,7 +128,7 @@ A continuación, hay una serie de comparaciones sobre cómo el Seller Portal, la
 
 | Aspecto | Seller Portal | Cuenta estándar | Cuenta franquicia |
 |---------- | ---------- | ---------- | ---------- |
-| Integrar con [_marketplace_ externo](/es/docs/tutorials/estrategias-de-marketplace-en-vtex#integrado-con-un-marketplace-externo) | No. | Sí. | No se puede integrar una cuenta franquicia a un _marketplace_ externo, pero la cuenta franquicia puede vender en _marketplaces_ externos con la funcionalidad [Multilevel Omnichannel Inventory](/es/docs/tutorials/multilevel-omnichannel-inventory). |
+| Integrar con [_marketplace_ externo](/es/docs/tutorials/estrategias-de-marketplace-en-vtex#integrado-con-un-marketplace-externo) | No. | Sí. | No se puede integrar una cuenta franquicia a un _marketplace_ externo. La funcionalidad [Multilevel Omnichannel Inventory](/es/docs/tutorials/multilevel-omnichannel-inventory) solo está disponible entre _marketplaces_ VTEX y _sellers_ VTEX, y fue descontinuada para _marketplaces_ externos. |
 | Integrarse con varios _marketplaces_ VTEX | Cada entorno del Seller Portal está conectado a un único _marketplace_ VTEX. | Sí. | La cuenta principal vende en el _marketplace_ VTEX de la cuenta principal y no se puede integrar con otros _marketplaces_. Sin embargo, la cuenta franquicia puede vender productos en _marketplaces_ VTEX con la funcionalidad [Multilevel Omnichannel Inventory](/es/docs/tutorials/multilevel-omnichannel-inventory). |
 
 ## ERP

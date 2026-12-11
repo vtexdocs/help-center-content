@@ -3,7 +3,7 @@ title: 'Como funciona a integração da SkyHub/B2W'
 id: UJfYlTdmw0so2OKSie2M8
 status: PUBLISHED
 createdAt: 2018-04-24T18:46:20.056Z
-updatedAt: 2022-05-06T16:40:12.353Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2022-05-06T16:40:12.353Z
 firstPublishedAt: 2018-04-24T18:50:49.083Z
 contentType: tutorial
@@ -78,7 +78,7 @@ Uma vez realizada a integração com a SkyHub, qualquer alteração nos [campos 
 
 ## Estoque
 
-Depois que os produtos recebem a primeira carga de estoque, a atualização será feita SKU por SKU sempre que ocorrer alguma alteração na VTEX. Essa atualização demora apenas alguns segundos para se refletir na B2W, mas o registro desses eventos no Admin VTEX pode levar alguns minutos. Você pode acompanhá-los em **MARKETPLACE > Integrações > Estoque**.
+Depois que os produtos recebem a primeira carga de estoque, a atualização será feita SKU por SKU sempre que ocorrer alguma alteração na VTEX. Essa atualização demora apenas alguns segundos para se refletir na B2W, mas o registro desses eventos no Admin VTEX pode levar alguns minutos. Você pode acompanhá-los em **Marketplace > Conexões > Central de sincronização**, na aba **Inventário**.
 
 ## Preços
 

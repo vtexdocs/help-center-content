@@ -3,7 +3,7 @@ title: 'Mercado Livre'
 id: 3cKjnItfjyqauWWcMkOqC0
 status: PUBLISHED
 createdAt: 2018-09-06T15:36:57.140Z
-updatedAt: 2026-11-12T18:47:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2022-06-07T22:58:01.177Z
 firstPublishedAt: 2018-09-17T15:45:39.870Z
 contentType: tutorial
@@ -144,7 +144,7 @@ Diminuir o preço não vai aparecer como promoção no Mercado Livre e não vai 
 
 O nível de  estoque de um produto é enviado pela primeira vez junto com o primeiro envio de produtos durante a integração. A partir disso, os estoques dos anúncios no Mercado Livre são atualizados automaticamente, sempre que há alguma alteração de estoque na plataforma VTEX. 
 
-Para visualizar o estoque dos produtos enviados, acesse no Admin *MARKETPLACE > Integrações > Estoque*. Utilize o campo de busca e procure pelo código do SKU, caso queira encontrar por um produto específico. 
+Para visualizar o estoque dos produtos enviados, acesse no Admin *Marketplace > Conexões > Central de sincronização*, na aba *Inventário*. Utilize o campo de busca e procure pelo código do SKU, caso queira encontrar por um produto específico. 
 
 Em caso de dúvida, veja nossa documentação sobre [Erros de falta de estoque na integração com o Mercado Livre](/pt/troubleshooting/erros-de-integracao-de-estoque-com-o-mercado-livre) caso tenha alguma dúvida.
 

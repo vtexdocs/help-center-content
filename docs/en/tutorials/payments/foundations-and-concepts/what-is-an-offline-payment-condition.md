@@ -28,4 +28,3 @@ Examples of offline payment conditions:
 
 - **Boleto (Brazil):** The customer pays directly to the bank, at a branch, ATM, or app, before the product is shipped. The complete flow is described in [Registered Ticket - Basic payment flow](/en/docs/tutorials/registered-ticket-flow). To enable the use of boleto in your store, see [Configuring a Boleto](/en/docs/tutorials/how-to-configure-a-boleto).
 - **Ficha de Depósito:** Used in Mexico. The customer pays at authorized locations. You can learn how it works in [What is Deposit Slip](/en/docs/tutorials/what-is-deposit-slip).
-- **Mercado Pago offline conditions:** Available in Latin American countries. The configuration is described in [Setting up offline payment conditions using MercadoPago (Latin America)](/en/docs/tutorials/setting-up-offline-payment-conditions-using-mercadopago).

@@ -39,6 +39,51 @@
               "children": [
                 {
                   "name": {
+                    "en": "Pickup points: Maximum radius extended to 1,000 km",
+                    "es": "Puntos de recogida: radio máximo ampliado a 1000 km",
+                    "pt": "Pontos de retirada: Raio máximo ampliado para 1.000 km"
+                  },
+                  "slug": {
+                    "en": "2026-12-10-maximum-pickup-point-radius-extended-to-1000-km",
+                    "es": "2026-12-10-puntos-de-recogida-radio-maximo-ampliado-a-1000-km",
+                    "pt": "2026-12-10-raio-maximo-de-pontos-de-retirada-ampliado-para-1000-km"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Sync Center: new experience for integration logs",
+                    "es": "Centro de sincronización: nueva experiencia para los logs de integración",
+                    "pt": "Central de sincronização: nova experiência para os logs de integração"
+                  },
+                  "slug": {
+                    "en": "2026-12-09-sync-center-new-experience-for-integration-logs",
+                    "es": "2026-12-09-centro-de-sincronizacion-nueva-experiencia-para-los-logs-de-integracion",
+                    "pt": "2026-12-09-central-de-sincronizacao-nova-experiencia-para-os-logs-de-integracao"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Channel Activation Agent for Mercado Libre in open beta",
+                    "es": "Agente de Activación de Canales para Mercado Libre en open beta",
+                    "pt": "Agente de Ativação de Canais para Mercado Livre em open beta"
+                  },
+                  "slug": {
+                    "en": "2026-12-08-channel-activation-agent-for-mercado-libre-in-open-beta",
+                    "es": "2026-12-08-agente-de-activacion-de-canales-para-mercado-libre-en-open-beta",
+                    "pt": "2026-12-08-agente-de-ativacao-de-canais-para-mercado-livre-em-open-beta"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Muse, the Meta agent, in VTEX stores",
                     "es": "Muse, el agente de Meta, en tiendas VTEX",
                     "pt": "Muse, agente da Meta, nas lojas VTEX "
@@ -24695,6 +24740,21 @@
                 },
                 {
                   "name": {
+                    "en": "Sync Center",
+                    "es": "Centro de sincronización",
+                    "pt": "Central de sincronização"
+                  },
+                  "slug": {
+                    "en": "checking-integrations-in-bridge",
+                    "es": "como-verificar-la-integracion-en-bridge",
+                    "pt": "verificando-integracao-no-bridge"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Find Sellers",
                     "es": "Encontrar sellers",
                     "pt": "Encontrar Sellers"
@@ -24793,21 +24853,6 @@
                     "en": "store-profile",
                     "es": "perfil-de-la-tienda",
                     "pt": "perfil-da-loja"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                },
-                {
-                  "name": {
-                    "en": "Integration status",
-                    "es": "Status de integraciones",
-                    "pt": "Status de integrações"
-                  },
-                  "slug": {
-                    "en": "checking-integrations-in-bridge",
-                    "es": "como-verificar-la-integracion-en-bridge",
-                    "pt": "verificando-integracao-no-bridge"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -31613,36 +31658,6 @@
                     },
                     {
                       "name": {
-                        "en": "How to configure the Caixa Virtual Debit Card",
-                        "es": "Cómo configurar la Tarjeta de Débito Virtual de Caixa",
-                        "pt": "Como configurar o Cartão de Débito Virtual da Caixa"
-                      },
-                      "slug": {
-                        "en": "how-to-configure-the-caixa-virtual-debit-card",
-                        "es": "como-configurar-la-tarjeta-de-debito-virtual-de-caixa",
-                        "pt": "como-configurar-o-cartao-de-debito-virtual-da-caixa"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "How to set up Visa Debit",
-                        "es": "Cómo configurar Visa Débito",
-                        "pt": "Como configurar Visa Débito"
-                      },
-                      "slug": {
-                        "en": "how-to-set-up-visa-debit",
-                        "es": "como-configurar-visa-debito",
-                        "pt": "como-configurar-visa-debito"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "How to integrate an external Gift Card provider with VTEX",
                         "es": "Cómo integrar un proveedor externo de Tarjeta de Regalo a VTEX",
                         "pt": "Como integrar um provedor de Gift Card externo à VTEX"
@@ -31651,21 +31666,6 @@
                         "en": "how-to-integrate-an-external-gift-card-provider-with-vtex",
                         "es": "como-configurar-pago-con-gift-card",
                         "pt": "como-integrar-um-provedor-de-gift-card-externo-a-vtex"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Set up Alelo payment method for Cielo V3",
-                        "es": "Configurar el medio de pago Alelo para Cielo V3",
-                        "pt": "Configurar meio de pagamento Alelo para Cielo V3"
-                      },
-                      "slug": {
-                        "en": "set-up-alelo-payment-method-for-cielo-v3",
-                        "es": "configurar-el-medio-de-pago-alelo-para-cielo-v3",
-                        "pt": "configurar-meio-de-pagamento-alelo-para-cielo-v3"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31772,21 +31772,6 @@
                         "en": "how-to-configure-payment-conditions",
                         "es": "condiciones-de-pago",
                         "pt": "condicoes-de-pagamento"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up offline payment conditions using MercadoPago (Latin America)",
-                        "es": "Configurar condiciones de pago offline mediante MercadoPago (América Latina)",
-                        "pt": "Configurar condições de pagamento offline usando MercadoPago (América Latina)"
-                      },
-                      "slug": {
-                        "en": "setting-up-offline-payment-conditions-using-mercadopago",
-                        "es": "configurar-condiciones-de-pago-offline-mediante-mercadopago",
-                        "pt": "configurar-condicoes-de-pagamento-offline-usando-mercadopago-latam"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31908,21 +31893,6 @@
                         "en": "setting-up-payments-with-notes-payable",
                         "es": "configurar-pagos-con-pagare",
                         "pt": "configurar-pagamentos-com-promissoria"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up customized payments using MercadoPago (Latin America)",
-                        "es": "Configurar pagos personalizados utilizando MercadoPago (América Latina)",
-                        "pt": "Configurar pagamentos customizados usando MercadoPago (América Latina)"
-                      },
-                      "slug": {
-                        "en": "setting-up-customized-payments-using-mercadopago-latin-america",
-                        "es": "configurar-pagos-personalizados-utilizando-mercadopago-latam",
-                        "pt": "configurar-pagamentos-customizados-usando-mercadopago-latam"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -64581,6 +64551,21 @@
                 "en": "payment-received-while-transaction-approved",
                 "es": "pago-recibido-con-transaccion-aprobada",
                 "pt": "pagamento-recebido-durante-a-aprovacao-da-transacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Approved payments cancelled after redirect when Checkout cannot read the transaction (intermittent ConnectionRefused to Payment Gateway)",
+                "es": "Pagos aprobados cancelados tras redirección cuando Checkout no puede leer la transacción (ConnectionRefused intermitente a Payment Gateway).",
+                "pt": "Pagamentos aprovados cancelados após redirecionamento quando o Checkout não consegue ler a transação (conexão recusada intermitente ao gateway de pagamento)."
+              },
+              "slug": {
+                "en": "approved-payments-cancelled-after-redirect-when-checkout-cannot-read-the-transaction-intermittent-connectionrefused-to-payment-gateway",
+                "es": "pagos-aprobados-cancelados-tras-redireccion-cuando-checkout-no-puede-leer-la-transaccion-connectionrefused-intermitente-a-payment-gateway",
+                "pt": "pagamentos-aprovados-cancelados-apos-redirecionamento-quando-o-checkout-nao-consegue-ler-a-transacao-conexao-recusada-intermitente-ao-gateway-de-pagamento"
               },
               "origin": "",
               "type": "markdown",
