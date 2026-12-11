@@ -14,8 +14,8 @@ La página de un **chat** es donde tiene lugar la interacción entre el usuario 
 
 Un chat puede iniciarse de las siguientes formas:
 
-- Al enviar un mensaje en la [Caja de mensajes](https://help.vtex.com/es/docs/tutorials/ai-workspace-mi-asistente#caja-de-mensajes)
-- Al hacer clic en los [Indicadores de rendimiento](https://help.vtex.com/es/docs/tutorials/ai-workspace-mi-asistente#indicadores-de-rendimiento)
+- Al enviar un mensaje en el [Campo de mensajes](https://help.vtex.com/es/docs/tutorials/ai-workspace-mi-asistente#campo-de-mensajes)
+- Al hacer clic en los [Indicadores de desempeño](https://help.vtex.com/es/docs/tutorials/ai-workspace-mi-asistente#indicadores-de-desempeno)
 - Al crear una [iniciativa](https://help.vtex.com/es/docs/tutorials/ai-workspace-iniciativas)
 - Al iniciar una [tarea](https://help.vtex.com/es/docs/tutorials/ai-workspace-tareas)
 
@@ -31,7 +31,7 @@ Cuando el chat se refiere a una tarea o a una iniciativa, esta lista muestra sol
 
 ## Contenido del chat
 
-En el centro de la página se encuentra el contenido del chat, con los mensajes del agente y del usuario en orden cronológico. A lo largo de la conversación, el agente puede presentar **tarjetas del canvas** con contenido específico, como datos, resultados o muestras generadas.
+En el centro de la página se encuentra el contenido del chat, con los mensajes del agente y del usuario en orden cronológico. A lo largo de la conversación el agente puede presentar **tarjetas de canvas** con contenido específico, como datos, resultados o muestras generadas.
 
 ### Botones de interacción rápida
 
@@ -39,16 +39,16 @@ Durante la conversación, el agente puede presentar **botones de interacción r�
 
 > ℹ️ Los botones de interacción rápida varían según el contexto de la conversación y el contenido presentado por el agente.
 
-## Caja de mensajes
+## Campo de mensajes
 
-En la parte inferior de la página se encuentra la **caja de mensajes**, igual a la de la [página Mi asistente](https://help.vtex.com/es/docs/tutorials/ai-workspace-mi-asistente). A través de ella, envías mensajes al agente para continuar la conversación.
+En la parte inferior de la página se encuentra el **campo de mensajes**, que es igual al de la [página Mi asistente](https://help.vtex.com/es/docs/tutorials/ai-workspace-mi-asistente). Aquí es donde se envían mensajes al agente para continuar la conversación.
 
 ## Canvas
 
-Al hacer clic en una **tarjeta del canvas**, el **canvas** se abre en el lado derecho de la página y muestra el contenido correspondiente a esa tarjeta.
+Al hacer clic en una **tarjeta de canvas**, el **canvas** se abre en el lado derecho de la página y muestra el contenido correspondiente a esa tarjeta.
 
 ![AI Workspace chat canvas ES](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/beta/ai-workspace-y-agentes-beta/ai-workspace-interfaz/ai-workspace-chat-canvas.png)
 
-Las formas de interactuar con el canvas varían según el tipo de contenido presentado. En la imagen, el canvas muestra los cambios propuestos en la promoción de 5% de descuento, incluidos los SKUs afectados.
+Las formas de interactuar con el canvas varían según el tipo de contenido presentado. En la imagen, el canvas muestra los cambios propuestos en la promoción de 5% de descuento, incluidos los SKUs alcanzados por la promoción.
 
 > ℹ️ El contenido y las formas de interactuar con el canvas dependen del contexto en el que se utiliza.

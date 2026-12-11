@@ -8,13 +8,13 @@ slugEN: ai-workspace-glossary
 locale: en
 ---
 
-> ⚠️ AI Workspace is only available for selected accounts.
+> ⚠️ AI Workspace is available only for selected accounts.
 
 ## A
 
 ### AI Workspace
 
-Agentic operations platform for digital commerce management.
+Agentic operational platform for digital commerce management.
 
 ### Agent
 
@@ -24,31 +24,33 @@ Digital identities with well-defined skills, responsibilities, and scopes of act
 
 ### Canvas
 
-Visual interface that supports [task](#task) [chats](#chat). The canvas displays and allows editing structured content related to ongoing work, such as tables, reports, dashboards, pages, campaigns, diagnoses, and action plans. It exists independently of a chat.
+Visual interface that supports [task](#task) [chats](#chat). The canvas allows you to display and edit structured content related to ongoing work, such as tables, reports, dashboards, pages, campaigns, diagnostics, and action plans. It exists independently of a chat.
 
 ### Chat
 
-Communication interface between users and agents. A chat allows users to request actions, approve decisions, and ask agents questions in natural language. Chats can be started by an [agent](#agent) when it creates an [initiative](#initiative) or starts a [task](#task), or by the user, through the message box or the performance indicators.
+Communication interface between users and agents. The chat allows users to request actions, approve decisions, and ask agents questions in natural language. Chats can be started by an [agent](#agent) when creating an [initiative](#initiative) or starting a [task](#task), or by the user, through the message box or performance indicators.
 
 ## I
 
 ### Initiative
 
-A structure that organizes an action plan to achieve a business goal. Initiatives are proposed and created autonomously by [agents](#agent) when they identify problems, risks, or opportunities.
+A structure that organizes an action plan to achieve a business goal. Initiatives are autonomously proposed and created by [agents](#agent) when they identify problems, risks, or opportunities.
 
 An initiative has the following characteristics:
 
-- It has an [**initiative leader**](#initiative-leader), who is responsible for performing or coordinating the tasks required to achieve the expected result.
-- It has [**participants**](#participant), who can be people or agents involved in the execution or follow-up.
-- It has a severity level, which can be **Low**, **Medium**, or **High**. The severity is defined at creation, based on the estimated impact of the problem or opportunity.
-- It can be in one of the following states: **Triage**, **Active**, **Archived**, or **Completed**.
+- It has an [**initiative leader**](#initiative-leader), who performs or coordinates the tasks required to achieve the expected result.
+- It has [**participants**](#participant), who can be people or agents involved in the execution or monitoring of an initiative.
+- It has one of the following severity levels: **Low**, **Medium**, or **High**. Severity is defined at creation based on the estimated impact of the problem or opportunity.
+- It can be in one of the following statuses: **Open**, **In progress**, **Archived**, or **Completed**.
+
+## L
 
 ### Initiative leader
 
 The individual who receives all [initiatives](#initiative) related to a specific topic (for example, Catalog, Search, Promotions, Content). The leader's responsibilities are:
 
 - Review initiatives
-- Assign [tasks](#task) to an [assignee](#task-assignee)
+- Assign [tasks](#task) to a [task assignee](#task-assignee)
 - Perform tasks directly
 - Approve the initiative results
 
@@ -64,28 +66,30 @@ The main AI assistant in VTEX [AI Workspace](#ai-workspace). It acts as the main
 
 ### My assistant (page)
 
-AI Workspace home page. This page displays the store's performance indicators, recommended initiatives, ongoing initiatives, and the message box to start a chat with an agent.
+AI Workspace homepage. This page displays store performance indicators, recommended initiatives, ongoing initiatives, and a message box to start a chat with an agent.
 
 ## P
 
 ### Participant
 
-Users or [agents](#agent) involved in the execution or follow-up of an [initiative](#initiative).
+Users or [agents](#agent) involved in the execution or monitoring of an [initiative](#initiative).
+
+## T
+
+### Task assignee
+
+The entity — human or [agent](#agent) — that performs the work in a [task](#task).
 
 ## S
 
 ### Suggestion
 
-A predefined prompt that helps the user start a new chat or continue an existing one.
+A predefined prompt that helps users start a new chat or continue an existing one.
 
 ## T
 
 ### Task
 
-Goal-oriented action with defined scope, instructions, and success criteria. A task can be created by [agents](#agent), and its assignee can be a user or an agent. A task can be in the following states: **Open**, **Running**, **Awaiting action**, or **Completed**.
+A goal-oriented action with defined scope, instructions, and success criteria. A task can be created by [agents](#agent) and its assignee can be a user or an agent. A task can be in the following states: **Open**, **Working**, **Awaiting action**, or **Completed**.
 
-When an agent performs a task that requires review, approval, or a decision from the user, the agent opens a [chat](#chat) with the task result and requests the user's approval.
-
-### Task assignee
-
-The entity — human or [agent](#agent) — that performs the work in a [task](#task).
+When an agent performs a task that requires user review, approval, or decision, the agent opens a [chat](#chat) with the task result and requests the user's approval.
