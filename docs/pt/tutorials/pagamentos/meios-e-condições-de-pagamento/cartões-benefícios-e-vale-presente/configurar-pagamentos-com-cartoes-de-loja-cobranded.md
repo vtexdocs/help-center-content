@@ -13,7 +13,7 @@ Na VTEX, sua loja pode receber pagamentos por meio de um __cartão de loja (co-b
 
 Com o provedor cadastrado, a configuração tem duas etapas:
 
-- [Configurar cartão de loja (bandeira própria)](#configurar-cartao-de-loja-co-branded): criar o pagamento customizado com os dados do cartão.
+- [Configurar cartão de loja (co-branded)](#configurar-cartao-de-loja-co-branded): criar o pagamento customizado com os dados do cartão.
 - [Configurar condição de pagamento](#configurar-condicao-de-pagamento): ativar o cartão como opção de pagamento e escolher o provedor que vai processá-lo.
 
 ## Configurar cartão de loja (co-branded)
