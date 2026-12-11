@@ -2,7 +2,7 @@
 title: 'Qué es VTEX Sales App'
 status: PUBLISHED
 createdAt: 2020-06-28T13:07:24.773Z
-updatedAt: 2026-09-21T18:03:19.146Z
+updatedAt: 2026-12-11T18:03:19.146Z
 contentType: trackArticle
 productTeam: Shopping
 slugEN: what-is-vtex-sales-app
@@ -27,3 +27,11 @@ Al unificar datos y herramientas de ventas entre canales, **Sales App** reduce l
 **Sales App** se integra con el catálogo, el stock, las promociones, los precios y los pedidos de VTEX. Como todo está en la misma plataforma, la configuración para el retailer es más simple. Esta integración ofrece a los vendedores una visión unificada de los clientes de la tienda y permite crear experiencias de compra fluidas entre canales.
 
 Esta serie de artículos muestra cómo configurar **Sales App** según tu caso de uso.
+
+### Más información
+
+A continuación encontrará otras guías recomendadas para usar **Sales App**:
+
+- [VTEX Sales App - Pagos](/es/docs/tracks/configuracion-de-metodos-de-pago-vtex-sales-app): muestra cómo configurar los métodos de pago por cada adquirente homologado.
+- [VTEX Sales App - Usando el app](/es/docs/tracks/vtex-sales-app-usando-el-app): presenta las funcionalidades del **Sales App** y cómo usarlas.
+- [Estrategias de Comercio Unificado](/es/docs/tracks/configurar-tiendas-fisicas-como-puntos-de-recogida): muestra cómo implementar algunas de las principales estrategias de Comercio Unificado en VTEX.
