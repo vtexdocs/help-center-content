@@ -12555,13 +12555,13 @@
                     {
                       "name": {
                         "en": "2. Technical requirements for using VTEX Sales App",
-                        "es": "2. Requisitos técnicos para utilizar VTEX Sales App",
-                        "pt": "2. Requisitos técnicos para usar o VTEX Sales App"
+                        "es": "2. Technical requirements for using VTEX Sales App",
+                        "pt": "2. Technical requirements for using VTEX Sales App"
                       },
                       "slug": {
-                        "en": "technical-requirements-for-using-the-vtex-sales-app",
-                        "es": "requisitos-tecnicos-para-usar-vtex-sales-app",
-                        "pt": "requisitos-tecnicos-para-usar-o-vtex-sales-app"
+                        "en": "technical-requirements-for-using-vtex-sales-app",
+                        "es": "",
+                        "pt": ""
                       },
                       "origin": "",
                       "type": "markdown",
@@ -15573,6 +15573,69 @@
                         "en": "mapping-product-categories-and-attributes-posthaus",
                         "es": "mapeo-de-categorias-y-atributos-de-productos-posthaus",
                         "pt": "mapeamento-de-categorias-e-atributos-de-produtos-posthaus"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Canales de venta",
+            "es": "Canales de venta",
+            "pt": "Canais de venda"
+          },
+          "slug": {
+            "en": "canales-de-venta",
+            "es": "canales-de-venta-category",
+            "pt": "canais-de-venda-category"
+          },
+          "origin": "",
+          "type": "divider",
+          "children": [
+            {
+              "name": {
+                "en": "Omnichannel",
+                "es": "Omnichannel",
+                "pt": "Omnichannel"
+              },
+              "slug": {
+                "en": "omnichannel",
+                "es": "omnichannel",
+                "pt": "omnichannel"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "VTEX Sales App - Primeros pasos y configuración",
+                    "es": "VTEX Sales App - Primeros pasos y configuración",
+                    "pt": "VTEX Sales App - Primeiros passos e configurações"
+                  },
+                  "slug": {
+                    "en": "vtex-sales-app-primeros-pasos-y-configuracion",
+                    "es": "vtex-sales-app-primeros-pasos-y-configuracion",
+                    "pt": "vtex-sales-app-primeiros-passos-e-configuracoes"
+                  },
+                  "origin": "",
+                  "type": "category",
+                  "children": [
+                    {
+                      "name": {
+                        "en": "1. Requisitos técnicos para utilizar VTEX Sales App",
+                        "es": "1. Requisitos técnicos para utilizar VTEX Sales App",
+                        "pt": "1. Requisitos técnicos para usar o VTEX Sales App"
+                      },
+                      "slug": {
+                        "en": "",
+                        "es": "requisitos-tecnicos-para-usar-vtex-sales-app",
+                        "pt": "requisitos-tecnicos-para-usar-o-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
