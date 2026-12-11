@@ -51,9 +51,9 @@ Na página de assinatura, siga estes passos:
 3. Se quiser, marque **Adicionar o VTEX Ads** para gerar receita com anúncios na busca e nas vitrines, sem custo. Saiba mais na trilha [VTEX Ads: primeiros passos](https://help.vtex.com/pt/docs/tracks/vtex-ads-primeiros-passos).
 4. Clique em **Revisar e assinar** e confirme a contratação.
 
-![tela de revisão da assinatura do VTEX Discovery com o plano, os volumes e o contrato](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_2.png)
+![página de assinatura do VTEX Discovery com os planos e o onboarding](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_2.png)
 
-![página de assinatura do VTEX Discovery com os planos e o onboarding](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_3.png)
+![tela de revisão da assinatura do VTEX Discovery com o plano, os volumes e o contrato](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-discovery/vtex-discovery_3.png)
 
 Para tirar dúvidas antes de assinar, clique em **Fale com a equipe de vendas**, no canto superior direito da página de assinatura.
 
