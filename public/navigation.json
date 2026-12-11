@@ -31673,9 +31673,9 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up Private Label payments",
-                        "es": "Configurar pagos con Private Label (bandera propia)",
-                        "pt": "Configurar pagamentos com Cartões de Loja (bandeira própria)"
+                        "en": "Configuring private label card payments",
+                        "es": "Configurar pagos con tarjetas de tienda de marca privada",
+                        "pt": "Configurar pagamentos com cartões de loja (bandeira própria)"
                       },
                       "slug": {
                         "en": "setting-up-private-label-payments",
@@ -31688,9 +31688,9 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Store Card (cobranded)",
-                        "es": "Configurar pagos con Tarjeta de Tienda (cobranded)",
-                        "pt": "Configurar pagamentos com Cartões de Loja (co-branded)"
+                        "en": "Configuring payments with co-branded store cards",
+                        "es": "Configurar pagos con tarjetas de tienda de marca compartida",
+                        "pt": "Configurar pagamentos com cartões de loja (co-branded)"
                       },
                       "slug": {
                         "en": "setting-up-payments-with-store-card-cobranded",
