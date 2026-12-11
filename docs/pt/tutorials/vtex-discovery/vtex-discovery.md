@@ -1,7 +1,7 @@
 ---
 title: 'VTEX Discovery'
 createdAt: 2026-12-03T19:45:08.000Z
-updatedAt: 2026-12-03T19:45:08.000Z
+updatedAt: 2026-12-11T15:00:00.000Z
 contentType: tutorial
 productTeam: Intelligent Search
 slugEN: vtex-discovery
@@ -35,3 +35,24 @@ O Discovery Max inclui tudo o que está no Discovery Pro e as funcionalidades a 
 | :-- | :-- | :-- |
 | Agente de Otimização de Busca | Agente que apoia a otimização das configurações e regras de busca da loja, ajudando a melhorar a relevância dos resultados exibidos aos clientes. | [Agente de Otimização de Busca](https://help.vtex.com/pt/docs/tutorials/agentes-de-busca#agente-de-otimizacao-de-busca) |
 | Recomendações de produtos | Prateleiras de produtos personalizadas para cada cliente. | [Recomendações de produtos](https://help.vtex.com/pt/docs/tutorials/recomendacoes-de-produtos-beta), [Recommendation Shelf (FastStore)](https://developers.vtex.com/docs/guides/faststore/storefront-features-displaying-product-recommendations-with-recommendation-shelf) |
+
+## Como assinar
+
+Para contratar o VTEX Discovery, acesse o Admin da VTEX e vá em **Storefront** > **VTEX Discovery** > **Assinatura**.
+
+Na página de assinatura, siga estes passos:
+
+1. Escolha o plano que atende à sua loja: **Discovery Pro** ou **Discovery Max**.
+2. Informe seus volumes mensais de buscas e sessões, em milhões. Com esses dados, a página mostra o preço do plano.
+3. Se quiser, marque **Adicionar o VTEX Ads** para gerar receita com anúncios na busca e nas vitrines, sem custo.
+4. Clique em **Revisar e assinar** e confirme a contratação.
+
+Para tirar dúvidas antes de assinar, fale com a equipe de vendas pela própria página de assinatura.
+
+### Como funciona o onboarding
+
+- **Hoje:** você assina o plano e recebe um e-mail de confirmação com os primeiros passos. A equipe da VTEX entra em contato para configurar seus produtos.
+- **Primeiros 60 dias:** o plano fica sem cobrança. Você usa o plano com a equipe da VTEX ao seu lado. Para cancelar nesse período, fale com a equipe de vendas. Nada é cobrado.
+- **Após 60 dias:** o plano começa, com contrato anual. As condições de preço seguem o plano selecionado.
+
+Os detalhes de cobrança, cancelamento e renovação estão nos Termos e Condições da VTEX.

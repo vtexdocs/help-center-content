@@ -1,7 +1,7 @@
 ---
 title: 'VTEX Discovery'
 createdAt: 2026-12-03T19:45:08.000Z
-updatedAt: 2026-12-03T19:45:08.000Z
+updatedAt: 2026-12-11T15:00:00.000Z
 contentType: tutorial
 productTeam: Intelligent Search
 slugEN: vtex-discovery
