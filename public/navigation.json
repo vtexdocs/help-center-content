@@ -31521,8 +31521,8 @@
                     },
                     {
                       "name": {
-                        "en": "How are the payments made through Boletos approved?",
-                        "es": "¿Cómo se hace la aprobación de  pago del boleto?",
+                        "en": "How are boleto payments approved?",
+                        "es": "¿Cómo se realiza el pago de boletos?",
                         "pt": "Como é feita a aprovação de pagamento do boleto?"
                       },
                       "slug": {
@@ -31703,9 +31703,9 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up Gift cards",
-                        "es": "Configurar Tarjeta de regalo",
-                        "pt": "Configurar Vale-presente"
+                        "en": "Configuring gift cards",
+                        "es": "Configurar tarjeta de regalo",
+                        "pt": "Configurar vale-presente"
                       },
                       "slug": {
                         "en": "gift-card",
