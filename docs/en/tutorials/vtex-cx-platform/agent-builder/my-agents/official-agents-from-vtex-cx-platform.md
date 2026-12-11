@@ -3,7 +3,7 @@ title: "Official agents from VTEX CX Platform"
 id: 7E8wlD3T41CiOexDVH1SIy
 status: PUBLISHED
 createdAt: 2025-07-18T17:25:54.700Z
-updatedAt: 2026-06-12T00:00:00.000Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2025-09-12T12:59:45.816Z
 firstPublishedAt: 2025-07-29T16:33:54.447Z
 contentType: tutorial
@@ -49,7 +49,7 @@ Official agent templates:
 
 | System | MCP (Model Context Protocol) | Description | Required credentials |
 | --- | --- | --- | --- |
-| -- | -- | Logs unanswered questions or out-of-scope questions and generates data for reports in the [**Analytics**](https://help.vtex.com/en/docs/tutorials/intelligent-search-analytics). | -- |
+| -- | -- | Logs unanswered questions or out-of-scope questions and generates data for reports in the [**Analytics**](https://help.vtex.com/en/docs/tutorials/search-analytics). | -- |
 
 ## Order Cancellation
 

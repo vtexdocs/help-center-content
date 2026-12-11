@@ -3,7 +3,7 @@ title: 'Sinónimos'
 id: um0MRK7KMbE4RZEEbblFJ
 status: PUBLISHED
 createdAt: 2024-08-14T18:10:16.284Z
-updatedAt: 2024-10-29T19:41:49.081Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-10-29T19:41:49.081Z
 firstPublishedAt: 2024-08-14T18:12:53.564Z
 contentType: tutorial
@@ -25,7 +25,7 @@ Durante la búsqueda, Intelligent Search recibe el término buscado por el clien
 
 De este modo, aunque el cliente no busque la palabra registrada en el producto, podrá obtener resultados relevantes, lo que aumenta las posibilidades de éxito de la búsqueda y reduce la posibilidad de obtener resultados vacíos.
 
-El uso de sinónimos también complementa los [informes](/es/docs/tutorials/intelligent-search-analytics) de búsquedas sin resultados. A partir de este análisis, el retailer puede identificar las búsquedas que no arrojaron resultados y determinar qué términos necesitan sinónimos registrados.
+El uso de sinónimos también complementa los [informes](https://help.vtex.com/es/docs/tutorials/analytics-de-la-busqueda) de búsquedas sin resultados. A partir de este análisis, el retailer puede identificar las búsquedas que no arrojaron resultados y determinar qué términos necesitan sinónimos registrados.
 
 ## Tipos de sinónimos
 

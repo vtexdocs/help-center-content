@@ -3,7 +3,7 @@ title: "Agentes oficiales de VTEX CX Platform"
 id: 7E8wlD3T41CiOexDVH1SIy
 status: PUBLISHED
 createdAt: 2025-07-18T17:25:54.700Z
-updatedAt: 2026-06-18T00:00:00.000Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2025-09-12T12:59:45.816Z
 firstPublishedAt: 2025-07-29T16:33:54.447Z
 contentType: tutorial
@@ -49,7 +49,7 @@ Modelos de agentes oficiales:
 
 | Sistema | MCP (Model Context Protocol) | Descripción | Credenciales necesarias |
 | --- | --- | --- | --- |
-| -- | -- | Registra preguntas sin respuesta o fuera del alcance del proyecto y genera datos para informes en el módulo [**Analytics**](https://help.vtex.com/es/docs/tutorials/intelligent-search-analytics). | -- |
+| -- | -- | Registra preguntas sin respuesta o fuera del alcance del proyecto y genera datos para informes en el módulo [**Analytics**](https://help.vtex.com/es/docs/tutorials/analytics-de-la-busqueda). | -- |
 
 ## Order Cancellation
 

@@ -3,7 +3,7 @@ title: 'Implementar la búsqueda en el frontend de la tienda'
 id: 9BRHYNfuS6bP4WG4pOmgb
 status: PUBLISHED
 createdAt: 2024-09-06T20:20:32.084Z
-updatedAt: 2024-09-06T20:26:56.567Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-09-06T20:26:56.567Z
 firstPublishedAt: 2024-09-06T20:26:56.567Z
 contentType: trackArticle
@@ -20,6 +20,8 @@ Para empezar a utilizar las funcionalidades de búsqueda, debes agregar los comp
 Ponte en contacto con el equipo de desarrolladores de tu tienda para personalizar el frontend utilizando los componentes específicos para cada tecnología, detallados a continuación.
 
 > ℹ️ Esta etapa no aplica a escenarios de implementación headless, donde la tecnología frontend no la proporciona VTEX. En estos casos, las impresiones y los clics de búsqueda deben rastrearse manualmente utilizando Activity Flow. Para conocer los detalles de implementación, consulta [Tracking search analytics events in headless web stores](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-headless-web-stores) y [Tracking search analytics events in mobile apps](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-mobile-apps).
+
+> ℹ️ La nueva página de [Search Analytics](https://help.vtex.com/es/docs/tutorials/analytics-de-la-busqueda) no se activa automáticamente. Para activarla, abre un ticket con [VTEX Support](https://help.vtex.com/es/support). Los eventos rastreados mediante Activity Flow aparecen solo en esta página.
 
 ## Store Framework
 
