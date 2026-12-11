@@ -1,7 +1,7 @@
 ---
 title: 'AI Workspace and agents - Overview'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-12-10T12:00:00.000Z
+updatedAt: 2026-12-11T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: ai-workspace-overview
@@ -41,7 +41,7 @@ AI Workspace structures collaboration between people and agents around three cor
 
 See the articles about each area of AI Workspace:
 
-- **[My Assistant](https://help.vtex.com/en/docs/tutorials/ai-workspace-my-assistant):** Track performance indicators and recommended initiatives.
+- **[My assistant](https://help.vtex.com/en/docs/tutorials/ai-workspace-my-assistant):** Track performance indicators and recommended initiatives.
 - **[Initiatives](https://help.vtex.com/en/docs/tutorials/ai-workspace-initiatives):** View and manage operation objectives.
 - **[Tasks](https://help.vtex.com/en/docs/tutorials/ai-workspace-tasks):** Track work units, their assignees, details, and respective statuses.
 - **[Chat](https://help.vtex.com/en/docs/tutorials/ai-workspace-chat):** Exchange messages, run quick actions, and interact with the results displayed on the canvas.

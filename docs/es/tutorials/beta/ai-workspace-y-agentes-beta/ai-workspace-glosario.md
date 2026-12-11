@@ -1,7 +1,7 @@
 ---
 title: 'AI Workspace y agentes - Glosario'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-12-10T12:00:00.000Z
+updatedAt: 2026-12-11T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: ai-workspace-glossary
@@ -43,17 +43,6 @@ Una iniciativa tiene las siguientes características:
 - Presenta un grado de gravedad con los niveles **Baja**, **Media** o **Alta**. Este nivel se define al crearla, según el impacto estimado del problema o de la oportunidad.
 - Puede tener uno de los siguientes status: **Triaje**, **Activa**, **Archivada** o **Completadas**.
 
-## R
-
-### Responsable de la iniciativa
-
-Es la persona que recibe todas las [iniciativas](#iniciativa) relacionadas con un tema específico (por ejemplo, catálogo, búsqueda, promociones, contenido). Sus responsabilidades son:
-
-- Revisar iniciativas
-- Asignar [tareas](#tarea) a un [responsable](#responsable-de-la-tarea)
-- Realizar tareas directamente
-- Aprobar los resultados de la iniciativa
-
 ## M
 
 ### Mensaje
@@ -75,6 +64,15 @@ Página inicial de AI Workspace. En esta página se muestran los indicadores de 
 Usuarios o [agentes](#agente) que intervienen en la ejecución o el seguimiento de una [iniciativa](#iniciativa).
 
 ## R
+
+### Responsable de la iniciativa
+
+Es la persona que recibe todas las [iniciativas](#iniciativa) relacionadas con un tema específico (por ejemplo, catálogo, búsqueda, promociones, contenido). Sus responsabilidades son:
+
+- Revisar iniciativas
+- Asignar [tareas](#tarea) a un [responsable](#responsable-de-la-tarea)
+- Realizar tareas directamente
+- Aprobar los resultados de la iniciativa
 
 ### Responsable de la tarea
 

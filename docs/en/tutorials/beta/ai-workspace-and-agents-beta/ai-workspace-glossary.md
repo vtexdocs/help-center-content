@@ -1,7 +1,7 @@
 ---
 title: 'AI Workspace and Agents - Glossary'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-12-10T12:00:00.000Z
+updatedAt: 2026-12-11T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: ai-workspace-glossary
@@ -43,8 +43,6 @@ An initiative has the following characteristics:
 - It has one of the following severity levels: **Low**, **Medium**, or **High**. Severity is defined at creation based on the estimated impact of the problem or opportunity.
 - It can be in one of the following statuses: **Open**, **In progress**, **Archived**, or **Completed**.
 
-## L
-
 ### Initiative leader
 
 The individual who receives all [initiatives](#initiative) related to a specific topic (for example, Catalog, Search, Promotions, Content). The leader's responsibilities are:
@@ -74,12 +72,6 @@ AI Workspace homepage. This page displays store performance indicators, recommen
 
 Users or [agents](#agent) involved in the execution or monitoring of an [initiative](#initiative).
 
-## T
-
-### Task assignee
-
-The entity — human or [agent](#agent) — that performs the work in a [task](#task).
-
 ## S
 
 ### Suggestion
@@ -93,3 +85,7 @@ A predefined prompt that helps users start a new chat or continue an existing on
 A goal-oriented action with defined scope, instructions, and success criteria. A task can be created by [agents](#agent) and its assignee can be a user or an agent. A task can be in the following states: **Open**, **Working**, **Awaiting action**, or **Completed**.
 
 When an agent performs a task that requires user review, approval, or decision, the agent opens a [chat](#chat) with the task result and requests the user's approval.
+
+### Task assignee
+
+The entity — human or [agent](#agent) — that performs the work in a [task](#task).
