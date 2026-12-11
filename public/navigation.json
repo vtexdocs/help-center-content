@@ -66,32 +66,16 @@
                   "origin": "",
                   "type": "markdown",
                   "children": []
-                }
-              ]
-            },
-            {
-              "name": {
-                "en": "Dezembro",
-                "es": "Dezembro",
-                "pt": "Dezembro"
-              },
-              "slug": {
-                "en": "dezembro",
-                "es": "dezembro",
-                "pt": "2026-dezembro"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
+                },
                 {
                   "name": {
-                    "en": "Pedidos: nova lista de pedidos disponível para todas as contas",
-                    "es": "Pedidos: nova lista de pedidos disponível para todas as contas",
+                    "en": "Orders: New orders list available for all accounts",
+                    "es": "Pedidos: nueva lista de pedidos disponible para todas las cuentas",
                     "pt": "Pedidos: nova lista de pedidos disponível para todas as contas"
                   },
                   "slug": {
-                    "en": "",
-                    "es": "",
+                    "en": "2026-12-11-orders-new-orders-list-available-for-all-stores",
+                    "es": "2026-12-11-pedidos-nueva-lista-de-pedidos-disponible-para-todas-las-cuentas",
                     "pt": "2026-12-11-pedidos-nova-lista-de-pedidos-disponivel-para-todas-as-contas"
                   },
                   "origin": "",
