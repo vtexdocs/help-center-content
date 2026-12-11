@@ -15,7 +15,7 @@ locale: es
 subcategoryId: 23WdCYqmn2V2Z7SDlc14DF
 ---
 
-> ℹ️ La Búsqueda semántica admite catálogos con más de 200 mil SKU, con activación en minutos mediante la contratación de [VTEX Discovery](https://www.vtex.com/en-us/products/discovery). Consulta más información en la [documentación de VTEX Discovery](https://help.vtex.com/es/docs/tutorials/vtex-discovery).
+> ℹ️ La Búsqueda semántica está disponible para cuentas con más de 200 mil SKU, con activación en minutos mediante la contratación de [VTEX Discovery](https://www.vtex.com/en-us/products/discovery). Consulta más información en la [documentación de VTEX Discovery](https://help.vtex.com/es/docs/tutorials/vtex-discovery).
 
 Intelligent Search combina la precisión de las técnicas léxicas con la inteligencia de los modelos semánticos de búsqueda para ofrecer una experiencia relevante, fluida y adaptada a la intención del usuario.
 
