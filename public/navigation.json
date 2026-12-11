@@ -12554,14 +12554,14 @@
                     },
                     {
                       "name": {
-                        "en": "2. Prerequisites for using VTEX Sales App",
-                        "es": "2. Requisitos previos para usar VTEX Sales App",
-                        "pt": "2. Pré-requisitos para usar o VTEX Sales App"
+                        "en": "2. Technical requirements for using VTEX Sales App",
+                        "es": "2. Requisitos técnicos para utilizar VTEX Sales App",
+                        "pt": "2. Requisitos técnicos para usar o VTEX Sales App"
                       },
                       "slug": {
-                        "en": "prerequisites-for-using-vtex-sales-app",
-                        "es": "requisitos-previos-para-usar-vtex-sales-app",
-                        "pt": "pre-requisitos-para-usar-o-vtex-sales-app"
+                        "en": "technical-requirements-for-using-vtex-sales-app",
+                        "es": "requisitos-tecnicos-para-utilizar-vtex-sales-app",
+                        "pt": "requisitos-tecnicos-para-usar-o-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
