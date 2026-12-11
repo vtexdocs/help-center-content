@@ -1,25 +1,18 @@
 ---
 title: 'Como configurar Assinaturas na sua loja'
-id: 1FA9dfE7vJqxBna9Nft5Sj
 status: PUBLISHED
 createdAt: 2019-01-31T16:00:03.228Z
 updatedAt: 2025-09-02T18:16:03.375Z
-publishedAt: 2025-09-02T18:16:03.375Z
-firstPublishedAt: 2019-01-31T16:01:57.927Z
 contentType: tutorial
 productTeam: Post-purchase
-author: 0QBQws7rk0t5Mnu8fgfUv
 slugEN: how-to-configure-subscriptions
 legacySlug: como-configurar-assinatura-v2
 locale: pt
-subcategoryId: 1rA9wuuskW3PpjvMrhatAM
 ---
-
-> ℹ️ A instalação do módulo Assinaturas é feita por meio de solicitação ao [nosso Suporte](https://support.vtex.com/hc/pt-br/requests).
 
 O sistema de **Assinaturas** é um aplicativo desenvolvido pela VTEX para facilitar as vendas recorrentes. Funciona como um agendador automático, repetindo um pedido na frequência desejada pelo cliente da sua loja.
 
-Seu cliente pode indicar a periodicidade que deseja repetir a compra de um determinado produto e o sistema vai refazer o pedido de compra automaticamente a cada período agendado, de forma recorrente.
+Seu cliente pode indicar a periodicidade com que deseja repetir a compra de um determinado produto e o sistema vai refazer o pedido de compra automaticamente a cada período agendado, de forma recorrente.
 
 Essa compra é feita automaticamente, a cada período agendado, com as mesmas características configuradas no pedido original. A assinatura é uma forma simples de poupar o tempo de seu cliente, trazendo mais um fluxo programado de vendas para a sua loja.
 
@@ -32,9 +25,19 @@ Para ativar a funcionalidade será necessário:
 
 ## 1. Instalar o módulo de Assinaturas
 
-Para instalar o módulo de Assinaturas, você precisar abrir uma solicitação com o [nosso suporte](https://support.vtex.com/hc/pt-br/), indicando o nome da conta VTEX e selecionando a opção **Técnico**.
+Para instalar o módulo de Assinaturas na [VTEX App Store](https://apps.vtex.com/), siga estes passos:
 
-A previsão de resposta da solicitação é de até 24 horas, seguindo [nosso SLA de atendimento](/pt/docs/tutorials/recursos-de-suporte-global-da-vtex).
+1. Na VTEX App Store, acesse a página do [VTEX Subscriptions](https://apps.vtex.com/vtex-subscriptions-328/p).
+2. Clique em `Obter app`.
+3. Em **Digite sua conta**, escreva o nome da sua conta VTEX.
+4. Clique em `Confirmar`.
+5. No carrinho do seu pedido na VTEX App Store, clique em `Fechar pedido`.
+6. Clique em `Vá para a página de instalação`.
+7. No Admin VTEX, clique em `Instalar`.
+
+> ℹ️ Ao instalar o VTEX Subscriptions, o app `vtex.admin-search` é instalado automaticamente na sua conta.
+
+Após a instalação, as configurações do aplicativo estarão disponíveis no Admin VTEX, em **Aplicativos > Gerenciamento de aplicativos**.
 
 ## 2. Configurar meios de pagamento
 

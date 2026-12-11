@@ -131,6 +131,37 @@
             },
             {
               "name": {
+                "en": "Dezembro",
+                "es": "Dezembro",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "dezembro",
+                "es": "dezembro",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Assinaturas: instalação do app VTEX Subscriptions agora é feita pela App Store",
+                    "es": "Assinaturas: instalação do app VTEX Subscriptions agora é feita pela App Store",
+                    "pt": "Assinaturas: instalação do app VTEX Subscriptions agora é feita pela App Store"
+                  },
+                  "slug": {
+                    "en": "",
+                    "es": "",
+                    "pt": "2026-12-18-assinaturas-instalacao-do-app-vtex-subscriptions-agora-e-feita-pela-app-store"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
