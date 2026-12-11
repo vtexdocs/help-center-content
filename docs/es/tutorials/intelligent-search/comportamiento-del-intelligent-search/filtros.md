@@ -3,7 +3,7 @@ title: 'Filtros'
 id: k24mQQa9SjmhNWSwdqIMB
 status: PUBLISHED
 createdAt: 2024-06-27T16:43:43.811Z
-updatedAt: 2024-06-27T16:44:34.723Z
+updatedAt: 2026-12-02T19:00:07.000Z
 publishedAt: 2024-06-27T16:44:34.723Z
 firstPublishedAt: 2024-06-27T16:44:34.723Z
 contentType: tutorial
@@ -41,5 +41,3 @@ La funcionalidad Filtros tiene las siguientes funciones:
    - Entrada de valores: permite al cliente indicar el precio “De” y “Hasta” que se utilizará en el filtro.
 
 Consulte la guía [Search Result](https://developers.vtex.com/docs/apps/vtex.search-result#:~:text=%7D-,filter%2Dnavigator.v3%20block,-This%20block%20renders) en el Developer Portal para obtener más detalles técnicos sobre el uso de filtros.
-
-> ⚠️ Aunque las tiendas regionalizadas solo muestran productos disponibles en una determinada región en la página de lista de productos, los filtros no tienen en cuenta la regionalización. Debido a esta limitación, es posible que los clientes de la tienda seleccionen filtros que resulten en productos que no están disponibles en su región.

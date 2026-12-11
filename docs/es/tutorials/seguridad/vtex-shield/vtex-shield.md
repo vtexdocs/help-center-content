@@ -3,7 +3,7 @@ title: 'VTEX Shield'
 id: 2CVk6H9eY2CBtHjtDI7BFh
 status: PUBLISHED
 createdAt: 2024-04-25T00:31:01.895Z
-updatedAt: 2025-05-21T23:32:42.108Z
+updatedAt: 2026-12-01T21:51:17.000Z
 publishedAt: 2025-05-21T23:32:42.108Z
 firstPublishedAt: 2024-04-25T01:19:00.025Z
 contentType: tutorial
@@ -29,6 +29,8 @@ Al contratar VTEX Shield tienes la opción de elegir entre las siguientes funcio
 * [Certificados SSL personalizados](#certificados-ssl-personalizados)
 * [Mutual Transport Layer Security (mTLS)](#mutual-transport-layer-security-mtls)
 
+VTEX Shield pone a disposición de todas las cuentas la [Prevención de fraude](#prevencion-de-fraude), independientemente de la contratación de las demás funcionalidades.
+
 ## Security Monitor
 
 Security Monitor es un dashboard del Admin VTEX que detecta amenazas de seguridad relacionadas con el comportamiento de usuarios administrativos y configuraciones inapropiadas. Los riesgos potenciales incluyen [claves de aplicación](/es/docs/tutorials/claves-de-api) antiguas o expuestas en la web, usuarios o credenciales con permisos excesivos y usuarios inactivos. La herramienta ofrece una visión general de las amenazas y soluciones, con la opción de notificar al retailer por email de cada hallazgo detectado.
@@ -49,7 +51,7 @@ Solo las tiendas con VTEX Shield que opten por este recurso pueden solicitar la 
 
 [Data Protection Plus](https://developers.vtex.com/docs/guides/data-protection-plus) es una arquitectura de datos que proporciona una capa adicional de protección para datos personales. En esta arquitectura, todos los datos de información de identificación personal (PII, Personally Identifiable Information) se almacenan en [Profile System](https://developers.vtex.com/docs/guides/profile-system), un servicio desarrollado específicamente para procesar PII siguiendo un [conjunto de reglas y procesos](https://developers.vtex.com/docs/guides/pii-data-architecture-specifications) apropiado para este objetivo.
 
-Otros módulos de la plataforma, como Pedidos y Checkout, solamente almacenan datos anonimizados asociados con un token de Profile System, lo que aumenta la seguridad de esta información.
+Otros módulos de la plataforma, como Pedidos y Checkout, solamente almacenan datos seudonimizados asociados con un token de Profile System, lo que aumenta la seguridad de esta información.
 
 Consulta el conjunto de guías de la categoría [Data Protection Plus](https://developers.vtex.com/docs/guides/data-protection-plus) en el Developer Portal para obtener más detalles y especificaciones sobre esta arquitectura.
 
@@ -64,3 +66,9 @@ Para atender esa necesidad, la página **Certificados SSL** permite instalar y g
 Mutual Transport Layer Security (mTLS) es una solución de seguridad avanzada ofrecida por VTEX Shield, que refuerza la protección de las integraciones entre sistemas externos y VTEX. Esta capa extra de protección es aplicable a escenarios de integración vía APIs, como tiendas headless o conexiones con ERPs y WMS.
 
 A diferencia del TLS tradicional, en el que sólo el servidor tiene que demostrar su identidad, el mTLS requiere autenticación mutua: tanto el cliente como el servidor presentan certificados digitales válidos, lo que garantiza que ambas partes de la comunicación son dignas de confianza antes de intercambiar datos. Más información en [Mutual Transport Layer Security (mTLS)](/es/docs/tutorials/mutual-transport-layer-security-mtls).
+
+## Prevención de fraude
+
+La Prevención de fraude protege tu tienda contra ataques de pruebas de tarjetas (card testing), analizando cada intento de pago en el checkout y asignando una puntuación de fraude que indica la probabilidad de que la transacción forme parte de un ataque.
+
+Aunque forma parte de VTEX Shield, esta funcionalidad está disponible para todas las cuentas, independientemente de la contratación de las demás funcionalidades del producto. Más información en [Prevención de fraude](https://help.vtex.com/es/docs/tutorials/prevencion-de-fraude).

@@ -1,113 +1,90 @@
 ---
-title: 'Setting up Gift cards'
-id: tutorials_995
-status: PUBLISHED
+title: 'Configuring gift cards'
 createdAt: 2017-04-27T21:57:54.816Z
-updatedAt: 2024-10-22T19:25:17.816Z
-publishedAt: 2024-10-22T19:25:17.816Z
-firstPublishedAt: 2017-04-27T23:03:42.674Z
+updatedAt: 2026-11-19T00:00:00.000Z
 contentType: tutorial
 productTeam: Financial
-author: authors_84
 slugEN: gift-card
-legacySlug: gift-card
 locale: en
-subcategoryId: 3qWeS7abxCyC0G0GMq42gA
+hidden: false
 ---
 
-The gift card or voucher is one of the features of the Payments module, and it works in two different ways:
+Gift cards are a feature of the Payments module and can work in two ways:
 
-- A payment method for purchases;
-- A loyalty program that the retailer can connect with the VTEX system.
+- Payment method for purchases
+- Loyalty program that the merchant can connect to the VTEX system
 
-For more details on the second option, check our technical documentation on [integration with gift cards](/en/docs/tutorials/how-to-integrate-an-external-gift-card-provider-with-vtex).
+This article covers using gift cards as a payment method. To use gift cards as a loyalty program, see [How to integrate an external gift card provider with VTEX](/en/docs/tutorials/how-to-integrate-an-external-gift-card-provider-with-vtex).
 
-## How to create the GiftCard (manual)
+## Setting up gift cards as a payment method
 
-By a VTEX standard, the gift card is considered a payment method. This product has a nominal value that can be used at the moment of the purchase to reduce the order price.
-
-To create a new gift card, follow the step by step:
-
-1. In the VTEX Admin, go to **Promotions > Gift Cards**, or type **Gift Cards** in the search bar at the top of the page.
-2. Click on the **New Gift Card** button.
-
-> ℹ️ On the gift card creation screen, the **Gift card** field is automatically filled in by the VTEX system with the ID code of the new gift card. This is the code to be entered by the customer on the checkout screen to apply the gift card to the cart and reduce the payment value of the order.
-
-3. Fill in the fields that will be displayed as explained below:
-   - **Value**: the nominal value that will be granted for the voucher use.
-   - **Currency code**: currency in which the voucher will be created. The options available for selection are presented in accordance with the commercial policies of each store.
-   - **Expiration Date**: this is the effective date for using the voucher.
-   - **Customer ID**: data that identifies and defines the voucher for a specific client.
-   - **Collection**: identifies the product collection that defines the items to which the voucher can be applied.
-
-> ⚠️ The “Value” and the “Expiration Date” fields are **mandatory**. If you do not fill them, the purchase voucher will not be saved.
-
-> ❗ The feature that creates gift cards limited by product collections is not working. More details about this issue are provided in the article [Collection functionality doesn't work on Giftcard](https://help.vtex.com/en/known-issues/collection-functionality-doesnt-work-on-giftcard).
-
-After filling in the fields correctly, the user can select up to three configuration options:
-   - **Restricted**: only the customer associated with the CPF or CNPJ informed above can use this voucher.
-   - **Reloadable**: while this voucher is available, its balance can be changed.
-   - **Reusable**: it will be possible to make new purchases with this voucher until its value is fully used.
-
-4. Finally, click on the **Save** button.
-
-> ℹ️ There is no limit to the creation of gift cards, however only 8000 gift cards can be exported at a time.
-
-## How to create a batch of Vouchers (manual)
-
-To create more than one new voucher at the same time (a batch), follow the step by step:
-
-1. In the VTEX Admin, go to **Promotions > Gift Cards**, or type **Gift Cards** in the search bar at the top of the page.
-2. Click on the **New Gift Card Batch** button.
-3. Fill in the fields that will be displayed as explained below:
-   - **Number of gift cards**: this is the number of vouchers that you want to create as a batch. A maximum of 500 (five hundred) vouchers can be created per batch.
-   - **Value**: the nominal value that will be granted for all vouchers in this batch.
-   - **Currency code**: currency in which vouchers will be batched. The options available for selection are customized according to the commercial policies of each store.
-   - **Expiration Date**: this is the effective date for using all vouchers of this batch.
-   - **Collection**: identifies the product collection that defines the items to which the vouchers can be applied.
-
-> ⚠️ The “Number of gift cards”, “Value” and the “Expiration Date” fields are **mandatory**. If you don’t fill them, the purchase vouchers will not be saved.
-
-> ❗ The feature that creates gift cards limited by product collections is not working. More details about this issue are provided in the article [Collection functionality doesn't work on Giftcard](https://help.vtex.com/known-issues/collection-functionality-doesnt-work-on-giftcard).
-
-   - **Reloadable**: while these vouchers are available, their balances can be changed.
-   - **Reusable**: it will be possible to make new purchases with these vouchers until their values are fully used.
-
-4. Click on the **Save** button.
-
-A new screen will appear confirming that the requested number of vouchers has been generated and their IDs will also be shown.
-
-5. To end, click on the **Back** button.
-
-> ℹ️ There is no limit to the creation of gift cards, however only 8000 gift cards can be exported at a time.
-
-
-## How to set a Gift Card as a payment method
-
-After creating the Gift Card, it must be configured as a payment method. This way, your customers will be able to use it at Checkout.
-
-Follow the steps below to set up the Gift card:
+For your customers to use gift cards at checkout, you need to set up a gift card provider, such as GiftCard HUB, and a **Vale** payment condition. We recommend completing this setup before you create gift cards:
 
 1. In the VTEX Admin, go to **Store Settings > Payment > Providers**, or type **Providers** in the search bar at the top of the page.
 2. On the providers screen, click the `New Provider` button.
-3. Type the name **GiftCard HUB** in the search bar and click on the name of the provider.
+3. Type **GiftCard HUB** in the search bar and click the provider name.
 4. In **Refund method** and **Early settlement**, select the desired options.
 5. Click `Save`.
-6. Go to **Store Settings > Payment > Settings**, or type Settings in the search bar at the top of the page.
-7. In the **Payment Conditions** tab, click on the `+` button.
-8. Click on the **Vale** connector.
-9. On the top of the page, create a **name** to this payment condition.
+6. Go to **Store Settings > Payment > Settings**, or type **Settings** in the search bar at the top of the page.
+7. In the **Payment Conditions** tab, click `+`.
+8. Click the **Vale** connector.
+9. At the top of the page, enter a **name** for this payment condition.
 10. Activate the condition in the **Status** field.
-11. Under **Process with provider**, select the desired giftcard provider.
-12. If you want to use an anti-fraud system, select the option **Use anti-fraud solution**.
-13. If you want, you can also [configure special payment conditions](https://help.vtex.com/docs/tutorials/special-conditions).
-14. Click on `Save`.
+11. In **Process with provider**, select the gift card provider you want.
+12. (Optional) To use an anti-fraud solution, select **Use anti-fraud solution**.
+13. (Optional) [Set up special payment conditions](https://help.vtex.com/en/docs/tutorials/special-conditions).
+14. Click `Save`.
 
-## How to manage your voucher
+After you create a gift card, you can confirm that the payment condition works by placing a test order in the store and entering the gift card code at checkout.
 
-Once the voucher has been created, it is possible to manage it in some ways through the Admin. The user can:
+## Creating a gift card in the Admin
 
-- Add or remove value, as long as the voucher is "Rechargeable";
-- View its statement;
-- Check which purchase the voucher was used for;
-- Cancel the voucher.
+Each gift card has a fixed amount that the customer can use at checkout to cover part of an order. In addition to the Admin, you can create native VTEX gift cards via API, as described in the [Managing VTEX gift cards](https://developers.vtex.com/docs/guides/managing-vtex-gift-cards) guide. In this case, the gift card is created with no balance. You can add a balance later through a credit transaction in the API or in the Admin.
+
+To create a new gift card in the Admin, follow these steps:
+
+1. In the VTEX Admin, go to **Promotions > Gift Cards**, or type **Gift Cards** in the search bar at the top of the page.
+2. Click `Create gift card`.
+3. Complete the gift card fields. The gift card isn't saved unless the required fields are completed.
+   - **Gift card**: The new gift card ID, generated automatically by VTEX. This is the code the customer enters at checkout to apply the gift card to the cart and reduce the amount to be paid for the order.
+   - **Value** (required): Amount of the gift card.
+   - **Currency code**: Currency of the gift card. The available options depend on the trade policies of each store.
+   - **Expiration date** (required): Last date the gift card can be used.
+   - **Customer ID**: Tax ID of the customer the gift card is intended for (CPF or CNPJ in Brazil).
+   - **Collection**: Currently unavailable. This field should limit the gift card to products from a collection, but the restriction isn't applied at checkout, as described in the known issue [Collection functionality doesn't work on Giftcard](https://help.vtex.com/en/known-issues/collection-functionality-doesnt-work-on-giftcard).
+4. (Optional) Select the configuration options you want:
+   - **Restricted**: Only the customer whose tax ID (CPF or CNPJ in Brazil) is entered in **Customer ID** can use this gift card.
+   - **Reloadable**: While this gift card is available, its balance can be changed.
+   - **Reusable**: The gift card can be used for new purchases until its balance runs out.
+5. Click `Save`.
+
+## Creating a batch of gift cards in the Admin
+
+To create more than one gift card at a time (a batch), follow these steps:
+
+1. In the VTEX Admin, go to **Promotions > Gift Cards**, or type **Gift Cards** in the search bar at the top of the page.
+2. Click `Create gift cards in bulk`.
+3. Complete the batch fields. The gift cards aren't saved unless the required fields are completed.
+   - **Number of gift cards** (required): Number of gift cards you want to create in the batch, up to 500 per batch.
+   - **Value** (required): Amount of each gift card in the batch.
+   - **Currency code**: Currency of the gift cards in the batch. The available options depend on the trade policies of each store.
+   - **Expiration date** (required): Last date the gift cards in the batch can be used.
+   - **Collection**: Currently unavailable, for the same reason described in the **Collection** field in [How to create a gift card in the Admin](#how-to-create-a-gift-card-in-the-admin).
+4. (Optional) Select the configuration options you want:
+   - **Reloadable**: While these gift cards are available, their balances can be changed.
+   - **Reusable**: These gift cards can be used for new purchases until their balances run out.
+5. Click `Save`. A new screen confirms the number of gift cards generated and shows their IDs.
+6. Click `Back`.
+
+> ℹ️ There's no limit to the number of gift cards you can create, but only 8,000 can be exported at a time.
+
+## Managing gift cards
+
+After you create a gift card, you can manage it in the Admin in the following ways:
+
+- Add or remove balance, as long as the gift card is **Reloadable**
+- View the statement
+- Check which purchase the gift card was used for
+- Cancel a gift card
+
+Via API, you can also query gift card data, add or remove balance, and cancel transactions, as described in the [Managing VTEX gift cards](https://developers.vtex.com/docs/guides/managing-vtex-gift-cards) guide.

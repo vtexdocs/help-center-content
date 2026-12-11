@@ -3,7 +3,7 @@ title: 'Configurar regra de Divergência de valores'
 id: 7wPUgeKAXnXSTt3YPizuSp
 status: PUBLISHED
 createdAt: 2022-01-04T21:43:40.170Z
-updatedAt: 2022-01-04T21:48:20.492Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2022-01-04T21:48:20.492Z
 firstPublishedAt: 2022-01-04T21:48:20.492Z
 contentType: trackArticle
@@ -23,4 +23,4 @@ A regra de Divergência de valores é composta de uma ou mais regras de autoriza
 
 > ⚠️ Uma vez que você configure a regra de Divergência de valores, ela passa a valer para todos os marketplaces nos quais você atue como seller. Podem ser marketplaces VTEX, marketplaces externos, [conectores certificados (parceiros)](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-certificado-parceiro) ou outros [conectores nativos](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-nativo-vtex) além da Centauro.
 
-É recomendável que a configuração da regra de Divergência de valores seja feita antes de você seguir para a próxima etapa da configuração da integração com a Centauro. Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ficarão retidos até a criação da regra de Divergência de valores. Será possível acompanhá-los no Admin VTEX, em **MARKETPLACE > Integrações > Pedidos**.
+É recomendável que a configuração da regra de Divergência de valores seja feita antes de você seguir para a próxima etapa da configuração da integração com a Centauro. Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ficarão retidos até a criação da regra de Divergência de valores. Será possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Central de sincronização**, na aba **Pedidos**.

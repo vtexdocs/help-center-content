@@ -15,7 +15,7 @@ locale: en
 subcategoryId: 2LrbEY7MFeKqmdfYLBCnfi
 ---
 
-> ⚠️ This documentation applies to B2B Suite only.
+> ⚠️ This tutorial only applies to [CMS Portal (Legacy)](/en/docs/tracks/legacy-cms-portal) stores. It restricts access with a trade policy conditional rule and the CMS `system/401` and `system/403` folders, and it does not use the B2B Suite apps. For B2B Suite, see [B2B Suite - Overview](/en/docs/tutorials/b2b-suite-overview). For B2B Buyer Portal, see [B2B Buyer Portal](/en/docs/tutorials/b2b-buyer-portal).
 
 B2B (Business to Business) is an abbreviation used in the ecommerce segment to define commercial transactions between companies. In other words, it is an environment where companies sell their products to other companies.
 
