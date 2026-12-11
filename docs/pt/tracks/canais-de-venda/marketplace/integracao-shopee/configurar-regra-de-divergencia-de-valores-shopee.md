@@ -3,7 +3,7 @@ title: 'Configurar Regra de divergência de valores'
 id: 1JR54rlpud2f3BwQivSlem
 status: PUBLISHED
 createdAt: 2025-03-17T15:08:20.761Z
-updatedAt: 2025-07-01T18:35:28.702Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-07-01T18:35:28.702Z
 firstPublishedAt: 2025-03-17T15:36:11.730Z
 contentType: trackArticle
@@ -24,5 +24,5 @@ A Regra de divergência de valores é composta de uma ou mais regras de autoriza
 > ℹ️ Uma vez que você configure a regra de Divergência de valores, ela passa a valer para todos os marketplaces nos quais você atue como seller. Podem ser marketplaces VTEX, marketplaces externos, conectores certificados (parceiros) ou outros conectores nativos além da Shopee.
 
 É recomendável que a configuração da regra de Divergência de valores seja feita antes de você seguir para a próxima etapa da configuração da integração com a Amazon.  
-Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ficarão retidos até a criação da Regra de divergência de valores. É possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Pedidos.**
+Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ficarão retidos até a criação da Regra de divergência de valores. É possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Central de sincronização**, na aba **Pedidos**.
 

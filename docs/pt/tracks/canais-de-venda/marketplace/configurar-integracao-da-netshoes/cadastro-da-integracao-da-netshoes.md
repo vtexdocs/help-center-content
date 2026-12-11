@@ -3,7 +3,7 @@ title: 'Cadastro da integração da Netshoes'
 id: 7o8Vt25LJmAUuMmSWSmWes
 status: PUBLISHED
 createdAt: 2018-09-24T20:27:48.984Z
-updatedAt: 2024-07-02T19:19:00.338Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-07-02T19:19:00.338Z
 firstPublishedAt: 2018-09-27T15:02:23.717Z
 contentType: trackArticle
@@ -46,7 +46,7 @@ order: 5
 
    * **Enviar Kit*:** ao escolher _Não_, SKUs [cadastrados como kit](/pt/docs/tutorials/cadastrar-kit) não são enviados para a Netshoes. Ao habilitar _Sim_, todos os itens da sua política comercial são enviados para o marketplace, sem filtrar SKUs cadastrados como kit. Mudanças na configuração do conector podem ser feitas a qualquer momento, sendo que isso não afeta SKUs que já tenham sido enviados. Por exemplo, se você mudasse sua configuração de _Sim_ para _Não_, SKUs enviados anteriormente para a Netshoes não seriam removidos ou sofreriam qualquer alteração.
 
-  > ℹ️ Com a opção *Não* ativada, tentativas de envio para a Netshoes de SKUs cadastrados como kit resultarão no seguinte aviso: *O conector está configurado para não enviar SKUs do tipo Kit*. Esta mensagem pode ser visualizada no Admin, no módulo **MARKETPLACE > Integrações > Produtos,** ao se clicar sobre o SKU. 
+  > ℹ️ Com a opção *Não* ativada, tentativas de envio para a Netshoes de SKUs cadastrados como kit resultarão no seguinte aviso: *O conector está configurado para não enviar SKUs do tipo Kit*. Esta mensagem pode ser visualizada no Admin, no módulo **Marketplace > Conexões > Central de sincronização**, na aba **Produtos**, ao se clicar sobre o SKU. 
 
    * **Emails de notificação de erro de pedido:** adicione os endereços eletrônicos por meio dos quais você gostaria de ser notificado em caso de erro de integração de um pedido. Não há um número limite para esses emails.
    * **Mapeamento de Campos Customizados (Nome e descrição):**  Para utilizar esse mapeamento é necessário criar um campo customizado. Para saber como criar campos customizados, acesse a documentação [Cadastrar especificações ou campos de produto](/pt/docs/tutorials/cadastrar-especificacoes-ou-campos-de-produto).  

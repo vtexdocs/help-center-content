@@ -15,6 +15,8 @@ announcementImageID: 'undefined'
 announcementSynopsisEN: 'The Offer management module will be available only for integration with Mercado Livre.'
 ---
 
+> ℹ️ The log pages under **Marketplace > Connections** have been unified into the **Sync Center**. Learn more in the [Sync Center: new experience for integration logs](/en/announcements/2026-12-09-sync-center-new-experience-for-integration-logs) announcement.
+
 Aiming to offer the best experience to our clients, we announce the deprecation of the VTEX Admin Offer Management module.
  
 The offers sent to the marketplaces will not be affected, and you can still view the status of each one in the VTEX Admin under **Marketplace > Connections > Products.**

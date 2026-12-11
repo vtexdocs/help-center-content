@@ -3,7 +3,7 @@ title: 'Exportar dados do Master Data v1'
 id: tutorials_1125
 status: PUBLISHED
 createdAt: 2017-04-27T21:57:19.601Z
-updatedAt: 2024-08-15T20:57:37.911Z
+updatedAt: 2026-12-10T22:28:25.000Z
 publishedAt: 2024-08-15T20:57:37.911Z
 firstPublishedAt: 2017-04-27T23:03:43.216Z
 contentType: tutorial
@@ -32,9 +32,17 @@ Siga as instruções abaixo para exportar um relatório com dados de registros d
 2. Certifique-se de que você está na aba **Aplicações**.
 3. Clique no ícone de lista <i class="fas fa-bars"></i> ao lado do formulário desejado.
 4. Clique no botão `Exportar .xls`.
-6. Selecione os campos que deseja receber no relatório.
-7. Preencha o e-mail para o qual deseja enviar o relatório (o campo virá preenchido automaticamente com o e-mail do usuário logado, mas pode ser alterado).
-8. Clique no botão `Exportar`.
+5. Selecione os campos que deseja receber no relatório.
+6. Preencha o e-mail para o qual deseja enviar o relatório (o campo virá preenchido automaticamente com o e-mail do usuário logado, mas pode ser alterado).
+7. Clique no botão `Exportar`. Quando o relatório estiver pronto, você receberá um e-mail com o link para download.
+8. Antes de abrir o link de download enviado por e-mail, acesse `https://{nomedaconta}.ds.vtexcrm.com.br`, substituindo `{nomedaconta}` pelo nome da sua conta VTEX, e faça login.
+9. Volte ao e-mail e clique no link para baixar o relatório.
+
+> ⚠️ Para baixar exportações do Master Data, você precisa estar logado em `https://{nomedaconta}.ds.vtexcrm.com.br`. Caso contrário, o link abrirá uma página com a mensagem `{"Message": "Unauthorized"}` (erro 401). Se isso acontecer, faça login e clique no link novamente.
+
+> ⚠️ Se o link abrir uma página com a mensagem `{"Message": "Forbidden"}` (erro 403), seu usuário não tem permissão para visualizar os documentos dessa entidade de dados. Peça a um administrador da conta que revise seu [perfil de acesso](/pt/docs/tutorials/perfis-de-acesso).
+
+> ℹ️ Se nada acontecer ao clicar no link, copie a URL e cole em uma nova aba do mesmo navegador ou em outro navegador. Se usar outro navegador, faça login em `https://{nomedaconta}.ds.vtexcrm.com.br` nesse navegador antes de colar a URL.
 
 ## Dados exportados de Clientes
 

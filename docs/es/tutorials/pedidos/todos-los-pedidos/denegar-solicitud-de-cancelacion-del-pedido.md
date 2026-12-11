@@ -49,7 +49,7 @@ La descripción de cada paso es la siguiente:
 
 La solicitud de cancelación de un pedido puede realizarse por el marketplace o el propio cliente a través de **Mi cuenta.** Cuando se realiza directamente a través de [Mi cuenta](/es/docs/tutorials/como-funciona-mi-cuenta), el cliente recibe un mensaje de confirmación de que la solicitud se ha enviado correctamente.
 
-Después, el [status del pedido](/es/docs/tutorials/flujo-y-status-de-pedidos) se mostrará de la siguiente manera: `cancelación solicitada` para el marketplace y `esperando decisión del seller` para el seller, hasta que este tome una decisión, ya sea para aceptar o denegar la solicitud.
+Después, el [status del pedido](/es/docs/tutorials/flujo-y-status-de-pedidos) se mostrará de la siguiente manera: `esperando decisión del seller` para el marketplace y `cancelación solicitada` para el seller, hasta que este tome una decisión, ya sea para aceptar o denegar la solicitud.
 
 > ⚠️ Si en el plazo de 30 días el seller no toma ninguna acción respecto a la solicitud de cancelación del pedido, el pedido será cancelado automáticamente por la plataforma VTEX.
 
