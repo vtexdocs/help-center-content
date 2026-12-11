@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Orders: New orders list available for all accounts",
+                    "es": "Pedidos: nueva lista de pedidos disponible para todas las cuentas",
+                    "pt": "Pedidos: nova lista de pedidos disponível para todas as contas"
+                  },
+                  "slug": {
+                    "en": "2026-12-11-orders-new-orders-list-available-for-all-stores",
+                    "es": "2026-12-11-pedidos-nueva-lista-de-pedidos-disponible-para-todas-las-cuentas",
+                    "pt": "2026-12-11-pedidos-nova-lista-de-pedidos-disponivel-para-todas-as-contas"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Pickup points: Maximum radius extended to 1,000 km",
                     "es": "Puntos de recogida: radio máximo ampliado a 1000 km",
                     "pt": "Pontos de retirada: Raio máximo ampliado para 1.000 km"
