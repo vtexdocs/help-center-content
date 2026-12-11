@@ -146,37 +146,6 @@
             },
             {
               "name": {
-                "en": "Dezembro",
-                "es": "Dezembro",
-                "pt": "Dezembro"
-              },
-              "slug": {
-                "en": "dezembro",
-                "es": "dezembro",
-                "pt": "2026-dezembro"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "Pedidos: nova lista de pedidos disponível para todas as contas",
-                    "es": "Pedidos: nova lista de pedidos disponível para todas as contas",
-                    "pt": "Pedidos: nova lista de pedidos disponível para todas as contas"
-                  },
-                  "slug": {
-                    "en": "",
-                    "es": "",
-                    "pt": "2026-12-11-pedidos-nova-lista-de-pedidos-disponivel-para-todas-as-contas"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                }
-              ]
-            },
-            {
-              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
