@@ -140,6 +140,16 @@
       "countries": ["CO"]
     },
     {
+      "name": "ANTOMBR",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-antombr",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-antombr",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-antombr"
+      },
+      "countries": ["BR"]
+    },
+    {
       "name": "Aplazame",
       "payoutSplit": false,
       "docs": {
@@ -318,6 +328,16 @@
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-braspagv2"
       },
       "countries": ["BR"]
+    },
+    {
+      "name": "Brilla",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-brilla",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-brilla",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-brilla"
+      },
+      "countries": ["CO"]
     },
     {
       "name": "Cencosud-Pay-Ar",
@@ -765,6 +785,16 @@
       "countries": ["CO"]
     },
     {
+      "name": "GlobalPayEntreCuentas",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-globalpayentrecuentas",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-globalpayentrecuentas",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-globalpayentrecuentas"
+      },
+      "countries": ["CO"]
+    },
+    {
       "name": "GlobalPayments",
       "payoutSplit": false,
       "docs": {
@@ -775,12 +805,32 @@
       "countries": ["BR"]
     },
     {
+      "name": "GlobalPayNequi",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-globalpaynequi",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-globalpaynequi",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-globalpaynequi"
+      },
+      "countries": ["CO"]
+    },
+    {
       "name": "GlobalPayNiqui",
       "payoutSplit": false,
       "docs": {
         "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-globalpayniqui",
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-globalpayniqui",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-globalpayniqui"
+      },
+      "countries": ["CO"]
+    },
+    {
+      "name": "GlobalPayPPS",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-globalpaypps",
+        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-globalpaypps",
+        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-globalpaypps"
       },
       "countries": ["CO"]
     },
