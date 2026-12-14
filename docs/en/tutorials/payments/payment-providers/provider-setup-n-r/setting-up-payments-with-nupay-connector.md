@@ -28,6 +28,8 @@ To configure NuPay, follow the steps below:
     - **NuAppKey** and **NuAppToken**: credentials available in the **Credentials** section of the NuPay for Business Customer Panel.
     - **enablePaymentConditions**: select **Enabled**.
     - **enableV2Flow**: select **Disabled**.
+    - **Acquirer** (optional): fill in only if instructed by NuPay.
+    - **marketingTagDebit**, **marketingTagCredit**, and **marketingTagAdditionalLimit** (optional): fields related to the NuPay debit (account balance), credit, and credit with additional limit payment options, respectively. Fill in only if instructed by NuPay.
 9. Click `Save`.
 
 ## Setting up the payment condition

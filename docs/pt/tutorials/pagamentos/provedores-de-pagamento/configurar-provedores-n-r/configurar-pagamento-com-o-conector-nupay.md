@@ -28,6 +28,8 @@ Para configurar o NuPay, siga os passos abaixo:
     - **NuAppKey** e **NuAppToken**: credenciais disponíveis na seção **Credenciais** do Painel do Cliente NuPay for Business.
     - **enablePaymentConditions**: selecione **Habilitado**.
     - **enableV2Flow**: selecione **Desabilitado**.
+    - **Acquirer** (opcional): preencha somente se orientado pelo NuPay.
+    - **marketingTagDebit**, **marketingTagCredit** e **marketingTagAdditionalLimit** (opcionais): campos relacionados às opções de pagamento do NuPay com débito (saldo da conta), crédito e crédito com limite adicional, respectivamente. Preencha somente se orientado pelo NuPay.
 9. Clique em `Salvar`.
 
 ## Configurar condição de pagamento
