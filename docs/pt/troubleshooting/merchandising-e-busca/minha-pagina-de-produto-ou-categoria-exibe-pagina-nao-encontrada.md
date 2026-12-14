@@ -3,7 +3,7 @@ title: "Minha página de produto ou categoria exibe 'Página não encontrada'"
 id:
 status: PUBLISHED
 createdAt: 2026-04-30T00:00:00.000Z
-updatedAt: 2026-04-30T00:00:00.000Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt:
 firstPublishedAt:
 contentType: tutorial
@@ -34,6 +34,8 @@ As causas mais comuns para esse comportamento são:
 - [A rota não foi atualizada no rewriter](#atualize-a-geracao-de-rotas)
 - [A hierarquia da categoria ou o caminho da trilha de navegação está incorreto](#revise-a-hierarquia-da-categoria-e-o-caminho-da-trilha-de-navegacao)
 - [As alterações do workspace não foram publicadas](#publique-as-alteracoes-do-workspace)
+
+> ℹ️ O [VTEX Copilot](/pt/docs/tutorials/vtex-copilot-no-admin-vtex), no Admin VTEX, investiga a página com erro 404: envie o ID do produto e ele lista as configurações do catálogo (produto, SKUs, categoria e marca) e as políticas comerciais que possam deixar o item fora da vitrine.
 
 ## Soluções
 
@@ -72,7 +74,7 @@ Uma vez finalizado o processo de indexação, teste novamente a URL afetada e co
 
 ### Atualize a geração de rotas
 
-1. Verifique se a rota esperada consta na [configuração do rewriter](https://help.vtex.com/troubleshooting/i-cant-view-the-product-in-the-search-results).
+1. Verifique se a rota esperada consta na [configuração do rewriter](https://help.vtex.com/pt/troubleshooting/nao-consigo-visualizar-o-produto-na-busca-do-site).
 2. Confirme se a rota aponta para o caminho correto de produto, categoria ou subcategoria.
 3. Se a rota estiver desatualizada ou inconsistente, atualize a geração de rotas conforme seu procedimento interno.
 4. Se sua equipe usa versionamento de rotas, incremente a versão da rota e aguarde o storefront reconstruir as rotas.

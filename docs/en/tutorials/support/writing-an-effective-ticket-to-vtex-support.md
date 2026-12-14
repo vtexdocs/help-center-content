@@ -3,7 +3,7 @@ title: 'Best practices for opening a ticket to VTEX Support'
 id: 6u4ehk6F0ksuDgYuCbFDRX
 status: PUBLISHED
 createdAt: 2023-03-23T22:00:24.560Z
-updatedAt: 2025-02-27T12:14:39.320Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-02-27T12:14:39.320Z
 firstPublishedAt: 2023-03-23T22:57:50.828Z
 contentType: tutorial

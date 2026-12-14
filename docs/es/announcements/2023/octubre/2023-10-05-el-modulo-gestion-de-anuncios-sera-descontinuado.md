@@ -15,6 +15,8 @@ announcementImageID: 'undefined'
 announcementSynopsisES: 'El módulo Gestión de anuncios solo estará disponible para integración con Mercado Libre.'
 ---
 
+> ℹ️ Las páginas de logs en **Marketplace > Conexiones** se unificaron en el **Centro de sincronización**. Obtén más información en el anuncio [Centro de sincronización: nueva experiencia para los logs de integración](/es/announcements/2026-12-09-centro-de-sincronizacion-nueva-experiencia-para-los-logs-de-integracion).
+
 Con el objetivo de ofrecer la mejor experiencia a nuestros clientes, anunciamos la descontinuación del módulo Gestión de anuncios del Admin VTEX.
 
 Los anuncios enviados a los marketplaces no se verán afectados y todavía puedes consultar el status de cada uno accediendo a **Marketplace > Conexiones > Productos en el Admin VTEX.**
@@ -22,7 +24,7 @@ Los anuncios enviados a los marketplaces no se verán afectados y todavía puede
 ## ¿Qué cambió?  
 
 Removimos del módulo Gestión de anuncios la posibilidad de hacer un seguimiento del status y la sincronización de los anuncios enviados a un marketplace.  
-Las funcionalidades de [Moderación](/es/tutorial/gerenciamento-de-anuncios-moderacao-e-qualidade-dos-anuncios-do-mercado--xSbPzA41jiWPAorlBCEA4?&utm_source=autocomplete#moderacao), [Calidad](/es/tutorial/gerenciamento-de-anuncios-moderacao-e-qualidade-dos-anuncios-do-mercado--xSbPzA41jiWPAorlBCEA4?&utm_source=autocomplete#qualidade) y [Oportunidades activas](/es/tutorial/anuncios-enviados-oportunidades-de-buybox--1hO9eI1th47EGxQoTzGewC) estarán disponibles hasta el 15 de diciembre de 2023, únicamente para anuncios vinculados a la integración [Mercado Libre](/es/docs/tracks/mercado-libre-marketplace), accediendo a **Marketplace > Mercado Libre > Gestión de anuncios.**
+Las funcionalidades de [Moderación](/es/docs/tutorials/gestion-de-anuncios-moderacion-y-calidad-de-los-anuncios-en-mercado-libre?&utm_source=autocomplete#moderacao), [Calidad](/es/docs/tutorials/gestion-de-anuncios-moderacion-y-calidad-de-los-anuncios-en-mercado-libre?&utm_source=autocomplete#qualidade) y [Oportunidades activas](/es/tutorial/anuncios-enviados-oportunidades-de-buybox--1hO9eI1th47EGxQoTzGewC) estarán disponibles hasta el 15 de diciembre de 2023, únicamente para anuncios vinculados a la integración [Mercado Libre](/es/docs/tutorials/mercado-libre), accediendo a **Marketplace > Mercado Libre > Gestión de anuncios.**
 
 ## ¿Qué se necesita hacer?
 

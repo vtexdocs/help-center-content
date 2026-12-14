@@ -3,7 +3,7 @@ title: 'Meu anúncio não é exibido no Mercado Livre'
 id: 2UpudfowEvG97e2lstj4qc
 status: PUBLISHED
 createdAt: 2024-06-13T16:38:00.931Z
-updatedAt: 2024-11-08T15:28:30.286Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt: 2024-11-08T15:28:30.286Z
 firstPublishedAt: 2024-06-13T18:01:04.982Z
 contentType: tutorial
@@ -26,13 +26,15 @@ Quando um produto é removido ou desativado da política comercial utilizada na 
 
 Outra possibilidade é quando um produto atinge o [estoque mínimo](/pt/docs/tutorials/controle-de-estoque-minimo-para-integracoes) estabelecido na configuração da integração com o marketplace. Se o estoque de um produto estiver abaixo do valor atribuído, o anúncio será pausado para evitar vendas de produtos sem estoque.
 
+> ℹ️ O [VTEX Copilot](/pt/docs/tutorials/vtex-copilot-no-admin-vtex), no Admin VTEX, investiga este problema do lado da VTEX: envie o ID do produto e ele confere se o produto está na política comercial do Mercado Livre e o estoque disponível. O painel do Mercado Livre fica fora do alcance dele.
+
 ## Solução
 
 Para resolver esse problema, existem duas soluções que você pode considerar: [verificar a política comercial do produto](#verificando-a-politica-comercial) e a [configuração de estoque limite](#verificando-o-estoque-limite) para pausa de anúncio.
 
 ### Verificando a política comercial
 
-É por meio da [política comercial](/pt/docs/tracks/configurar-politica-comercial-para-o-mercado-livre) que são definidas as configurações aplicadas aos produtos enviados para o Mercado Livre.
+É por meio da [política comercial](/pt/docs/tutorials/configurar-politica-comercial-para-o-mercado-livre) que são definidas as configurações aplicadas aos produtos enviados para o Mercado Livre.
 
 Para validar se a política comercial está configurada corretamente no cadastro do produto, acesse __Catálogo > Todos os Produtos__ no Admin VTEX ou digite __Todos os Produtos__ na barra de busca no topo da página, e siga as instruções abaixo:
 

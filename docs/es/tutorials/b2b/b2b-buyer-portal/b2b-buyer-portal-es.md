@@ -1,7 +1,7 @@
 ---
 title: 'B2B Buyer Portal'
 createdAt: '2026-04-06T10:00:00.000Z'
-updatedAt: '2026-04-24T10:00:00.000Z'
+updatedAt: '2026-12-01T00:00:00.000Z'
 contentType: tutorial
 productTeam: B2B
 slugEN: b2b-buyer-portal
@@ -26,6 +26,7 @@ Este artículo resume las principales funcionalidades de **B2B Buyer Portal** y 
 - [Direcciones y gestión de pagos](#direcciones-y-gestion-de-pagos)
 - [Cuenta de la organización](#cuenta-de-la-organizacion)
 - [Punchout](#punchout)
+- [Pedido rápido con IA](#pedido-rapido-con-ia)
 
 ## Contratos
 
@@ -92,7 +93,7 @@ Las [políticas de compras](https://help.vtex.com/es/docs/tutorials/politicas-de
 - **Flujos de aprobación:** hasta cinco niveles jerárquicos de aprobación, donde la aprobación final requiere la autorización de todos los niveles.
 - **Criterios personalizados:** reglas de aprobación de pedidos basadas en presupuestos, origen del pedido y otros factores.
 
-Esta capa de gobernanza garantiza que la actividad de compras cumpla con las políticas internas antes de realizar los pedidos.
+Estas reglas se evalúan cuando se envía un pedido, de modo que solo avanza en el flujo de pedidos una vez que cumple con las políticas internas.
 
 > ℹ️ Consulta más información sobre configuraciones en [Agregar o editar políticas de compras](https://help.vtex.com/es/docs/tutorials/agregar-o-editar-politicas-de-compras).
 
@@ -108,7 +109,7 @@ Las organizaciones también pueden definir valores predeterminados por unidad or
 
 **B2B Buyer Portal** admite la gestión de múltiples direcciones de envío y la facturación por organización, incluyendo puntos de entrega internos (como muelles o departamentos) y destinatarios designados que pueden ser diferentes del usuario que realiza el pedido.
 
-Las tarjetas de pago pueden almacenarse a nivel de contrato (compartidas en toda la organización) o a nivel del comprador individual; se utiliza almacenamiento tokenizado por seguridad.
+Las tarjetas de pago pueden almacenarse a nivel de contrato (compartidas en toda la organización) o a nivel del comprador individual, con almacenamiento tokenizado por seguridad.
 
 > ℹ️ Consulta más información sobre ajustes en [Configuraciones del contrato](https://help.vtex.com/es/docs/tutorials/configuraciones-del-contrato).
 
@@ -129,6 +130,10 @@ Punchout permite la integración con sistemas externos de procurement, posibilit
 Esta funcionalidad está diseñada para organizaciones que utilizan software de procurement centralizado y necesitan que las vitrinas de sus proveedores estén integradas a los flujos de compra existentes.
 
 > ℹ️ Esta funcionalidad funciona exclusivamente por la [API de Punchout](https://developers.vtex.com/docs/api-reference/punchout-api#overview). Consulta más información en la [guía de integración de Punchout](https://developers.vtex.com/docs/guides/punchout).
+
+## Pedido rápido con IA
+
+Los compradores pueden crear un carrito rápidamente enviando un archivo con los ítems que desean. Tras el envío, el **Agente de creación de pedidos** monta el pedido y el comprador puede finalizar la compra a continuación. Esta funcionalidad se encuentra disponible solo para cuentas seleccionadas entre las tiendas que usan B2B Buyer Portal. Más información en [Pedido rápido con IA](https://help.vtex.com/es/docs/tutorials/pedido-rapido-con-ia).
 
 ## Más información
 

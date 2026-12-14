@@ -3,7 +3,7 @@ title: 'Erros de integração de produtos Amazon'
 id: 4HsdzgoYxgQNtCBCRttKDA
 status: PUBLISHED
 createdAt: 2023-06-29T19:08:38.476Z
-updatedAt: 2023-09-26T15:02:03.011Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-09-26T15:02:03.011Z
 firstPublishedAt: 2023-06-29T22:27:35.313Z
 contentType: trackArticle
@@ -15,9 +15,9 @@ trackSlugEN: erros-de-integracao-de-produtos-amazon
 order: 8
 ---
 
-Há diversas razões pelas quais um produto entre a Amazon e sua loja VTEX pode não integrar, e para cada uma delas existe uma notificação que indica a natureza do erro. Você encontra a mensagem de erro no Admin VTEX, no módulo **Marketplace > Conexões > Produtos** ou na barra de busca. Ao acessar a página, filtre pelo marketplace Amazon e clique no produto para visualizar a mensagem.  
+Há diversas razões pelas quais um produto entre a Amazon e sua loja VTEX pode não integrar, e para cada uma delas existe uma notificação que indica a natureza do erro. Você encontra a mensagem de erro no Admin VTEX, no módulo **Marketplace > Conexões > Central de sincronização**, na aba **Produtos** ou na barra de busca. Ao acessar a página, filtre pelo marketplace Amazon e clique no produto para visualizar a mensagem.  
 
-Após solucionar um erro, é necessário reprocessar manualmente a integração do estoque daquele SKU. Isso é feito no mesmo local onde o erro é visualizado, clicando em **Ações > Reprocessar.**  
+Após solucionar um erro, é necessário reprocessar manualmente a integração do estoque daquele SKU. Isso é feito no mesmo local onde o erro é visualizado, clicando no menu de ações da linha do registro e em **Reprocessar**.  
 
 Nesse artigo, listamos os seguintes erros:  
 
