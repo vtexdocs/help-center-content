@@ -3,7 +3,7 @@ title: 'Configurar pago con Nubank (NuPay)'
 id: 4nVjWfJw7PwraBHCoS45tc
 status: PUBLISHED
 createdAt: 2022-07-19T17:39:57.710Z
-updatedAt: 2024-01-23T19:13:04.800Z
+updatedAt: 2026-12-14T00:00:00.000Z
 publishedAt: 2024-01-23T19:13:04.800Z
 firstPublishedAt: 2022-07-19T18:24:09.993Z
 contentType: tutorial
