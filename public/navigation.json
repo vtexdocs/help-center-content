@@ -39,8 +39,8 @@
               "children": [
                 {
                   "name": {
-                    "en": "VTEX Ads: métricas de novos compradores da marca (NCM)",
-                    "es": "VTEX Ads: métricas de novos compradores da marca (NCM)",
+                    "en": "VTEX Ads: New to Brand (NTB) metrics",
+                    "es": "VTEX Ads: métricas de nuevos compradores de la marca (NTB)",
                     "pt": "VTEX Ads: métricas de novos compradores da marca (NCM)"
                   },
                   "slug": {
@@ -33573,8 +33573,8 @@
             },
             {
               "name": {
-                "en": "Mapear produtos e marcas no catálogo do VTEX Ads",
-                "es": "Mapear produtos e marcas no catálogo do VTEX Ads",
+                "en": "Mapping products and brands in the VTEX Ads catalog",
+                "es": "Mapear productos y marcas en el catálogo de VTEX Ads",
                 "pt": "Mapear produtos e marcas no catálogo do VTEX Ads"
               },
               "slug": {
@@ -33588,8 +33588,8 @@
             },
             {
               "name": {
-                "en": "Métricas de novos compradores da marca (NCM) no VTEX Ads",
-                "es": "Métricas de novos compradores da marca (NCM) no VTEX Ads",
+                "en": "New to Brand (NTB) metrics in VTEX Ads",
+                "es": "Métricas de nuevos compradores de la marca (NTB) en VTEX Ads",
                 "pt": "Métricas de novos compradores da marca (NCM) no VTEX Ads"
               },
               "slug": {
