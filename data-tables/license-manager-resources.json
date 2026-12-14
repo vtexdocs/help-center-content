@@ -2271,6 +2271,42 @@
     {
       "product": "OMS",
       "category": "OMS access",
+      "resource": "Subscription view only",
+      "description": "View store subscription data.",
+      "key": "SubscriptionViewer",
+      "resourceId": "592030",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription admin",
+      "description": "Subscriptions Admin view and action. Access to the retry button.",
+      "key": "SubscriptionAdmin",
+      "resourceId": "592031",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription metrics and reports",
+      "description": "Access to metrics and report visualization on the Subscriptions dashboard.",
+      "key": "SubscriptionMetrics",
+      "resourceId": "592032",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription view and edit",
+      "description": "Allows viewing and editing of signatures.",
+      "key": "SubscriptionManager",
+      "resourceId": "592033",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
       "resource": "List Orders",
       "description": "List all orders from the given account.",
       "key": "ListOrders",
@@ -5468,6 +5504,42 @@
     {
       "product": "OMS",
       "category": "OMS access",
+      "resource": "Subscription view only",
+      "description": "Ver datos de suscripción de la tienda.",
+      "key": "SubscriptionViewer",
+      "resourceId": "592030",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription admin",
+      "description": "Acción y vista del Admin de subscripciones. Acces al botón de prueba novamente.",
+      "key": "SubscriptionAdmin",
+      "resourceId": "592031",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription metrics and reports",
+      "description": "Acceso a métricas y visualización de informes en el panel de control de suscripciones.",
+      "key": "SubscriptionMetrics",
+      "resourceId": "592032",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription view and edit",
+      "description": "Permite visualizar y editar firmas.",
+      "key": "SubscriptionManager",
+      "resourceId": "592033",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
       "resource": "List Orders",
       "description": "Listar todos los pedidos de la cuenta.",
       "key": "ListOrders",
@@ -8661,6 +8733,42 @@
       "key": "FeedHookV3Viewer",
       "resourceId": "592029",
       "productId": "19"
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription view only",
+      "description": "Visualizar os dados das Assinaturas da loja.",
+      "key": "SubscriptionViewer",
+      "resourceId": "592030",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription admin",
+      "description": "Ação e visualização do Admin de Assinaturas. Acesso ao botão de tentar novamente.",
+      "key": "SubscriptionAdmin",
+      "resourceId": "592031",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription metrics and reports",
+      "description": "Acesso à visualização de metricas e relatórios no dashboard de Assinaturas. ",
+      "key": "SubscriptionMetrics",
+      "resourceId": "592032",
+      "productId": ""
+    },
+    {
+      "product": "OMS",
+      "category": "OMS access",
+      "resource": "Subscription view and edit",
+      "description": "Permite visualização e edição de assinaturas. ",
+      "key": "SubscriptionManager",
+      "resourceId": "592033",
+      "productId": ""
     },
     {
       "product": "OMS",
