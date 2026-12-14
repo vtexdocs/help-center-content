@@ -29403,6 +29403,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with the NuPay connector",
+                        "es": "Configurar pago con el conector NuPay",
+                        "pt": "Configurar pagamento com o conector NuPay"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-nupay-connector",
+                        "es": "configurar-pago-con-el-conector-nupay",
+                        "pt": "configurar-pagamento-com-o-conector-nupay"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with OpenpayV2",
                         "es": "Configurar pago con OpenpayV2",
                         "pt": "Configurar pagamento com OpenpayV2"
