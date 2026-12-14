@@ -30529,21 +30529,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Worldline Global Online Pay",
-                        "es": "Configurar pago con Worldline Global Online Pay",
-                        "pt": "Configurar pagamento com Worldline Global Online Pay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-worldline-global-online-pay",
-                        "es": "configurar-pago-con-worldline-global-online-pay",
-                        "pt": "configurar-pagamento-com-worldline-global-online-pay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with WorldpayVTEX",
                         "es": "Configurar pago con WorldpayVTEX",
                         "pt": "Configurar pagamento com WorldpayVTEX"
