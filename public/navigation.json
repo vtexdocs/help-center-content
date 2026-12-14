@@ -12599,14 +12599,14 @@
                     },
                     {
                       "name": {
-                        "en": "3. Creating franchise accounts",
-                        "es": "3. Crear cuentas franquicia",
-                        "pt": "3. Criar contas franquias"
+                        "en": "3. Defining VTEX Sales App account architecture",
+                        "es": "3. Definir la arquitectura de la cuenta para VTEX Sales App",
+                        "pt": "3. Definir a arquitetura da conta para o VTEX Sales App"
                       },
                       "slug": {
-                        "en": "creating-franchise-accounts",
-                        "es": "crear-cuentas-franquicia",
-                        "pt": "criar-contas-franquias"
+                        "en": "defining-vtex-sales-app-account-architecture",
+                        "es": "definir-la-arquitectura-de-la-cuenta-para-vtex-sales-app",
+                        "pt": "definir-a-arquitetura-da-conta-para-o-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
