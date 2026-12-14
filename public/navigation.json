@@ -27825,6 +27825,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with ANTOM BR",
+                        "es": "Configurar pago con ANTOM BR",
+                        "pt": "Configurar pagamento com ANTOM BR"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-antombr",
+                        "es": "configurar-pago-con-antombr",
+                        "pt": "configurar-pagamento-com-antombr"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with Aplazame",
                         "es": "Configurar pago con Aplazame",
                         "pt": "Configurar pagamento com Aplazame"
@@ -28088,6 +28103,21 @@
                         "en": "setting-up-payments-with-braspagv2",
                         "es": "configurar-pago-con-braspagv2",
                         "pt": "configurar-pagamento-com-braspagv2"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Brilla",
+                        "es": "Configurar pago con Brilla",
+                        "pt": "Configurar pagamento com Brilla"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-brilla",
+                        "es": "configurar-pago-con-brilla",
+                        "pt": "configurar-pagamento-com-brilla"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28756,6 +28786,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with GlobalPayEntreCuentas",
+                        "es": "Configurar pago con GlobalPayEntreCuentas",
+                        "pt": "Configurar pagamento com GlobalPayEntreCuentas"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-globalpayentrecuentas",
+                        "es": "configurar-pago-con-globalpayentrecuentas",
+                        "pt": "configurar-pagamento-com-globalpayentrecuentas"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with GlobalPayments",
                         "es": "Configurar pago con GlobalPayments",
                         "pt": "Configurar pagamento com GlobalPayments"
@@ -28771,6 +28816,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with GlobalPayNequi",
+                        "es": "Configurar pago con GlobalPayNequi",
+                        "pt": "Configurar pagamento com GlobalPayNequi"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-globalpaynequi",
+                        "es": "configurar-pago-con-globalpaynequi",
+                        "pt": "configurar-pagamento-com-globalpaynequi"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with GlobalPayNiqui",
                         "es": "Configurar pago con GlobalPayNiqui",
                         "pt": "Configurar pagamento com GlobalPayNiqui"
@@ -28779,6 +28839,21 @@
                         "en": "setting-up-payments-with-globalpayniqui",
                         "es": "configurar-pago-con-globalpayniqui",
                         "pt": "configurar-pagamento-com-globalpayniqui"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with GlobalPayPPS",
+                        "es": "Configurar pago con GlobalPayPPS",
+                        "pt": "Configurar pagamento com GlobalPayPPS"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-globalpaypps",
+                        "es": "configurar-pago-con-globalpaypps",
+                        "pt": "configurar-pagamento-com-globalpaypps"
                       },
                       "origin": "",
                       "type": "markdown",
