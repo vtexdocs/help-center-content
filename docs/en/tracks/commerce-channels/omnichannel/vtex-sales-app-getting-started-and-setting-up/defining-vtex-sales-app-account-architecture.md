@@ -1,7 +1,7 @@
 ---
 title: 'Defining VTEX Sales App account architecture'
-createdAt: 2026-12-11T00:00:00.000Z
-updatedAt: 2026-12-11T00:00:00.000Z
+createdAt: 2026-12-14T00:00:00.000Z
+updatedAt: 2026-12-14T00:00:00.000Z
 contentType: trackArticle
 productTeam: Shopping
 slugEN: defining-vtex-sales-app-account-architecture
