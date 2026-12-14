@@ -59,7 +59,19 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-adyen-payment-provider-v3-v2",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-adyen-payment-provider-v3-v2"
       },
-      "countries": ["BR", "FR", "US", "NL", "PT", "PL"]
+      "countries": [
+        "BR",
+        "FR",
+        "US",
+        "NL",
+        "PT",
+        "PL",
+        "DE",
+        "ES",
+        "GB",
+        "IT",
+        "MX"
+      ]
     },
     {
       "name": "AdyenV3",
@@ -1643,7 +1655,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-stripeconnector",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-stripeconnector"
       },
-      "countries": ["AU", "BR", "CH", "GB", "MX", "US"]
+      "countries": ["AU", "BR", "CH", "GB", "MX", "US", "ES", "PT"]
     },
     {
       "name": "StripeV2",
