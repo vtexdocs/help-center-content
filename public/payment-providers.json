@@ -1293,16 +1293,6 @@
       "countries": ["BR"]
     },
     {
-      "name": "PaymentsWay",
-      "payoutSplit": false,
-      "docs": {
-        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-paymentsway",
-        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-paymentsway",
-        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-paymentsway"
-      },
-      "countries": ["CO"]
-    },
-    {
       "name": "PayuPaymentOS",
       "payoutSplit": false,
       "docs": {
@@ -1498,16 +1488,6 @@
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-qpaypro"
       },
       "countries": ["GT"]
-    },
-    {
-      "name": "RedebanConnector",
-      "payoutSplit": false,
-      "docs": {
-        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-redebanconnector",
-        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-redebanconnector",
-        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-redebanconnector"
-      },
-      "countries": ["CO"]
     },
     {
       "name": "RedsysEXP",
