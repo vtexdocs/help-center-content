@@ -12615,13 +12615,13 @@
                     {
                       "name": {
                         "en": "4. Defining VTEX Sales App account architecture",
-                        "es": "4. Defining VTEX Sales App account architecture",
-                        "pt": "4. Defining VTEX Sales App account architecture"
+                        "es": "4. Definir la arquitectura de la cuenta para VTEX Sales App",
+                        "pt": "4. Definir a arquitetura da conta para o VTEX Sales App"
                       },
                       "slug": {
                         "en": "defining-vtex-sales-app-account-architecture",
-                        "es": "",
-                        "pt": ""
+                        "es": "definir-la-arquitectura-de-la-cuenta-para-vtex-sales-app",
+                        "pt": "definir-a-arquitetura-da-conta-para-o-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -15618,69 +15618,6 @@
                         "en": "mapping-product-categories-and-attributes-posthaus",
                         "es": "mapeo-de-categorias-y-atributos-de-productos-posthaus",
                         "pt": "mapeamento-de-categorias-e-atributos-de-produtos-posthaus"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": {
-            "en": "Canales de venta",
-            "es": "Canales de venta",
-            "pt": "Canais de venda"
-          },
-          "slug": {
-            "en": "canales-de-venta",
-            "es": "canales-de-venta-category",
-            "pt": "canais-de-venda-category"
-          },
-          "origin": "",
-          "type": "divider",
-          "children": [
-            {
-              "name": {
-                "en": "Omnichannel",
-                "es": "Omnichannel",
-                "pt": "Omnichannel"
-              },
-              "slug": {
-                "en": "omnichannel",
-                "es": "omnichannel",
-                "pt": "omnichannel"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "VTEX Sales App - Primeros pasos y configuración",
-                    "es": "VTEX Sales App - Primeros pasos y configuración",
-                    "pt": "VTEX Sales App - Primeiros passos e configurações"
-                  },
-                  "slug": {
-                    "en": "vtex-sales-app-primeros-pasos-y-configuracion",
-                    "es": "vtex-sales-app-primeros-pasos-y-configuracion",
-                    "pt": "vtex-sales-app-primeiros-passos-e-configuracoes"
-                  },
-                  "origin": "",
-                  "type": "category",
-                  "children": [
-                    {
-                      "name": {
-                        "en": "1. Definir la arquitectura de la cuenta para VTEX Sales App",
-                        "es": "1. Definir la arquitectura de la cuenta para VTEX Sales App",
-                        "pt": "1. Definir a arquitetura da conta para o VTEX Sales App"
-                      },
-                      "slug": {
-                        "en": "",
-                        "es": "definir-la-arquitectura-de-la-cuenta-para-vtex-sales-app",
-                        "pt": "definir-a-arquitetura-da-conta-para-o-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
