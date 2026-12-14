@@ -29628,21 +29628,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with PaymentsWay",
-                        "es": "Configurar pago con PaymentsWay",
-                        "pt": "Configurar pagamento com PaymentsWay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-paymentsway",
-                        "es": "configurar-pago-con-paymentsway",
-                        "pt": "configurar-pagamento-com-paymentsway"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with PayPalCheckout",
                         "es": "Configurar pago con PayPalCheckout",
                         "pt": "Configurar pagamento com PayPalCheckout"
@@ -29921,21 +29906,6 @@
                         "en": "setting-up-payments-with-qpaypro",
                         "es": "configurar-pago-con-qpaypro",
                         "pt": "configurar-pagamento-com-qpaypro"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with RedebanConnector",
-                        "es": "Configurar pago con RedebanConnector",
-                        "pt": "Configurar pagamento com RedebanConnector"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-redebanconnector",
-                        "es": "configurar-pago-con-redebanconnector",
-                        "pt": "configurar-pagamento-com-redebanconnector"
                       },
                       "origin": "",
                       "type": "markdown",
