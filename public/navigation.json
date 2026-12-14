@@ -27885,21 +27885,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with AstroPayOneTouch",
-                        "es": "Configurar pago con AstroPayOneTouch",
-                        "pt": "Configurar pagamento com AstroPayOneTouch"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-astropayonetouch",
-                        "es": "configurar-pago-con-astropayonetouch",
-                        "pt": "configurar-pagamento-com-astropayonetouch"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Azteca",
                         "es": "Configurar pago con Azteca",
                         "pt": "Configurar pagamento com Azteca"

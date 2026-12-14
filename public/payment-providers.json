@@ -59,7 +59,19 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-adyen-payment-provider-v3-v2",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-adyen-payment-provider-v3-v2"
       },
-      "countries": ["BR", "FR", "US", "NL", "PT", "PL"]
+      "countries": [
+        "BR",
+        "FR",
+        "US",
+        "NL",
+        "PT",
+        "PL",
+        "DE",
+        "ES",
+        "GB",
+        "IT",
+        "MX"
+      ]
     },
     {
       "name": "AdyenV3",
@@ -166,16 +178,6 @@
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-appmaxv1"
       },
       "countries": ["BR"]
-    },
-    {
-      "name": "AstroPayOneTouch",
-      "payoutSplit": false,
-      "docs": {
-        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-astropayonetouch",
-        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-astropayonetouch",
-        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-astropayonetouch"
-      },
-      "countries": ["GB"]
     },
     {
       "name": "Azteca",
@@ -1653,7 +1655,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-stripeconnector",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-stripeconnector"
       },
-      "countries": ["AU", "BR", "CH", "GB", "MX", "US"]
+      "countries": ["AU", "BR", "CH", "GB", "MX", "US", "ES", "PT"]
     },
     {
       "name": "StripeV2",
