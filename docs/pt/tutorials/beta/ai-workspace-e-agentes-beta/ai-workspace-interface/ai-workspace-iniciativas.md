@@ -1,7 +1,7 @@
 ---
 title: 'AI Workspace - Iniciativas'
 createdAt: 2026-11-24T12:00:00.000Z
-updatedAt: 2026-11-24T12:00:00.000Z
+updatedAt: 2026-12-11T12:00:00.000Z
 contentType: tutorial
 productTeam: AI Workspace
 slugEN: ai-workspace-initiatives
@@ -14,7 +14,7 @@ No AI Workspace, uma **iniciativa** é o ponto de partida para a execução de t
 
 Toda iniciativa é identificada por um código que começa com `IN` seguido de números (por exemplo, `IN6270`). As iniciativas podem ser criadas **a partir de interações com agentes de IA**, que identificam problemas e oportunidades de melhoria na loja e propõem ações para tratá-los.
 
-A página **Minhas iniciativas** é acessada pelo item **Minhas iniciativas** no [Menu de navegação](https://help.vtex.com/pt/docs/tutorials/ai-workspace-menu-navegacao) lateral e reúne todas as iniciativas da sua operação, permitindo acompanhá-las e gerenciá-las.
+A página **Minhas iniciativas** é acessada pelo item **Minhas iniciativas** no [Menu de navegação](https://help.vtex.com/pt/docs/tutorials/ai-workspace-menu-navegacao) lateral e reúne as iniciativas da operação em que o usuário é [líder](https://help.vtex.com/pt/docs/tutorials/ai-workspace-glossario#lider-da-iniciativa) ou [participante](https://help.vtex.com/pt/docs/tutorials/ai-workspace-glossario#participante). Os participantes podem acompanhar as iniciativas às quais pertencem. Os líderes podem acompanhar e gerenciar as iniciativas que lideram.
 
 ## Tabela de iniciativas
 

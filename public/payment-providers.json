@@ -117,7 +117,6 @@
         "LT",
         "LU",
         "LV",
-        "MC",
         "MT",
         "MX",
         "NL",
@@ -456,7 +455,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-chase-payment",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-chase-payment"
       },
-      "countries": ["BR", "US"]
+      "countries": ["US"]
     },
     {
       "name": "Cielo (VTEX Sales App)",
@@ -661,7 +660,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-cybersource-lac--Hp80vaO9BWAu6hBs4kqfg",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-cybersource-lac--Hp80vaO9BWAu6hBs4kqfg"
       },
-      "countries": ["DO", "GT", "BR"]
+      "countries": ["GT", "BR"]
     },
     {
       "name": "Deuna",
@@ -1131,7 +1130,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-izipay--7bGGw6A9xidRfaOhOU1Ibd",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-izipay--7bGGw6A9xidRfaOhOU1Ibd"
       },
-      "countries": ["PE", "US", "EC"]
+      "countries": ["PE", "EC"]
     },
     {
       "name": "JumboOneClickTBK",
@@ -1221,7 +1220,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-kueski-pay--3jDfBFi33tMC12Ifi8M6X7",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-kueski-pay--3jDfBFi33tMC12Ifi8M6X7"
       },
-      "countries": ["MX", "US"]
+      "countries": ["MX"]
     },
     {
       "name": "KueskiV2",
@@ -1441,7 +1440,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-nupay--4nVjWfJw7PwraBHCoS45tc",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-nupay--4nVjWfJw7PwraBHCoS45tc"
       },
-      "countries": ["BR", "US"]
+      "countries": ["BR"]
     },
     {
       "name": "NuPay",
@@ -1511,7 +1510,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-pagaleve--3ro5eb99noG7T4QpoQaJI5",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-pagaleve--3ro5eb99noG7T4QpoQaJI5"
       },
-      "countries": ["BR", "US"]
+      "countries": ["BR"]
     },
     {
       "name": "Pagali",
@@ -1711,7 +1710,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-payupaymentos",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-payupaymentos"
       },
-      "countries": ["RO", "PL"]
+      "countries": ["RO"]
     },
     {
       "name": "Payválida",
@@ -1958,7 +1957,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-redsysexp--7DSQeUbDEgH6yUvtXg4wly",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-redsysexp--7DSQeUbDEgH6yUvtXg4wly"
       },
-      "countries": ["ES", "CO"]
+      "countries": ["ES"]
     },
     {
       "name": "SafetyPayV2",
@@ -2090,7 +2089,6 @@
       },
       "countries": [
         "AT",
-        "AU",
         "BE",
         "BR",
         "DE",
@@ -2100,7 +2098,6 @@
         "HR",
         "IT",
         "LU",
-        "MC",
         "MT",
         "MX",
         "NL",
@@ -2523,7 +2520,6 @@
         "LT",
         "LU",
         "LV",
-        "MC",
         "MT",
         "NL",
         "PT",
