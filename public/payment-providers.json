@@ -168,16 +168,6 @@
       "countries": ["BR"]
     },
     {
-      "name": "AstroPayOneTouch",
-      "payoutSplit": false,
-      "docs": {
-        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-astropayonetouch",
-        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-astropayonetouch",
-        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-astropayonetouch"
-      },
-      "countries": ["GB"]
-    },
-    {
       "name": "Azteca",
       "payoutSplit": true,
       "docs": {
