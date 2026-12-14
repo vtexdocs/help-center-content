@@ -29403,6 +29403,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with the NuPay connector",
+                        "es": "Configurar pago con el conector NuPay",
+                        "pt": "Configurar pagamento com o conector NuPay"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-nupay-connector",
+                        "es": "configurar-pago-con-el-conector-nupay",
+                        "pt": "configurar-pagamento-com-o-conector-nupay"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with OpenpayV2",
                         "es": "Configurar pago con OpenpayV2",
                         "pt": "Configurar pagamento com OpenpayV2"
@@ -42047,6 +42062,21 @@
                 "en": "catalog-api-create-sku-file-only-work-with-an-url",
                 "es": "la-api-del-catalogo-crear-archivo-sku-solo-funciona-con-una-url",
                 "pt": "api-do-catalogo-criar-arquivo-sku-so-funciona-com-uma-url"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "XML files with multi-language feature create wrong URL links",
+                "es": "Los archivos XML con función multilingüe crean enlaces URL incorrectos.",
+                "pt": "Arquivos XML com recurso multilíngue criam links de URL incorretos"
+              },
+              "slug": {
+                "en": "xml-files-with-multilanguage-feature-create-wrong-url-links",
+                "es": "los-archivos-xml-con-funcion-multilingue-crean-enlaces-url-incorrectos",
+                "pt": "arquivos-xml-com-recurso-multilingue-criam-links-de-url-incorretos"
               },
               "origin": "",
               "type": "markdown",
@@ -71449,6 +71479,21 @@
                 "en": "amazon-order-status-is-not-revised-when-reprocessing-order-on-bridge",
                 "es": "el-estado-del-pedido-de-amazon-no-se-actualiza-al-reprocesar-el-pedido-en-bridge",
                 "pt": "o-status-do-pedido-da-amazon-nao-e-atualizado-ao-reprocessar-o-pedido-na-plataforma"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Shopee Stock update rejected due to \"reserve stock number\" (campaign) may generate orders without SLA",
+                "es": "Shopee La actualización de stock rechazada debido a la \"reserva de número de stock\" (campaña) puede generar pedidos sin SLA",
+                "pt": "Shopee A atualização de estoque rejeitada devido ao \"número de estoque reservado\" (campanha) pode gerar pedidos sem SLA."
+              },
+              "slug": {
+                "en": "shopee-stock-update-rejected-due-to-reserve-stock-number-campaign-may-generate-orders-without-sla",
+                "es": "shopee-la-actualizacion-de-stock-rechazada-debido-a-la-reserva-de-numero-de-stock-campana-puede-generar-pedidos-sin-sla",
+                "pt": "shopee-a-atualizacao-de-estoque-rejeitada-devido-ao-numero-de-estoque-reservado-campanha-pode-gerar-pedidos-sem-sla"
               },
               "origin": "",
               "type": "markdown",
