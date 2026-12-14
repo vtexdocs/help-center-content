@@ -1130,7 +1130,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-nuvei--67DjdrpIaZZmhXv9Iwa6Ev",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-nuvei--67DjdrpIaZZmhXv9Iwa6Ev"
       },
-      "countries": ["BR", "CO", "PE", "US"]
+      "countries": ["BR", "US"]
     },
     {
       "name": "Openpay",
@@ -1666,7 +1666,6 @@
         "HR",
         "IT",
         "LU",
-        "MC",
         "MT",
         "MX",
         "NL",
@@ -1866,16 +1865,6 @@
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-wompico"
       },
       "countries": ["CO"]
-    },
-    {
-      "name": "Worldline Global Online Pay",
-      "payoutSplit": false,
-      "docs": {
-        "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-worldline-global-online-pay",
-        "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-worldline-global-online-pay",
-        "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-worldline-global-online-pay"
-      },
-      "countries": ["NL", "PT", "ES", "IT"]
     },
     {
       "name": "WorldpayVTEX",
