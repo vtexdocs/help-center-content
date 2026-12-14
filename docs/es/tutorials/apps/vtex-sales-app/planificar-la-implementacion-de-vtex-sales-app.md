@@ -1,7 +1,7 @@
 ---
 title: 'Planificar la implementación de VTEX Sales App'
 createdAt: 2026-11-10T00:00:00.000Z
-updatedAt: 2026-11-10T00:00:00.000Z
+updatedAt: 2026-12-14T00:00:00.000Z
 contentType: tutorial
 productTeam: Shopping
 slugEN: planning-a-vtex-sales-app-implementation
@@ -57,14 +57,14 @@ Elige la configuración según la arquitectura de la operación:
 - **Con arquitectura omnichannel y multialmacén:** registra cada tienda física como un almacén en la cuenta principal. Esta opción se recomienda si no se necesita gestionar los precios por tienda de forma separada.
 - **Con cuentas franquicia:** crea una cuenta franquicia para cada tienda. Las cuentas franquicia tienen obligatoriamente el mismo catálogo que la cuenta principal, pero pueden tener configuración logística propia.
 
-### Envío desde la tienda
+### Ship From Store
 
-El [Envío desde la tienda](/es/docs/tracks/configurar-ship-from-store) permite que el cliente reciba a domicilio pedidos con productos que salen del almacén de una tienda física. Es decir, la tienda funciona como un centro de distribución.
+[Ship From Store](/es/docs/tracks/configurar-ship-from-store) permite que el cliente reciba a domicilio pedidos con productos que salen del almacén de una tienda física. Es decir, la tienda funciona como un centro de distribución.
 
 - **Público objetivo:** marcas que desean reducir costos y plazos de entrega usando las tiendas físicas más cercanas al cliente como origen de los pedidos.
 - **Decisiones:** qué tiendas harán envíos, qué transportadoras atenderán cada tienda y cómo integrar el ERP para que el stock de cada tienda esté siempre actualizado.
 
-#### Configuración de envío desde la tienda
+#### Configuración de Ship From Store
 
 - **Arquitectura de cuenta franquicia:** recomendamos crear una [cuenta franquicia](/es/docs/tutorials/que-es-una-cuenta-franquicia) para cada tienda para que cada una tenga su propia logística.
 - **Configuración logística:** en la cuenta franquicia registra la transportadora como una [política de envío](/es/docs/tutorials/politica-de-envio), asocia esa política a un muelle e indica el muelle como origen del almacén de la tienda.
