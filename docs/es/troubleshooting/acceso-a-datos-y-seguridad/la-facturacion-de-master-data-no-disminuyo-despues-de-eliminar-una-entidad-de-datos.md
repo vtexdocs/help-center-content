@@ -1,7 +1,7 @@
 ---
 title: 'La facturación de Master Data no disminuyó después de eliminar una entidad de datos'
 createdAt: '2026-08-07T00:00:00.000Z'
-updatedAt: '2026-08-07T00:00:00.000Z'
+updatedAt: 2026-11-27T00:00:00.000Z
 contentType: tutorial
 productTeam: Master Data
 slugEN: master-data-billing-did-not-decrease-after-deleting-a-data-entity
@@ -18,6 +18,8 @@ Después de eliminar una [entidad de datos](/es/docs/tutorials/entidade-de-datos
 
 Este problema ocurre porque la eliminación de una entidad de datos mediante la interfaz no elimina los documentos (registros) ya almacenados en ella. Esos documentos siguen siendo contabilizados en la facturación mensual hasta que se eliminan mediante la API.
 
+> ℹ️ [VTEX Copilot](/es/docs/tutorials/vtex-copilot-en-el-admin-de-vtex) en el Admin VTEX ayuda en esta limpieza: ingresa la entidad de datos y Copilot busca los documentos que todavía están almacenados en la entidad y los elimina siempre después de pedir tu confirmación antes de remover cualquier registro.
+
 ## Solución
 
 Para resolver este problema, sigue los pasos que se detallan a continuación:
@@ -27,7 +29,7 @@ Para resolver este problema, sigue los pasos que se detallan a continuación:
 
 ### Elimina los documentos de la entidad mediante la API
 
-Sigue las instrucciones de la guía [Deleting documents in Master Data v1](https://developers.vtex.com/docs/guides/deleting-documents-in-master-data-v1) para eliminar los documentos almacenados en la entidad de datos. Solo esta eliminación mediante la API reduce el volumen contabilizado en la facturación mensual.
+Sigue las instrucciones de la guía [Deleting documents in bulk in Master Data](https://developers.vtex.com/docs/guides/deleting-documents-in-bulk-in-master-data) para eliminar los documentos almacenados en la entidad de datos. Solo esta eliminación mediante la API reduce el volumen contabilizado en la facturación mensual.
 
 ### Confirma la reducción en el dashboard de uso de Master Data
 

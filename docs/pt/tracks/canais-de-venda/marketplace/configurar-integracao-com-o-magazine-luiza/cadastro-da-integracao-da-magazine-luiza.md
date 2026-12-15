@@ -3,7 +3,7 @@ title: 'Cadastro da integração da Magazine Luiza'
 id: 4QWLcDhsh2GSSamouyu6M0
 status: PUBLISHED
 createdAt: 2018-10-17T12:39:05.174Z
-updatedAt: 2021-03-18T19:30:46.167Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2021-03-18T19:30:46.167Z
 firstPublishedAt: 2018-11-06T02:08:03.031Z
 contentType: trackArticle
@@ -29,15 +29,15 @@ A integração com a Magazine Luiza acontece através da IntegraCommerce, uma in
 
 &bull; __Id do afiliado*:__ esse campo deve ser preenchido com um ID de [afiliado](/pt/docs/tutorials/o-que-e-afiliado) que ainda não exista no cadastro de afiliados. O ID aceita apenas três dígitos (todos devem ser consoantes). Sugestão: `MGZ`.
 
-Caso você tenha configurações de [integração para multidomínios](/pt/tutorial/como-criar-multiloja-multidominio), dê uma atenção especial ao ID do afiliado, porque esse campo deve ter um valor diferente para cada domínio.
+Caso você tenha configurações de [integração para multidomínios](/pt/docs/tutorials/gerenciando-uma-multiloja), dê uma atenção especial ao ID do afiliado, porque esse campo deve ter um valor diferente para cada domínio.
 
 Caso você esteja migrando uma conta, nós aproveitaremos o afiliado já usado para a integração antiga e passaremos a usá-lo nessa integração.
 
 &bull; __Política comercial*:__ ID da política comercial que será utilizada para a integração com a Magazine Luiza. São os produtos dessa política comercial que serão enviados para o marketplace.
 
-&bull; __Percentual de tolerância na divergência do valor do pedido*:__ é a taxa de aceitação da diferença de valor de um pedido. Qualquer pedido que possua uma diferença entre o preço de venda do marketplace e o preço determinado pelo seller [será comparado com esse valor](/pt/docs/tutorials/meu-pedido-foi-fechado-com-o-preco-errado). Se a divergência, em percentual, for menor que o valor definido nesse campo, o pedido será integrado normalmente. Caso contrário, o pedido não será integrado e você poderá visualizá-lo na [aba de pedidos (dentro da seção de integrações no Admin)](/pt/docs/tutorials/verificando-integracao-no-bridge).
+&bull; __Percentual de tolerância na divergência do valor do pedido*:__ é a taxa de aceitação da diferença de valor de um pedido. Qualquer pedido que possua uma diferença entre o preço de venda do marketplace e o preço determinado pelo seller [será comparado com esse valor](/pt/docs/tutorials/meu-pedido-foi-fechado-com-o-preco-errado). Se a divergência, em percentual, for menor que o valor definido nesse campo, o pedido será integrado normalmente. Caso contrário, o pedido não será integrado e você poderá visualizá-lo na [aba **Pedidos** da Central de sincronização](/pt/docs/tutorials/verificando-integracao-no-bridge).
 
-&bull; __Mapeamento de SLA Customizável*:__ nesses campos deverá ser feito um de/para entre os [tipos de transportadora](/pt/tutorial/como-funciona-o-tipo-de-entrega) cadastradas na IntegraCommerce e os cadastrados na logística da VTEX.  Os valores aceitos são **Normal**, **Expressa** e **Convencional.** Ao fazer o mapeamento, clique no botão `+` para salvá-lo.
+&bull; __Mapeamento de SLA Customizável*:__ nesses campos deverá ser feito um de/para entre os [tipos de transportadora](/pt/docs/tutorials/como-funciona-o-tipo-de-envio) cadastradas na IntegraCommerce e os cadastrados na logística da VTEX.  Os valores aceitos são **Normal**, **Expressa** e **Convencional.** Ao fazer o mapeamento, clique no botão `+` para salvá-lo.
 
 _`Ex:` imagine que você usa os Correios (PAC) como transportadora, seu Tipo de Transportadora na IntegraCommerce seja "Normal" e no painel logístico da VTEX se chama "Comum". Então, você deve preencher o primeiro campo com "Normal" e o segundo com "Comum". Lembre-se que as palavras devem ser exatamente iguais às cadastradas na logística._
 

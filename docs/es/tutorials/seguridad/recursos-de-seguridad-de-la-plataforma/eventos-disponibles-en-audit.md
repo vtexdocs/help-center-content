@@ -1,7 +1,7 @@
 ---
 title: 'Eventos disponibles en Audit'
 createdAt: 2022-06-22T16:05:16.214Z
-updatedAt: 2026-09-17T00:00:00.000Z
+updatedAt: 2026-12-04T00:00:00.000Z
 contentType: tutorial
 productTeam: Master Data
 author: 1malnhMX0vPThsaJaZMYm2
@@ -39,6 +39,7 @@ A continuación, verás la lista de posibles eventos disponibles en [Audit](/es/
 * [Opciones de envío](#opciones-de-envio)
 * [Agente de Optimización de Búsqueda](#agente-de-optimizacion-de-busqueda)
 * [Autenticador](#autenticador)
+* [Gestión de Contratos](#gestion-de-contratos)
 
 > ℹ️ Si, en Audit, ves algún evento no incluido en esta lista, por favor, envíanos más información a través de la [página de feedback sobre documentación](https://docs.google.com/forms/d/e/1FAIpQLSfmnotPvPjw-SjiE7lt2Nt3RQgNUe10ixXZmuO2v9enOJReoQ/viewform).
 
@@ -124,6 +125,8 @@ A continuación, verás la lista de posibles eventos disponibles en [Audit](/es/
 | SKU Seller Binding Inactivation | Inactivación de vinculación de SKU. |  ID del SKU en seller y ID del seller. |
 | GiftCard Create | Creación de una tarjeta de regalo nativa. | ID de la tarjeta de regalo e ID del autor de la acción. |
 | GiftCard List All Paged | Consulta del listado de tarjetas de regalo. | ID del autor de la acción y los IDs de las tarjetas de regalo. |
+| Create Sales Channel | Creación de canal de ventas. | ID del canal de ventas. |
+| Update Sales Channel | Actualización de canal de ventas. | ID del canal de ventas. |
 
 ## Catálogo (Control Plane)
 
@@ -346,6 +349,10 @@ A continuación, verás la lista de posibles eventos disponibles en [Audit](/es/
 | Create Storefront Custom Role | Creación de role personalizado de frente de tienda. | Role personalizado de frente de tienda creado. |
 | Delete Storefront Custom Role | Eliminación de role personalizado de frente de tienda. | Role personalizado de frente de tienda eliminado. |
 | Update Storefront Custom Role | Actualización de role personalizado de frente de tienda. | Role personalizado de frente de tienda actualizado. |
+| DeleteApiKey | Eliminación de una clave de API. | ID de la clave de API y roles eliminados. |
+| Change Account Status | Cambio del estado de la cuenta. | Nombre de la cuenta, estado anterior y nuevo estado. |
+| Go Live | Transición de la cuenta al estado de producción (en operación). | Nombre de la cuenta e ID de usuario. |
+| Admin Roles Report | Generación de un informe de roles administrativos de todos los tenants de la cuenta principal. | Nombre de la cuenta principal e ID de usuario. |
 
 ## VTEX ID
 
@@ -356,6 +363,13 @@ A continuación, verás la lista de posibles eventos disponibles en [Audit](/es/
 | UserLogin | Inicio de sesión del usuario en el Admin VTEX. | ID de usuario, login de usuario, dirección IP, audience, si el usuario es administrador, proveedor de identidad, si se utilizó MFA, host, encabezado X-Forwarded-For, agente de usuario y referer. |
 | UserLogout | Cierre de sesión del usuario en el Admin VTEX. | ID de usuario, login de usuario, audience, si el usuario es administrador, host, encabezado X-Forwarded-For, agente de usuario y referer. |
 | IdentityProviderChanged | Cambios en la configuración del proveedor de identidad. Por ejemplo, cuando se crea una integración OAuth personalizada, o se modifica la información de una configuración OAuth existente. | Proveedor de identidad. |
+| DeleteApiToken | Eliminación de un token de API o de su enlace de acceso único. | Nombre de la clave de API, ID de usuario de la clave de API, autor, dirección IP, host e indicación de si se eliminó el token o el enlace de acceso único. |
+| RenewApiToken | Renovación de un token de API, generando un nuevo token para la clave de API. | Nombre de la clave de API, autor, dirección IP y host. |
+| DeleteOldApiToken | Eliminación del token de API anterior tras completar la renovación de un token de API. | Nombre de la clave de API, autor, dirección IP y host. |
+| RollbackApiTokenRenewal | Reversión de la renovación de un token de API, descartando el nuevo token y manteniendo el anterior. | Nombre de la clave de API, autor, dirección IP y host. |
+| Visit API token view link | Acceso al enlace de acceso único para visualizar un token de API. | ID de usuario de la clave de API, encabezado Referer, agente de usuario, encabezado X-Forwarded-For y encabezado X-Real-IP. |
+| AddUserToOrganizationUnit | Adición de un usuario a una unidad organizativa. | ID de usuario, ID de la unidad organizativa y autor. |
+| ApiTokenExpirationChanged | Cambio del período de recordatorio de expiración de tokens de API de la cuenta. | Período anterior, nuevo período y autor. |
 
 ## Master Data
 
@@ -471,7 +485,7 @@ En la columna **Acción**, todos los eventos de Headless CMS (Legacy) también m
 
 ## Opciones de envío
 
-> ℹ️ [Opciones de envío](/es/docs/tutorials/opciones-de-envio-beta) está en fase de open beta. Estos eventos solo se registran en cuentas que usan Opciones de envío. En las demás cuentas, la búsqueda por esta aplicación no devuelve resultados.
+> ℹ️ [Opciones de envío](/es/docs/tutorials/opciones-de-envio) está en fase de open beta. Estos eventos solo se registran en cuentas que usan Opciones de envío. En las demás cuentas, la búsqueda por esta aplicación no devuelve resultados.
 
 | Acción | Descripción del evento | Detalles del evento |
 |---|---|---|
@@ -493,6 +507,8 @@ En la columna **Acción**, todos los eventos de Headless CMS (Legacy) también m
 | ActivateSynonymRule | Activación de una regla de sinónimo. | ID de la regla. |
 | DeactivateSynonymRule | Desactivación de una regla de sinónimo. | ID de la regla. |
 | CreateRedirect | Creación de una regla de redireccionamiento de búsqueda. | ID del redireccionamiento, términos de origen, ruta de destino, conjunción, modo de coincidencia, locales y si el redireccionamiento está activo. |
+| CreateMerchandisingRule | Creación de una regla de merchandising. | ID de la regla, nombre de la regla, condiciones, acciones, período, locales y si la regla está activa. |
+| DeactivateMerchandisingRule | Desactivación de una regla de merchandising. | ID de la regla, nombre de la regla, términos de activación, período, locales y si la regla está activa. |
 
 ## Autenticador
 
@@ -503,4 +519,33 @@ En la columna **Acción**, todos los eventos de Headless CMS (Legacy) también m
 | DelegationRevoked | Revocación de una delegación antes de la fecha de finalización. | ID de la delegación. |
 | ImpersonationSuccess | Suplantación exitosa de un usuario mediante un intercambio de token on-behalf-of (OBO). | ID del usuario original, ID del usuario delegado, tipo de suplantación, ID de la delegación e ID de la unidad organizativa. |
 | ImpersonationFailed | Intento fallido de suplantación de un usuario mediante un intercambio de token on-behalf-of (OBO). | ID del usuario original, ID del usuario delegado, tipo de suplantación, ID de la delegación, ID de la unidad organizativa y motivo del fallo. |
+
+## Gestión de Contratos
+
+> ℹ️ Estos eventos cubren creaciones, actualizaciones y eliminaciones de un contrato y de los registros asociados a él. Las mismas acciones incluyen cambios hechos en Gestión de Contratos y cambios confirmados por el Agente de gestión de contratos. `DENIED_ATTEMPT` registra una escritura rechazada por falta de permiso. El evento no significa que el registro haya cambiado y no incluye los valores de los campos.
+
+| Acción | Descripción del evento | Detalles del evento |
+|---|---|---|
+| CREATE_CONTRACT | Creación de un contrato. | ID del contrato y los campos guardados en el contrato. |
+| UPDATE_CONTRACT | Actualización de un contrato. | ID del contrato y cada campo modificado, con el valor antes y después del cambio. |
+| DELETE_CONTRACT | Eliminación de un contrato. | ID del contrato y los valores de los campos inmediatamente antes de la eliminación. |
+| CREATE_ADDRESS | Creación de una dirección en un contrato. | ID del contrato y los campos guardados en la dirección. |
+| UPDATE_ADDRESS | Actualización de una dirección de un contrato. | ID del contrato, ID de la dirección y cada campo modificado, con el valor antes y después del cambio. |
+| DELETE_ADDRESS | Eliminación de una dirección de un contrato. | ID del contrato, ID de la dirección y los valores de los campos inmediatamente antes de la eliminación. |
+| CREATE_LOCATION | Creación de una ubicación de entrega en una dirección de contrato. | ID del contrato y los campos guardados en la ubicación. |
+| UPDATE_LOCATION | Actualización de una ubicación de entrega de una dirección de contrato. | ID del contrato, ID de la ubicación y cada campo modificado, con el valor antes y después del cambio. |
+| DELETE_LOCATION | Eliminación de una ubicación de entrega de una dirección de contrato. | ID del contrato, ID de la ubicación y los valores de los campos inmediatamente antes de la eliminación. |
+| CREATE_RECIPIENT | Creación de un destinatario en un contrato. | ID del contrato y los campos guardados en el destinatario. |
+| UPDATE_RECIPIENT | Actualización de un destinatario de un contrato. | ID del contrato, ID del destinatario y cada campo modificado, con el valor antes y después del cambio. |
+| DELETE_RECIPIENT | Eliminación de un destinatario de un contrato. | ID del contrato, ID del destinatario y los valores de los campos inmediatamente antes de la eliminación. |
+| CREATE_PAYMENT_METHOD | Creación de un medio de pago o de un grupo de pago en un contrato. | ID del contrato y los campos guardados en el registro. |
+| UPDATE_PAYMENT_METHOD | Actualización de un medio de pago o de un grupo de pago de un contrato. | ID del contrato, ID del registro y cada campo modificado, con el valor antes y después del cambio. |
+| DELETE_PAYMENT_METHOD | Eliminación de un medio de pago o de un grupo de pago de un contrato. | ID del contrato, ID del registro y los valores de los campos inmediatamente antes de la eliminación. |
+| CREATE_ASSORTMENT | Creación de un surtido o de una colección en un contrato. | ID del contrato y los campos guardados en el registro. |
+| UPDATE_ASSORTMENT | Actualización de un surtido o de una colección de un contrato. | ID del contrato, ID del registro y cada campo modificado, con el valor antes y después del cambio. |
+| DELETE_ASSORTMENT | Eliminación de un surtido o de una colección de un contrato. | ID del contrato, ID del registro y los valores de los campos inmediatamente antes de la eliminación. |
+| CREATE_PRICE_TABLE | Creación de una tabla de precios en un contrato. | ID del contrato y los campos guardados en la tabla de precios. |
+| UPDATE_PRICE_TABLE | Actualización de una tabla de precios de un contrato. | ID del contrato, ID de la tabla de precios y cada campo modificado, con el valor antes y después del cambio. |
+| DELETE_PRICE_TABLE | Eliminación de una tabla de precios de un contrato. | ID del contrato, ID de la tabla de precios y los valores de los campos inmediatamente antes de la eliminación. |
+| DENIED_ATTEMPT | Intento de crear, actualizar o eliminar un registro de Gestión de Contratos rechazado por falta de permiso. | ID del contrato, la operación intentada, el motivo del rechazo y los nombres de los campos enviados en la solicitud. Los valores de los campos no se registran. |
 

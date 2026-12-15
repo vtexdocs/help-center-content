@@ -3,7 +3,7 @@ title: 'Interface da integração configurada'
 id: DmcxFAdyCC7t0a72hIXeT
 status: PUBLISHED
 createdAt: 2021-09-30T16:44:47.202Z
-updatedAt: 2024-09-05T15:27:53.730Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-09-05T15:27:53.730Z
 firstPublishedAt: 2021-09-30T18:49:28.436Z
 contentType: trackArticle
@@ -41,5 +41,5 @@ Nesta seção, é possível habilitar funcionalidades do Facebook que não foram
 
 Nesta seção, há dois botões, que exercem as seguintes funções:
 
-- **Detalhes da integração:** redireciona o usuário para a página de integração de produtos enviados para o FBE. Esta página também pode ser encontrada em _Admin VTEX > módulo Marketplace e Integrações > Integrações > Produtos_.
+- **Detalhes da integração:** redireciona o usuário para a página de integração de produtos enviados para o FBE. Esta página também pode ser encontrada em _Admin VTEX > Marketplace > Conexões > Central de sincronização_, na aba _Produtos_.
 - **Configurações da integração:** redireciona o usuário para uma tela com campos preenchidos, referentes à integração. Nesta tela, é possível alterar informações utilizadas na integração com o FBE.

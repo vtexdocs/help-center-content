@@ -3,7 +3,7 @@ title: 'Configurar conector'
 id: 40eYElt1qwIqGeIeum2W4M
 status: PUBLISHED
 createdAt: 2018-09-27T22:25:49.315Z
-updatedAt: 2024-07-02T19:23:01.065Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-07-02T19:23:01.065Z
 firstPublishedAt: 2018-09-27T22:41:30.135Z
 contentType: trackArticle
@@ -46,9 +46,9 @@ Para realizar a configuração do conector, siga os passos abaixo:
 - **Estoque mínimo (Se o saldo do SKU estiver igual ou abaixo do valor configurado, será enviado saldo 0 para o marketplace e o anúncio será desativado)*:** insira o valor mínimo de estoque de segurança. Se a quantidade de itens de um produto em estoque estiver abaixo do valor escolhido, seu anúncio será pausado para evitar vendas sem estoque durante o tempo de atualização da SkyHub/B2W pela VTEX. Escolha com atenção, pois essa configuração é aplicada a todos os produtos. Verifique se algum produto deixaria de ser anunciado devido ao seu estoque inicial.
 - **Enviar KIT*:** ao escolher _Não_, SKUs [cadastrados como kit](/pt/docs/tutorials/cadastrar-kit) não são enviados para a B2W. Ao habilitar _Sim_, todos os itens da sua política comercial são enviados para o marketplace, sem filtrar SKUs cadastrados como kit. Mudanças na configuração do conector podem ser feitas a qualquer momento, sendo que isso não afeta SKUs que já tenham sido enviados. Por exemplo, se você mudasse sua configuração de _Sim_ para _Não_, SKUs enviados anteriormente para a B2W não seriam removidos ou sofreriam qualquer alteração.
 
-  > ℹ️ Com a opção *Não* ativada, tentativas de envio para a B2W de SKUs cadastrados como kit resultarão no seguinte aviso: *O conector está configurado para não enviar SKUs do tipo Kit*. Esta mensagem pode ser visualizada no Admin, no módulo **MARKETPLACE > Integrações > Produtos**, ao se clicar sobre o SKU.
+  > ℹ️ Com a opção *Não* ativada, tentativas de envio para a B2W de SKUs cadastrados como kit resultarão no seguinte aviso: *O conector está configurado para não enviar SKUs do tipo Kit*. Esta mensagem pode ser visualizada no Admin, no módulo **Marketplace > Conexões > Central de sincronização**, na aba **Produtos**, ao se clicar sobre o SKU.
 
-- **E-mails Para Notificação de Pedidos Não Integrados*:** digite o endereço eletrônico desejado e, em seguida, clique em `+` sinal de adição. Você pode inserir vários emails para receberem a notificação de [pedidos da B2W que não foram integrados](/pt/docs/tutorials/erros-de-integracao-de-pedidos-da-b2w).
+- **E-mails Para Notificação de Pedidos Não Integrados*:** digite o endereço eletrônico desejado e, em seguida, clique em `+` sinal de adição. Você pode inserir vários emails para receberem a notificação de [pedidos da B2W que não foram integrados](/pt/troubleshooting/erros-de-integracao-de-pedidos-da-b2w).
 - **Etiqueta dos pedidos de B2W Entrega*:** selecione o formato que você deseja para a emissão de etiquetas, se em JSON (JavaScript Object Notation) ou em PDF (Portable Document Format).  
 - **Mapeamento de Campos Customizados (Nome e descrição):**  Para utilizar esse mapeamento é necessário criar um campo customizado. Para saber como criar campos customizados, acesse a documentação Cadastrar especificações ou campos de produto.  
 
