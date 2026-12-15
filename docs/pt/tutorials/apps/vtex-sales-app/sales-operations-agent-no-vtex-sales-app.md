@@ -27,7 +27,7 @@ A tabela a seguir apresenta a terminologia utilizada no **Sales Operations Agent
 | :---- | :---- |
 | [Time](#realizar-acoes-em-times) | Unidade da estrutura de vendas. Pode ser organizado de forma hierárquica com times e subtimes, refletindo o organograma da organização comercial. |
 | [Sales rep](#realizar-acoes-em-sales-reps) | Pessoa do time comercial registrada via agente e com [perfil de acesso](#permissoes-de-acesso-de-sales-reps) restrito. |
-| [Carteira de clientes](#realizar-acoes-em-carteiras-de-clientes) | Vínculo entre um contrato e um time ou subtime, que permite aos sales reps visualizar e criar pedidos relacionados ao contrato. Saiba mais em [Acesso de times a contratos](#acesso-de-times-a-contratos). |
+| [Carteira de clientes](#realizar-acoes-em-carteiras-de-clientes) | Vínculo entre um contrato e um time ou subtime, que permite aos sales reps visualizar e criar pedidos relacionados ao contrato. |
 | [Contrato B2B](https://help.vtex.com/pt/docs/tutorials/contratos-b2b-pt) | [Contrato](https://help.vtex.com/pt/docs/tutorials/contratos-b2b-pt) previamente cadastrado na conta, utilizado na criação de carteiras de clientes. |
 
 ## Permissões de acesso
@@ -50,13 +50,13 @@ A tabela a seguir lista quais recursos são necessários para cada ação:
 
 > ℹ️ Se o usuário precisar apenas consultar informações, o recurso **Read only documents** do Dynamic Storage é suficiente.
 
-Para conceder o acesso mínimo necessário, recomendamos [criar um perfil de acesso](https://help.vtex.com/pt/docs/tutorials/criar-perfil-de-acesso) personalizado apenas com os recursos listados acima. O agente não cria [perfis de acesso](https://help.vtex.com/pt/docs/tutorials/criar-perfil-de-acesso).
+Para conceder o acesso mínimo necessário, recomendamos [criar um perfil de acesso](https://help.vtex.com/pt/docs/tutorials/criar-perfil-de-acesso) personalizado apenas com os recursos listados acima. O agente não cria perfis de acesso.
 
 ### Permissões de acesso de sales reps
 
 Ao criar um sales rep, o agente automaticamente atribui a ele o perfil de acesso [inStore Sales Person](https://help.vtex.com/pt/docs/tutorials/perfis-de-acesso-predefinidos#instore-sales-person). Não é possível atribuir outro perfil a sales reps.
 
-O perfil [inStore Sales Person](https://help.vtex.com/pt/docs/tutorials/perfis-de-acesso-predefinidos#instore-sales-person) permite aos usuários acesso ao **Sales App** para visualizar e criar pedidos em nome de clientes.
+O perfil **inStore Sales Person** permite aos usuários acesso ao **Sales App** para visualizar e criar pedidos em nome de clientes.
 
 ## Casos de uso
 
@@ -130,7 +130,7 @@ Os integrantes do time cadastrados pelo **Sales Operations Agent** são chamados
 | Buscar ou visualizar informações do sales rep | Nome, ID ou email do sales rep. | "Ricardo Alves pertence a quais times?" ou "`jose@acme.com` atende quais contratos?" |
 | Mover sales rep entre times | Nome, ID ou email do sales rep + nome ou ID do time de destino. | "Movimente José Almeida para o time Sudeste" ou "Mova ID 7329 para o time Nordeste" |
 | Desfazer criação recente de sales rep | Você pode desfazer criações recentes, desde que esteja na mesma sessão. Para isso, informe o nome, ID ou email do sales rep e a ação a ser desfeita. | "Desfaça a criação do sales rep Ricardo Alves" ou "Desconsidere a criação de José Almeida" |
-| Remover sales rep do time | Nome, ID ou email do sales rep. Remover um sales rep de um time apenas desvincula a pessoa do time, mas ela permanece como [usuário](#permissoes-de-acesso-de-sales-reps) da conta. | "Remova o José Almeida do Vendas Sul" |
+| Remover sales rep do time | Nome, ID ou email do sales rep. Remover um sales rep de um time apenas desvincula a pessoa do time, mas ela permanece como usuário da conta. | "Remova o José Almeida do Vendas Sul" |
 
 > ℹ️ Quando você cria, adiciona ou remove mais de um sales rep em uma mesma ação, seja via arquivo ou de forma conversacional, caso exista algum erro, o agente apresenta as mensagens de erro e uma tela de validação com o que será feito. É necessário que você revise e confirme esse resumo para que a ação seja executada.
 

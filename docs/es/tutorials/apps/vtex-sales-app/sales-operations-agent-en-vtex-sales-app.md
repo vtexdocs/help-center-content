@@ -27,7 +27,7 @@ La siguiente tabla presenta la terminología utilizada en **Sales Operations Age
 | :--- | :--- |
 | [Equipo](#realizar-acciones-en-equipos)                                  | Unidad de la estructura de ventas. Puede organizarse de forma jerárquica con equipos y subequipos, reflejando el organigrama de la organización comercial.                                                           |
 | [Vendedor](#realizar-acciones-en-vendedores)                             | Persona del equipo comercial registrada a través del agente y con [rol](#permisos-de-acceso-de-vendedores) restringido.                                                                                                              |
-| [Cartera de clientes](#realizar-acciones-en-carteras-de-clientes)        | Vínculo entre un contrato y un equipo o subequipo que permite a los vendedores ver y crear pedidos relacionados con el contrato. Más información en [Acceso de equipos a contratos](#acceso-de-equipos-a-contratos). |
+| [Cartera de clientes](#realizar-acciones-en-carteras-de-clientes)        | Vínculo entre un contrato y un equipo o subequipo que permite a los vendedores ver y crear pedidos relacionados con el contrato. |
 | [Contrato B2B](/es/docs/tutorials/contratos-b2b-es) | [Contrato](/es/docs/tutorials/contratos-b2b-es) previamente registrado en la cuenta utilizado en la creación de carteras de clientes.                                                                           |
 
 ## Permisos de acceso
@@ -50,13 +50,13 @@ La siguiente tabla indica los recursos necesarios para cada acción:
 
 > ℹ️ Si el usuario solo necesita consultar información, el recurso **Read only documents** de Dynamic Storage es suficiente.
 
-Para otorgar el acceso mínimo necesario, recomendamos [crear un rol](/es/docs/tutorials/crear-nuevo-rol) personalizado solo con los recursos mencionados anteriormente. El agente no crea [roles](/es/docs/tutorials/crear-nuevo-rol).
+Para otorgar el acceso mínimo necesario, recomendamos [crear un rol](/es/docs/tutorials/crear-nuevo-rol) personalizado solo con los recursos mencionados anteriormente. El agente no crea roles.
 
 ### Permisos de acceso de vendedores
 
 Al crear un vendedor, el agente le asigna automáticamente el rol [inStore Sales Person](/es/docs/tutorials/roles-de-usuario-predefinidos#instore-sales-person). No es posible asignar otro rol a los vendedores.
 
-El rol [inStore Sales Person](/es/docs/tutorials/roles-de-usuario-predefinidos#instore-sales-person) permite a los usuarios acceder a **Sales App** para ver y crear pedidos en nombre de los clientes.
+El rol **inStore Sales Person** permite a los usuarios acceder a **Sales App** para ver y crear pedidos en nombre de los clientes.
 
 ## Casos de uso
 
@@ -130,7 +130,7 @@ Los integrantes del equipo registrados por **Sales Operations Agent** se denomin
 | Buscar o ver información del vendedor  | Nombre, ID o email del vendedor.                                                                                                                                                                                                                                              | "¿A qué equipos pertenece Ricardo Alvarado?" o "¿Qué contratos atiende `jose@acme.com`?"                                                                        |
 | Mover vendedor entre equipos           | Nombre, ID o email del vendedor + nombre o ID del equipo de destino.                                                                                                                                                                                                          | "Mueve a José Almeida al equipo Sur" o "Mueve el ID 7329 al equipo Norte"                                                                                       |
 | Deshacer creación reciente de vendedor | Puedes deshacer creaciones recientes si estás en la misma sesión. Indica el nombre, ID o email del vendedor y la acción que se debe deshacer.                                                                                                                 | "Deshaz la creación del vendedor Ricardo Alvarado" o "Descarta la creación de José Almeida"                                                                     |
-| Remover vendedor del equipo            | Nombre, ID o email del vendedor. Remover un vendedor de un equipo solo desvincula a la persona del equipo, sin dejar de existir como [usuario](#permisos-de-acceso-de-vendedores) de la cuenta.                                                               | "Remueve a José Almeida de Ventas Sur"                                                                                                                          |
+| Remover vendedor del equipo            | Nombre, ID o email del vendedor. Remover un vendedor de un equipo solo desvincula a la persona del equipo, sin dejar de existir como usuario de la cuenta. | "Remueve a José Almeida de Ventas Sur" |
 
 > ℹ️ Cuando creas, agregas o remueves más de un vendedor en una misma acción, ya sea mediante un archivo o de forma conversacional, si se produce algún error, el agente muestra los mensajes de error y una pantalla de validación con las acciones que se realizarán. Debes revisar y confirmar este resumen para que la acción se ejecute.
 
