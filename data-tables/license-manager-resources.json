@@ -164,6 +164,15 @@
     },
     {
       "product": "Billing",
+      "category": "Franchise Account",
+      "resource": "Create Franchise Account",
+      "description": "Allows creating franchise (white-label) child accounts from the Admin through the self-service flow.",
+      "key": "billing.franchise_account.create",
+      "resourceId": "",
+      "productId": "43"
+    },
+    {
+      "product": "Billing",
       "category": "Invoice",
       "resource": "Invoices List ",
       "description": "Viewing the customer's invoice list, as well as the invoice details, which includes information such as GMV and take rate.",
@@ -3397,6 +3406,15 @@
     },
     {
       "product": "Billing",
+      "category": "Franchise Account",
+      "resource": "Create Franchise Account",
+      "description": "Permite crear cuentas franquicia (white-label) secundarias desde el Admin mediante el flujo de autoservicio.",
+      "key": "billing.franchise_account.create",
+      "resourceId": "",
+      "productId": "43"
+    },
+    {
+      "product": "Billing",
       "category": "Invoice",
       "resource": "Invoices List ",
       "description": "Visualización de la lista de facturas del cliente, así como de los detalles de la factura, que incluyen información como el volumen bruto de mercancías (GMV) y el margen de beneficio.",
@@ -6626,6 +6644,15 @@
       "description": "Permite a transferência de créditos entre empresas do mesmo grupo econômico.",
       "key": "billing.credit.transfer",
       "resourceId": "2170356",
+      "productId": "43"
+    },
+    {
+      "product": "Billing",
+      "category": "Franchise Account",
+      "resource": "Create Franchise Account",
+      "description": "Permite criar contas franquia (white-label) filhas pelo Admin por meio do fluxo de autoatendimento.",
+      "key": "billing.franchise_account.create",
+      "resourceId": "",
       "productId": "43"
     },
     {
