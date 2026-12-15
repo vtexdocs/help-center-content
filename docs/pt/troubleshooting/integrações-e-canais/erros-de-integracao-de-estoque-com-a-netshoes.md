@@ -3,7 +3,7 @@ title: 'Erros de integração de estoque com a Netshoes'
 id: 2solm6TXBNVHboVEduYN5g
 status: PUBLISHED
 createdAt: 2021-12-30T20:43:17.879Z
-updatedAt: 2026-10-07T22:20:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T14:53:26.342Z
 firstPublishedAt: 2021-12-30T20:59:34.810Z
 contentType: tutorial
@@ -22,7 +22,7 @@ symptomFilters:
   - Configuração incorreta
 ---
 
-Quando ocorre um erro de integração de estoque entre a **Netshoes** e uma loja, uma mensagem de erro é informada para cada SKU. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Estoque** ou digite **Estoque** na barra de busca.
+Quando ocorre um erro de integração de estoque entre a **Netshoes** e uma loja, uma mensagem de erro é informada para cada SKU. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Inventário**.
 
 Os erros mais comuns de integração de estoque com a Netshoes são:
 

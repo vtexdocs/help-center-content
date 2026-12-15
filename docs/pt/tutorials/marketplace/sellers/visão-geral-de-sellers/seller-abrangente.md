@@ -56,5 +56,10 @@ A habilitação da propriedade abrangente é feita via API:
 * Ao criar o seller, pela [API de criação](https://developers.vtex.com/docs/api-reference/marketplace-apis#post-/seller-register/pvt/sellers);
 * Ou ao atualizar um seller existente, pela [API de atualização](https://developers.vtex.com/docs/api-reference/marketplace-apis#patch-/seller-register/pvt/sellers/-sellerId-).
 
-Em ambos os casos é preciso ativar a propriedade `isBetterScope`. Quando ativada a propriedade (`true`), a plataforma interpreta que o seller realiza entregas em toda a região de atendimento da loja, permitindo que os itens fiquem disponíveis mesmo sem a localização definida.
+Em ambos os casos, a propriedade `isBetterScope` precisa ser informada e define se o seller é abrangente:
+
+- `true`: a plataforma interpreta que o seller realiza entregas em toda a região de atendimento da loja, permitindo que os itens fiquem disponíveis mesmo sem a localização definida;
+- `false`: o seller não é abrangente, e seus itens só são exibidos para clientes com localização definida.
+
+> ⚠️ Sellers white label criados pelo Suporte VTEX, por meio de abertura de chamado, são criados com `isBetterScope` como `false`, ou seja, **não são abrangentes**. Para que o seller seja abrangente, solicite essa configuração explicitamente na abertura do chamado. Caso contrário, os produtos desse seller não aparecem para clientes que ainda não informaram a localização, mesmo que a loja espere exibi-los em todo o país.
 

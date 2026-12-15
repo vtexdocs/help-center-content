@@ -102,6 +102,7 @@ Os campos deverão ser preenchidos com as seguintes informações:
 
 - Email do Usuário Master
 - Nome dos Sellers: composto por (Main Vtex Account) + sufixo
+- Seller abrangente: informe se a conta franquia deve ser abrangente ou não. Por padrão, contas franquia são criadas como não abrangentes. Saiba mais em [Seller abrangente](/pt/docs/tutorials/seller-abrangente).
 
 Caso a quantidade de contas seja superior a dez contas, favor incluí-las em formato de tabela em anexo.
 

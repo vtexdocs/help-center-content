@@ -82,6 +82,27 @@ Para editar um campo, siga estas etapas:
 2. Clique no campo que deseja alterar.
 3. Insira o novo valor.
 
+#### Enviar mensagens rápidas em massa
+
+Você também pode enviar uma mensagem rápida salva para várias conversas de uma vez. Para isso, siga estas etapas:
+ 
+1. No **Live Desk**, clique em `Ver opções`.
+2. Selecione `Mensagens rápidas`.
+3. No menu de opções <i class="fas fa-ellipsis-v" aria-hidden="true"></i> da mensagem desejada, clique em `Enviar em massa`.
+4. Selecione os contatos que receberão a mensagem.
+
+> ℹ️ Por padrão, todos os contatos estão selecionados.
+
+5. Clique na caixa de seleção de **Verifiquei todos os campos e quero enviar** para confirmar a revisão do envio em massa.
+
+> ⚠️ O checklist de confirmação é obrigatório e ajuda a evitar envios em massa acidentais. Revise os contatos selecionados antes de confirmar.
+
+6. Clique em `Enviar para todos`.
+
+Durante o envio, uma barra de progresso mostra o andamento em tempo real. Ao final, uma notificação confirma quantas conversas receberam a mensagem.
+
+Também é possível configurar mensagens rápidas específicas por setor. Essa configuração é feita durante a criação do setor. Para mais informações, acesse [Configurar o Live Desk](https://help.vtex.com/pt/docs/tutorials/configure-live-desk).
+
 ### Baixar áudio do contato
 
 Você pode reproduzir uma mensagem de áudio do contato na conversa e baixar o arquivo original. Baixe o áudio quando precisar compartilhá-lo com outra equipe, como logística ou operações, ao escalar um caso internamente.
@@ -96,6 +117,12 @@ No painel de informações do contato, você pode transferir uma conversa em and
 Após a confirmação, a conversa segue para o destinatário escolhido. Para ver como uma conversa transferida aparece na lista, consulte [Identificar conversas pendentes](#identificar-conversas-pendentes).
 
 Cada atendente na lista de transferência mostra um status: **Online**, **Em pausa** (com o nome da pausa personalizada) ou **Offline**. A lista mostra os atendentes nessa ordem e organiza os nomes em ordem alfabética dentro de cada status. As pausas personalizadas e a opção **Bloquear transferência de chats para atendentes offline** são definidas em [Configurar o Live Desk](https://help.vtex.com/pt/docs/tutorials/configurar-o-live-desk).
+
+### Alerta e encerramento automático de salas inativas
+
+Quando o contato não responde à última mensagem do atendente dentro do tempo configurado para o setor, o chat recebe um alerta de inatividade na listagem do Live Desk e o contato recebe automaticamente uma mensagem de notificação. Se o setor estiver com a opção **Encerrar chats inativos automaticamente** ativada e o contato continuar sem responder após o alerta, o chat é encerrado automaticamente, com o envio de uma mensagem de encerramento.
+
+Você pode definir os tempos e as mensagens por setor na seção **Inatividade da conversa**. Para configurá-los, consulte [Configurar o Live Desk](https://help.vtex.com/pt/docs/tutorials/configurar-o-live-desk#etapa-3-configurar-opções-e-mensagens).
 
 ## Compor mensagens
 
@@ -187,7 +214,7 @@ Para cada métrica e seção, consulte [Analytics: Métricas de atendimento](htt
 
 A lista do Live Desk fica em ordem cronológica, do atendimento mais recente ao mais antigo. Nessa lista, você vê a foto e o nome do contato, o atendente que realizou o atendimento, as tags usadas na classificação, a data e um botão para abrir o chat.
 
-Ao abrir o histórico do contato, você vê o início do atendimento, o histórico com o bot, os eventos do chat e as tags. Em um atendimento encerrado com resposta de CSAT nativo, o histórico também mostra a nota de CSAT e, quando o cliente deixou um comentário, o texto.
+Ao abrir o histórico do contato, você vê o início do atendimento, o histórico com o bot, os eventos do chat e as tags. Chats encerrados automaticamente por inatividade são identificados como tal no histórico. Em um atendimento encerrado com resposta de CSAT nativo, o histórico também mostra a nota de CSAT e, quando o cliente deixou um comentário, o texto.
 
 Para baixar uma conversa encerrada, consulte [Exportar uma conversa encerrada](#exportar-uma-conversa-encerrada).
 
