@@ -3,7 +3,7 @@ title: 'Adding the Magazine Luiza integration'
 id: 4QWLcDhsh2GSSamouyu6M0
 status: PUBLISHED
 createdAt: 2018-10-17T12:39:05.174Z
-updatedAt: 2021-03-18T19:30:46.167Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2021-03-18T19:30:46.167Z
 firstPublishedAt: 2018-11-06T02:08:03.031Z
 contentType: trackArticle

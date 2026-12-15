@@ -3,7 +3,7 @@ title: 'Sugestão de preços na integração com a Amazon'
 id: 5cJ7w2kLQ9mNx3bR8pVzYd
 status: PUBLISHED
 createdAt: 2026-03-06T18:30:00.000Z
-updatedAt: 2026-03-06T18:30:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2026-03-06T18:30:00.000Z
 firstPublishedAt: 2026-03-06T18:30:00.000Z
 contentType: tutorial
@@ -25,7 +25,7 @@ Com ela, o seller consegue visualizar, por SKU, o preço atual, a situação da 
 
 ## Acessando as sugestões
 
-1. No Admin VTEX, acesse **Marketplace > Conexões > Preços**.
+1. No Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização**, na aba **Preço**.
 2. Digite **suggestions** na barra de busca para filtrar os logs, ou filtre por **SKU ID**.
 3. Clique no log desejado para visualizar os detalhes da sugestão.
 

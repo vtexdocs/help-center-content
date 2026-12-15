@@ -239,6 +239,26 @@ The **Conversations** section shows a summary of the volume and distribution of 
 | **Not handled by AI** | Percentage and total number of conversations in which the AI agent couldn't complete the support chat. |
 | **Transferred to Live Desk** | Percentage and total number of conversations that required human support on Live Desk. |
 
+### Handled by AI criteria
+
+At the end of each day, conversations are classified as **Handled by AI** or **Not handled by AI** based on a set of criteria. These criteria can be edited by clicking the <i class="fas fa-ellipsis-v" aria-hidden="true"></i> button.
+
+A drawer opens with two sections:
+
+- **Base criteria**: Applied to all projects. You can't edit or remove them.
+- **Your criteria**: Applied only to the specific project. You can add, edit, and delete your criteria. The limit is 10 criteria.
+
+To add a criterion, follow the steps below:
+
+1. On the **Handled by AI criteria** screen, click `Add criterion`.
+2. Write your criterion in the message field and click `Validate`.
+
+> ❗ The AI rejects criteria that are empty, offensive, out of scope, impossible to evaluate from a conversation, or that contradict a base criterion. The drawer explains why the criterion was rejected. Rewrite the criterion and try validating it again.
+
+3. Once your criterion is validated, click `Save`.
+
+Once saved, this criterion will count toward the **Handled by AI** metric starting from the next daily review. Previous conversations and metrics won't be changed.
+
 ### Contacts
 
 The **Contacts** section displays metrics about the contacts who started conversations during the period.

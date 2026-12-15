@@ -33,11 +33,11 @@ Em prosseguimento ao processo de [descontinuidade dos conectores legados de paga
 | CyberSource | [Cybersource IO](/pt/docs/tutorials/configurar-gateway-cybersource) |
 | Decidir/DecidirV1 | [Payway](/pt/docs/tutorials/configurar-pagamento-com-payway) |
 | ERede/E-Rede V2/ERedeRest | [Itaú Rede](/pt/docs/tutorials/configurar-pagamento-com-itau-rede) |
-| Firstdata | [Fiserv AR](/pt/docs/tutorials/configurar-pagamento-com-fiserv-ar) ou [Fiserv MX](/pt/docs/tutorials/configurar-pagamento-com-fiserv-mx) |
+| Firstdata | [Fiserv AR](/pt/docs/tutorials/configurar-pagamento-com-fiserv-ar) ou Fiserv MX |
 | ItauShopline | [MaxiPagoV4](/pt/docs/tutorials/configurar-pagamento-com-maxipagov4) |
 | MaxiPago | [MaxiPagoV4](/pt/docs/tutorials/configurar-pagamento-com-maxipagov4) |
 | MercadoPagoV1 | [MercadoPagoV2](/pt/docs/tutorials/configurar-o-subadquirente-mercadopagov2) |
-| PagHiper | [PagHiperV2](/pt/docs/tutorials/configurar-pagamento-com-paghiperv2) ou [PagHiperV3](/pt/docs/tutorials/configurar-pagamento-com-paghiperv3) |
+| PagHiper | PagHiperV2 ou [PagHiperV3](/pt/docs/tutorials/configurar-pagamento-com-paghiperv3) |
 | PagoEfectivo | [PagoEfectivoV2](/pt/docs/tutorials/configurar-pagamento-com-pagoefectivov2)  |
 | PagosNet | - |
 | PagosWeb | [Bamboo-Payments](/pt/docs/tutorials/configurar-pagamento-com-bamboo-payments) |

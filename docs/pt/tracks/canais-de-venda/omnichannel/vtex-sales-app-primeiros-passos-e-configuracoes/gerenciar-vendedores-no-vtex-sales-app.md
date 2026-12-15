@@ -12,7 +12,7 @@ slugEN: managing-sales-associates-in-vtex-sales-app
 locale: pt
 trackId: zav76TFEZlAjnyBVL5tRc
 trackSlugEN: vtex-sales-app-getting-started-and-setting-up
-order: 6
+order: 7
 ---
 
 Após realizar as [configurações básicas do VTEX Sales App no Admin](/pt/docs/tracks/vtex-sales-app-configuracoes-basicas), é possível adicionar novos vendedores ao sistema ou gerenciar os vendedores já cadastrados.

@@ -17,6 +17,14 @@
       "productId": "134"
     },
     {
+      "product": "AI Workspace",
+      "category": "Internal",
+      "resource": "AI Workspace - Internal",
+      "key": "aiworkspace-internal",
+      "resourceId": "2171069",
+      "productId": "134"
+    },
+    {
       "product": "Audit",
       "category": "Product",
       "resource": "Export Job",
@@ -182,6 +190,14 @@
       "resource": "Edit Credit Settings",
       "key": "billing.credit.edit_settings",
       "resourceId": "2165314",
+      "productId": "43"
+    },
+    {
+      "product": "Billing",
+      "category": "Franchise Account",
+      "resource": "Create Franchise Account",
+      "key": "billing.franchise_account.create",
+      "resourceId": "2172395",
       "productId": "43"
     },
     {
@@ -571,14 +587,6 @@
     {
       "product": "Fraud Prevention",
       "category": "Transaction Attempts",
-      "resource": "View transaction attempts",
-      "key": "ViewTransactionAttempts",
-      "resourceId": "2134012",
-      "productId": "127"
-    },
-    {
-      "product": "Fraud Prevention",
-      "category": "Transaction Attempts",
       "resource": "Edit transaction attempt action settings",
       "key": "EditTransactionAttemptActionSettings",
       "resourceId": "2134013",
@@ -590,6 +598,14 @@
       "resource": "Edit transaction attempt score settings",
       "key": "EditTransactionAttemptScoreSettings",
       "resourceId": "2134014",
+      "productId": "127"
+    },
+    {
+      "product": "Fraud Prevention",
+      "category": "Challenge-Service",
+      "resource": "Create challenge",
+      "key": "fraudprevention.challenge.create",
+      "resourceId": "2174578",
       "productId": "127"
     },
     {
@@ -1153,6 +1169,14 @@
       "productId": "1"
     },
     {
+      "product": "License Manager",
+      "category": "Internal",
+      "resource": "BlockAccount",
+      "key": "BlockAccount",
+      "resourceId": "2170513",
+      "productId": "1"
+    },
+    {
       "product": "Log",
       "category": "Log Admin",
       "resource": "Get App",
@@ -1433,6 +1457,14 @@
       "productId": "96"
     },
     {
+      "product": "Quotes",
+      "category": "Quotes",
+      "resource": "Edit Quote Expiration Date.",
+      "key": "quotes.quote.edit_expiration",
+      "resourceId": "2169446",
+      "productId": "146"
+    },
+    {
       "product": "Rates and Benefits",
       "category": "Promotions",
       "resource": "Manage External Seller Promotions",
@@ -1511,6 +1543,62 @@
       "key": "read-sensors",
       "resourceId": "1880664",
       "productId": "103"
+    },
+    {
+      "product": "Storefront IO",
+      "category": "Storefront Resources",
+      "resource": "Edit PWA Settings",
+      "key": "storefront.pwa.edit",
+      "resourceId": "2172167",
+      "productId": "147"
+    },
+    {
+      "product": "Storefront IO",
+      "category": "Storefront Resources",
+      "resource": "Edit Mega Menu",
+      "key": "storefront.mega-menu.edit",
+      "resourceId": "2172168",
+      "productId": "147"
+    },
+    {
+      "product": "Storefront IO",
+      "category": "Storefront Resources",
+      "resource": "Edit Binding Selector Settings",
+      "key": "storefront.binding-selector.edit",
+      "resourceId": "2172169",
+      "productId": "147"
+    },
+    {
+      "product": "Storefront IO",
+      "category": "Storefront Resources",
+      "resource": "Export Wish Lists",
+      "key": "storefront.wish-list.export",
+      "resourceId": "2172170",
+      "productId": "147"
+    },
+    {
+      "product": "Storefront IO",
+      "category": "Storefront Resources",
+      "resource": "Edit Gift Card List Settings",
+      "key": "storefront.gift-card-list.edit",
+      "resourceId": "2172424",
+      "productId": "147"
+    },
+    {
+      "product": "Storefront IO",
+      "category": "Storefront Resources",
+      "resource": "View Gift List Data",
+      "key": "storefront.list-graphql.view",
+      "resourceId": "2172468",
+      "productId": "147"
+    },
+    {
+      "product": "Storefront IO",
+      "category": "Storefront Resources",
+      "resource": "Edit Gift List Users",
+      "key": "storefront.list-graphql.edit",
+      "resourceId": "2172469",
+      "productId": "147"
     },
     {
       "product": "Suggestion",

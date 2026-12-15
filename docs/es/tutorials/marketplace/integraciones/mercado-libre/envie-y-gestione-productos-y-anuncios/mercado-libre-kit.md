@@ -3,7 +3,7 @@ title: 'Mercado Libre Kit'
 id: 
 status: PUBLISHED
 createdAt: 2026-05-27T00:00:00.000Z
-updatedAt: 2026-05-27T00:00:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2026-05-27T00:00:00.000Z
 firstPublishedAt: 2026-05-27T00:00:00.000Z
 contentType: tutorial

@@ -128,7 +128,7 @@ A seguir, há uma série de comparativos de como Seller Portal, conta padrão e 
 
 | Aspecto | Seller Portal | Conta padrão | Conta franquia |
 | ---------- | ---------- | ---------- | ---------- |
-| Integrar com [marketplace externo](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-marketplace-externo) | Não. | Sim. | Não é possível integrar uma conta franquia a um marketplace externo, mas a conta franquia pode vender em marketplaces externos com a funcionalidade [Multilevel Omnichannel Inventory](/pt/docs/tutorials/multilevel-omnichannel-inventory). |
+| Integrar com [marketplace externo](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-marketplace-externo) | Não. | Sim. | Não é possível integrar uma conta franquia a um marketplace externo. A funcionalidade [Multilevel Omnichannel Inventory](/pt/docs/tutorials/multilevel-omnichannel-inventory) está disponível apenas entre marketplaces VTEX e sellers VTEX, e foi descontinuada para marketplaces externos. |
 | Integrar com múltiplos marketplaces VTEX | Cada ambiente do Seller Portal está conectado a um único marketplace VTEX. | Sim. | A conta franquia vende no marketplace VTEX da conta principal e não pode integrar com outros marketplaces. No entanto, a conta franquia pode vender produtos em marketplaces VTEX com a funcionalidade [Multilevel Omnichannel Inventory](/pt/docs/tutorials/multilevel-omnichannel-inventory). |
 
 ## ERP

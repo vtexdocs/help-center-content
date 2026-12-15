@@ -3,7 +3,7 @@ title: 'Interfaz de la integración configurada'
 id: DmcxFAdyCC7t0a72hIXeT
 status: PUBLISHED
 createdAt: 2021-09-30T16:44:47.202Z
-updatedAt: 2024-09-05T15:27:53.730Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-09-05T15:27:53.730Z
 firstPublishedAt: 2021-09-30T18:49:28.436Z
 contentType: trackArticle

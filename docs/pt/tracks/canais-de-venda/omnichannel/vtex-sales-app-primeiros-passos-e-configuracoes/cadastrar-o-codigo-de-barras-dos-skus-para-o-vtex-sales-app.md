@@ -12,7 +12,7 @@ slugEN: register-the-barcode-of-the-skus-for-vtex-sales-app
 locale: pt
 trackId: zav76TFEZlAjnyBVL5tRc
 trackSlugEN: vtex-sales-app-getting-started-and-setting-up
-order: 7
+order: 8
 ---
 
 Para usar o **VTEX Sales App,** os produtos da loja física devem estar cadastrados no catálogo da sua conta na VTEX. É lá que inserimos todos os produtos e definimos suas características.
