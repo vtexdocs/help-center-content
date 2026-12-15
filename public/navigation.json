@@ -25926,6 +25926,21 @@
                 },
                 {
                   "name": {
+                    "en": "Sales Operations Agent and customer portfolio on VTEX Sales App",
+                    "es": "Sales Operations Agent y cartera de clientes en VTEX Sales App",
+                    "pt": "Sales Operations Agent e carteira de clientes no VTEX Sales App"
+                  },
+                  "slug": {
+                    "en": "sales-operations-agent-and-customer-portfolio-on-vtex-sales-app",
+                    "es": "sales-operations-agent-y-cartera-de-clientes-en-vtex-sales-app",
+                    "pt": "sales-operations-agent-e-carteira-de-clientes-no-vtex-sales-app"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "VTEX Sales App Extensibility",
                     "es": "VTEX Sales App Extensibility",
                     "pt": "VTEX Sales App Extensibility"
@@ -71674,6 +71689,21 @@
                 "en": "shopee-product-protection-amount-is-added-to-the-order-total-of-integrated-orders",
                 "es": "shopee-el-importe-de-la-proteccion-del-producto-se-anade-al-total-del-pedido-en-los-pedidos-integrados",
                 "pt": "shopee-o-valor-da-protecao-do-produto-e-adicionado-ao-total-do-pedido-em-pedidos-integrados"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Shopee Tracking/invoice not sent while order logistics has not started",
+                "es": "Shopee No se ha enviado el número de seguimiento ni la factura mientras no se haya iniciado la logística del pedido.",
+                "pt": "Shopee Rastreamento/nota fiscal não enviados, embora a logística do pedido ainda não tenha começado."
+              },
+              "slug": {
+                "en": "shopee-trackinginvoice-not-sent-while-order-logistics-has-not-started",
+                "es": "shopee-no-se-ha-enviado-el-numero-de-seguimiento-ni-la-factura-mientras-no-se-haya-iniciado-la-logistica-del-pedido",
+                "pt": "shopee-rastreamentonota-fiscal-nao-enviados-embora-a-logistica-do-pedido-ainda-nao-tenha-comecado"
               },
               "origin": "",
               "type": "markdown",
