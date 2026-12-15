@@ -41994,6 +41994,21 @@
             },
             {
               "name": {
+                "en": "Admin | SKU Inactive SKU specification values can be selected in the SKU form",
+                "es": "Administrador | SKU Los valores de especificación de SKU inactivos se pueden seleccionar en el formulario de SKU.",
+                "pt": "Administrador | SKU Valores de especificação de SKU inativos podem ser selecionados no formulário de SKU."
+              },
+              "slug": {
+                "en": "admin-sku-inactive-sku-specification-values-can-be-selected-in-the-sku-form",
+                "es": "administrador-sku-los-valores-de-especificacion-de-sku-inactivos-se-pueden-seleccionar-en-el-formulario-de-sku",
+                "pt": "administrador-sku-valores-de-especificacao-de-sku-inativos-podem-ser-selecionados-no-formulario-de-sku"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Some Specs are not displayed in Admin but are visible via API",
                 "es": "Algunas especificaciones no se muestran en el panel de administración, pero se pueden consultar a través de la API",
                 "pt": "Algumas especificações não são exibidas no Admin, mas podem ser visualizadas por meio da API"
@@ -49009,6 +49024,21 @@
                 "en": "attachments-permitted-values-are-not-updated-when-its-added-to-items",
                 "es": "los-valores-permitidos-de-los-archivos-adjuntos-no-se-actualizan-cuando-se-anaden-a-los-elementos",
                 "pt": "os-valores-permitidos-do-anexo-nao-sao-atualizados-quando-ele-e-adicionado-aos-itens"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Orders blocked in carts with split items and divergent SLA options",
+                "es": "Pedidos bloqueados en carritos con artículos divididos y opciones de SLA divergentes.",
+                "pt": "Pedidos bloqueados em carrinhos com itens divididos e opções de SLA divergentes."
+              },
+              "slug": {
+                "en": "orders-blocked-in-carts-with-split-items-and-divergent-sla-options",
+                "es": "pedidos-bloqueados-en-carritos-con-articulos-divididos-y-opciones-de-sla-divergentes",
+                "pt": "pedidos-bloqueados-em-carrinhos-com-itens-divididos-e-opcoes-de-sla-divergentes"
               },
               "origin": "",
               "type": "markdown",
@@ -63906,6 +63936,21 @@
                 "en": "paypal-plus-transacoes-nao-sao-canceladas-com-sucesso",
                 "es": "paypal-plus-las-transacciones-no-se-cancelan-correctamente",
                 "pt": "paypal-plus-transacoes-nao-sao-canceladas-com-sucesso"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Order stuck in Payment Pending after antifraud approval (payment flow halts at Risk Approved)",
+                "es": "El pedido se queda atascado en \"Pago pendiente\" tras la aprobación antifraude (el flujo de pago se detiene en \"Riesgo aprobado\").",
+                "pt": "Pedido preso em \"Pagamento Pendente\" após aprovação antifraude (fluxo de pagamento interrompido em \"Risco Aprovado\")"
+              },
+              "slug": {
+                "en": "order-stuck-in-payment-pending-after-antifraud-approval-payment-flow-halts-at-risk-approved",
+                "es": "el-pedido-se-queda-atascado-en-pago-pendiente-tras-la-aprobacion-antifraude-el-flujo-de-pago-se-detiene-en-riesgo-aprobado",
+                "pt": "pedido-preso-em-pagamento-pendente-apos-aprovacao-antifraude-fluxo-de-pagamento-interrompido-em-risco-aprovado"
               },
               "origin": "",
               "type": "markdown",
