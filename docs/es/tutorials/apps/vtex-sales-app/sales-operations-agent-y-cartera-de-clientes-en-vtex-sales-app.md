@@ -1,11 +1,12 @@
 ---
 title: 'Sales Operations Agent y cartera de clientes en VTEX Sales App'
-createdAt: 2026-10-06T00:00:00.000Z
-updatedAt: 2026-10-16T00:00:00.000Z
+createdAt: 2026-12-15T00:00:00.000Z
+updatedAt: 2026-12-15T00:00:00.000Z
 contentType: tutorial
 productTeam: Physical Stores
 slugEN: sales-operations-agent-and-customer-portfolio-on-vtex-sales-app
 locale: es
+hidden: true
 ---
 
 > ℹ️ **Sales Operations Agent** está en fase beta, lo que significa que estamos trabajando para mejorarlo. Actualmente, la disponibilidad es solo para cuentas seleccionadas que utilizan **Sales App B2B**. Si tienes alguna duda, ponte en contacto con [nuestro Soporte](https://help.vtex.com/support).
