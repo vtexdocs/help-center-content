@@ -12614,9 +12614,24 @@
                     },
                     {
                       "name": {
-                        "en": "4. VTEX Sales App - Basic settings",
-                        "es": "4. VTEX Sales App - Configuración básica",
-                        "pt": "4. VTEX Sales App - Configurações Básicas"
+                        "en": "4. Installing VTEX Sales App",
+                        "es": "4. Instalar VTEX Sales App",
+                        "pt": "4. Instalar o VTEX Sales App"
+                      },
+                      "slug": {
+                        "en": "installing-the-vtex-sales-app",
+                        "es": "instalar-vtex-sales-app",
+                        "pt": "instalar-o-vtex-sales-app"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "5. VTEX Sales App - Basic settings",
+                        "es": "5. VTEX Sales App - Configuración básica",
+                        "pt": "5. VTEX Sales App - Configurações Básicas"
                       },
                       "slug": {
                         "en": "vtex-sales-app-basic-settings",
@@ -12629,9 +12644,9 @@
                     },
                     {
                       "name": {
-                        "en": "5. Managing physical stores in VTEX Sales App",
-                        "es": "5. Gestionar tiendas físicas en VTEX Sales App",
-                        "pt": "5. Gerenciar lojas físicas no VTEX Sales App"
+                        "en": "6. Managing physical stores in VTEX Sales App",
+                        "es": "6. Gestionar tiendas físicas en VTEX Sales App",
+                        "pt": "6. Gerenciar lojas físicas no VTEX Sales App"
                       },
                       "slug": {
                         "en": "managing-physical-stores-in-vtex-sales-app",
@@ -12644,9 +12659,9 @@
                     },
                     {
                       "name": {
-                        "en": "6. Managing sales associates in VTEX Sales App",
-                        "es": "6. Gestionar vendedores en VTEX Sales App",
-                        "pt": "6. Gerenciar vendedores no VTEX Sales App"
+                        "en": "7. Managing sales associates in VTEX Sales App",
+                        "es": "7. Gestionar vendedores en VTEX Sales App",
+                        "pt": "7. Gerenciar vendedores no VTEX Sales App"
                       },
                       "slug": {
                         "en": "managing-sales-associates-in-vtex-sales-app",
@@ -12659,9 +12674,9 @@
                     },
                     {
                       "name": {
-                        "en": "7. Register the barcode of the SKUs for VTEX Sales App",
-                        "es": "7. Registrar el código de barras de los SKUs para VTEX Sales App",
-                        "pt": "7. Cadastrar o código de barras dos SKUs para o VTEX Sales App"
+                        "en": "8. Register the barcode of the SKUs for VTEX Sales App",
+                        "es": "8. Registrar el código de barras de los SKUs para VTEX Sales App",
+                        "pt": "8. Cadastrar o código de barras dos SKUs para o VTEX Sales App"
                       },
                       "slug": {
                         "en": "register-the-barcode-of-the-skus-for-vtex-sales-app",
@@ -12674,9 +12689,9 @@
                     },
                     {
                       "name": {
-                        "en": "8. Customizing VTEX Sales App",
-                        "es": "8. Personalización de VTEX Sales App",
-                        "pt": "8. Customizar o VTEX Sales App"
+                        "en": "9. Customizing VTEX Sales App",
+                        "es": "9. Personalización de VTEX Sales App",
+                        "pt": "9. Customizar o VTEX Sales App"
                       },
                       "slug": {
                         "en": "customizing-vtex-sales-app",
@@ -41994,6 +42009,21 @@
             },
             {
               "name": {
+                "en": "Admin | SKU Inactive SKU specification values can be selected in the SKU form",
+                "es": "Administrador | SKU Los valores de especificación de SKU inactivos se pueden seleccionar en el formulario de SKU.",
+                "pt": "Administrador | SKU Valores de especificação de SKU inativos podem ser selecionados no formulário de SKU."
+              },
+              "slug": {
+                "en": "admin-sku-inactive-sku-specification-values-can-be-selected-in-the-sku-form",
+                "es": "administrador-sku-los-valores-de-especificacion-de-sku-inactivos-se-pueden-seleccionar-en-el-formulario-de-sku",
+                "pt": "administrador-sku-valores-de-especificacao-de-sku-inativos-podem-ser-selecionados-no-formulario-de-sku"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Some Specs are not displayed in Admin but are visible via API",
                 "es": "Algunas especificaciones no se muestran en el panel de administración, pero se pueden consultar a través de la API",
                 "pt": "Algumas especificações não são exibidas no Admin, mas podem ser visualizadas por meio da API"
@@ -49009,6 +49039,21 @@
                 "en": "attachments-permitted-values-are-not-updated-when-its-added-to-items",
                 "es": "los-valores-permitidos-de-los-archivos-adjuntos-no-se-actualizan-cuando-se-anaden-a-los-elementos",
                 "pt": "os-valores-permitidos-do-anexo-nao-sao-atualizados-quando-ele-e-adicionado-aos-itens"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Orders blocked in carts with split items and divergent SLA options",
+                "es": "Pedidos bloqueados en carritos con artículos divididos y opciones de SLA divergentes.",
+                "pt": "Pedidos bloqueados em carrinhos com itens divididos e opções de SLA divergentes."
+              },
+              "slug": {
+                "en": "orders-blocked-in-carts-with-split-items-and-divergent-sla-options",
+                "es": "pedidos-bloqueados-en-carritos-con-articulos-divididos-y-opciones-de-sla-divergentes",
+                "pt": "pedidos-bloqueados-em-carrinhos-com-itens-divididos-e-opcoes-de-sla-divergentes"
               },
               "origin": "",
               "type": "markdown",
@@ -63906,6 +63951,21 @@
                 "en": "paypal-plus-transacoes-nao-sao-canceladas-com-sucesso",
                 "es": "paypal-plus-las-transacciones-no-se-cancelan-correctamente",
                 "pt": "paypal-plus-transacoes-nao-sao-canceladas-com-sucesso"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Order stuck in Payment Pending after antifraud approval (payment flow halts at Risk Approved)",
+                "es": "El pedido se queda atascado en \"Pago pendiente\" tras la aprobación antifraude (el flujo de pago se detiene en \"Riesgo aprobado\").",
+                "pt": "Pedido preso em \"Pagamento Pendente\" após aprovação antifraude (fluxo de pagamento interrompido em \"Risco Aprovado\")"
+              },
+              "slug": {
+                "en": "order-stuck-in-payment-pending-after-antifraud-approval-payment-flow-halts-at-risk-approved",
+                "es": "el-pedido-se-queda-atascado-en-pago-pendiente-tras-la-aprobacion-antifraude-el-flujo-de-pago-se-detiene-en-riesgo-aprobado",
+                "pt": "pedido-preso-em-pagamento-pendente-apos-aprovacao-antifraude-fluxo-de-pagamento-interrompido-em-risco-aprovado"
               },
               "origin": "",
               "type": "markdown",
