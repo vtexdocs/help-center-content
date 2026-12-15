@@ -59530,6 +59530,21 @@
             },
             {
               "name": {
+                "en": "Full cancellation after capture does not refund the interest of orders paid in installments with interest",
+                "es": "La cancelación total después de la captura no reembolsa los intereses de los pedidos pagados a plazos con intereses.",
+                "pt": "O cancelamento total após a captura não reembolsa os juros de pedidos pagos em prestações com juros."
+              },
+              "slug": {
+                "en": "full-cancellation-after-capture-does-not-refund-the-interest-of-orders-paid-in-installments-with-interest",
+                "es": "la-cancelacion-total-despues-de-la-captura-no-reembolsa-los-intereses-de-los-pedidos-pagados-a-plazos-con-intereses",
+                "pt": "o-cancelamento-total-apos-a-captura-nao-reembolsa-os-juros-de-pedidos-pagos-em-prestacoes-com-juros"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "The promotion usage counter is not working as expected involving order splits and incomplete orders.",
                 "es": "El contador de uso de promociones no funciona como se esperaba en el caso de las divisiones de pedidos y los pedidos incompletos.",
                 "pt": "O contador de uso da promoção não está funcionando como esperado, envolvendo divisões de pedidos e pedidos incompletos."
