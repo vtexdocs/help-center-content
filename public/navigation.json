@@ -25926,21 +25926,6 @@
                 },
                 {
                   "name": {
-                    "en": "Sales Operations Agent on VTEX Sales App",
-                    "es": "Sales Operations Agent en VTEX Sales App",
-                    "pt": "Sales Operations Agent no VTEX Sales App"
-                  },
-                  "slug": {
-                    "en": "sales-operations-agent-on-vtex-sales-app",
-                    "es": "sales-operations-agent-en-vtex-sales-app",
-                    "pt": "sales-operations-agent-no-vtex-sales-app"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                },
-                {
-                  "name": {
                     "en": "VTEX Sales App Extensibility",
                     "es": "VTEX Sales App Extensibility",
                     "pt": "VTEX Sales App Extensibility"
@@ -37284,6 +37269,21 @@
                     "en": "order-to-delivery",
                     "es": "pedidos-de-entrega",
                     "pt": "pedidos-para-entrega"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Sales Operations Agent on VTEX Sales App",
+                    "es": "Sales Operations Agent en VTEX Sales App",
+                    "pt": "Sales Operations Agent no VTEX Sales App"
+                  },
+                  "slug": {
+                    "en": "sales-operations-agent-on-vtex-sales-app",
+                    "es": "sales-operations-agent-en-vtex-sales-app",
+                    "pt": "sales-operations-agent-no-vtex-sales-app"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -71629,6 +71629,21 @@
                 "en": "shopee-stock-update-rejected-due-to-reserve-stock-number-campaign-may-generate-orders-without-sla",
                 "es": "shopee-la-actualizacion-de-stock-rechazada-debido-a-la-reserva-de-numero-de-stock-campana-puede-generar-pedidos-sin-sla",
                 "pt": "shopee-a-atualizacao-de-estoque-rejeitada-devido-ao-numero-de-estoque-reservado-campanha-pode-gerar-pedidos-sem-sla"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Shopee Stock update rejected due to \"reserve stock number\" (campaign)",
+                "es": "Shopee Actualización de stock rechazada debido a \"número de stock reservado\" (campaña)",
+                "pt": "Shopee Atualização de estoque rejeitada devido a \"número de estoque reservado\" (campanha)"
+              },
+              "slug": {
+                "en": "shopee-stock-update-rejected-due-to-reserve-stock-number-campaign",
+                "es": "shopee-actualizacion-de-stock-rechazada-debido-a-numero-de-stock-reservado-campana",
+                "pt": "shopee-atualizacao-de-estoque-rejeitada-devido-a-numero-de-estoque-reservado-campanha"
               },
               "origin": "",
               "type": "markdown",
