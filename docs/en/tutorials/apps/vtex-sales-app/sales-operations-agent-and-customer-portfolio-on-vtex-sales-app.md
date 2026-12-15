@@ -71,7 +71,7 @@ The **Sales Operations Agent** interprets your instruction, prepares and present
 
 To open the **Sales Operations Agent**, in the VTEX Admin, go to **Apps > Sales Management > Team Agent**. The interface includes a conversational window, as shown in the following image:
 
-![sales-operations-agent-interface-en](XXX)
+![sales_operations_agent_interface_EN](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/apps/vtex-sales-app/sales_operations_agent_interface_EN.png)
 
 The screen displays some suggestions to get started. Click one of them, or type an instruction in the chat, then click **Send** to start the session with the agent.
 

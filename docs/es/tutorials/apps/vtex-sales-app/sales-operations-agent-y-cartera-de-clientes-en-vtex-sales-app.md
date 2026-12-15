@@ -71,7 +71,7 @@ El rol [inStore Sales Person](/es/docs/tutorials/roles-de-usuario-predefinidos#i
 
 Para abrir **Sales Operations Agent**, en el Admin VTEX accede a **Apps > Gestión de ventas > Agente de equipo**. La interfaz se compone de un chat, como se muestra en la siguiente imagen:
 
-![sales-operations-agent-interface-es](XXX)
+![sales_operations_agent_interface_ES](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/apps/vtex-sales-app/sales_operations_agent_interface_ES.png)
 
 La pantalla presenta algunas sugerencias para comenzar. Al hacer clic en una sugerencia o ingresar una instrucción en el chat y hacer clic en **Enviar**, el agente iniciará la interacción.
 
