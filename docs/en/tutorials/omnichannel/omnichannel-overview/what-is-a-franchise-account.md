@@ -29,7 +29,7 @@ In this article, we will cover the following topics:
 - [Franchise account configuration](#franchise-account-configuration)
   - [Pricing](#pricing)
   - [Payments](#payments)
-- [Request the creation of a franchise account](#request-the-creation-of-a-franchise-account)
+- [Create a franchise account](#create-a-franchise-account)
 
 ## Characteristics of the franchise account
 
@@ -92,18 +92,16 @@ VTEX offers split payment solutions that can make the distribution of receivable
 
 > ⚠️ If you wish to implement the VTEX Sales App, it is necessary for physical stores to use the payment methods from the main account.
 
-## Request the creation of a franchise account
+## Create a franchise account
 
-To open a franchise account, contact our Growth Operations team through [*Support*](https://supporticket.vtex.com/support) by selecting **Commercial** and `Create a white label environment`.
+> ⚠️ You can now create franchise accounts directly in the VTEX Admin, under **Marketplace > Seller Management**. Creating them through Support is no longer required. See the step-by-step guide in [Create franchise accounts from Admin](/en/docs/tutorials/create-franchise-accounts-from-admin).
 
-The additional cost for the franchise account is specified in your contract. If not, please mention it in your request so that we can add an amendment to your contract.
+To create franchise accounts from the Admin, the main account must meet the following requirements:
 
-You must fill in the fields with the following information:
+- Have an active franchise account contract.
+- The user must have the **Save Seller** (`save-seller`) resource and the **Create franchise accounts** permission.
 
-- Master User email
-- Name of the sellers: Main VTEX account + suffix
-
-If the number of accounts is greater than 10, please include them in an attached table.
+The **Create franchise accounts** permission is enabled by default for the **Owner (Admin Super)** profile. To grant this permission to a user who is not a Super Admin, add the resource to that user's access profile.
 
 ## Learn more
 

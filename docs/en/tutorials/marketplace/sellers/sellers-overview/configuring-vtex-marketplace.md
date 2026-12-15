@@ -73,7 +73,7 @@ You can define whether the seller’s store will be visible in your marketplace 
 - **Identifiable seller:** the seller is visible on your marketplace storefront and the consumer can choose them from the buy box during the shopping experience.  
 - **Unidentifiable seller (white label):** [white label sellers](/en/tutorial/definicoes-de-conta-franquia-e-seller-white-label) are franchise accounts on VTEX. They are not displayed in the storefront during the shopping experience and are automatically selected by the checkout system to fulfill the order.  
 
-If you would like to add a white label seller, this model must be covered by your contract with VTEX. Once the VTEX business representative assigned to your marketplace has adjusted the contract, submit a request to add a franchise account by following the instructions in [Requesting the creation of a franchise account](/en/docs/tutorials/what-is-a-franchise-account#request-the-creation-of-a-franchise-account). Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation. Learn more in [Adding sellers](/en/docs/tutorials/adding-a-seller). 
+To add a white label seller, this model must be covered by your contract with VTEX. With an active franchise account contract, create the accounts directly in the VTEX Admin under **Marketplace > Seller Management**. See the step-by-step guide in [Create franchise accounts from Admin](/en/docs/tutorials/create-franchise-accounts-from-admin). Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation. Learn more in [Adding sellers](/en/docs/tutorials/adding-a-seller). 
 
 ### Location
 
