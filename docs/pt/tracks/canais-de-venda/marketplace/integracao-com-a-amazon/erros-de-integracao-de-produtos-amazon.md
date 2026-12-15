@@ -3,7 +3,7 @@ title: 'Erros de integração de produtos Amazon'
 id: 4HsdzgoYxgQNtCBCRttKDA
 status: PUBLISHED
 createdAt: 2023-06-29T19:08:38.476Z
-updatedAt: 2026-12-09T12:00:00.000Z
+updatedAt: 2026-12-14T16:37:00.000Z
 publishedAt: 2023-09-26T15:02:03.011Z
 firstPublishedAt: 2023-06-29T22:27:35.313Z
 contentType: trackArticle
@@ -15,142 +15,105 @@ trackSlugEN: erros-de-integracao-de-produtos-amazon
 order: 8
 ---
 
-Há diversas razões pelas quais um produto entre a Amazon e sua loja VTEX pode não integrar, e para cada uma delas existe uma notificação que indica a natureza do erro. Você encontra a mensagem de erro no Admin VTEX, no módulo **Marketplace > Conexões > Central de sincronização**, na aba **Produtos** ou na barra de busca. Ao acessar a página, filtre pelo marketplace Amazon e clique no produto para visualizar a mensagem.  
+Há diversas razões pelas quais um produto entre a sua loja VTEX e a Amazon pode falhar ao ser publicado ou atualizado. No fluxo atual de [Publicação de produtos Amazon](/pt/docs/tutorials/publicacao-de-produtos-amazon), você pode consultar os erros em dois locais no Admin VTEX:
 
-Após solucionar um erro, é necessário reprocessar manualmente a integração do estoque daquele SKU. Isso é feito no mesmo local onde o erro é visualizado, clicando no menu de ações da linha do registro e em **Reprocessar**.  
+- **Status na Publicação de produtos:** acesse **Marketplace > Amazon > Publicação de produtos**. Nas abas **Prontos para vincular** e **Prontos para criar e enviar**, os SKUs com falha aparecem com o status **Devolvido com erro** (ou **Retornado com erro**). SKUs bloqueados pela Amazon aparecem com o status **Restrito**.
+- **Produtos das Conexões (visão completa):** acesse **Marketplace > Conexões > Produtos** (veja mais em [Status de integrações](/pt/docs/tutorials/verificando-integracao-no-bridge)). Nessa página, filtre pela origem **Amazon** e pelo status:
+  - **Erro:** o envio falhou. Clique no SKU para ver a mensagem completa do erro.
+  - **Aviso:** o envio foi processado, mas a Amazon sinalizou um ponto de atenção que não impede a publicação. Os avisos mais comuns estão descritos abaixo.
+  - **Sucesso:** o envio foi processado sem problemas.
 
-Nesse artigo, listamos os seguintes erros:  
+Após corrigir a causa do problema, reprocesse o registro na mesma página, clicando em **Ações > Reprocessar** na linha do SKU. A opção **Ações** aparece somente nas linhas com status **Erro**.
 
-- [Erros na planilha de mapeamento de categorias e atributos da Amazon](#Erros-na-planilha-de-mapeamento-de-categorias-e-atributos-da-Amazon)
-- [Erros de ausência de atributos obrigatórios na Amazon](#Erros-de-ausencia-de-atributos-obrigatorios-na-Amazon)
-- [Erros de divergência entre catálogos VTEX e Amazon (match de anúncios)](#Erros-de-divergencia-entre-catalogos-VTEX-e-Amazon-(match-de-anuncios))
-- [Erros de Token/Permissão da Amazon](#Erros-de-Token/Permissao-da-Amazon)
-- [Erros de configuração na integração da Amazon](#Erros-de-configuracao-na-integracao-da-Amazon)
-- [Erros no envio da categoria global VTEX](#Erros-no-envio-da-categoria-global-VTEX)
-- [Aviso de SKU Inativo](#Aviso-de-SKU-Inativo)
+Neste artigo, listamos os principais cenários de erro e de aviso:
 
-## Erros na planilha de mapeamento de categorias e atributos da Amazon  
+- [Erros na publicação e vínculo de anúncios](#erros-na-publicacao-e-vinculo-de-anuncios)
+- [Avisos de publicação](#avisos-de-publicacao)
+- [Erros de divergência entre catálogos VTEX e Amazon](#erros-de-divergencia-entre-catalogos-vtex-e-amazon)
+- [Erros de Token e permissão da Amazon](#erros-de-token-e-permissao-da-amazon)
+- [Erros de configuração na integração da Amazon](#erros-de-configuracao-na-integracao-da-amazon)
+- [Aviso de SKU inativo](#aviso-de-sku-inativo)
 
-- **A categoria global VTEX desse SKU não foi preenchida na planilha de mapeamento ou está preenchida incorretamente**  
+## Erros na publicação e vínculo de anúncios
 
-  Esse erro ocorre quando a Categoria global não está configurada ou configurada incorretamente. A Amazon utiliza a categoria global cadastrada na VTEX para fazer o mapeamento dos produtos, por isso, é importante que seja feita de maneira correta a equivalência entre a categoria global da VTEX e as categorias gerais na Amazon. 
-Para resolver esse erro, [configure a Categoria global](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#configuracao-da-categoria-global) do seu produto.
+### Atributos obrigatórios ausentes ou inválidos
 
-- **A especificação (X) preenchida na planilha de mapeamento não foi encontrada na especificação do produto ou do SKU no seu catálogo da VTEX**
+- **`SKU XXXXX, Atributos Ausentes` ou erro de valor inválido de atributo**
 
-  Esse erro ocorre quando a planilha foi preenchida com uma especificação que não existe no catálogo VTEX. Para resolver esse erro, você deverá cadastrar uma [especificação de produto](/pt/docs/tracks/cadastrar-produto) ou [SKU](/pt/docs/tracks/cadastrar-sku). Para visualizar os valores aceitos pela Amazon, acesse a [Planilha de atributos obrigatórios da Amazon](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#2-planilha-de-atributos-obrigatorios-da-amazon) e busque pela aba `VALORES VÁLIDOS`.
+  Esse erro ocorre quando um SKU enviado na aba **Prontos para criar e enviar** não possui todos os atributos obrigatórios preenchidos para a categoria Amazon selecionada, ou quando algum valor preenchido não é aceito pelo marketplace.
 
-- **O valor (X) preenchido na planilha de mapeamento não é um valor de atributo/especificação aceito pela Amazon**
+  **Como resolver:** acesse **Marketplace > Amazon > Publicação de produtos**, filtre pelo status **Devolvido com erro**, abra o SKU, revise a categoria aplicada e corrija os atributos obrigatórios destacados no formulário. Em seguida, clique em `Salvar e enviar`.
 
-  O erro ocorre quando a especificação X não é aceita pela Amazon. Você deverá [cadastrar uma especificação](/pt/docs/tracks/especificacoes-definicao-de-conceito) que seja aceita pela Amazon. Para visualizar os valores aceitos pela Amazon, acesse a [Planilha de atributos obrigatórios da Amazon](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#2-planilha-de-atributos-obrigatorios-da-amazon) e busque pela aba `VALORES VÁLIDOS`.
+### EAN/GTIN inválido ou ausente
 
-- **O ID da categoria global VTEX desse produto não foi encontrado na planilha de mapeamento**
+- **O SKU não corresponde a nenhum ASIN ou o identificador padrão (EAN/GTIN/UPC/ISBN) é inválido**
 
-  Esse erro ocorre quando a Categoria global não está configurada ou configurada incorretamente. Para resolver esse erro, [configure a Categoria global](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#configuracao-da-categoria-global) do seu produto.
+  A Amazon utiliza o EAN/GTIN cadastrado na VTEX para localizar anúncios existentes ou criar novos anúncios. Quando o código está ausente ou em formato inválido, o envio é rejeitado.
 
-- **O valor preenchido na planilha de mapeamento para a especificação "Material" ou “Departament” não é um valor de atributo/especificação aceito pela Amazon**
+  **Como resolver:** verifique se o [campo EAN](/pt/docs/tutorials/adicionar-ou-editar-produto) do SKU está preenchido com um código válido no catálogo VTEX (ou se a loja possui isenção de EAN configurada na Amazon). Após ajustar o cadastro, reprocesse o registro em **Marketplace > Conexões > Produtos**, clicando em **Ações > Reprocessar** na linha do SKU com status **Erro**.
 
-  Em ambos os erros, a [Categoria Global VTEX](/pt/docs/tracks/envio-de-produtos-para-amazon) do produto selecionado pelo seller exige o cadastro obrigatório dos atributos Department ou Material no produto, e o  preenchimento da [planilha de mapeamento](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#4-planilha-de-mapeamento). [Cadastre](/pt/docs/tracks/cadastrar-produto) o atributo no produto e preencha a planilha conforme o exemplo abaixo:  
+### Imagens insuficientes
 
-| CategoryID | VariationTheme | Type | VTEXSpecification | AmazonSpecification | VTEXValue | AmazonValue |
-|-----|-----|-----|-----|-----|-----|-----|
-| 3 |  | Information | Gênero | Department | Feminino | Female |
+- **Anúncio sem a quantidade mínima de imagens exigida pela Amazon**
 
-- **Não foi feito o upload da planilha de mapeamento de categorias e atributos**
+  A Amazon exige ao menos quatro imagens para vincular ou criar um anúncio. Quando o SKU não atende a esse requisito, a publicação fica bloqueada na página **Detalhes da sugestão**.
 
-  Esse erro ocorreu porque não foi feito o upload da [planilha de mapeamento da Amazon](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#4-planilha-de-mapeamento). Você deverá [preencher](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#5-preenchimento-da-planilha-de-mapeamento) a planilha de mapeamento da Amazon e fazer o [upload](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#6-upload-da-planilha-de-mapeamento) da planilha após o preenchimento. 
+  **Como resolver:** adicione as imagens faltantes no [catálogo VTEX](/pt/docs/tutorials/adicionar-ou-editar-produto) e retome o envio na **Publicação de produtos**.
 
-- **O valor da especificação (X) preenchido na planilha não existe na especificação desse produto na VTEX**
+### Restrições de publicação (status Restrito)
 
-  No erro acima, o atributo citado não está cadastrado no SKU do catálogo VTEX. Você deverá [cadastrar o atributo](/pt/docs/tracks/cadastrar-sku) e refazer o [mapeamento](/pt/docs/tracks/envio-de-produtos-para-amazon) do produto enviado.
+- **Restrição que exige autorização ou ASIN não elegível**
 
-- **A unidade da idade mínima preenchida na planilha de mapeamento não está de acordo com o que a Amazon espera receber**
+  A Amazon pode restringir a publicação de determinados ASINs por categoria, marca ou histórico de performance da conta.
 
-- A unidade da idade mínima não está de acordo com o que a Amazon solicita. A Amazon aceita valores em anos ou meses, refaça o [mapeament](/pt/docs/tracks/envio-de-produtos-para-amazon)o com valores aceitos pelo marketplace.
+  **Como resolver:** abra o SKU com status **Restrito** em **Prontos para vincular** para ver o motivo. Se a restrição exigir aprovação, clique em `Solicitar autorização` para liberar o produto no Amazon Seller Central. Caso o ASIN seja marcado como não elegível, não é possível publicá-lo diretamente pela VTEX.
 
-- **A Amazon não aceita a(s) variação do SKU preenchida na planilha de mapeamento**
+## Avisos de publicação
 
-  O erro ocorre quando a coluna **VariationTheme** da planilha de mapeamento da Amazon é preenchida com um valor que não é aceito pela Amazon. [Verifique os valores aceitos](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#5-preenchimento-da-planilha-de-mapeamento) e preencha um valor válido na planilha de mapeamento.
+Os avisos aparecem com o status **Aviso** (*Processado com aviso*) em **Marketplace > Conexões > Produtos**. Diferente dos erros, eles não impedem a publicação, mas indicam pontos que podem melhorar o anúncio.
 
-- **O valor preenchido na planilha de mapeamento para o atributo "SizeMap" não é um valor de atributo/especificação aceito pela Amazon**
+- **`Tip: To improve your ad, insert at least 3 images.`**
 
-  Você preencheu o valor do atributo `SizeMap` com um valor incorreto. Para visualizar os valores aceitos pela Amazon, acesse a [Planilha de atributos obrigatórios da Amazon](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#2-planilha-de-atributos-obrigatorios-da-amazon) e busque pela aba `VALORES VÁLIDOS`.
+  A Amazon recomenda ao menos três imagens para melhorar o anúncio. Esse aviso é uma recomendação e não bloqueia a publicação. Para o mínimo exigido para vincular ou criar um anúncio, consulte a seção [Imagens insuficientes](/pt/docs/tutorials/publicacao-de-produtos-amazon).
 
-- **O valor preenchido na planilha de mapeamento para a especificação "TargetGender" não é um valor de atributo/especificação aceito pela Amazon**
+- **`SKU not actived`**
 
-  Você preencheu o valor da especificação `TargetGender` com um valor incorreto. Para visualizar os valores aceitos pela Amazon, acesse a [Planilha de atributos obrigatórios da Amazon](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#2-planilha-de-atributos-obrigatorios-da-amazon) e busque pela aba `VALORES VÁLIDOS`.
+  O SKU está inativo na VTEX. Veja a seção [Aviso de SKU inativo](#aviso-de-sku-inativo) para saber como resolver.
 
-- **Os atributos de cor e de tamanho que constam nesse SKU não foram encontrados na planilha de mapeamento**
+## Erros de divergência entre catálogos VTEX e Amazon
 
-  Você não preencheu o valor das especificações Cor e Tamanho, obrigatórios para a categoria do produto que você quer enviar. Confira na [planilha de atributos obrigatórios da Amazon](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#2-planilha-de-atributos-obrigatorios-da-amazon) para conferir os valores aceitos pela Amazon e preencha um valor válido na planilha de mapeamento.
+- **SKU já existe no catálogo da Amazon, mas o valor de um atributo na VTEX diverge do valor cadastrado na Amazon**
 
-- **O atributo "author" não está cadastrado no SKU ou não consta na planilha de mapeamento**
+  Esse erro ocorre durante o vínculo de um SKU com um anúncio já existente na Amazon quando há divergência entre as informações cadastradas na VTEX e na Amazon (por exemplo, marca, cor ou tamanho).
 
-  Você não cadastrou o atributo obrigatório `Author` para o produto que você deseja enviar. Para visualizar os valores aceitos pela Amazon, acesse a [Planilha de atributos obrigatórios da Amazon](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#2-planilha-de-atributos-obrigatorios-da-amazon), busque pela aba `VALORES VÁLIDOS` e [cadastre uma especificação de produto](/pt/docs/tracks/especificacoes-definicao-de-conceito) para esse atributo.
+  **Como resolver:** ajuste o valor do atributo no [cadastro do SKU](/pt/docs/tracks/cadastrar-sku) na VTEX para que fique equivalente ao valor cadastrado na Amazon e reprocesse o registro em **Marketplace > Conexões > Produtos**, clicando em **Ações > Reprocessar** na linha do SKU com status **Erro**.
 
-- **O valor preenchido na planilha de mapeamento para o atributo "Size" não é um valor de atributo/especificação aceito pela Amazon**
+## Erros de Token e permissão da Amazon
 
-Você não preencheu o valor da especificação `Size` de maneira correta. Para visualizar os valores aceitos pela Amazon, acesse a [Planilha de atributos obrigatórios da Amazon](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#2-planilha-de-atributos-obrigatorios-da-amazon) e busque pela aba `VALORES VÁLIDOS`.
+- **O token preenchido na configuração da Amazon na VTEX está expirado ou sem permissão**
 
-- **O valor preenchido na planilha de mapeamento para o atributo "Color" não é um valor de atributo/especificação aceito pela Amazon**
+  Esse erro ocorre quando a autorização da conta na Amazon expirou ou perdeu permissão para integrar produtos.
 
-  Você não preencheu o valor da especificação `Color` de maneira correta. Para visualizar os valores aceitos pela Amazon, acesse a [Planilha de atributos obrigatórios da Amazon](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#2-planilha-de-atributos-obrigatorios-da-amazon) e busque pela aba `VALORES VÁLIDOS`.
-
-## Erros de ausência de atributos obrigatórios na Amazon
-
-- **O atributo Cor não está cadastrado no SKU ou não consta na planilha de mapeamento**
-
-  O atributo `Cor` é obrigatório para a categoria do produto que você está enviando para a Amazon e não está cadastrado no SKU ou não foi mapeado na planilha de mapeamento. 
-Você deverá cadastrar uma [especificação de SKU](/pt/docs/tracks/cadastrar-sku) para o atributo `Cor` e/ou refazer o [mapeamento](/pt/docs/tracks/envio-de-produtos-para-amazon) do produto enviado.
-
-- **A especificação do produto TargetGender é obrigatória para integrar esse produto com a Amazon**
-
-  A especificação do produto `TargetGender` é obrigatória para a categoria do produto que você está enviando. Dependendo da categoria, a Amazon pode chamar de Departamento ou TargetGender.
-Faça o [cadastro da especificação do produto](/pt/docs/tracks/cadastrar-produto) `TargetGender` e refaça o [mapeamento](/pt/docs/tracks/envio-de-produtos-para-amazon).
-
-## Erros de divergência entre catálogos VTEX e Amazon (Match de anúncios)
-
-- **SKU já existe no catálogo da Amazon e poderia ser feito o processo de matching dele entre VTEX e Amazon. Porém, o valor do atributo (x) deste SKU que consta na VTEX é diferente do valor que está cadastrado na Amazon para ele. Na VTEX ele é (x) e na Amazon, é (y).** 
-
-  Esse erro ocorre quando há divergências de valores do atributo (informações das características do SKU) entre o catálogo da Amazon e da VTEX. Para corrigir esse erro, você deverá [ajustar o valor do atributo](/pt/docs/tracks/cadastrar-sku) na plataforma da VTEX para ficar equivalente ao [valor do atributo na plataforma da Amazon](https://drive.google.com/uc?export=download&id=1UkcrfPopMg-cnrSDOF0qt51NRIXgzi0r).  
-
-## Erro de Atributos Ausentes  
-
-- **`SKU XXXXX, Atributos Ausentes`. O SKU XXXXX não corresponde a nenhum ASIN. Certifique-se de que todos os identificadores de produtos padrão (como códigos UPC, ISBN, EAN ou JAN) estejam corretos.**  
-
-Esse erro ocorre quando um SKU em seu feed não corresponde a nenhum ASIN no catálogo da Amazon e que os dados de atributos do produto não são suficientes para criação de um ASIN. Para solucioná-lo, certifique-se de que está enviando as informações corretamente, conforme os valores exigidos pela Amazon na [planilha de atributos obrigatórios](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#2-planilha-de-atributos-obrigatorios-da-amazon).  
-
-## Erros de Token e Permissão da Amazon
-
-- **O token preenchido no formulário de configuração da Amazon na VTEX está expirado ou não tem permissão para acessar esse fluxo**
-
-  Esse erro ocorreu porque o número de série do **Token de autorização do MWS** expirou. Entre em contato com a Amazon para resolver esse problema, e depois refaça a [configuração da integração da Amazon](/pt/docs/tracks/configurar-a-integracao-da-amazon).
-
-- **Sua conta não possui permissão na Amazon MWS**  
-
-  Falta de permissão na Amazon MWS. Para solucionar o erro é necessário entrar em contato com a Amazon pelo [Amazon Seller Central](https://sellercentral.amazon.com.br/). Mais informações sobre contas podem ser encontradas na documentação da Amazon [Gerenciar Conta da AWS](https://docs.aws.amazon.com/pt_br/accounts/latest/reference/managing-accounts.html). Para saber mais sobre política de segurança em contas de sellers na Amazon, consulte [Segurança em AWSGerenciamento de contas](https://docs.aws.amazon.com/pt_br/accounts/latest/reference/security.html).
+  **Como resolver:** verifique as permissões da sua conta no [Amazon Seller Central](https://sellercentral.amazon.com.br/) e refaça a [configuração da integração da Amazon](/pt/docs/tracks/configurar-a-integracao-da-amazon) na VTEX.
 
 ## Erros de configuração na integração da Amazon
 
-- **O valor que consta no campo "Nome para o tipo de frete" na configuração da integração da Amazon na VTEX não é igual ao que consta no Seller Central da Amazon**
+- **O valor do campo "Nome para o tipo de frete" na VTEX não é igual ao cadastrado no Seller Central da Amazon**
 
-  Esse erro ocorre quando não há equivalência no valor cadastrado no campo **Nome para o tipo de frete** na etapa [Configurar a integração da Amazo](/pt/docs/tracks/configurar-a-integracao-da-amazon)n na VTEX e o valor cadastrado no Seller Central da Amazon. Acesse a documentação do Seller Central da Amazon para tirar suas dúvidas e corrigir o problema.
+  Esse erro ocorre quando não há equivalência entre o valor configurado em **Nome para o tipo de frete** na etapa [Configurar a integração da Amazon](/pt/docs/tracks/configurar-a-integracao-da-amazon) na VTEX e o valor cadastrado no Amazon Seller Central.
 
-- **O valor que consta no campo "SELLER ID" na configuração da integração da Amazon na VTEX não é igual ao que consta no Seller Central da Amazon**  
+  **Como resolver:** confirme o nome exato do tipo de frete no Seller Central da Amazon e atualize o campo na configuração da integração na VTEX.
 
-  Esse erro ocorre quando não há equivalência no valor cadastrado no campo **Seller ID** na etapa [Configurar a integração da Amazon](/pt/docs/tracks/configurar-a-integracao-da-amazon) na VTEX e o valor cadastrado no Seller Central da Amazon, lembrando que na configuração da integração, o valor de **Seller ID** solicitado é o que consta na Amazon.
-[Acesse a documentação do Seller Central da Amazon](https://sellercentral.amazon.com.br/sw/AccountInfo/MerchantToken/step/MerchantToken?ref_=macs_aimertok_cont_acinfohm&) para tirar suas dúvidas e corrigir o problema.  
+- **O valor do campo "SELLER ID" na VTEX não é igual ao cadastrado no Seller Central da Amazon**
 
-## Erro no envio da categoria global VTEX na Amazon
+  Esse erro ocorre quando o **Seller ID** informado na [configuração da integração da Amazon](/pt/docs/tracks/configurar-a-integracao-da-amazon) não corresponde ao identificador da conta na Amazon.
 
-- **A categoria global VTEX (X) desse SKU não está configurada corretamente na integração**
+  **Como resolver:** consulte seu Seller ID no [Amazon Seller Central](https://sellercentral.amazon.com.br/sw/AccountInfo/MerchantToken/step/MerchantToken?ref_=macs_aimertok_cont_acinfohm&) e atualize o campo na VTEX.
 
-  O erro ocorre quando a [categoria global](/pt/docs/tutorials/configurando-a-categoria-global) selecionada no mapeamento não existe na Amazon. Confira o [mapeamento da Categoria Global](/pt/tracks/configurar-integracao-com-a-amazon--6sgd4Pagy3wNsWKBvmIFrP/5xklf2wSdeztQh4iy5kJvD#categoria-global) do produto, garantindo que a categoria selecionada está vinculada com a Amazon.
-
-## Aviso de SKU Inativo
+## Aviso de SKU inativo
 
 - **O SKU que você tentou enviar se encontra inativo na VTEX**
 
-O [SKU](/pt/docs/tracks/sku-definicao-de-conceito) não está ativo na VTEX, e somente SKUs ativos são integrados. Em alguns casos, este erro é gerado por [coleções](/pt/docs/tutorials/como-deletar-colecao) antigas vinculadas à política comercial da Amazon que contém SKUs inativos.
+  Somente [SKUs](/pt/docs/tracks/sku-definicao-de-conceito) ativos são integrados à Amazon. Em alguns casos, esse aviso é gerado por [coleções](/pt/docs/tutorials/como-deletar-colecao) vinculadas à política comercial da Amazon que contêm SKUs inativos.
 
-Verifique o status do SKU no seu Admin, no módulo _PRODUTOS > Catálogo > Produtos e SKUs_ e, se necessário, [ative o SKU](/pt/docs/tutorials/ativar-skus-em-massa).
+  **Como resolver:** verifique o status do SKU no Admin VTEX em **Catálogo > Produtos e SKUs** e, se desejar integrá-lo, [ative o SKU](/pt/docs/tutorials/ativar-skus-em-massa).
