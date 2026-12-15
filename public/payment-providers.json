@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "providers": [
     {
       "name": "aCuotaz",
@@ -512,7 +512,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-cybersource-lac--Hp80vaO9BWAu6hBs4kqfg",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-cybersource-lac--Hp80vaO9BWAu6hBs4kqfg"
       },
-      "countries": ["GT", "BR"]
+      "countries": ["GT", "BR", "DO"]
     },
     {
       "name": "Deuna",
@@ -622,7 +622,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-easypay--3xJQqjMIn0ARDI1HcwK88J",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-easypay--3xJQqjMIn0ARDI1HcwK88J"
       },
-      "countries": ["PT", "ES", "RO"]
+      "countries": ["PT", "ES"]
     },
     {
       "name": "EgetnetV2",
@@ -892,7 +892,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-izipay--7bGGw6A9xidRfaOhOU1Ibd",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-izipay--7bGGw6A9xidRfaOhOU1Ibd"
       },
-      "countries": ["PE", "EC"]
+      "countries": ["PE"]
     },
     {
       "name": "JumboOneClickTBK",
@@ -922,7 +922,7 @@
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-klarnapayments",
         "es": "https://help.vtex.com/es/docs/tutorials/configurar-pago-con-klarnapayments"
       },
-      "countries": ["PT", "MX", "AR", "DE", "ES"]
+      "countries": ["PT", "MX", "DE", "ES"]
     },
     {
       "name": "K8Bank",
@@ -1162,7 +1162,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-niubiz--6rtGmpkdZUw4AjlRcOePRu",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-niubiz--6rtGmpkdZUw4AjlRcOePRu"
       },
-      "countries": ["PE", "US", "CO"]
+      "countries": ["PE", "US"]
     },
     {
       "name": "Nubank (NuPay)",
@@ -1402,7 +1402,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-paypalcheckout--16hMsDk96fEeIH6n34NA9N",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-paypalcheckout--16hMsDk96fEeIH6n34NA9N"
       },
-      "countries": ["MX", "US", "EC", "PR", "AR", "CO", "PT", "RO", "VE"]
+      "countries": ["MX", "US", "EC", "PR", "CO", "PT", "RO", "VE"]
     },
     {
       "name": "PayPalV2",
@@ -1489,7 +1489,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-placetopaylatam--1Xda32LgbEV54wHLzEAFgA",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-placetopaylatam--1Xda32LgbEV54wHLzEAFgA"
       },
-      "countries": ["CO", "US", "UY", "EC", "PR", "AR", "PT"]
+      "countries": ["CO", "US", "UY", "EC", "PR", "AR"]
     },
     {
       "name": "Pideky Escala",
@@ -1589,7 +1589,7 @@
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-scalapay--4AnHnXht5bUDVNJG362DbQ",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-scalapay--4AnHnXht5bUDVNJG362DbQ"
       },
-      "countries": ["IT", "AR", "ES", "PT"]
+      "countries": ["IT", "ES", "PT"]
     },
     {
       "name": "Serfinsa",
