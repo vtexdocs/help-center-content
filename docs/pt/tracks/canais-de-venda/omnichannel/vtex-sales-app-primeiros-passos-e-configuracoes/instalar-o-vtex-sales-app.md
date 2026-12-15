@@ -37,9 +37,9 @@ Caso deseje confirmar se a instalação do `checkout/instore` foi feita no local
 
 ## Instalação em dispositivos móveis
 
-> ❗ Antes de usar o **Sales App** em dispositivos móveis, é necessário realizar não apenas a instalação do **Sales App** no Admin VTEX, mas também concluir suas [configurações básicas](XXX), como será explicado no próximo artigo desta trilha.
+> ❗ Antes de usar o **Sales App** em dispositivos móveis, é necessário realizar não apenas a instalação do **Sales App** no Admin VTEX, mas também concluir suas [configurações básicas](https://help.vtex.com/pt/docs/tracks/vtex-sales-app-configuracoes-basicas), como será explicado no próximo artigo desta trilha.
 
-Após instalar e [configurar](XXX) o **Sales App** no Admin VTEX, você poderá usá-lo em dispositivos móveis, como tablets ou smartphones. Veja a seguir os links de download referentes a cada sistema operacional:
+Após instalar e [configurar](https://help.vtex.com/pt/docs/tracks/vtex-sales-app-configuracoes-basicas) o **Sales App** no Admin VTEX, você poderá usá-lo em dispositivos móveis, como tablets ou smartphones. Veja a seguir os links de download referentes a cada sistema operacional:
 
 | Sistema operacional | Link de download |
 |---------------------|------------------|

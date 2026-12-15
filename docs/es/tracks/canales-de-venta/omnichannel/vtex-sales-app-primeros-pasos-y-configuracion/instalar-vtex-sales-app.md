@@ -37,9 +37,9 @@ Para confirmar que los archivos están en el sitio web correcto, verifica que la
 
 ## Instalación en dispositivos móviles
 
-> ❗ Antes de usar **Sales App** en dispositivos móviles es necesario no solo instalar **Sales App** en el Admin VTEX sino también completar su [configuración básica](XXX), como se explica en el siguiente artículo de esta serie.
+> ❗ Antes de usar **Sales App** en dispositivos móviles es necesario no solo instalar **Sales App** en el Admin VTEX sino también completar su [configuración básica](https://help.vtex.com/es/docs/tracks/vtex-sales-app-configuracion-basica), como se explica en el siguiente artículo de esta serie.
 
-Después de instalar y [configurar](XXX) **Sales App** en Admin VTEX, podrás usarlo en dispositivos móviles, como tablets o smartphones. A continuación verás los links de descarga para cada sistema operativo:
+Después de instalar y [configurar](https://help.vtex.com/es/docs/tracks/vtex-sales-app-configuracion-basica) **Sales App** en Admin VTEX, podrás usarlo en dispositivos móviles, como tablets o smartphones. A continuación verás los links de descarga para cada sistema operativo:
 
 | Sistema operativo | Link de descarga |
 |---------------------|------------------|
