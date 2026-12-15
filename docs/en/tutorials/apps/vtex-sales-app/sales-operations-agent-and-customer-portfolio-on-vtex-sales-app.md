@@ -23,12 +23,12 @@ Your account must use the [B2B Buyer Portal](/en/docs/tutorials/b2b-buyer-portal
 
 The following table presents the terminology used in **Sales Operations Agent**:
 
-| **Term**                                                           | **Meaning**                                                                                                                                                                                                                                 |
-| :----------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Team](#performing-actions-on-teams)                               | Sales structure unit. It can be organized hierarchically into teams and subteams, reflecting the org chart of the sales organization.                                                                       |
-| [Sales associate](#performing-actions-on-sales-associates)               | Sales team member added via the agent and with a restricted [role](#sales-associate-access-permissions).                                                                                                                          |
-| [Customer portfolio](#performing-actions-on-customer-portfolios)   | Association between a contract and a team or subteam, which allows sales associates to view and create orders related to the contract. Learn more in [Team access to contracts](#team-access-to-contracts). |
-| [B2B contract](/en/docs/tutorials/b2b-contracts) | [Contract](/en/docs/tutorials/b2b-contracts) previously added to the account, used when creating customer portfolios.                                                                                     |
+| Term | Meaning |
+| :--- | :--- |
+| [Team](#performing-actions-on-teams) | Sales structure unit. It can be organized hierarchically into teams and subteams, reflecting the org chart of the sales organization. |
+| [Sales associate](#performing-actions-on-sales-associates) | Sales team member added via the agent and with a restricted [role](#sales-associate-access-permissions). |
+| [Customer portfolio](#performing-actions-on-customer-portfolios) | Association between a contract and a team or subteam, which allows sales associates to view and create orders related to the contract. Learn more in [Team access to contracts](#team-access-to-contracts). |
+| [B2B contract](/en/docs/tutorials/b2b-contracts) | [Contract](/en/docs/tutorials/b2b-contracts) previously added to the account, used when creating customer portfolios. |
 
 ## Access permissions
 
@@ -38,8 +38,8 @@ To use the agent, the user's [role](/en/docs/tutorials/roles) must include the [
 
 The following table lists which resources are required for each action:
 
-| Product            | Category                          | Resource                                                      | Allowed operations                                                                                         |
-| :----------------- | :-------------------------------- | :------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------- |
+| Product | Category | Resource | Allowed operations |
+| :--- | :--- | :--- | :--- |
 | Organization Units | units                             | **View Organization Unit**                                    | List teams and view details, members, and associated contracts.                            |
 | Organization Units | units                             | **Edit Organization Unit**                                    | Create, rename, move, and deactivate teams, add and remove users, and associate contracts. |
 | Organization Units | units                             | **Move Organization Unit**                                    | Convert a parent team into a subteam or move a subteam in the hierarchy.                   |
@@ -123,8 +123,8 @@ Actions are only performed after the [plan confirmation](#plan-review-and-confir
 
 Team members added by the **Sales Operations Agent** are called sales associates. The following table presents the actions you can perform on sales associates:
 
-| **Action**                                 | **Required information**                                                                                                                                                                                                                                                             | **Instruction examples**                                                                                                                                                   |
-| :----------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Action | Required information | Instruction examples |
+| :--- | :--- | :--- |
 | Create sales associate                     | Sales associate name + email + team name or ID. The sales associate code and store code are optional. Learn more about this user's access restrictions in [Sales associate access permissions](#sales-associate-access-permissions). | "Create John Smith `john.smith@acme.com` in the Northeast team" or "Add Michael Johnson `michael.johnson@example.com` with code 204 and store 573 in the North Sales team" |
 | Add sales associate to team                | Name, ID, or email of the sales associate + name or ID of the team.                                                                                                                                                                                                  | "Add Michael Johnson to the North Sales team" or "Include `john.smith@acme.com` in the South Sales team"                                                                   |
 | Search or view sales associate information | Name, ID, or email of the sales associate.                                                                                                                                                                                                                           | "Which teams does Michael Johnson belong to?" or "Which contracts does `john.smith@acme.com` handle?"                                                                      |
@@ -142,8 +142,8 @@ The team is the sales structure unit within the **Sales Operations Agent**. You 
 
 The following table presents the actions you can perform on teams:
 
-| **Action**                         | **Required information**                                                                                                                                       | **Instruction examples**                                                                                                                                                                     |
-| :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Action | Required information | Instruction examples |
+| :--- | :--- | :--- |
 | Create team                        | Team name. If you're creating a subteam, also provide the name of the parent team.                                             | "Create the South Sales team" or "Create the Contagem subteam within the Northeast team" or "Create my sales teams: South Team, North Team, Northeast Team." |
 | Create subteams by sales associate | Attach a `.xlsx`, `.csv`, `.txt`, or `.json` file with the sales associates' data and the destination team.                                    | "Create subteams based on each sales associate's portfolio" or "I want to create subteams based on each sales associate's portfolio"                                                         |
 | Edit team name                     | Current team name and the new name.                                                                                                            | "Edit the South Sales team to Southeast Sales" or "Change the name Southeast Sales to Southeast Sales Main"                                                                                  |
@@ -159,8 +159,8 @@ The customer portfolio represents the contracts that the team or subteam can acc
 
 The following table lists the actions you can perform on customer portfolios:
 
-| **Action**                                  | **Required information**                                                                                                                                                                                                  | **Instruction examples**                                                                                                                                                               |
-| :------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Action | Required information | Instruction examples |
+| :--- | :--- | :--- |
 | Associate a contract with one or more teams | Contract name or ID + name or ID of one or more teams. You can also perform this [bulk action](#performing-bulk-actions-on-teams-sales-associates-and-customer-portfolios) through file import. | "Associate contract `9eea9b43-c83c-42e9-86a8-fbef4ed228d5` with South Team, North Team, and Northeast Team" or "Create the North Team customer portfolio with the Empresa AG contract" |
 | View customer portfolios                    | Name or ID of the team or contract.                                                                                                                                                                       | "Which portfolios does the North Team serve?" or "Which contracts is the South Sales team associated with?"                                                                            |
 | Remove contract from a portfolio            | Contract name or ID + team name or ID.                                                                                                                                                                    | "Remove contract `9eea9b43-c83c-42e9-86a8-fbef4ed228d5` from the South Team's portfolio" or "Remove the Empresa AG company contract from the North Team's portfolio"                   |
