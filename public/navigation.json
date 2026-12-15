@@ -71696,6 +71696,21 @@
             },
             {
               "name": {
+                "en": "Shopee Tracking/invoice not sent while order logistics has not started",
+                "es": "Shopee No se ha enviado el número de seguimiento ni la factura mientras no se haya iniciado la logística del pedido.",
+                "pt": "Shopee Rastreamento/nota fiscal não enviados, embora a logística do pedido ainda não tenha começado."
+              },
+              "slug": {
+                "en": "shopee-trackinginvoice-not-sent-while-order-logistics-has-not-started",
+                "es": "shopee-no-se-ha-enviado-el-numero-de-seguimiento-ni-la-factura-mientras-no-se-haya-iniciado-la-logistica-del-pedido",
+                "pt": "shopee-rastreamentonota-fiscal-nao-enviados-embora-a-logistica-do-pedido-ainda-nao-tenha-comecado"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Shopee Catalog Sync Blocked Due to Excess Variation Attributes",
                 "es": "Sincronización del catálogo bloqueada debido a un exceso de atributos de variación.",
                 "pt": "Sincronização do catálogo bloqueada devido ao excesso de atributos de variação."
