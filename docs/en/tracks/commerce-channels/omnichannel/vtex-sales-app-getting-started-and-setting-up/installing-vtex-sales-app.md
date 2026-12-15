@@ -1,17 +1,17 @@
 ---
 title: 'Installing VTEX Sales App'
 status: PUBLISHED
-createdAt: 2026-09-22T00:00:00.000Z
-updatedAt: 2026-09-22T00:00:00.000Z
+createdAt: 2026-12-15T00:00:00.000Z
+updatedAt: 2026-12-15T00:00:00.000Z
 contentType: trackArticle
 productTeam: Shopping
-slugEN: installing-the-vtex-sales-app
+slugEN: installing-vtex-sales-app
 locale: en
 trackSlugEN: vtex-sales-app-getting-started-and-setting-up
 order: 4
 ---
 
-After checking the [requirements](XXX) and defining your [operation's architecture](XXX), follow the steps in this article to install **VTEX Sales App** on your main account.
+After checking the [requirements](https://help.vtex.com/docs/tracks/technical-requirements-for-using-vtex-sales-app ) and defining your [operation's architecture](https://help.vtex.com/docs/tracks/defining-vtex-sales-app-account-architecture), follow the steps in this article to install **VTEX Sales App** on your main account.
 
 ## Installation in the VTEX Admin
 
