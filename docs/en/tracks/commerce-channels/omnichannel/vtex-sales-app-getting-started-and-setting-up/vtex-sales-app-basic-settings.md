@@ -13,7 +13,7 @@ order: 5
 After [installation](/en/docs/tracks/vtex-sales-app-getting-started-and-setting-up/installing-vtex-sales-app), configure **VTEX Sales App** basic settings, as described below:
 
 1. In the VTEX Admin, go to **Apps > Extensions Hub > App Management**, or type **App Management** in the search bar at the top of the page.
-2. In the **Installed** tab, find **VTEX Sales App** and click `Settings`
+2. In the `Installed` tab, find **VTEX Sales App** and click `Settings`
 3. Click `Advanced`.
 4. [Add the store address](#adding-the-store-address).
 5. [Add the sales associate](#adding-sales-associate).
