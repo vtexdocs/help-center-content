@@ -23,7 +23,7 @@ O **Sales Operations Agent** é um agente de inteligência artificial do [VTEX S
 
 A tabela a seguir apresenta a terminologia utilizada no **Sales Operations Agent**:
 
-| **Termo** | **Significado** |
+| Termo | Significado |
 | :---- | :---- |
 | [Time](#realizar-acoes-em-times) | Unidade da estrutura de vendas. Pode ser organizado de forma hierárquica com times e subtimes, refletindo o organograma da organização comercial. |
 | [Sales rep](#realizar-acoes-em-sales-reps) | Pessoa do time comercial registrada via agente e com [perfil de acesso](#permissoes-de-acesso-de-sales-reps) restrito. |
@@ -123,7 +123,7 @@ As ações são executadas somente após a [confirmação do plano](#revisao-e-c
 
 Os integrantes do time cadastrados pelo **Sales Operations Agent** são chamados de sales reps. A tabela a seguir apresenta as ações que você pode realizar em sales reps:
 
-| **Ação** | **Informações necessárias** | **Exemplos de instrução** |
+| Ação | Informações necessárias | Exemplos de instrução |
 | :--- | :--- | :--- |
 | Criar sales rep | Nome do sales rep + email + nome ou ID do time. O código do vendedor e da loja são opcionais. Saiba mais sobre as restrições desse usuário em [Permissões de acesso de sales reps](#permissoes-de-acesso-de-sales-reps). | "Crie José Almeida `jose@acme.com` no time Nordeste" ou "Registre Ricardo Alves `ricardo.alves@empresa.com` código 204 e loja 573 no Vendas Norte" |
 | Adicionar sales rep ao time | Nome, ID ou email do sales rep + nome ou ID do time. | "Adicione Ricardo Alves no time Vendas Norte" ou "Inclua `jose.vendedor@acme.com` no Vendas Sul" |
@@ -142,7 +142,7 @@ O time é a unidade da estrutura de vendas no contexto do **Sales Operations Age
 
 A tabela a seguir apresenta as ações que você pode realizar em times:
 
-| **Ação** | **Informações necessárias** | **Exemplos de instrução** |
+| Ação | Informações necessárias | Exemplos de instrução |
 | :--- | :--- | :--- |
 | Criar time | Nome do time. Caso esteja criando um subtime, informe também o nome do time pai. | "Crie o time Vendas Sul" ou "Crie o subtime Contagem dentro do time Nordeste" ou "Crie meus times de vendas: Time Sul, Time Norte, Time Nordeste." |
 | Criar subtimes por sales rep | Anexe um arquivo `.xlsx`, `.csv`, `.txt` ou `.json` com os dados dos sales reps e o time de destino. | "Crie subtimes baseados na carteira de cada sales rep" ou "Quero criar subtimes baseados na carteira de cada sales rep" |
@@ -159,7 +159,7 @@ A carteira de clientes representa os contratos aos quais o time ou subtime tem a
 
 A tabela a seguir apresenta as ações que você pode realizar sobre as carteiras de clientes:
 
-| **Ação** | **Informações necessárias** | **Exemplos de instrução** |
+| Ação | Informações necessárias | Exemplos de instrução |
 | :--- | :--- | :--- |
 | Vincular contrato a um ou mais times | Nome ou ID do contrato + nome ou ID de um ou mais times. Você também pode fazer essa [ação em massa](#realizar-acoes-em-massa-em-times-sales-reps-e-carteiras-de-clientes) por meio da importação de arquivos. | "Vincule o contrato `9eea9b43-c83c-42e9-86a8-fbef4ed228d5` ao Time Sul, Time Norte e Time Nordeste" ou "Crie a carteira de clientes do Time Norte com o contrato Empresa AG" |
 | Visualizar carteiras de clientes | Nome ou ID do time ou do contrato. | "O Time Norte atende quais carteiras?" ou "A quais contratos o Vendas Sul foi vinculado?" |
