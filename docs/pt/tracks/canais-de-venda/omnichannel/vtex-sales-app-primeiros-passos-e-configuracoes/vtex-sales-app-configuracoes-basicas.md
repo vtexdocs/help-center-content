@@ -10,7 +10,7 @@ trackSlugEN: vtex-sales-app-getting-started-and-setting-up
 order: 5
 ---
 
-Após a [instalação](/pt/docs/tracks/vtex-sales-app-primeiros-passos-e-configuracoes/instalar-o-vtex-sales-app), você vai realizar as configurações básicas do aplicativo, descritas abaixo:
+Após a [instalação](https://help.vtex.com/pt/docs/tracks/instalar-o-vtex-sales-app), você vai realizar as configurações básicas do aplicativo, descritas abaixo:
 
 1. No Admin VTEX, acesse **Aplicativos > Hub de Extensões > Gerenciamento de Aplicativos**, ou digite **Gerenciamento de Aplicativos** na barra de busca no topo da página.
 2. Na aba `Instalados`, encontre o **VTEX Sales App** e clique em <i class="fa-solid fa-gear"></i> `Configurações`.
