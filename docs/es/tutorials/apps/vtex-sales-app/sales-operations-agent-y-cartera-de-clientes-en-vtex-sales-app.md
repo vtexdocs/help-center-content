@@ -23,8 +23,8 @@ Tu cuenta debe utilizar [B2B Buyer Portal](/es/docs/tutorials/b2b-buyer-portal-e
 
 La siguiente tabla presenta la terminología utilizada en **Sales Operations Agent**:
 
-| **Término**                                                              | **Significado**                                                                                                                                                                                                                                      |
-| :------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Término | Significado |
+| :--- | :--- |
 | [Equipo](#realizar-acciones-en-equipos)                                  | Unidad de la estructura de ventas. Puede organizarse de forma jerárquica con equipos y subequipos, reflejando el organigrama de la organización comercial.                                                           |
 | [Vendedor](#realizar-acciones-en-vendedores)                             | Persona del equipo comercial registrada a través del agente y con [rol](#permisos-de-acceso-de-vendedores) restringido.                                                                                                              |
 | [Cartera de clientes](#realizar-acciones-en-carteras-de-clientes)        | Vínculo entre un contrato y un equipo o subequipo que permite a los vendedores ver y crear pedidos relacionados con el contrato. Más información en [Acceso de equipos a contratos](#acceso-de-equipos-a-contratos). |
@@ -38,8 +38,8 @@ Para usar el agente, el [rol](/es/docs/tutorials/roles) del usuario debe tener l
 
 La siguiente tabla indica los recursos necesarios para cada acción:
 
-| Producto           | Categoría                         | Recurso                                                       | Operaciones permitidas                                                                                         |
-| :----------------- | :-------------------------------- | :------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------- |
+| Producto | Categoría | Recurso | Operaciones permitidas |
+| :--- | :--- | :--- | :--- |
 | Organization Units | units                             | **View Organization Unit**                                    | Listar equipos y ver detalles, integrantes y contratos vinculados.                             |
 | Organization Units | units                             | **Edit Organization Unit**                                    | Crear, renombrar, mover y desactivar equipos, agregar y remover usuarios y vincular contratos. |
 | Organization Units | units                             | **Move Organization Unit**                                    | Transformar un equipo padre en subequipo o mover un subequipo dentro de la jerarquía.          |
@@ -123,8 +123,8 @@ Las acciones se ejecutan solo después de la [confirmación del plan](#revision-
 
 Los integrantes del equipo registrados por **Sales Operations Agent** se denominan vendedores. La siguiente tabla muestra las acciones que puedes realizar en vendedores:
 
-| **Acción**                             | **Información necesaria**                                                                                                                                                                                                                                                                     | **Ejemplos de instrucción**                                                                                                                                     |
-| :-------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Acción | Información necesaria | Ejemplos de instrucción |
+| :--- | :--- | :--- |
 | Crear vendedor                         | Nombre del vendedor + email + nombre o ID del equipo. El código del vendedor y de la tienda son opcionales. Más información sobre las restricciones de este usuario en [Permisos de acceso de vendedores](#permisos-de-acceso-de-vendedores). | "Crea a José Almeida `jose@acme.com` en el equipo Norte" o "Registra a Ricardo Alvarado `ricardo.alvarado@empresa.com` código 204 y tienda 573 en Ventas Norte" |
 | Agregar vendedor al equipo             | Nombre, ID o email del vendedor + nombre o ID del equipo.                                                                                                                                                                                                                     | "Agrega a Ricardo Alvarado al equipo Ventas Norte" o "Incluye a `jose.vendedor@acme.com` en Ventas Sur"                                                         |
 | Buscar o ver información del vendedor  | Nombre, ID o email del vendedor.                                                                                                                                                                                                                                              | "¿A qué equipos pertenece Ricardo Alvarado?" o "¿Qué contratos atiende `jose@acme.com`?"                                                                        |
@@ -142,8 +142,8 @@ El equipo es la unidad de la estructura de ventas en el contexto de **Sales Oper
 
 La siguiente tabla muestra las acciones que puedes realizar en equipos:
 
-| **Acción**                            | **Información requerida**                                                                                                                               | **Ejemplos de instrucción**                                                                                                                                                                         |
-| :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Acción | Información requerida | Ejemplos de instrucción |
+| :--- | :--- | :--- |
 | Crear equipo                          | Nombre del equipo. Si estás creando un subequipo, indica también el nombre del equipo padre.                            | "Crea el equipo Ventas Sur" o "Crea el subequipo Zona Metropolitana dentro del equipo Norte" o "Crea mis equipos de ventas: Equipo Sur, Equipo Este, Equipo Norte." |
 | Crear subequipos por vendedor         | Adjunta un archivo `.xlsx`, `.csv`, `.txt` o `.json` con los datos de los vendedores y el equipo de destino.                            | "Crea subequipos basados en la cartera de cada vendedor" o "Quiero crear subequipos basados en la cartera de cada vendedor"                                                                         |
 | Editar nombre del equipo              | Nombre actual del equipo y el nuevo nombre.                                                                                             | "Edita el equipo Ventas Oeste para Ventas Sur" o "Cambia el nombre Ventas Sur por Ventas Sur Principal"                                                                                             |
@@ -159,8 +159,8 @@ La cartera de clientes representa los contratos a los que el equipo o subequipo 
 
 La siguiente tabla muestra las acciones que puedes realizar en las carteras de clientes:
 
-| **Acción**                            | **Información requerida**                                                                                                                                                                                                                                | **Ejemplos de instrucción**                                                                                                                                                         |
-| :------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Acción | Información requerida | Ejemplos de instrucción |
+| :--- | :--- | :--- |
 | Vincular contrato a uno o más equipos | Nombre o ID del contrato + nombre o ID de uno o más equipos. También puedes realizar esta [acción en masa](#realizar-acciones-en-masa-en-equipos-vendedores-y-carteras-de-clientes) mediante la importación de archivos. | "Vincula el contrato `9eea9b43-c83c-42e9-86a8-fbef4ed228d5` al Equipo Oeste, Equipo Este y Equipo Norte" o "Crea la cartera de clientes del Equipo Este con el contrato Empresa AG" |
 | Ver carteras de clientes              | Nombre o ID del equipo o del contrato.                                                                                                                                                                                                   | "¿A qué carteras atiende el Equipo Este?" o "¿A qué contratos se vinculó Ventas Oeste?"                                                                                             |
 | Remover contrato de una cartera       | Nombre o ID del contrato + nombre o ID del equipo.                                                                                                                                                                                       | "Remueve el contrato `9eea9b43-c83c-42e9-86a8-fbef4ed228d5` de la cartera del Equipo Oeste" o "Remueve el contrato Empresa AG de la cartera del Equipo Este"                        |
