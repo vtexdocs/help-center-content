@@ -23678,6 +23678,37 @@
                   "children": [
                     {
                       "name": {
+                        "en": "Understand the integration",
+                        "es": "Entienda la integración",
+                        "pt": "Entenda a integração"
+                      },
+                      "slug": {
+                        "en": "understand-the-integration-mercado-libre",
+                        "es": "entienda-la-integracion-mercado-libre",
+                        "pt": "entenda-a-integracao-mercado-livre"
+                      },
+                      "origin": "",
+                      "type": "category",
+                      "children": [
+                        {
+                          "name": {
+                            "en": "Checklist before setting up the Mercado Libre integration",
+                            "es": "Checklist antes de configurar la integración con Mercado Libre",
+                            "pt": "Checklist antes de configurar a integração com o Mercado Livre"
+                          },
+                          "slug": {
+                            "en": "checklist-before-setting-up-mercado-libre-integration",
+                            "es": "checklist-antes-de-configurar-la-integracion-con-mercado-libre",
+                            "pt": "checklist-antes-de-configurar-a-integracao-com-o-mercado-livre"
+                          },
+                          "origin": "",
+                          "type": "markdown",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "name": {
                         "en": "Set up the integration",
                         "es": "Configure la integración",
                         "pt": "Configure a integração"
