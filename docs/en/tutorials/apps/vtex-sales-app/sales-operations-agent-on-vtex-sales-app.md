@@ -1,10 +1,10 @@
 ---
-title: 'Sales Operations Agent and customer portfolio on VTEX Sales App'
+title: 'Sales Operations Agent on VTEX Sales App'
 createdAt: 2026-12-15T00:00:00.000Z
 updatedAt: 2026-12-15T00:00:00.000Z
 contentType: tutorial
 productTeam: Physical Stores
-slugEN: sales-operations-agent-and-customer-portfolio-on-vtex-sales-app
+slugEN: sales-operations-agent-on-vtex-sales-app
 locale: en
 hidden: true
 ---
