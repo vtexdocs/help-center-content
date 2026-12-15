@@ -27,7 +27,7 @@ The following table presents the terminology used in **Sales Operations Agent**:
 | :--- | :--- |
 | [Team](#performing-actions-on-teams) | Sales structure unit. It can be organized hierarchically into teams and subteams, reflecting the org chart of the sales organization. |
 | [Sales associate](#performing-actions-on-sales-associates) | Sales team member added via the agent and with a restricted [role](#sales-associate-access-permissions). |
-| [Customer portfolio](#performing-actions-on-customer-portfolios) | Association between a contract and a team or subteam, which allows sales associates to view and create orders related to the contract. Learn more in [Team access to contracts](#team-access-to-contracts). |
+| [Customer portfolio](#performing-actions-on-customer-portfolios) | Association between a contract and a team or subteam, which allows sales associates to view and create orders related to the contract. |
 | [B2B contract](/en/docs/tutorials/b2b-contracts) | [Contract](/en/docs/tutorials/b2b-contracts) previously added to the account, used when creating customer portfolios. |
 
 ## Access permissions
@@ -50,13 +50,13 @@ The following table lists which resources are required for each action:
 
 > ℹ️ If the user only needs to view information, the **Read only documents** resource in Dynamic Storage is sufficient.
 
-To grant the minimum required access, we recommend [creating a custom role](/en/docs/tutorials/creating-roles) with only the resources listed above. The agent doesn't create [roles](/en/docs/tutorials/roles).
+To grant the minimum required access, we recommend [creating a custom role](/en/docs/tutorials/creating-roles) with only the resources listed above. The agent doesn't create roles.
 
 ### Sales associate access permissions
 
 When creating a sales associate, the agent automatically assigns them the [inStore Sales Person](/en/docs/tutorials/predefined-roles#instore-sales-person) role. You can't assign another role to sales associates.
 
-The [inStore Sales Person](/en/docs/tutorials/predefined-roles#instore-sales-person) role gives users access to **Sales App** to view and create orders on behalf of customers.
+The **inStore Sales Person** role gives users access to **Sales App** to view and create orders on behalf of customers.
 
 ## Use cases
 
@@ -130,7 +130,7 @@ Team members added by the **Sales Operations Agent** are called sales associates
 | Search or view sales associate information | Name, ID, or email of the sales associate.                                                                                                                                                                                                                           | "Which teams does Michael Johnson belong to?" or "Which contracts does `john.smith@acme.com` handle?"                                                                      |
 | Move sales associates between teams        | Name, ID, or email of the sales associate + name or ID of the destination team.                                                                                                                                                                                      | "Move John Smith to the Southeast team" or "Move ID 7329 to the Northeast team"                                                                                            |
 | Undo recent sales associate creation       | You can undo recent creations, as long as you're in the same session. To do this, provide the sales associate's name, ID, or email, along with the action to be undone.                                                                              | "Undo the creation of sales associate Michael Johnson" or "Disregard the creation of John Smith"                                                                           |
-| Remove sales associate from team           | Name, ID, or email of the sales associate. Removing a sales associate from a team only unlinks them from the team; they remain a [user](#sales-associate-access-permissions) of the account.                                                               | "Remove John Smith from the South Sales team"                                                                                                                              |
+| Remove sales associate from team           | Name, ID, or email of the sales associate. Removing a sales associate from a team only unlinks them from the team; they remain a user of the account. | "Remove John Smith from the South Sales team" |
 
 > ℹ️ When you create, add, or remove multiple sales associates in a single action, whether through a file or a conversation, if there are any errors, the agent displays the error messages and a validation screen showing what will be done. You need to review and confirm this summary before the action is performed.
 
