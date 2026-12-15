@@ -1,18 +1,13 @@
 ---
 title: 'VTEX Sales App - Configuración básica'
-id: 4L5SoLxE8O3YkxF7FKymrO
-status: PUBLISHED
 createdAt: 2020-06-28T13:51:53.895Z
-updatedAt: 2026-10-01T16:50:00.000Z
-publishedAt: 2025-02-20T23:01:37.261Z
-firstPublishedAt: 2020-06-28T14:01:36.462Z
+updatedAt: 2026-12-15T16:50:00.000Z
 contentType: trackArticle
 productTeam: Shopping
 slugEN: vtex-sales-app-basic-settings
 locale: es
-trackId: zav76TFEZlAjnyBVL5tRc
 trackSlugEN: vtex-sales-app-getting-started-and-setting-up
-order: 4
+order: 5
 ---
 
 **VTEX Sales App** es uno de los principales productos de VTEX para las operaciones de [comercio unificado](/es/docs/tracks/comercio-unificado-101). Esta aplicación te permite ofrecer una experiencia omnichannel real en tu tienda, integrando los canales online y físicos y poniendo a tus clientes en el centro de tu negocio.
