@@ -1,9 +1,10 @@
 ---
 title: 'Criar contas franquia pelo Admin'
 id: vfxwiyXDA31a1M7m-q5aPA
-status: DRAFT
+status: PUBLISHED
 createdAt: 2026-12-02T16:30:00.000Z
-updatedAt: 2026-12-02T17:00:00.000Z
+updatedAt: 2026-12-15T12:00:00.000Z
+publishedAt: 2026-12-15T12:00:00.000Z
 contentType: tutorial
 productTeam: Channels
 slugEN: create-franchise-accounts-from-admin
@@ -19,9 +20,9 @@ Uma conta franquia é uma conta VTEX vinculada à conta principal da sua marca, 
 - A conta principal precisa estar ativa.
 - A conta principal não pode ter faturas em aberto.
 - Uma conta franquia não pode criar outras contas franquia. Use sempre a conta principal para fazer a solicitação.
-- O seu usuário precisa ter a permissão **Create franchise accounts**, um [recurso do License Manager](/pt/docs/tutorials/recursos-do-license-manager), para adicionar sellers no Admin. Essa permissão já vem habilitada por padrão no perfil [Owner (Admin Super)](/pt/docs/tutorials/perfis-de-acesso). Para conceder a permissão a um usuário que não seja Super Admin, inclua o recurso em um [perfil de acesso](/pt/docs/tutorials/perfis-de-acesso) desse usuário.
+- O seu usuário precisa ter, ao mesmo tempo, as permissões **Create franchise accounts** e **Save seller**, [recursos do License Manager](/pt/docs/tutorials/recursos-do-license-manager), para adicionar sellers no Admin. A permissão **Create franchise accounts** já vem habilitada por padrão no perfil [Owner (Admin Super)](/pt/docs/tutorials/perfis-de-acesso). A permissão **Save seller** está dentro do recurso **Seller register**, nas roles e atribuições do License Manager. Para conceder essas permissões a um usuário que não seja Super Admin, inclua os recursos em um [perfil de acesso](/pt/docs/tutorials/perfis-de-acesso) desse usuário.
 
-> ℹ️ Para incluir o recurso **Create franchise accounts** em um perfil de acesso, siga o passo a passo em [Criar perfil de acesso personalizado](/pt/docs/tutorials/criar-perfil-de-acesso#criar-perfil-de-acesso-personalizado). Para criar ou editar um perfil, o administrador precisa ter o perfil **User Administrator - RESTRICTED** e também um perfil com recursos do mesmo produto.
+> ℹ️ Para incluir os recursos **Create franchise accounts** e **Save seller** em um perfil de acesso, siga o passo a passo em [Criar perfil de acesso personalizado](/pt/docs/tutorials/criar-perfil-de-acesso#criar-perfil-de-acesso-personalizado). Para criar ou editar um perfil, o administrador precisa ter o perfil **User Administrator - RESTRICTED** e também um perfil com recursos do mesmo produto.
 
 > ⚠️ Cada conta franquia criada é adicionada ao seu contrato e pode gerar cobrança.
 > Caso você não tenha acordado em contrato o valor de uma conta franquia, abra um ticket com o suporte e selecione **Comercial**.
