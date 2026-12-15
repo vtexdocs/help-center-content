@@ -12629,14 +12629,14 @@
                     },
                     {
                       "name": {
-                        "en": "5. Managing physical stores in VTEX Sales App",
-                        "es": "5. Gestionar tiendas físicas en VTEX Sales App",
-                        "pt": "5. Gerenciar lojas físicas no VTEX Sales App"
+                        "en": "5. VTEX Sales App - Basic settings",
+                        "es": "5. VTEX Sales App - Configuración básica",
+                        "pt": "5. VTEX Sales App - Configurações Básicas"
                       },
                       "slug": {
-                        "en": "managing-physical-stores-in-vtex-sales-app",
-                        "es": "gestionar-tiendas-fisicas-en-vtex-sales-app",
-                        "pt": "gerenciar-lojas-fisicas-no-vtex-sales-app"
+                        "en": "vtex-sales-app-basic-settings",
+                        "es": "vtex-sales-app-configuracion-basica",
+                        "pt": "vtex-sales-app-configuracoes-basicas"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -12644,14 +12644,14 @@
                     },
                     {
                       "name": {
-                        "en": "6. VTEX Sales App - Basic settings",
-                        "es": "6. VTEX Sales App - Configuración básica",
-                        "pt": "6. VTEX Sales App - Configurações Básicas"
+                        "en": "6. Managing physical stores in VTEX Sales App",
+                        "es": "6. Gestionar tiendas físicas en VTEX Sales App",
+                        "pt": "6. Gerenciar lojas físicas no VTEX Sales App"
                       },
                       "slug": {
-                        "en": "vtex-sales-app-basic-settings",
-                        "es": "vtex-sales-app-configuracion-basica",
-                        "pt": "vtex-sales-app-configuracoes-basicas"
+                        "en": "managing-physical-stores-in-vtex-sales-app",
+                        "es": "gestionar-tiendas-fisicas-en-vtex-sales-app",
+                        "pt": "gerenciar-lojas-fisicas-no-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
