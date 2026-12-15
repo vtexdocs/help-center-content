@@ -37,7 +37,7 @@ A standard account may act as a white label seller of another VTEX store, case i
 - **Account:** Can be a franchise account or a standard account.
 - **Seller:** Can be regular or white label.
 
-> ℹ️ To add a white label seller, this model must be provided for in your contract with VTEX. In case you need to make changes to your contract, please contact your VTEX sales representative and submit a request to add a franchise account through our Support. Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation.
+> ℹ️ To add a white label seller, this model must be covered by your contract with VTEX. With an active franchise account contract, create the accounts directly in the VTEX Admin under **Marketplace > Seller Management**. See the step-by-step guide in [Create franchise accounts from Admin](/en/docs/tutorials/create-franchise-accounts-from-admin). Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation.
 
 ### Learn more
 

@@ -183,8 +183,7 @@ Sales support assists the user with requests related to [additional environments
 To request this type of support, follow the steps below:
 
 1. In the **How can we help you?** field, select the option that best describes the subject of your request:
-   - _New white label environment - Franchise account_
-   - _New seller environment_
+      - _New seller environment_
    - _New additional environment_
    - _Change master admin_
 2. Click `Continue`. You'll be redirected to another page.

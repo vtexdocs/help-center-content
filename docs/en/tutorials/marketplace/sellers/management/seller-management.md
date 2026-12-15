@@ -99,7 +99,7 @@ The _label_ icon next to the seller's name indicates whether the store is visibl
 - **Identifiable seller:** The seller is visible in your marketplace storefront and can be chosen by the consumer. The filled label icon means that the seller is identifiable.  
 - **Unidentifiable seller (white label):** [White label sellers](/en/tutorial/definicoes-de-conta-franquia-e-seller-white-label) are franchise accounts on VTEX. They are not displayed in the storefront, and are automatically selected by the checkout system for order fulfillment. The transparent label icon means that the seller is not identifiable.  
 
-If you would like to add a white label seller, this model must be covered by your contract with VTEX. In case you need to make changes to your contract, please contact your VTEX sales representative and submit a request to [add a franchise account](/en/docs/tutorials/what-is-a-franchise-account) through our Support. Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation.
+To add a white label seller, this model must be covered by your contract with VTEX. With an active franchise account contract, create the accounts directly in the VTEX Admin under **Marketplace > Seller Management**. See the step-by-step guide in [Create franchise accounts from Admin](/en/docs/tutorials/create-franchise-accounts-from-admin). Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation.
 
 ### Bulk actions
 You can perform bulk actions by clicking on the checkbox on the left of the list to select multiple sellers. A menu will be displayed with the options to **pause**, **activate**, or **add sellers to a group**.
