@@ -12615,12 +12615,12 @@
                     {
                       "name": {
                         "en": "4. Installing VTEX Sales App",
-                        "es": "4. Installing VTEX Sales App",
+                        "es": "4. Instalar VTEX Sales App",
                         "pt": "4. Installing VTEX Sales App"
                       },
                       "slug": {
                         "en": "installing-vtex-sales-app",
-                        "es": "",
+                        "es": "instalar-vtex-sales-app",
                         "pt": ""
                       },
                       "origin": "",
@@ -15631,13 +15631,13 @@
         },
         {
           "name": {
-            "en": "Canales de venta",
-            "es": "Canales de venta",
+            "en": "Canais de venda",
+            "es": "Canais de venda",
             "pt": "Canais de venda"
           },
           "slug": {
-            "en": "canales-de-venta",
-            "es": "canales-de-venta-category",
+            "en": "canais-de-venda",
+            "es": "canais-de-venda",
             "pt": "canais-de-venda-category"
           },
           "origin": "",
@@ -15659,13 +15659,13 @@
               "children": [
                 {
                   "name": {
-                    "en": "VTEX Sales App - Primeros pasos y configuración",
-                    "es": "VTEX Sales App - Primeros pasos y configuración",
+                    "en": "VTEX Sales App - Primeiros passos e configurações",
+                    "es": "VTEX Sales App - Primeiros passos e configurações",
                     "pt": "VTEX Sales App - Primeiros passos e configurações"
                   },
                   "slug": {
-                    "en": "vtex-sales-app-primeros-pasos-y-configuracion",
-                    "es": "vtex-sales-app-primeros-pasos-y-configuracion",
+                    "en": "vtex-sales-app-primeiros-passos-e-configuracoes",
+                    "es": "vtex-sales-app-primeiros-passos-e-configuracoes",
                     "pt": "vtex-sales-app-primeiros-passos-e-configuracoes"
                   },
                   "origin": "",
@@ -15673,13 +15673,13 @@
                   "children": [
                     {
                       "name": {
-                        "en": "1. Instalar VTEX Sales App",
-                        "es": "1. Instalar VTEX Sales App",
+                        "en": "1. Instalar o VTEX Sales App",
+                        "es": "1. Instalar o VTEX Sales App",
                         "pt": "1. Instalar o VTEX Sales App"
                       },
                       "slug": {
                         "en": "",
-                        "es": "instalar-vtex-sales-app",
+                        "es": "",
                         "pt": "instalar-o-vtex-sales-app"
                       },
                       "origin": "",
