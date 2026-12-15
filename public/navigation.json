@@ -12616,12 +12616,12 @@
                       "name": {
                         "en": "4. Installing VTEX Sales App",
                         "es": "4. Instalar VTEX Sales App",
-                        "pt": "4. Installing VTEX Sales App"
+                        "pt": "4. Instalar o VTEX Sales App"
                       },
                       "slug": {
                         "en": "installing-vtex-sales-app",
                         "es": "instalar-vtex-sales-app",
-                        "pt": ""
+                        "pt": "instalar-o-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -15618,69 +15618,6 @@
                         "en": "mapping-product-categories-and-attributes-posthaus",
                         "es": "mapeo-de-categorias-y-atributos-de-productos-posthaus",
                         "pt": "mapeamento-de-categorias-e-atributos-de-produtos-posthaus"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": {
-            "en": "Canais de venda",
-            "es": "Canais de venda",
-            "pt": "Canais de venda"
-          },
-          "slug": {
-            "en": "canais-de-venda",
-            "es": "canais-de-venda",
-            "pt": "canais-de-venda-category"
-          },
-          "origin": "",
-          "type": "divider",
-          "children": [
-            {
-              "name": {
-                "en": "Omnichannel",
-                "es": "Omnichannel",
-                "pt": "Omnichannel"
-              },
-              "slug": {
-                "en": "omnichannel",
-                "es": "omnichannel",
-                "pt": "omnichannel"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "VTEX Sales App - Primeiros passos e configurações",
-                    "es": "VTEX Sales App - Primeiros passos e configurações",
-                    "pt": "VTEX Sales App - Primeiros passos e configurações"
-                  },
-                  "slug": {
-                    "en": "vtex-sales-app-primeiros-passos-e-configuracoes",
-                    "es": "vtex-sales-app-primeiros-passos-e-configuracoes",
-                    "pt": "vtex-sales-app-primeiros-passos-e-configuracoes"
-                  },
-                  "origin": "",
-                  "type": "category",
-                  "children": [
-                    {
-                      "name": {
-                        "en": "1. Instalar o VTEX Sales App",
-                        "es": "1. Instalar o VTEX Sales App",
-                        "pt": "1. Instalar o VTEX Sales App"
-                      },
-                      "slug": {
-                        "en": "",
-                        "es": "",
-                        "pt": "instalar-o-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
