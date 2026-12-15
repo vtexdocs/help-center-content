@@ -29,7 +29,7 @@ Posteriormente, você poderá adicionar outras lojas, se desejar.
 
 ## Registre o vendedor
 
-Nesta seção, você precisa definir um email e um nome para serem usados como credenciais de login de um vendedor.  Se desejar, você pode incluir um código de identificação para o vendedor. Ao terminar, clique em `Continuar`.
+Nesta seção, você precisa definir um email e um nome para serem usados como credenciais de login de um vendedor. Se desejar, você pode incluir um código de identificação para o vendedor. Ao terminar, clique em `Continuar`.
 
 > ⚠️ O email registrado nesta tela não pode ser um email já em uso no Admin VTEX.
 
