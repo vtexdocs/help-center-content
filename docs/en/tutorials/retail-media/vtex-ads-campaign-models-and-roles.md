@@ -10,7 +10,7 @@ locale: en
 
 In **[VTEX Ads](/en/docs/tracks/retail-media)**, the ad type determines the format users see. Formats include **sponsored products**, **banners**, **sponsored brands**, and **Story ads**, which use vertical videos.
 
-The campaign model defines the relationship between the parties involved: who creates and funds the campaign, whose inventory displays the ad, who approves the creatives, who receives the traffic, and who tracks which metrics.
+Besides the ad type, campaigns differ by campaign model, which defines the relationship between the parties involved: who creates and funds the campaign, whose inventory displays the ad, who approves the creatives, who receives the traffic, and who tracks which metrics.
 
 This article presents the three **VTEX Ads** campaign models (1:1 campaign, Network campaign, and offsite campaign), defines the roles specific to each model, and brings together, in a matrix, what each party does in each of them.
 

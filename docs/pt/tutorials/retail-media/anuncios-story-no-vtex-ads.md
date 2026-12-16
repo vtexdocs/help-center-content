@@ -63,17 +63,9 @@ Se você é publisher, acesse **Revisão de campanhas** no **VTEX Ads** e siga o
 
 ## Entender as métricas e a cobrança
 
-O **VTEX Ads** cobra os anúncios **Story** por **CPM** (custo por mil impressões). Apenas as **impressões** geram cobrança. A plataforma também registra **visualizações** e **cliques**, sem custo adicional.
+O **VTEX Ads** cobra os anúncios **Story** por **CPM** (custo por mil impressões). Apenas as **impressões** geram cobrança. A plataforma também registra **visualizações** e **cliques**, sem custo adicional. Para saber quando a plataforma registra cada evento, consulte [Métricas e cobrança de anúncios **Story**](/pt/docs/tutorials/metricas-e-atribuicao-do-vtex-ads#metricas-e-cobranca-de-anuncios-story).
 
-A tabela a seguir mostra quando a plataforma registra cada evento:
-
-| Evento | Quando o **VTEX Ads** registra o evento |
-| :---- | :---- |
-| **Impressão** | Pelo menos 30% do card fica visível na tela. Carregar o carrossel não gera uma impressão para todos os cards. Para o mesmo anúncio na mesma sessão, a plataforma conta apenas uma impressão em um intervalo de 5 minutos. |
-| **Visualização** | O vídeo é reproduzido no card ou no player por 2 segundos contínuos, com pelo menos 50% do vídeo visível e a página em primeiro plano. A capa estática e o vídeo pausado não contam. |
-| **Clique** | O cliente interage pela primeira vez com o conteúdo do **Story**, seja no card, no produto, na chamada para ação, no vídeo ou nos controles de reprodução e som. Os controles para avançar, voltar, expandir ou fechar o player não contam. A métrica não distingue os tipos de interação. |
-
-As **conversões** vêm da integração de conversões que a loja já utiliza. Para entender como a plataforma atribui as vendas aos anúncios, consulte [Métricas e atribuição do **VTEX Ads**](/pt/docs/tutorials/metricas-e-atribuicao-do-vtex-ads).
+As **conversões** vêm da integração de conversões que a loja já utiliza. Para entender como a plataforma atribui as vendas aos anúncios, consulte o [modelo de atribuição do **VTEX Ads**](/pt/docs/tutorials/metricas-e-atribuicao-do-vtex-ads#modelo-de-atribuicao).
 
 ## Saiba mais
 
@@ -82,4 +74,4 @@ Consulte no **Developer Portal** o guia adequado à implementação da loja:
 - [Pacote **VTEX Ads Stories**](https://developers.vtex.com/docs/guides/vtex-ads-stories-package-quickstart)
 - [Integração personalizada pela API do **VTEX Ads**](https://developers.vtex.com/docs/guides/integrating-story-ads)
 - [Plugin para **FastStore**](https://developers.vtex.com/docs/guides/faststore/storefront-features-implementing-vtex-ads-stories-in-faststore)
-- [Aplicativo para **VTEX IO**](https://developers.vtex.com/docs/apps/vtex.vtex-ads@0.2.4)
+- [Aplicativo para **VTEX IO**](https://developers.vtex.com/docs/apps/vtex.vtex-ads)

@@ -30,7 +30,7 @@ The following metrics describe the volume, efficiency, and direct results of cam
 | **Ad revenue**                                  | Total amount received by the publisher from serving ads during the period. Label displayed to publishers. Refers to the same amount as the **Cost** seen by advertisers. | -                                               |
 | **CPM** (Cost per mille)     | Average cost per 1,000 impressions.                                                                                                                                                                      | (Cost / Impressions) × 1,000 |
 
-> ℹ️ In campaigns with formats charged by **CPM** (banner, video banner, and sponsored brands), the total reported **Views** may exceed **Impressions** when the **daily budget cap** is reached. This behavior is expected and doesn't indicate an error in the reports.
+> ℹ️ In campaigns with formats charged by **CPM** (banner, video banner, sponsored brands, and Story), the total reported **Views** may exceed **Impressions** when the **daily budget cap** is reached. This behavior is expected and doesn't indicate an error in the reports.
 >
 > The definition of **Views** in the table above still applies: they're impressions that met the viewability criteria. Under normal conditions, they represent a subset of impressions.
 >
@@ -81,6 +81,7 @@ The attribution window defines the maximum period in which a purchase can be att
 | Banner             | 14 days      | 14 days                             |
 | Video banner       | 14 days      | 14 days                             |
 | Sponsored brands   | 14 days      | 14 days                             |
+| Story              | 14 days      | 14 days                             |
 
 For example, if a user clicks a sponsored product ad today, a purchase of the advertised product made within the next seven days can be attributed to that ad. If the user only views the ad, the purchase must occur within one day (24 hours) to be attributed to the view.
 
@@ -91,7 +92,7 @@ VTEX Ads uses a **consolidated attribution** model, which considers both the cli
 - **Click attribution:** Conversion attributed to a user who clicked the ad within the attribution window.
 - **View attribution:** Conversion attributed to a user who viewed the ad without clicking within the attribution window.
 
-All formats are attributed by click and by view. For sponsored products, view attribution uses a one-day window. For banners, video banners, and sponsored brands, the view window is 14 days.
+All formats are attributed by click and by view. For sponsored products, view attribution uses a one-day window. For banners, video banners, sponsored brands, and Story ads, the view window is 14 days.
 
 > ℹ️ View attribution depends on the **view event**, a technical signal sent by the publisher to the platform confirming that the user viewed the ad. Publishers that don't send the view event don't generate view-attributed conversions.
 
@@ -123,6 +124,7 @@ A campaign can only be attributed for products explicitly associated with it.
 
 - **Sponsored products (1:1 mapping):** Each ad represents a single product. An interaction with the ad for product A can only generate direct conversion for product A.
 - **Banner, video, and sponsored brands (N:1 mapping):** A creative is associated with a list of SKUs. An interaction with the creative can be attributed to any product in that list.
+- **Story (mapping depends on the destination):** When the destination is a product, the ad represents that single product and can only generate direct conversion for it (1:1 mapping). When the destination is a link, the advertiser can associate a list of products with the ad in **Products for attribution**, and an interaction can be attributed to any product in that list (N:1 mapping). Without that list, a Story ad with a link destination doesn't generate conversions.
 
 > ℹ️ In a campaign, each individual creative reports performance independently, allowing you to compare different ad pieces in the same campaign.
 

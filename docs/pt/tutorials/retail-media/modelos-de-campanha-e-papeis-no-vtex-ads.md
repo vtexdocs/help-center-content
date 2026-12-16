@@ -10,7 +10,7 @@ locale: pt
 
 No **[VTEX Ads](/pt/docs/tracks/retail-media)**, o tipo de anúncio define o formato exibido ao usuário. Os formatos incluem **produtos patrocinados**, **banners**, **marcas patrocinadas** e **[anúncios Story](/pt/docs/tutorials/anuncios-story-no-vtex-ads)**, que usam vídeos verticais.
 
-O modelo de campanha define a relação entre as partes envolvidas: quem cria e financia a campanha, de quem é o inventário que exibe o anúncio, quem aprova os criativos, quem recebe o tráfego e quem acompanha quais métricas.
+Além do tipo de anúncio, as campanhas se diferenciam pelo modelo de campanha, que define a relação entre as partes envolvidas: quem cria e financia a campanha, de quem é o inventário que exibe o anúncio, quem aprova os criativos, quem recebe o tráfego e quem acompanha quais métricas.
 
 Este artigo apresenta os três modelos de campanha do **VTEX Ads** (campanha 1:1, campanha Network e campanha offsite), define os papéis específicos de cada modelo e reúne, em uma matriz, o que cada parte faz em cada um deles.
 

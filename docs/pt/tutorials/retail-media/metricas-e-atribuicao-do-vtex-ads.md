@@ -31,7 +31,7 @@ As métricas a seguir descrevem o volume, a eficiência e o resultado direto das
 | **Receita com anúncios**           | Valor total recebido pelo publisher com a veiculação de anúncios no período. Rótulo exibido para o público de publishers. Refere-se ao mesmo valor que o **Custo** visto pelo anunciante. | -                            |
 | **CPM** (Custo por mil impressões) | Custo médio por 1.000 impressões.                                                                                                                                                         | (Custo / Impressões) × 1.000 |
 
-> ℹ️ Em campanhas de formatos cobrados por **CPM** (banner, banner em vídeo e marcas patrocinadas), o total reportado de **Visualizações** pode superar o de **Impressões** ao atingir o **teto diário de orçamento**. Esse comportamento é esperado e não indica erro nos relatórios.
+> ℹ️ Em campanhas de formatos cobrados por **CPM** (banner, banner em vídeo, marcas patrocinadas e Story), o total reportado de **Visualizações** pode superar o de **Impressões** ao atingir o **teto diário de orçamento**. Esse comportamento é esperado e não indica erro nos relatórios.
 >
 > A definição de **Visualizações** na tabela acima continua válida: são impressões que atenderam aos critérios de *viewability*. Em condições normais, representam um subconjunto das impressões.
 >
@@ -87,6 +87,7 @@ A janela de atribuição define o período máximo em que uma compra pode ser at
 | Banner                                     | 14 dias          | 14 dias                |
 | Banner em vídeo                            | 14 dias          | 14 dias                |
 | Marcas patrocinadas (Sponsored Brands)     | 14 dias          | 14 dias                |
+| Story                                      | 14 dias          | 14 dias                |
 
 
 Por exemplo, se um usuário clicar em um anúncio de produto patrocinado hoje, uma compra do produto anunciado realizada nos próximos sete dias pode ser creditada a esse anúncio. Se o usuário apenas visualizar o anúncio, a compra precisa ocorrer em até um dia (24 horas) para ser creditada à visualização.
@@ -98,7 +99,7 @@ O VTEX Ads usa um modelo de **atribuição consolidada**, que considera tanto o 
 - **Atribuição por clique:** conversão atribuída a um usuário que clicou no anúncio dentro da janela de atribuição.
 - **Atribuição por visualização:** conversão atribuída a um usuário que visualizou o anúncio sem clicar, dentro da janela de atribuição.
 
-Todos os formatos são atribuídos por clique e por visualização. Para produtos patrocinados, a atribuição por visualização usa janela de um dia. Para banner, banner em vídeo e marcas patrocinadas, a janela de visualização é de 14 dias.
+Todos os formatos são atribuídos por clique e por visualização. Para produtos patrocinados, a atribuição por visualização usa janela de um dia. Para banner, banner em vídeo, marcas patrocinadas e Story, a janela de visualização é de 14 dias.
 
 > ℹ️ A atribuição por visualização depende do **evento de *view***, um sinal técnico enviado pelo publisher à plataforma que registra que o usuário visualizou o anúncio. Publishers que não enviam o evento de* view* não geram conversões atribuídas por visualização.
 
@@ -132,6 +133,7 @@ Uma campanha só pode ser creditada por produtos explicitamente associados a ela
 
 - **Produtos patrocinados (mapeamento 1:1):** cada anúncio representa um único produto. Uma interação com o anúncio do produto A só pode gerar conversão direta para o produto A.
 - **Banner, vídeo e marcas patrocinadas (mapeamento N:1):** um criativo está associado a uma lista de SKUs. Uma interação com o criativo pode atribuir a qualquer produto dessa lista.
+- **Story (mapeamento conforme o destino):** quando o destino é um produto, o anúncio representa esse único produto e só pode gerar conversão direta para ele (mapeamento 1:1). Quando o destino é um link, o anunciante pode associar uma lista de produtos ao anúncio em **Produtos para atribuição**, e uma interação pode atribuir a qualquer produto dessa lista (mapeamento N:1). Sem essa lista, o anúncio com link não gera conversões.
 
 > ℹ️ Dentro de uma campanha, cada criativo individual reporta o desempenho de forma independente, permitindo comparar diferentes peças de anúncio na mesma campanha.
 

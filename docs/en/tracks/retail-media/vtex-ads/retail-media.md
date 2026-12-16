@@ -3,7 +3,7 @@ title: 'Retail Media'
 id: 36ZHI8z0VQjcu5yHeGEvv3
 status: PUBLISHED
 createdAt: 2025-05-29T14:17:24.579Z
-updatedAt: 2026-11-18T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 publishedAt: 2025-07-04T15:53:33.192Z
 firstPublishedAt: 2025-05-29T14:23:22.627Z
 contentType: trackArticle
@@ -56,6 +56,12 @@ Banners or displays are used to promote specific products and offers, typically 
 This format allows brands to position their ads clearly, combining banner elements and sponsored products into a single digital advertising experience.
 
 ![sponsored-brands](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tracks/retail-media/vtex-ads/retail-media_3.png)
+
+### Story
+
+Story ads are short vertical videos displayed in a carousel on the publisher's store. Each video can take the consumer to a product in the store or to an advertiser's link.
+
+![Storefront carousel with three vertical cards, a tablet video highlighted in the center, and arrows on the sides to navigate between ads.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
 
 ### In-store display
 

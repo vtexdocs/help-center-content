@@ -30,7 +30,7 @@ Las siguientes métricas describen el volumen, la eficiencia y el resultado dire
 | **Ingresos de anuncios**                        | Valor total recibido por el publicador de la publicación de anuncios en ese periodo. Etiqueta que se muestra a los publicadores. Se refiere al mismo valor de la etiqueta **Costo** vista por los anunciantes. | -                                               |
 | **CPM** (Costo por mil)      | Costo promedio por 1000 impresiones.                                                                                                                                                                                                           | (Costo / Impresiones) × 1000 |
 
-> ℹ️ En campañas de formatos cobrados por **CPM** (banner, banner en video y marcas patrocinadas), el total informado de **Vistas** puede superar al de **Impresiones** al alcanzar el **límite diario de presupuesto**. Este comportamiento es esperado y no indica un error en los informes.
+> ℹ️ En campañas de formatos cobrados por **CPM** (banner, banner en video, marcas patrocinadas y Story), el total informado de **Vistas** puede superar al de **Impresiones** al alcanzar el **límite diario de presupuesto**. Este comportamiento es esperado y no indica un error en los informes.
 >
 > La definición de **Vistas** en la tabla anterior sigue siendo válida: son impresiones que cumplieron los criterios de visibilidad. En condiciones normales, representan un subconjunto de las impresiones.
 >
@@ -81,6 +81,7 @@ La ventana de atribución define el periodo máximo en el que una compra puede a
 | Banner                 | 14 días         | 14 días                             |
 | Banner en video        | 14 días         | 14 días                             |
 | Marcas patrocinadas    | 14 días         | 14 días                             |
+| Story                  | 14 días         | 14 días                             |
 
 Por ejemplo, si un usuario hace clic hoy en un anuncio de producto patrocinado, una compra del producto anunciado realizada en los siete días siguientes puede atribuirse a ese anuncio. Si el usuario solo ve el anuncio, la compra debe ocurrir en un plazo de un día (24 horas) para atribuirse a la vista.
 
@@ -91,7 +92,7 @@ VTEX Ads usa un modelo de **atribución consolidada**, que considera tanto el cl
 - **Atribución por clic:** conversión atribuida a un usuario que hizo clic en el anuncio dentro de la ventana de atribución.
 - **Atribución por vista:** conversión atribuida a un usuario que vio el anuncio sin hacer clic dentro de la ventana de atribución.
 
-Todos los formatos se atribuyen por clic y por vista. Para productos patrocinados, la atribución por vista usa una ventana de un día. Para banners, banners en video y marcas patrocinadas, la ventana de vista es de 14 días.
+Todos los formatos se atribuyen por clic y por vista. Para productos patrocinados, la atribución por vista usa una ventana de un día. Para banners, banners en video, marcas patrocinadas y anuncios Story, la ventana de vista es de 14 días.
 
 > ℹ️ La atribución por vista depende del **evento de view**, una señal técnica enviada por el publicador a la plataforma que registra que el usuario vio el anuncio. Los publicadores que no envían el evento de view no generan conversiones atribuidas por vista.
 
@@ -123,6 +124,7 @@ Una campaña solo puede acreditarse por productos explícitamente asociados a el
 
 - **Productos patrocinados (mapeo 1:1):** cada anuncio representa un único producto. Una interacción con el anuncio del producto A solo puede generar conversión directa para el producto A.
 - **Banner, video y marcas patrocinadas (mapeo N:1):** cada creatividad se asocia a una lista de SKUs. Una interacción con la creatividad puede atribuirse a cualquiera de los productos de esa lista.
+- **Story (mapeo según el destino):** cuando el destino es un producto, el anuncio representa ese único producto y solo puede generar conversión directa para él (mapeo 1:1). Cuando el destino es un link, el anunciante puede asociar una lista de productos al anuncio en **Productos para atribución**, y una interacción puede atribuirse a cualquiera de los productos de esa lista (mapeo N:1). Sin esa lista, el anuncio con link no genera conversiones.
 
 > ℹ️ Dentro de una campaña, el desempeño de cada creatividad se informa por separado, lo que permite comparar los distintos anuncios de una misma campaña.
 

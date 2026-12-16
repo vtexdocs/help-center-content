@@ -3,7 +3,7 @@ title: 'Retail Media'
 id: 36ZHI8z0VQjcu5yHeGEvv3
 status: PUBLISHED
 createdAt: 2025-05-29T14:17:24.579Z
-updatedAt: 2026-11-18T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 publishedAt: 2025-07-04T15:53:33.192Z
 firstPublishedAt: 2025-05-29T14:23:22.627Z
 contentType: trackArticle
@@ -56,6 +56,12 @@ Los banners y los displays se utilizan para promover productos y promociones esp
 Este formato permite que las marcas coloquen sus anuncios de manera destacada, combinando elementos de banners y productos patrocinados en una única experiencia de publicidad digital.
 
 ![sponsored-brands](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tracks/retail-media/vtex-ads/retail-media_3.png)
+
+### Story
+
+Los anuncios Story son videos verticales cortos que se muestran en un carrusel en la tienda del publicador. Cada video puede llevar al consumidor a un producto de la tienda o a un link del anunciante.
+
+![Carrusel en la tienda con tres tarjetas verticales, el video de una tablet destacado en el centro y flechas a los lados para navegar entre los anuncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
 
 ### Pantalla en tienda
 

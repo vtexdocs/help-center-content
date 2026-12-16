@@ -24,11 +24,11 @@ Ao selecionar o **Story** em destaque, o cliente abre o vídeo em um player. Em 
 
 ## O que precisa ser feito?
 
-O formato **Story** vem desativado por padrão. Em uma rede de anúncios, basta solicitar a ativação uma única vez para toda a rede.
+O formato **Story** vem desativado por padrão.
 
 Se você é publisher, siga estes passos:
 
-1. Para solicitar a ativação do formato na sua loja ou rede de anúncios, abra um chamado no **Suporte VTEX**.
+1. [Abra um chamado no **Suporte VTEX**](/pt/docs/tutorials/abrir-chamados-para-o-suporte-vtex) para solicitar a ativação do formato. Em uma rede de anúncios, basta uma única solicitação para toda a rede.
 2. Após a ativação, em **Configurações** > **Tipos de anúncio** no **VTEX Ads**, selecione **Story**.
 3. Em **Configurações** > **Anunciantes**, adicione **Story** aos tipos de anúncio de cada anunciante autorizado.
 4. Com a equipe de desenvolvimento, integre o carrossel à vitrine da loja.
@@ -44,4 +44,4 @@ Para integrar o carrossel à loja, consulte a documentação de cada opção:
 - [Pacote **VTEX Ads Stories**](https://developers.vtex.com/docs/guides/vtex-ads-stories-package-quickstart)
 - [Integração pela API do **VTEX Ads**](https://developers.vtex.com/docs/guides/integrating-story-ads)
 - [Plugin para **FastStore**](https://developers.vtex.com/docs/guides/faststore/storefront-features-implementing-vtex-ads-stories-in-faststore)
-- [Aplicativo do **VTEX Ads** para **VTEX IO**](https://developers.vtex.com/docs/apps/vtex.vtex-ads@0.2.4)
+- [Aplicativo do **VTEX Ads** para **VTEX IO**](https://developers.vtex.com/docs/apps/vtex.vtex-ads)
