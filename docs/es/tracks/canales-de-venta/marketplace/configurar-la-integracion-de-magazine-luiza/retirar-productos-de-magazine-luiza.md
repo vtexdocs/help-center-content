@@ -1,7 +1,7 @@
 ---
 title: 'Cómo retirar productos de Magazine Luiza'
 id: Ks8Lw3qRtZ2vB9nXe4mYpA
-status: DRAFT
+status: PUBLISHED
 createdAt: 2026-12-16T15:12:00.000Z
 updatedAt: 2026-12-16T15:12:00.000Z
 contentType: trackArticle
