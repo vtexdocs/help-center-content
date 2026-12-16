@@ -60,7 +60,7 @@ A tabela a seguir apresenta a descrição e o exemplo de preenchimento dos campo
 | ID SKU* | Código numérico único que identifica o SKU. | 310119261 |
 | Nome SKU | Nome do SKU, ou seja, que identifica a variação do produto. | M |
 | Código de referência SKU | Código de referência único do SKU, utilizado apenas internamente pela loja. Utilize uma combinação única de letras e/ou números. | camisaVerao26 |
-| ID Imagem | Código numérico que identifica a imagem do SKU. Para a importação de uma nova imagem, deixe o campo em branco, e para uma atualização de imagem existente mantenha o valor. | 167002 |
+| ID Imagem | Código numérico que identifica a imagem do SKU. Para a importação de uma nova imagem, deixe o campo em branco, e para uma atualização de imagem existente, mantenha o valor. | 167002 |
 | Nome Imagem | Nome da imagem, utilizado apenas internamente na loja. Este campo não permite o uso de caracteres especiais, acentos ou espaços em branco. | lateral_camiseta_azul |
 | Posição Imagem | Número da posição de exibição da imagem no site, onde `0` corresponde à primeira posição, `1` à segunda posição, e assim por diante. | 0 |
 | Label Imagem | Nome que identifica a "etiqueta" da imagem, utilizado internamente pelo lojista para referenciar valores comuns às imagens. | Vista lateral |
