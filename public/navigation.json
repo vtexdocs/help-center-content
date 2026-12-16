@@ -13778,9 +13778,24 @@
                     },
                     {
                       "name": {
-                        "en": "8. Adding the Magazine Luiza integration",
-                        "es": "8. Registro de la integración de Magazine Luiza",
-                        "pt": "8. Cadastro da integração da Magazine Luiza"
+                        "en": "8. Removing products from Magazine Luiza",
+                        "es": "8. Cómo retirar productos de Magazine Luiza",
+                        "pt": "8. Como retirar produtos do Magazine Luiza"
+                      },
+                      "slug": {
+                        "en": "removing-products-from-magazine-luiza",
+                        "es": "retirar-productos-de-magazine-luiza",
+                        "pt": "como-retirar-produtos-do-magazine-luiza"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "9. Adding the Magazine Luiza integration",
+                        "es": "9. Registro de la integración de Magazine Luiza",
+                        "pt": "9. Cadastro da integração da Magazine Luiza"
                       },
                       "slug": {
                         "en": "adding-the-magazine-luiza-integration",
