@@ -50,8 +50,10 @@ Com os arquivos prontos, siga estas etapas:
 2. Em **Mídia do Story e destino**, envie o vídeo e a capa.
 3. Escolha o destino do anúncio:
    - **Produto:** selecione o produto que deseja anunciar. O cliente pode acessar a página do produto ou adicioná-lo ao carrinho pelo player, se a loja oferecer essa opção e o SKU estiver disponível.
-   - **Link do anunciante:** informe o link de destino e defina o texto da chamada para ação. Esse texto aparece no botão do card e do player. Sem o texto, o botão não aparece.
+   - **Link de destino:** informe o link e defina o texto da chamada para ação. Esse texto aparece no botão do card e do player. Sem o texto, o botão não aparece. Em **Produtos para atribuição**, clique em `Adicionar` e selecione os produtos cujas vendas o **VTEX Ads** deve atribuir ao anúncio. Essa lista é opcional, mas, sem ela, o anúncio com link não gera conversões.
 4. Envie a campanha para [aprovação do publisher](/pt/docs/tutorials/aprovacao-de-campanhas-e-criativos-no-vtex-ads).
+
+> ⚠️ Confira o vídeo, a capa, o destino e os produtos para atribuição antes de enviar a campanha. Depois do envio, não é possível alterar esses itens.
 
 No exemplo a seguir, o botão `Shop now` abre o link definido pelo anunciante.
 
