@@ -1,7 +1,7 @@
 ---
 title: 'VTEX Ads metrics and attribution'
 createdAt: '2026-05-04T10:00:00.000Z'
-updatedAt: '2026-12-10T00:00:00.000Z'
+updatedAt: '2026-12-17T00:00:00.000Z'
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-metrics-and-attribution
@@ -35,6 +35,18 @@ The following metrics describe the volume, efficiency, and direct results of cam
 > The definition of **Views** in the table above still applies: they're impressions that met the viewability criteria. Under normal conditions, they represent a subset of impressions.
 >
 > Under CPM billing, the **Impressions** count is validated against the budget and stops once the daily cap is reached since it directly impacts campaign spend. The **Views** count doesn't go through the same validation and may continue to be recorded even after impressions stop being recorded. The closer the campaign gets to the cap, the greater the difference between the metrics tends to be. This behavior doesn't apply to **sponsored products**, which use a different billing model.
+
+### Story ad metrics and billing
+
+For **Story ads**, **VTEX Ads** charges only for **impressions** based on **CPM** (cost per mille). The platform records **views** and **clicks** but doesn't charge for them.
+
+The following rules define how the platform counts each metric for this format:
+
+- **Impressions:** Each carousel card generates an impression when at least 30% of the card is on screen. Loading the carousel doesn't generate impressions for every card. Within the same session, **VTEX Ads** counts only one impression per ad in a five-minute window.
+- **Views:** The video must play on the card or in the player for two continuous seconds. At least 50% of the video must be on screen and the page must be in the foreground throughout that time. A static cover or a paused video doesn't count as a view.
+- **Clicks:** Only the first interaction with **Story** content counts as a click. This includes selecting the card, product, call-to-action button, video, play button, or sound button. The controls for moving to the previous or next **Story** and for expanding or closing the player don't count as clicks. The metric doesn't break down clicks by interaction type.
+
+The store's existing conversion tracking integration continues to send **conversions** to **VTEX Ads**.
 
 ### Conversions and revenue
 

@@ -1,7 +1,7 @@
 ---
 title: 'Aprovação de campanhas e criativos no VTEX Ads'
 createdAt: 2026-08-13T00:00:00.000Z
-updatedAt: 2026-08-13T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-campaign-and-creative-approval
@@ -16,7 +16,7 @@ Este artigo descreve o fluxo em que um anunciante envia campanhas para a revisã
 
 ## Formatos cobertos
 
-A aprovação se aplica às campanhas de banner e de marcas patrocinadas (Sponsored Brands).
+As campanhas e os criativos de **banner**, **marcas patrocinadas** (Sponsored Brands) e **Story** seguem o mesmo fluxo de aprovação. O anúncio só pode ser veiculado depois que o publisher aprovar a campanha ou o criativo individual.
 
 ## Como funciona o fluxo
 
@@ -24,8 +24,6 @@ O fluxo tem duas etapas, cada uma conduzida por um papel diferente:
 
 1. O anunciante cria a campanha ou adiciona um novo criativo e confirma o envio para aprovação do publisher.
 2. O publisher acessa o dashboard de Retail Media, revisa o conteúdo enviado e aprova ou rejeita. Veja o passo a passo em [Como revisar e aprovar campanhas e criativos no VTEX Ads](/pt/docs/tutorials/como-revisar-e-aprovar-campanhas-e-criativos-no-vtex-ads).
-
-Nenhum criativo é veiculado no inventário do publisher antes de ser aprovado.
 
 ## Níveis de aprovação
 

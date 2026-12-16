@@ -1,7 +1,7 @@
 ---
 title: 'How to review and approve campaigns and creatives in VTEX Ads'
 createdAt: 2026-08-13T00:00:00.000Z
-updatedAt: 2026-08-13T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-review-and-approve-campaigns-and-creatives
@@ -20,6 +20,8 @@ To review campaigns, you need access to your store's Retail Media dashboard as a
 2. Open the **Campaign review** tab.
 3. Find a campaign with creatives pending review.
 4. Click the campaign to open the review screen.
+
+For **Story ads**, review the video, cover image, and destination (a product or a link provided by the advertiser). Follow the same steps to approve or reject a **Story ad** as you would for any other creative.
 
 ## Campaign and creative review
 

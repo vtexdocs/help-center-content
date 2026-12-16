@@ -1,7 +1,7 @@
 ---
 title: 'Métricas y atribución de VTEX Ads'
 createdAt: '2026-05-04T10:00:00.000Z'
-updatedAt: '2026-12-10T00:00:00.000Z'
+updatedAt: '2026-12-17T00:00:00.000Z'
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-metrics-and-attribution
@@ -35,6 +35,18 @@ Las siguientes métricas describen el volumen, la eficiencia y el resultado dire
 > La definición de **Vistas** en la tabla anterior sigue siendo válida: son impresiones que cumplieron los criterios de visibilidad. En condiciones normales, representan un subconjunto de las impresiones.
 >
 > Bajo cobro por CPM, el recuento de **Impresiones** se valida en relación con el presupuesto, ya que impacta directamente el gasto de la campaña, y se detiene al alcanzar el límite diario. El recuento de **Vistas** no pasa por la misma validación y puede seguir registrándose incluso después de esa interrupción. Cuanto más cerca esté la campaña del límite, mayor tiende a ser la diferencia entre las métricas. Este comportamiento no aplica a **productos patrocinados**, que usan otro modelo de cobro.
+
+### Métricas y cobro de anuncios Story
+
+En los **anuncios Story**, **VTEX Ads** cobra solo por las **impresiones** según el **CPM** (costo por mil). La plataforma registra las **vistas** y los **clics**, pero no cobra por ellos.
+
+Las siguientes reglas definen cómo la plataforma contabiliza cada métrica en este formato:
+
+- **Impresiones:** cada tarjeta del carrusel genera una impresión cuando al menos el 30% de su superficie está visible en pantalla. Cargar el carrusel no genera impresiones para todas las tarjetas. En una misma sesión, **VTEX Ads** contabiliza una sola impresión por anuncio en un intervalo de cinco minutos.
+- **Vistas:** el video debe reproducirse en la tarjeta o en el reproductor durante dos segundos continuos. Durante todo ese tiempo, al menos el 50% del video debe estar visible en pantalla y la página debe permanecer en primer plano. Una portada estática o un video en pausa no cuentan como vista.
+- **Clics:** solo la primera interacción con el contenido del **Story** cuenta como clic. Esto incluye seleccionar la tarjeta, el producto, el botón de llamada a la acción, el video, el botón de reproducción o el de sonido. Los controles para volver al **Story** anterior, avanzar al siguiente, ampliar o cerrar el reproductor no cuentan como clics. La métrica no distingue los tipos de interacción.
+
+La integración de seguimiento de conversiones que ya utiliza la tienda sigue enviando las **conversiones** a **VTEX Ads**.
 
 ### Conversiones e ingresos
 
