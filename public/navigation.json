@@ -161,6 +161,37 @@
             },
             {
               "name": {
+                "en": "Dezembro",
+                "es": "Dezembro",
+                "pt": "Dezembro"
+              },
+              "slug": {
+                "en": "dezembro",
+                "es": "dezembro",
+                "pt": "2026-dezembro"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "VTEX Ads: novo formato de anúncio Story",
+                    "es": "VTEX Ads: novo formato de anúncio Story",
+                    "pt": "VTEX Ads: novo formato de anúncio Story"
+                  },
+                  "slug": {
+                    "en": "",
+                    "es": "",
+                    "pt": "2026-12-17-anuncios-story-no-vtex-ads"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
                 "en": "November",
                 "es": "Noviembre",
                 "pt": "Novembro"
@@ -32731,6 +32762,21 @@
           "origin": "",
           "type": "category",
           "children": [
+            {
+              "name": {
+                "en": "Anúncios Story no VTEX Ads",
+                "es": "Anúncios Story no VTEX Ads",
+                "pt": "Anúncios Story no VTEX Ads"
+              },
+              "slug": {
+                "en": "",
+                "es": "",
+                "pt": "anuncios-story-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
             {
               "name": {
                 "en": "Approving campaigns and creatives in VTEX Ads",
