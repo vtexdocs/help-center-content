@@ -59,7 +59,7 @@ This format allows brands to position their ads clearly, combining banner elemen
 
 ### Story
 
-Story ads are short vertical videos displayed in a carousel on the publisher's store. Each video can take the consumer to a product in the store or to an advertiser's link.
+Story ads are short vertical videos displayed in a carousel on the publisher's store. Each video can take the consumer to a product in the store or to an advertiser's link. To enable the format and create campaigns, see [Story ads in **VTEX Ads**](/en/docs/tutorials/vtex-ads-story-ads).
 
 ![Storefront carousel with three vertical cards, a tablet video highlighted in the center, and arrows on the sides to navigate between ads.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
 

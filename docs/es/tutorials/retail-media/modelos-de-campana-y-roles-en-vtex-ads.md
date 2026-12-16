@@ -8,7 +8,7 @@ slugEN: vtex-ads-campaign-models-and-roles
 locale: es
 ---
 
-En **[VTEX Ads](/es/docs/tracks/retail-media)**, el tipo de anuncio define el formato que se muestra al usuario. Los formatos incluyen **productos patrocinados**, **banners**, **marcas patrocinadas** y **anuncios Story**, que usan videos verticales.
+En **[VTEX Ads](/es/docs/tracks/retail-media)**, el tipo de anuncio define el formato que se muestra al usuario. Los formatos incluyen **productos patrocinados**, **banners**, **marcas patrocinadas** y **[anuncios Story](/es/docs/tutorials/anuncios-story-en-vtex-ads)**, que usan videos verticales.
 
 Además del tipo de anuncio, las campañas se diferencian por el modelo de campaña, que define la relación entre las partes involucradas: quién crea y financia la campaña, de quién es el inventario que muestra el anuncio, quién aprueba las creatividades, quién recibe el tráfico y quién sigue qué métricas.
 

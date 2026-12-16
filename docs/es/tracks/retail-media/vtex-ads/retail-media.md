@@ -59,7 +59,7 @@ Este formato permite que las marcas coloquen sus anuncios de manera destacada, c
 
 ### Story
 
-Los anuncios Story son videos verticales cortos que se muestran en un carrusel en la tienda del publicador. Cada video puede llevar al consumidor a un producto de la tienda o a un link del anunciante.
+Los anuncios Story son videos verticales cortos que se muestran en un carrusel en la tienda del publicador. Cada video puede llevar al consumidor a un producto de la tienda o a un link del anunciante. Para activar el formato y crear campañas, consulta [Anuncios Story en **VTEX Ads**](/es/docs/tutorials/anuncios-story-en-vtex-ads).
 
 ![Carrusel en la tienda con tres tarjetas verticales, el video de una tablet destacado en el centro y flechas a los lados para navegar entre los anuncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
 

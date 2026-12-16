@@ -21,7 +21,7 @@ Para revisar campañas necesitas tener acceso al dashboard Retail Media de tu ti
 3. Busca una campaña con creatividades pendientes de revisión.
 4. Haz clic en la campaña para abrir la pantalla de revisión.
 
-En el caso de los **anuncios Story**, revisa el video, la portada y el destino (un producto o un enlace del anunciante). Para aprobar o rechazar el anuncio, sigue los mismos pasos que para las demás creatividades.
+En el caso de los **[anuncios Story](/es/docs/tutorials/anuncios-story-en-vtex-ads)**, revisa el video, la portada y el destino (un producto o un link del anunciante). Para aprobar o rechazar el anuncio, sigue los mismos pasos que para las demás creatividades.
 
 ## Revisión a nivel de campaña o creatividad
 
