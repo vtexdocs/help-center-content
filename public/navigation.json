@@ -29167,9 +29167,9 @@
                         "pt": "Configurar pagamento com LyraNetwork"
                       },
                       "slug": {
-                        "en": "setting-up-payments-with-lyra",
-                        "es": "configurar-pago-con-lyra",
-                        "pt": "configurar-pagamento-com-lyra"
+                        "en": "setting-up-payments-with-lyranetwork",
+                        "es": "configurar-pago-con-lyranetwork",
+                        "pt": "configurar-pagamento-com-lyranetwork"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -29891,21 +29891,6 @@
                         "en": "setting-up-payments-with-plexo",
                         "es": "configurar-pago-con-plexo",
                         "pt": "configurar-pagamento-com-plexo"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with PoleCMS",
-                        "es": "Configurar pago con PoleCMS",
-                        "pt": "Configurar pagamento com PoleCMS"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-polecms",
-                        "es": "configurar-pago-con-polecms",
-                        "pt": "configurar-pagamento-com-polecms"
                       },
                       "origin": "",
                       "type": "markdown",
