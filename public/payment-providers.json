@@ -33,7 +33,7 @@
     },
     {
       "name": "Addi",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-addi--7FhMbT3hN2i5je74lqx6QI",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-addi--7FhMbT3hN2i5je74lqx6QI",
@@ -43,9 +43,9 @@
     },
     {
       "name": "Aditum",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
-        "pt": "https://help.vtex.com/pt/tutorial/setting-up-payments-with-aditum--24042qRWfIL6EVTb0tflvt",
+        "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-aditum--24042qRWfIL6EVTb0tflvt",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-aditum--24042qRWfIL6EVTb0tflvt",
         "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-aditum--24042qRWfIL6EVTb0tflvt"
       },
@@ -171,11 +171,11 @@
     },
     {
       "name": "Appmax",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
-        "pt": "https://help.vtex.com/pt/tutorial/configur-pagamento-com-appmax--6IIo8dyXKtdmXykBOhYmi0",
+        "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-appmax--6IIo8dyXKtdmXykBOhYmi0",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-appmax--6IIo8dyXKtdmXykBOhYmi0",
-        "es": "https://help.vtex.com/es/tutorial/configur-pago-con-appmax--6IIo8dyXKtdmXykBOhYmi0"
+        "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-appmax--6IIo8dyXKtdmXykBOhYmi0"
       },
       "countries": ["BR"]
     },
@@ -321,7 +321,7 @@
     },
     {
       "name": "BraspagV2",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-braspagv2",
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-braspagv2",
@@ -371,7 +371,7 @@
     },
     {
       "name": "CieloEcommerce",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-cieloecommerce--6zuELBqEo0QzApbU4l7L4",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-cieloecommerce--6zuELBqEo0QzApbU4l7L4",
@@ -411,7 +411,7 @@
     },
     {
       "name": "Credibanco",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-credibanco",
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-credibanco",
@@ -471,7 +471,7 @@
     },
     {
       "name": "Culqi",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-culqi--6LUOpYBpg48XSL8X0Le6e3",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-culqi--6LUOpYBpg48XSL8X0Le6e3",
@@ -616,7 +616,7 @@
     },
     {
       "name": "easypay",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-easypay--3xJQqjMIn0ARDI1HcwK88J",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-easypay--3xJQqjMIn0ARDI1HcwK88J",
@@ -886,7 +886,7 @@
     },
     {
       "name": "Izipay",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-izipay--7bGGw6A9xidRfaOhOU1Ibd",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-izipay--7bGGw6A9xidRfaOhOU1Ibd",
@@ -926,7 +926,7 @@
     },
     {
       "name": "K8Bank",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-k8bank--1ewZll1fwjClvp5Wl1uES1",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-k8bank--1ewZll1fwjClvp5Wl1uES1",
@@ -956,7 +956,7 @@
     },
     {
       "name": "Koin-Payments",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-koin-payments--5nTQFgTLGkPcJrqi7PKlO1",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-koin-payments--5nTQFgTLGkPcJrqi7PKlO1",
@@ -966,7 +966,7 @@
     },
     {
       "name": "Koin-PaymentsV2",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-koin-paymentsv2",
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-koin-paymentsv2",
@@ -1016,7 +1016,7 @@
     },
     {
       "name": "LINE",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-line--5nJXFjefgZyTh2HiPGzQoj",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-line--5nJXFjefgZyTh2HiPGzQoj",
@@ -1046,7 +1046,7 @@
     },
     {
       "name": "MarketPay",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-marketpay--14LQqoSo6WKbsnT5Q8TzEi",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-marketpay--14LQqoSo6WKbsnT5Q8TzEi",
@@ -1096,7 +1096,7 @@
     },
     {
       "name": "Mobbex",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-mobbex--2pgHFFeRRe7LRJOTCWigmh",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-mobbex--2pgHFFeRRe7LRJOTCWigmh",
@@ -1156,7 +1156,7 @@
     },
     {
       "name": "Netopia Marketplace",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-netopia-marketplace--7GFXyr1JjK6YRdBknHK4jV",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-netopia-marketplace--7GFXyr1JjK6YRdBknHK4jV",
@@ -1196,7 +1196,7 @@
     },
     {
       "name": "Nuvei",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-nuvei--67DjdrpIaZZmhXv9Iwa6Ev",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-nuvei--67DjdrpIaZZmhXv9Iwa6Ev",
@@ -1276,7 +1276,7 @@
     },
     {
       "name": "PagBankV3",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-o-pagseguro-v3--5Noi1mUbBQ6CyqdeDQtWfw",
         "en": "https://help.vtex.com/en/tutorial/setting-up-pagseguro-v3--5Noi1mUbBQ6CyqdeDQtWfw",
@@ -1316,7 +1316,7 @@
     },
     {
       "name": "PagoPlux",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/docs/tutorials/configurar-pagamento-com-pagoplux",
         "en": "https://help.vtex.com/docs/tutorials/setting-up-payments-with-pagoplux",
@@ -1346,7 +1346,7 @@
     },
     {
       "name": "Pay-me",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-pay-me--17wyyNSVSQ9RYnuoCUWZIl",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-pay-me--17wyyNSVSQ9RYnuoCUWZIl",
@@ -1356,7 +1356,7 @@
     },
     {
       "name": "Pay2b",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-pay2b--4MCIWE1bGYjrdHRy7WVcY4",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-pay2b--4MCIWE1bGYjrdHRy7WVcY4",
@@ -1396,7 +1396,7 @@
     },
     {
       "name": "PayMee",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-o-gateway-paymee--3fsilRdrBS6GOAy622soWy",
         "en": "https://help.vtex.com/en/tutorial/setting-up-the-paymee-gateway--3fsilRdrBS6GOAy622soWy",
@@ -1443,7 +1443,7 @@
     },
     {
       "name": "PayUv2",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-payuv2--7twMgKUZZtJGmR72wS1k3n",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-payuv2--7twMgKUZZtJGmR72wS1k3n",
@@ -1483,7 +1483,7 @@
     },
     {
       "name": "PicPay",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-picpay--5jd6wgPCaWm8IcguyCyaY2",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-picpay--5jd6wgPCaWm8IcguyCyaY2",
@@ -1523,7 +1523,7 @@
     },
     {
       "name": "Powerpay",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-powerpay--4v3ohBfSTxIyi06aqvlrPp",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-powerpay--4v3ohBfSTxIyi06aqvlrPp",
@@ -1543,7 +1543,7 @@
     },
     {
       "name": "Qhantuy",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-qhantuy--4KO2beK0scqVy4lrrs3Myq",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-qhantuy--4KO2beK0scqVy4lrrs3Myq",
@@ -1780,7 +1780,7 @@
     },
     {
       "name": "Tilopay",
-      "payoutSplit": false,
+      "payoutSplit": true,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-tilopay--2ZJUBq9WTNvrErhNveaRIs",
         "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-tilopay--2ZJUBq9WTNvrErhNveaRIs",
@@ -1830,7 +1830,7 @@
     },
     {
       "name": "Vindi",
-      "payoutSplit": true,
+      "payoutSplit": false,
       "docs": {
         "pt": "https://help.vtex.com/pt/tutorial/configurar-o-gateway-vindi--61EXzfrBZYIgGU26EGcaMo",
         "en": "https://help.vtex.com/en/tutorial/setting-up-vindi-gateway--61EXzfrBZYIgGU26EGcaMo",

@@ -23,7 +23,8 @@ Para configurar PicPay, siga los pasos a continuación:
 2. En la pantalla de proveedores, haga clic en el botón `Nuevo proveedor`.
 3. Escriba el nombre **PicPay** en la barra de búsqueda y haga clic en el nombre del proveedor.
 4. Rellene los campos **Clave de aplicación** y **Token de aplicación** con la información de su cuenta **PicPay**.
-5. Haga clic en `Guardar`.
+5. Si desea utilizar [split de pagos](/es/docs/tutorials/split-de-pagos) en su tienda, seleccione la opción **Activar split de cobros y enviar destinatarios de pago** e indique el **Responsable de cargos de procesamiento de pagos** y el **Responsable de contracargos** (marketplace, sellers o marketplace y sellers).
+6. Haga clic en `Guardar`.
 
 ## Configurar la condición de pago
 

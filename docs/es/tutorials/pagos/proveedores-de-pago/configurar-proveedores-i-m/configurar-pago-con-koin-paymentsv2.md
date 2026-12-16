@@ -25,7 +25,8 @@ Para configurar Koin-PaymentsV2, siga los pasos a continuación:
 4. En **Autorización del proveedor**, rellene los campos de registro **Clave de aplicación** y **Token de aplicación** con los datos proporcionados por su cuenta Koin-PaymentsV2.
 5. Si desea modificar el nombre de identificación que se mostrará para el proveedor Koin-PaymentsV2 en la pantalla VTEX Admin, ingrese la información en el campo **Nombre** en **Información general**.
 6. En **Control de pago**, seleccione si desea activar el proveedor en un entorno de prueba haciendo clic en **Activar modo de prueba**.
-7. Haga clic en `Guardar`.
+7. Si desea utilizar [split de pagos](/es/docs/tutorials/split-de-pagos) en su tienda, seleccione la opción **Activar split de cobros y enviar destinatarios de pago** e indique el **Responsable de cargos de procesamiento de pagos** y el **Responsable de contracargos** (marketplace, sellers o marketplace y sellers).
+8. Haga clic en `Guardar`.
 
 Para configurar los métodos de pago a procesar por Koin-PaymentsV2, acceda al [Configurar Condiciones de Pago](https://help.vtex.com/es/docs/tutorials/condiciones-de-pago).
 
