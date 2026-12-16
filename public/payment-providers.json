@@ -1005,6 +1005,16 @@
       "countries": ["CO"]
     },
     {
+      "name": "LyraNetwork",
+      "payoutSplit": false,
+      "docs": {
+        "pt": "https://help.vtex.com/pt/tutorial/configurar-pagamento-com-lyranetwork",
+        "en": "https://help.vtex.com/en/tutorial/setting-up-payments-with-lyranetwork",
+        "es": "https://help.vtex.com/es/tutorial/configurar-pago-con-lyranetwork"
+      },
+      "countries": ["CO"]
+    },
+    {
       "name": "LINE",
       "payoutSplit": false,
       "docs": {
