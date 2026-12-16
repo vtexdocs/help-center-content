@@ -32808,6 +32808,21 @@
             },
             {
               "name": {
+                "en": "VTEX Ads ad formats",
+                "es": "Formatos de anuncio de VTEX Ads",
+                "pt": "Formatos de anúncio do VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-ad-formats",
+                "es": "formatos-de-anuncio-de-vtex-ads",
+                "pt": "formatos-de-anuncio-do-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Mapping products and brands in the VTEX Ads catalog",
                 "es": "Mapear productos y marcas en el catálogo de VTEX Ads",
                 "pt": "Mapear produtos e marcas no catálogo do VTEX Ads"
