@@ -65,7 +65,7 @@ A tabela a seguir apresenta a descrição e o exemplo de preenchimento dos campo
 | Posição Imagem | Número da posição de exibição da imagem no site, onde `0` corresponde à primeira posição, `1` à segunda posição, e assim por diante. | 0 |
 | Label Imagem | Nome que identifica a "etiqueta" da imagem, utilizado internamente pelo lojista para referenciar valores comuns às imagens. | Vista lateral |
 | Texto Imagem | Texto que será associado à imagem, usado internamente na loja. Não utilize caracteres especiais ou acentos, e não repita valores dos campos **Nome Imagem** e **Label Imagem**. | lateral camiseta verao26 |
-| Caminho Imagem | Nome que compõem parte da URL da imagem que está hospedada na plataforma VTEX. Ele aparece após a última barra `/`, incluindo a extensão do arquivo. Caso o campo não esteja preenchido, deixe-o em branco. | camiseta_azul_gola_redonda.jpg |
+| Caminho Imagem | Nome que compõe parte da URL da imagem que está hospedada na plataforma VTEX. Ele aparece após a última barra `/`, incluindo a extensão do arquivo. Caso o campo não esteja preenchido, deixe-o em branco. | camiseta_azul_gola_redonda.jpg |
 | URL de importação Imagem | Imagem a ser associada ao SKU. Para importar uma nova imagem, este campo é obrigatório e deve ser [preenchido com a URL](/pt/docs/tutorials/como-definir-a-url-de-um-produto) do arquivo hospedado. Ela deve começar com o identificador de protocolo HTTP (`http://`) e terminar com uma das seguintes extensões:<ul><li>jpg</li><li>png</li><li>gif</li><li>ico</li><li>svg</li><li>webp</li></ul>Para atualizar uma imagem existente, deixe o campo em branco. Caso o campo esteja preechido, a URL informada será ignorada. | `http://arquivos.com/ids/image/camiseta_azul_gola_redonda.jpg` |
 
 ## Saiba mais
