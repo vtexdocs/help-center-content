@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "VTEX Ads: New Story ad format",
+                    "es": "VTEX Ads: nuevo formato de anuncio Story",
+                    "pt": "VTEX Ads: novo formato de anúncio Story"
+                  },
+                  "slug": {
+                    "en": "2026-12-17-story-ads-in-vtex-ads",
+                    "es": "2026-12-17-anuncios-story-en-vtex-ads",
+                    "pt": "2026-12-17-anuncios-story-no-vtex-ads"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "VTEX Ads: New to Brand (NTB) metrics",
                     "es": "VTEX Ads: métricas de nuevos compradores de la marca (NTB)",
                     "pt": "VTEX Ads: métricas de novos compradores da marca (NCM)"
@@ -152,37 +167,6 @@
                     "en": "2026-12-01-indeva-lista-da-vez-app-deprecation",
                     "es": "2026-12-01-descontinuacion-de-la-aplicacion-indeva-lista-da-vez",
                     "pt": "2026-12-01-descontinuacao-do-aplicativo-indeva-lista-da-vez"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                }
-              ]
-            },
-            {
-              "name": {
-                "en": "Dezembro",
-                "es": "Dezembro",
-                "pt": "Dezembro"
-              },
-              "slug": {
-                "en": "dezembro",
-                "es": "dezembro",
-                "pt": "2026-dezembro"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "VTEX Ads: novo formato de anúncio Story",
-                    "es": "VTEX Ads: novo formato de anúncio Story",
-                    "pt": "VTEX Ads: novo formato de anúncio Story"
-                  },
-                  "slug": {
-                    "en": "",
-                    "es": "",
-                    "pt": "2026-12-17-anuncios-story-no-vtex-ads"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -32764,13 +32748,13 @@
           "children": [
             {
               "name": {
-                "en": "Anúncios Story no VTEX Ads",
-                "es": "Anúncios Story no VTEX Ads",
+                "en": "Story ads in VTEX Ads",
+                "es": "Anuncios Story en VTEX Ads",
                 "pt": "Anúncios Story no VTEX Ads"
               },
               "slug": {
-                "en": "",
-                "es": "",
+                "en": "vtex-ads-story-ads",
+                "es": "anuncios-story-en-vtex-ads",
                 "pt": "anuncios-story-no-vtex-ads"
               },
               "origin": "",
