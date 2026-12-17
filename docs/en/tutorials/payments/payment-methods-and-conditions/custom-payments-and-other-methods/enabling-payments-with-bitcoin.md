@@ -3,7 +3,7 @@ title: 'Enabling payments with bitcoin'
 id: 6X3MQUQYJUGmIq4iKuI2YC
 status: PUBLISHED
 createdAt: 2018-05-02T20:16:19.114Z
-updatedAt: 2023-03-26T22:09:57.344Z
+updatedAt: 2026-12-17T00:00:00.000Z
 publishedAt: 2023-03-26T22:09:57.344Z
 firstPublishedAt: 2018-05-02T21:25:46.249Z
 contentType: tutorial

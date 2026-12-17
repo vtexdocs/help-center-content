@@ -3,7 +3,7 @@ title: 'Crear promoción para pagos con PSE'
 id: 6YIp1fJ76gq667PQWjuj5T
 status: PUBLISHED
 createdAt: 2024-09-30T13:01:24.631Z
-updatedAt: 2024-09-30T15:14:12.455Z
+updatedAt: 2026-12-17T00:00:00.000Z
 publishedAt: 2024-09-30T15:14:12.455Z
 firstPublishedAt: 2024-09-30T14:20:52.605Z
 contentType: tutorial
