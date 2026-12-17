@@ -27,9 +27,9 @@ The following table compares the ad formats and uses the abbreviations **CPC** (
 
 | Ad format | Creative | Billing | Where it appears | Targeting | Approval | Attribution (click / view) | Availability |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **Sponsored products** | No creative. The ad uses the product data from the catalog. | **CPC** | Homepage, search, category, product page, and brand page | By the customer's browsing context | Doesn't require publisher approval | 7 days (default window) / 1 day | Available |
-| **Banner** | JPG or PNG image in a size accepted by the publisher, and destination URL | **CPM** | Homepage, search, category, product page, and brand page | Keywords or categories | Publisher approval | 14 days / 14 days | Available |
-| **Video** | MP4 video in a size accepted by the publisher | **CPM** | Same locations as **Banner** | Keywords or categories | Publisher approval | 14 days / 14 days | Available |
+| **Sponsored products** | No creative. The ad uses the product data from the catalog. | **CPC** | Homepage, search, category, product page, and brand page | By the customer's browsing context | Doesn't require publisher approval | 7 days / 1 day | Available |
+| **Banner** | JPG or PNG image in a size accepted by the publisher, destination URL, and linked products | **CPM** | Homepage, search, category, product page, and brand page | Keywords or categories | Publisher approval | 14 days / 14 days | Available |
+| **Video** (video banner) | MP4 video in a size accepted by the publisher and linked products | **CPM** | Same locations as **Banner** | Keywords or categories | Publisher approval | 14 days / 14 days | Available |
 | **Sponsored brands - Image** | Logo, title, description, call to action, image, products, and destination URL | **CPM** and **CPC** | Homepage, search, category, and brand page | Keywords or categories | Publisher approval | 14 days / 14 days | Available in [1:1 campaigns](/en/docs/tutorials/vtex-ads-campaign-models-and-roles) |
 | **Sponsored brands - Video** | Same elements as **Sponsored brands - Image**, with a video instead of the image | **CPM** and **CPC** | Homepage, search, category, and brand page | Keywords or categories | Publisher approval | 14 days / 14 days | Available in 1:1 campaigns |
 | **Story** | 9:16 vertical video and cover image, with fixed specifications | **CPM** | **Story** carousel in the publisher's store | No context-based targeting | Publisher approval | 14 days / 14 days | Early Access (Open Beta) in Brazil and other Latin American countries |
@@ -41,13 +41,14 @@ When reading the table, consider the following points:
 - **Approval:** In 1:1 campaigns, all ad formats except **Sponsored products** go through [publisher approval](/en/docs/tutorials/vtex-ads-campaign-and-creative-approval) before going live. **Offsite banner** campaigns are created and approved by the **VTEX Ads** team, as described in [**VTEX Ads** offsite campaigns](/en/docs/tutorials/vtex-ads-offsite-campaigns#how-the-campaign-is-created). To learn who approves creatives in each campaign model, see the [role matrix by campaign model](/en/docs/tutorials/vtex-ads-campaign-models-and-roles#role-matrix-by-campaign-model).
 - **Attribution:** The values indicate the click and view attribution windows. To understand how they work, see [Attribution window](/en/docs/tutorials/vtex-ads-metrics-and-attribution#attribution-window).
 - **Availability:** The availability of an ad format also depends on the publisher's settings. See [Ad formats available in each account](#ad-formats-available-in-each-account).
+
 ## Onsite
 
 ### Sponsored products
 
 In **Sponsored products**, the advertiser chooses the catalog products they want to advertise and doesn't upload a creative. Each ad corresponds to one SKU, and **VTEX Ads** displays only products with available inventory.
 
-The default click attribution window for **Sponsored products** is seven days.
+The click attribution window for **Sponsored products** is seven days.
 
 ### Banner
 
@@ -94,7 +95,7 @@ Onsite ads are displayed in placements, the store spaces reserved for ads, such 
 Ad formats don't have predefined placements. An ad can be displayed in any placement that accepts its format and size, as long as the campaign targeting matches the page context:
 
 - **Keywords:** The ad is eligible in search.
-- **Categories:** The ad is eligible on the homepage and on category, product, and brand pages.
+- **Categories:** The ad is eligible on the homepage and on category, product, and brand pages. **Sponsored brands** ads aren't displayed on the product page.
 - **Sponsored products:** The ads don't use keywords or categories and are selected by the customer's browsing context.
 
 When creating the campaign, the **Default delivery** option displays the ads in all compatible placements. If the publisher allows it, **Banner** campaigns can also use the **Restrict placements** option to select placements manually. This option can reduce campaign delivery.

@@ -27,9 +27,9 @@ La siguiente tabla compara los formatos de anuncio y usa, en la columna **Cobro*
 
 | Formato de anuncio | Creatividad | Cobro | Dónde aparece | Segmentación | Aprobación | Atribución (clic / vista) | Disponibilidad |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **Productos patrocinados** | Sin creatividad. El anuncio usa los datos del producto en el catálogo. | **CPC** | Página de inicio, búsqueda, categoría, página de producto y página de marca | Por el contexto de navegación del cliente | No requiere aprobación del publicador | 7 días (ventana predeterminada) / 1 día | Disponible |
-| **Banner** | Imagen JPG o PNG en un tamaño aceptado por el publicador y URL de destino | **CPM** | Página de inicio, búsqueda, categoría, página de producto y página de marca | Palabras clave o categorías | Aprobación del publicador | 14 días / 14 días | Disponible |
-| **Video** | Video MP4 en un tamaño aceptado por el publicador | **CPM** | Los mismos lugares que el **Banner** | Palabras clave o categorías | Aprobación del publicador | 14 días / 14 días | Disponible |
+| **Productos patrocinados** | Sin creatividad. El anuncio usa los datos del producto en el catálogo. | **CPC** | Página de inicio, búsqueda, categoría, página de producto y página de marca | Por el contexto de navegación del cliente | No requiere aprobación del publicador | 7 días / 1 día | Disponible |
+| **Banner** | Imagen JPG o PNG en un tamaño aceptado por el publicador, URL de destino y productos vinculados | **CPM** | Página de inicio, búsqueda, categoría, página de producto y página de marca | Palabras clave o categorías | Aprobación del publicador | 14 días / 14 días | Disponible |
+| **Video** (banner en video) | Video MP4 en un tamaño aceptado por el publicador y productos vinculados | **CPM** | Los mismos lugares que el **Banner** | Palabras clave o categorías | Aprobación del publicador | 14 días / 14 días | Disponible |
 | **Marcas patrocinadas - Imagen** | Logo, título, descripción, llamada a la acción, imagen, productos y URL de destino | **CPM** y **CPC** | Página de inicio, búsqueda, categoría y página de marca | Palabras clave o categorías | Aprobación del publicador | 14 días / 14 días | Disponible en [campañas 1:1](/es/docs/tutorials/modelos-de-campana-y-roles-en-vtex-ads) |
 | **Marcas patrocinadas - Video** | Los mismos elementos que **Marcas patrocinadas - Imagen**, con video en lugar de imagen | **CPM** y **CPC** | Página de inicio, búsqueda, categoría y página de marca | Palabras clave o categorías | Aprobación del publicador | 14 días / 14 días | Disponible en campañas 1:1 |
 | **Story** | Video vertical 9:16 e imagen de portada, con especificaciones fijas | **CPM** | Carrusel de **Story** en la tienda del publicador | Sin segmentación por contexto | Aprobación del publicador | 14 días / 14 días | Early Access (beta abierta), en Brasil y en los demás países de América Latina |
@@ -41,13 +41,14 @@ Al leer la tabla, ten en cuenta los siguientes puntos:
 - **Aprobación:** en las campañas 1:1, todos los formatos de anuncio, excepto **Productos patrocinados**, pasan por la [aprobación del publicador](/es/docs/tutorials/aprobacion-de-campanas-y-creativos-en-vtex-ads) antes de publicarse. Las campañas de **Banner offsite** las crea y aprueba el equipo de **VTEX Ads**, como se describe en [Campañas offsite en **VTEX Ads**](/es/docs/tutorials/campanas-offsite-en-vtex-ads#como-se-crea-la-campana). Para saber quién aprueba las creatividades en cada modelo de campaña, consulta la [matriz de roles por modelo de campaña](/es/docs/tutorials/modelos-de-campana-y-roles-en-vtex-ads#matriz-de-roles-por-modelo-de-campana).
 - **Atribución:** los valores indican las ventanas de atribución por clic y por vista. Para entender cómo funcionan, consulta [Ventana de atribución](/es/docs/tutorials/metricas-y-atribucion-de-vtex-ads#ventana-de-atribucion).
 - **Disponibilidad:** la disponibilidad de un formato de anuncio también depende de la configuración del publicador. Consulta [Formatos de anuncio disponibles en cada cuenta](#formatos-de-anuncio-disponibles-en-cada-cuenta).
+
 ## Onsite
 
 ### Productos patrocinados
 
 En **Productos patrocinados**, el anunciante elige los productos del catálogo que quiere anunciar y no envía creatividades. Cada anuncio corresponde a un SKU, y **VTEX Ads** solo muestra productos con stock disponible.
 
-La ventana predeterminada de atribución por clic de **Productos patrocinados** es de siete días.
+La ventana de atribución por clic de **Productos patrocinados** es de siete días.
 
 ### Banner
 
@@ -94,7 +95,7 @@ Los anuncios onsite se muestran en placements, los espacios de la tienda reserva
 Los formatos de anuncio no tienen placements predefinidos. Un anuncio puede mostrarse en cualquier placement que acepte su formato y su tamaño, siempre que la segmentación de la campaña corresponda al contexto de la página:
 
 - **Palabras clave:** el anuncio es elegible en la búsqueda.
-- **Categorías:** el anuncio es elegible en la página de inicio y en las páginas de categoría, de producto y de marca.
+- **Categorías:** el anuncio es elegible en la página de inicio y en las páginas de categoría, de producto y de marca. Los anuncios de **Marcas patrocinadas** no se muestran en la página de producto.
 - **Productos patrocinados:** los anuncios no usan palabras clave ni categorías y se seleccionan según el contexto de navegación del cliente.
 
 Al crear la campaña, la opción **Publicación predeterminada** muestra los anuncios en todos los placements compatibles. Si el publicador lo permite, las campañas de **Banner** también pueden usar la opción **Restringir placements** para seleccionar los placements manualmente. Esta opción puede reducir la entrega de la campaña.

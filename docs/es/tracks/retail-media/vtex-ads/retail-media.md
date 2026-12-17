@@ -37,7 +37,7 @@ Estos formatos se combinan para atraer a los consumidores en las distintas fases
 
 ## Tipos de campaña
 
-Con **VTEX Ads**, pueden configurarse diferentes tipos de campaña para alcanzar objetivos específicos a lo largo de la jornada de compra. A continuación, se detalla cada tipo disponible.
+Con **VTEX Ads**, pueden configurarse diferentes tipos de campaña para alcanzar objetivos específicos a lo largo de la jornada de compra. A continuación, se detalla cada tipo disponible. Para comparar la creatividad, el cobro, la segmentación y la atribución de cada formato, consulta [Formatos de anuncio de **VTEX Ads**](/es/docs/tutorials/formatos-de-anuncio-de-vtex-ads).
 
 ### Productos patrocinados
 

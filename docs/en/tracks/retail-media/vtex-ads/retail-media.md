@@ -37,7 +37,7 @@ These formats engage consumers at different stages of the buying journey, from b
 
 ## Campaign types
 
-**VTEX Ads** allows you to set up different campaign types to achieve specific objectives during the buying journey. We describe each available type below.
+**VTEX Ads** allows you to set up different campaign types to achieve specific objectives during the buying journey. We describe each available type below. To compare the creative, billing, targeting, and attribution of each format, see [**VTEX Ads** ad formats](/en/docs/tutorials/vtex-ads-ad-formats).
 
 ### Sponsored products
 
