@@ -21,7 +21,7 @@ The indicator is available to both profiles that operate campaigns in **VTEX Ads
 
 To view the indicator, log in to the **VTEX Ads** Admin panel and click the **Ads** tab. The ring appears next to the amount in the **CPC** or **CPM** column in two places:
 
-- **Ad list:** In the **Ads** tab, the suggested amount appears below the bid, but it's informational only. When you hover over it, a text indicates that you must go to the campaign to change the bid. When you hover over the **CPC** or **CPM** column header, an explanation states that the ring shows the bid's competitiveness relative to competitors in the category.
+- **Ad list:** In the **Ads** tab, the suggested amount appears below the bid, but it's informational only. When you hover over it, a tooltip indicates that you must go to the campaign to change the bid. When you hover over the **CPC** or **CPM** column header, an explanation states that the ring shows the bid's competitiveness relative to competitors in the category.
 - **Campaign ads table:** When you click `View campaign`, the suggestion appears below the bid and you can click it to change the amount.
 
 ![Ad list with the Bid Monitor ring next to the CPC amount](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/vtex-ads/ads-list-strong-bid-ring-en.png)

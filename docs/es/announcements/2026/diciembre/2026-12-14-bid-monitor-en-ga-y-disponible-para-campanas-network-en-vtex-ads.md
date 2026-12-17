@@ -12,7 +12,7 @@ tags:
   - VTEX Ads
 ---
 
-**Bid Monitor** ya está disponible de forma general (GA) en **VTEX Ads** y es compatible con campañas **Network**. Así, los anunciantes pueden consultar la competitividad de las ofertas en campañas 1:1 (de un único publicador) y en campañas **Network** (publicadas en varios publicadores).
+**Bid Monitor** ya está en disponibilidad general (GA) en **VTEX Ads** y es compatible con campañas **Network**. Así, los anunciantes pueden consultar la competitividad de las ofertas en campañas 1:1 (de un único publicador) y en campañas **Network** (que se muestran en varios publicadores).
 
 ## ¿Qué cambió?
 
@@ -23,7 +23,7 @@ tags:
 
 En las campañas **Network**, **Bid Monitor** ofrece la misma experiencia disponible en las campañas 1:1: un anillo con cuatro niveles de competitividad y, cuando corresponde, una sugerencia de CPC o CPM que el anunciante puede confirmar con el botón `Aplicar`.
 
-El indicador considera los publicadores en los que se publica la campaña y muestra un único nivel de competitividad y una única sugerencia por campaña. Cuando no hay datos suficientes para hacer una comparación, el indicador y la sugerencia no se muestran.
+El indicador considera los publicadores en los que se muestra la campaña y presenta un único nivel de competitividad y una única sugerencia por campaña. Cuando no hay datos suficientes para hacer una comparación, el indicador y la sugerencia no se muestran.
 
 El publicador de la **Network** ve el mismo indicador y la misma sugerencia de la campaña en modo de solo lectura, sin la opción `Aplicar`.
 
@@ -38,6 +38,6 @@ Ampliamos **Bid Monitor** para que los anunciantes tengan la misma visibilidad s
 
 No es necesario realizar ninguna acción para activar la funcionalidad. Para evaluar las ofertas, accede a la pestaña **Anuncios** en el panel de Admin de **VTEX Ads**.
 
-## Saber más
+## Más información
 
 - [Bid Monitor (competitividad de ofertas)](/es/docs/tutorials/bid-monitor-competitividad-de-ofertas)
