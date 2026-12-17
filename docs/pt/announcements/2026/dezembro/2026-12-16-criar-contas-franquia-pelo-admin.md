@@ -1,12 +1,12 @@
 ---
 title: 'Criação de contas franquia diretamente no Admin VTEX'
 status: PUBLISHED
-createdAt: 2026-12-02T00:00:00.000Z
-updatedAt: 2026-12-15T12:00:00.000Z
-publishedAt: 2026-12-15T12:00:00.000Z
+createdAt: 2026-12-16T00:00:00.000Z
+updatedAt: 2026-12-16T12:00:00.000Z
+publishedAt: 2026-12-16T12:00:00.000Z
 contentType: updates
 productTeam: Channels
-slugEN: 2026-12-02-create-franchise-accounts-from-admin
+slugEN: 2026-12-16-create-franchise-accounts-from-admin
 locale: pt
 announcementSynopsisPT: 'Agora é possível criar contas franquia diretamente no Admin VTEX, sem abrir um ticket com o Suporte.'
 tags:
