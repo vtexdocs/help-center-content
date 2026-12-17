@@ -1,12 +1,12 @@
 ---
 title: 'Creación de cuentas franquicia directamente en el Admin de VTEX'
 status: PUBLISHED
-createdAt: 2026-12-02T00:00:00.000Z
-updatedAt: 2026-12-15T12:00:00.000Z
-publishedAt: 2026-12-15T12:00:00.000Z
+createdAt: 2026-12-16T00:00:00.000Z
+updatedAt: 2026-12-16T12:00:00.000Z
+publishedAt: 2026-12-16T12:00:00.000Z
 contentType: updates
 productTeam: Channels
-slugEN: 2026-12-02-create-franchise-accounts-from-admin
+slugEN: 2026-12-16-create-franchise-accounts-from-admin
 locale: es
 announcementSynopsisES: 'Ahora es posible crear cuentas franquicia directamente en el Admin VTEX, sin necesidad de abrir un ticket con Soporte.'
 tags:
