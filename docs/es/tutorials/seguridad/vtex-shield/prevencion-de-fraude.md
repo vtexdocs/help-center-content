@@ -50,14 +50,14 @@ La tabla **Historial de detecciones** muestra los detalles de los intentos anali
 
 ## Activación y desactivación automática de las acciones
 
-Prevención de Fraude analiza todos los intentos de pago, pero no bloquea toda transacción sospechosa. Las transacciones con una puntuación alta pueden aprobarse, especialmente al inicio de un ataque o cuando se trata de intentos aislados.
+Prevención contra fraudes analiza todos los intentos de pago, pero no bloquea toda transacción sospechosa. Las transacciones con score alto pueden ser aprobadas, principalmente al inicio de un ataque o cuando son intentos aislados.
 
 Las acciones de bloqueo se activan automáticamente, lo más rápido posible, cuando se identifica un patrón de ataque. Cuando el comportamiento vuelve a la normalidad, se desactivan para no afectar a los compradores legítimos.
 
 El marcador junto al título del dashboard en el Admin muestra el estado actual:
 
-* **Acciones activas:** el bloqueo está encendido y se aplica a los intentos sospechosos.
-* **Acciones inactivas:** los intentos siguen siendo analizados y reciben puntuación, pero no se bloquean.
+* **Acciones activas:** el bloqueo está activado y se aplica a los intentos sospechosos.
+* **Acciones inactivas:** los intentos continúan siendo analizados y recibiendo score, pero no se bloquean.
 
 ## Permisos requeridos
 
