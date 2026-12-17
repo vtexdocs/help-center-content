@@ -3,7 +3,7 @@ title: 'Intelligent Search: Búsqueda semántica'
 id: 366JCdaoDVz8V3FFZZ2fUD
 status: PUBLISHED
 createdAt: 2025-06-13T14:11:56.694Z
-updatedAt: 2026-11-30T14:58:39.000Z
+updatedAt: 2026-12-11T14:35:57.000Z
 publishedAt: 2025-10-29T21:46:04.706Z
 firstPublishedAt: 2025-06-13T14:15:17.126Z
 contentType: tutorial
@@ -15,7 +15,7 @@ locale: es
 subcategoryId: 23WdCYqmn2V2Z7SDlc14DF
 ---
 
-> ℹ️ Esta funcionalidad se encuentra en early access, lo que significa que, por el momento, solo algunos clientes seleccionados tienen acceso a ella. Si ya eres cliente de VTEX y deseas adoptar la Búsqueda semántica en tu empresa, ponte en contacto con nuestro equipo de [Soporte comercial](https://help.vtex.com/es/docs/tracks/soporte-comercial). Pueden aplicarse cargos adicionales. Si aún no eres cliente, pero te interesa esta solución, llena el [formulario de contacto](https://www.vtex.com/es-mx/empezar/).
+> ℹ️ La Búsqueda semántica está disponible para cuentas con más de 200 mil SKU, con activación en minutos mediante la contratación de [VTEX Discovery](https://www.vtex.com/en-us/products/discovery). Consulta más información en la [documentación de VTEX Discovery](https://help.vtex.com/es/docs/tutorials/vtex-discovery).
 
 Intelligent Search combina la precisión de las técnicas léxicas con la inteligencia de los modelos semánticos de búsqueda para ofrecer una experiencia relevante, fluida y adaptada a la intención del usuario.
 
