@@ -6,6 +6,7 @@ contentType: updates
 productTeam: Intelligent Search
 slugEN: 2026-11-25-intelligent-search-semantic-search-now-available-to-catalogs-over-200k-skus
 locale: en
+announcementSynopsisEN: 'Intelligent Search Semantic Search now supports catalogs with over 200k SKUs. It combines lexical search with semantic models to understand what the shopper is looking for.'
 tags:
   - New feature
   - Intelligent Search
