@@ -133,7 +133,7 @@ Depois de colar o código, clique em **Save Template**, no canto superior direit
 
 > ℹ️ O controle `BuyInPage`, usado no código do template, só funciona com o controle `AmountItemsInCart` (no próprio template ou em qualquer sub-template relacionado). Para entender a relação entre esses controles, veja a [lista de controles para templates](https://developers.vtex.com/docs/guides/list-of-controls-for-templates).
 
-`changeImage="1"`: indica qual campo muda a imagem do SKU ao ser selecionado.
+- `changeImage="1"`: indica qual campo muda a imagem do SKU ao ser selecionado.
 
 #### Criar o layout de produto
 
