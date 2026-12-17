@@ -1,7 +1,7 @@
 ---
 title: 'Fraud Prevention'
 createdAt: 2026-03-27T00:00:00.000Z
-updatedAt: 2026-10-13T20:27:00.000Z
+updatedAt: 2026-12-17T15:56:00.000Z
 contentType: tutorial
 productTeam: Others
 slugEN: fraud-prevention
