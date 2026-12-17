@@ -48,6 +48,17 @@ The **Detection history** table displays the details of the analyzed attempts:
 | Suggested action | Action recommended by the fraud analysis system for the transaction attempt, based on the identified risk. By default, for a score of 0.9 or higher, the suggested action is to block the transaction. However, this setting can be modified when you add the feature or by contacting [Support](https://help.vtex.com/en/docs/tutorials/opening-tickets-to-vtex-support). |
 | Fraud score | Score from 0 to 1 indicating the probability of fraud. The closer to 1, the higher the probability. |
 
+## Automatic activation and deactivation of actions
+
+Fraud Prevention analyzes every payment attempt, but it doesn't block every suspicious transaction. Transactions with a high score can be approved, especially at the beginning of an attack or when they are isolated attempts.
+
+Blocking actions are activated automatically, as quickly as possible, when an attack pattern is identified. When behavior returns to normal, they are deactivated so legitimate shoppers aren't affected.
+
+The marker next to the dashboard title in the Admin shows the current status:
+
+* **Active actions:** blocking is on and is applied to suspicious attempts.
+* **Inactive actions:** attempts continue to be analyzed and scored, but they aren't blocked.
+
 ## Required permissions
 
 To access the Fraud Prevention feature, the user must have a [role](https://help.vtex.com/en/docs/tutorials/roles) with the [License Manager resource](https://help.vtex.com/en/docs/tutorials/license-manager-resources) listed below:
