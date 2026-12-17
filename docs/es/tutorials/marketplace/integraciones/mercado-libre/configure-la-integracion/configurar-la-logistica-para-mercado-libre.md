@@ -24,7 +24,7 @@ Esta elección se produce en función del acuerdo comercial que su tienda tiene 
 Las modalidades de envío son dos:
 
 - [Mercado Envíos 1 (ME1)](#mercado-envios-1-me1)
-- [Mercado Envíos (ME2)](#mercado-envios-2-me2)
+- [Mercado Envíos 2 (ME2)](#mercado-envios-2-me2)
 
 > ⚠️ Debes tener un SLA configurado en VTEX independientemente de la modalidad de envío que utilizas en tu tienda. Si no se configura la modalidad, los pedidos realizados en Mercado Libre no se integrará a la plataforma VTEX.
 

@@ -37,7 +37,7 @@ Este guia tem como objetivo responder as perguntas mais frequentes sobre o Integ
   * [Por que não consigo atualizar as informações do meu produto no Mercado Livre?](#por-que-nao-consigo-atualizar-as-informacoes-do-meu-produto-no-mercado-livre)
   * [Entendendo os erros do Bridge](#entendendo-os-erros-do-bridge)
 - [Logística](#logistica)
-  * [Por que meu pedido com "Entrega a combinar" não foi integrado no Bridge?](#por-que-meu-pedido-com-entrega-a-combinar-nao-foi-integrado-no-bridge)
+  * [Por que meu pedido com "Combinar o envio com o vendedor" não foi integrado no Bridge?](#por-que-meu-pedido-com-combinar-o-envio-com-o-vendedor-nao-foi-integrado-no-bridge)
   * [Por que meu pedidos estão caindo na tabela de contingência em vez do frete VTEX?](#por-que-meu-pedidos-estao-caindo-na-tabela-de-contingencia-em-vez-do-frete-vtex)
 - [Configurações](#configuracoes)
   * [Por que meus pedidos não integram com o Mercado Livre?](#por-que-meus-pedidos-nao-integram-com-o-mercado-livre)
@@ -226,9 +226,9 @@ Para os skus novos, ao enviarmos para o Meli a sua descrição o fluxo é:
 
 ## Logística 
 
-### Por que meu pedido com "Entrega a combinar" não foi integrado no Bridge?
+### Por que meu pedido com "Combinar o envio com o vendedor" não foi integrado no Bridge?
 
-Não recomendamos a utilização do tipo de entrega Entrega a combinar. Em pedidos fechados com este tipo de entrega, como não temos a informação do endereço de entrega, o pedido não será integrado com a VTEX.
+Não recomendamos a utilização da opção Combinar o envio com o vendedor. Em pedidos fechados com essa opção, como não temos a informação do endereço de entrega, o pedido não será integrado com a VTEX.
 
 Para que um pedido seja integrado corretamente, é necessário que o pedido tenha as informações de entrega. Assim, recomendamos sempre a utilização do Mercado Envios para os pedidos realizados no Mercado Livre.
 
