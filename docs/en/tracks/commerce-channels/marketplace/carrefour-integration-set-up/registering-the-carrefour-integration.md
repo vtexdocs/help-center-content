@@ -3,7 +3,7 @@ title: 'Configuring register the Carrefour integration'
 id: 2AhqcmRN1mseCsGuGIe6GK
 status: PUBLISHED
 createdAt: 2018-10-08T23:26:55.073Z
-updatedAt: 2024-07-02T19:27:42.975Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-07-02T19:27:42.975Z
 firstPublishedAt: 2018-10-08T23:51:59.055Z
 contentType: trackArticle

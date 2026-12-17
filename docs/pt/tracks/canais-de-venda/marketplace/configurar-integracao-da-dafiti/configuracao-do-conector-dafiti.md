@@ -3,7 +3,7 @@ title: 'Configuração do conector Dafiti'
 id: 3PV2OACP2E4O4uOKKW2sMg
 status: PUBLISHED
 createdAt: 2018-09-27T17:57:53.647Z
-updatedAt: 2024-07-02T19:17:57.983Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-07-02T19:17:57.983Z
 firstPublishedAt: 2018-09-27T20:41:13.133Z
 contentType: trackArticle
@@ -43,7 +43,7 @@ A configuração do conector é feita no Admin. Para realizá-la, siga as instru
 
 - **Enviar KIT*:** ao escolher _Não_, SKUs [cadastrados como kit](/pt/docs/tutorials/cadastrar-kit) não são enviados para a Dafiti. Ao habilitar _Sim_, todos os itens da sua política comercial são enviados para o marketplace, sem filtrar SKUs cadastrados como kit. Mudanças na configuração do conector podem ser feitas a qualquer momento, sendo que isso não afeta SKUs que já tenham sido enviados. Por exemplo, se você mudasse sua configuração de _Sim_ para _Não_, SKUs enviados anteriormente para a Dafiti não seriam removidos ou sofreriam qualquer alteração.
 
-  > ℹ️ Com a opção *Não* ativada, tentativas de envio para a Dafiti de SKUs cadastrados como kit resultarão no seguinte aviso: *O conector está configurado para não enviar SKUs do tipo Kit*. Esta mensagem pode ser visualizada no Admin, no módulo **Marketplace> Conexões> Produtos,** ao se clicar sobre o SKU.
+  > ℹ️ Com a opção *Não* ativada, tentativas de envio para a Dafiti de SKUs cadastrados como kit resultarão no seguinte aviso: *O conector está configurado para não enviar SKUs do tipo Kit*. Esta mensagem pode ser visualizada no Admin, no módulo **Marketplace > Conexões > Central de sincronização**, na aba **Produtos**, ao se clicar sobre o SKU.
 
 - **Nome do SKU*:** determina qual será a regra para nomeação de SKUs no portal da Dafiti. Você deve selecionar uma das combinações disponíveis dos seguintes atributos: _Marca_, _Nome do Produto_ e _Nome do SKU_.
 
