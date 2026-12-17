@@ -36,8 +36,8 @@ We created a new resource called **Create Franchise Account**, a [License Manage
 
 The **Create Franchise Account** resource belongs to the **Billing** product (**Franchise Account** category), and the **Save Seller** resource belongs to the **Seller Register** product (**Seller Administration** category).
 
-If you want to grant these permissions to a non-Super Admin user, include the **Create Franchise Account** and **Save Seller** resources in a [role](https://help.vtex.com/en/docs/tutorials/roles) for that user. See how to do this in [Creating a role](https://help.vtex.com/en/docs/tutorials/creating-a-role#creating-a-custom-role).
+If you want to grant these permissions to a non-Super Admin user, include the **Create Franchise Account** and **Save Seller** resources in a [role](https://help.vtex.com/en/docs/tutorials/roles) for that user. See how to do this in [Creating custom roles](https://help.vtex.com/en/docs/tutorials/creating-roles#creating-custom-roles).
 
 > ⚠️ Each franchise account created is added to your contract and may generate charges. If you haven't agreed on a franchise account price in your contract, open a ticket with support and select **Commercial**.
 
-To learn about the full feature and how to create your franchise accounts, read the tutorial [Creating franchise accounts through the Admin](https://help.vtex.com/en/docs/tutorials/creating-franchise-accounts-through-the-admin).
+To learn about the full feature and how to create your franchise accounts, read the tutorial [Create franchise accounts from Admin](https://help.vtex.com/en/docs/tutorials/create-franchise-accounts-from-admin).

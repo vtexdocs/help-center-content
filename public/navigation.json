@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Franchise account creation directly in VTEX Admin",
+                    "es": "Creación de cuentas franquicia directamente en el Admin de VTEX",
+                    "pt": "Criação de contas franquia diretamente no Admin VTEX"
+                  },
+                  "slug": {
+                    "en": "2026-12-16-create-franchise-accounts-from-admin",
+                    "es": "2026-12-16-crear-cuentas-franquicia-desde-el-admin",
+                    "pt": "2026-12-16-criar-contas-franquia-pelo-admin"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "VTEX Ads: New to Brand (NTB) metrics",
                     "es": "VTEX Ads: métricas de nuevos compradores de la marca (NTB)",
                     "pt": "VTEX Ads: métricas de novos compradores da marca (NCM)"
@@ -137,21 +152,6 @@
                     "en": "2026-12-02-credit-wallet-transfer-credit-between-companies-in-the-same-economic-group",
                     "es": "2026-12-02-cartera-de-credito-transfiere-credito-entre-empresas-del-mismo-grupo-economico",
                     "pt": "2026-12-02-carteira-de-credito-transfira-credito-entre-empresas-do-mesmo-grupo-economico"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                },
-                {
-                  "name": {
-                    "en": "Franchise account creation directly in VTEX Admin",
-                    "es": "Creación de cuentas franquicia directamente en el Admin de VTEX",
-                    "pt": "Criação de contas franquia diretamente no Admin VTEX"
-                  },
-                  "slug": {
-                    "en": "2026-12-02-create-franchise-accounts-from-admin",
-                    "es": "2026-12-02-crear-cuentas-franquicia-desde-el-admin",
-                    "pt": "2026-12-02-criar-contas-franquia-pelo-admin"
                   },
                   "origin": "",
                   "type": "markdown",
