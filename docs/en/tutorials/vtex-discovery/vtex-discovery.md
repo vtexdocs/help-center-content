@@ -38,20 +38,21 @@ Discovery Max includes everything in Discovery Pro plus the following features:
 
 ## Subscribe to VTEX Discovery
 
-To purchase VTEX Discovery, go to the VTEX Admin and go to **Storefront** > **VTEX Discovery** > **Subscription**.
+To purchase VTEX Discovery, access the VTEX Admin and go to **Storefront > VTEX Discovery > Subscription**.
 
 ![VTEX Discovery home page in the Admin](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/vtex-discovery/vtex-discovery_1.png)
 
-Click each card to see a brief explanation of the feature. Then, click **View plans** to open the subscription page.
+Click each card to see a brief explanation of the feature. Then, click `View plans` to open the subscription page.
 
 On the subscription page, follow these steps:
 
 1. Choose the plan that fits your store: **Discovery Pro** or **Discovery Max**.
 2. Enter your monthly search and session volumes, in millions. Based on this data, the page displays the plan price.
 3. (Optional) Select **Add VTEX Ads** to generate revenue with ads in search and shelves, at no extra cost. Learn more in the [VTEX Ads: First steps](https://help.vtex.com/en/docs/tracks/vtex-ads-first-steps) track.
-4. Click **Review and subscribe**.
-5. Click **Subscribe to Discovery Pro** or **Subscribe to Discovery Max**, depending on the plan you chose, to confirm the purchase.
-6. Answer the quick questions about your store and click **Continue**. Questions marked with * are required: where you heard about VTEX Discovery, your store's architecture (Store Framework, FastStore, or Headless), and whether Activity Flow is configured. The other questions are optional.
+4. Click `Review and subscribe`.
+5. Click `Subscribe to Discovery Pro` or `Subscribe to Discovery Max`, depending on the plan you chose, to confirm the purchase.
+6. Answer the quick questions about your store. Questions marked with * are required: where you heard about VTEX Discovery, your store's architecture (Store Framework, FastStore, or Headless), and whether Activity Flow is configured. The other questions are optional.
+7. Click `Continue`.
 
 ![VTEX Discovery subscription page with the plans and onboarding](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/vtex-discovery/vtex-discovery_2.png)
 
@@ -79,14 +80,14 @@ After you subscribe, open the configuration checklist on the VTEX Discovery page
 | :-- | :-- | :-- | :-- |
 | **Activate AI semantic search** | VTEX enables semantic search for part of your traffic and expands it after reviewing the results with you. | VTEX | [Semantic search](https://help.vtex.com/en/docs/tutorials/intelligent-search-semantic-search) |
 | **Record search impressions and clicks** | Check that your store's search components are on the latest version. If they are customized, send these events. | Your team | [How to track search events](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-headless-web-stores) |
-| **Set relevance rules** | In Storefront > Intelligent Search, define how much discounts, new arrivals, best sellers, popularity, and promotions weigh in the ranking. | Your team | [Relevance rules](https://help.vtex.com/en/docs/tutorials/relevance-rules) |
+| **Set relevance rules** | In **Storefront > Intelligent Search**, define how much discounts, new arrivals, best sellers, popularity, and promotions weigh in the ranking. | Your team | [Relevance rules](https://help.vtex.com/en/docs/tutorials/relevance-rules) |
 
 #### Delivery filters
 
 | Action | Description | Owner | Learn more |
 | :-- | :-- | :-- | :-- |
-| **Activate Delivery Promise** | If your store doesn't have it yet, activate it in Storefront > Delivery Promise and set it up in your storefront. If it's already in production, just mark this step as done. | Your team | [Activating Delivery Promise](https://help.vtex.com/en/docs/tutorials/activate-delivery-promise), [Delivery Promise components](https://developers.vtex.com/docs/guides/setting-up-delivery-promise-components) |
-| **Filter block in your theme** | Add the filter-navigator.v3 block to the search layouts and enable showDeliveryPromiseFacets. Before that, create your Delivery Options in Storefront > Intelligent Search. | Your team | [Delivery Options](https://help.vtex.com/en/docs/tutorials/delivery-options), [Search delivery filters](https://developers.vtex.com/docs/guides/search-delivery-filters) |
+| **Activate Delivery Promise** | If your store doesn't have it yet, activate it in **Storefront > Delivery Promise** and set it up in your storefront. If it's already in production, just mark this step as done. | Your team | [Activating Delivery Promise](https://help.vtex.com/en/docs/tutorials/activate-delivery-promise), [Delivery Promise components](https://developers.vtex.com/docs/guides/setting-up-delivery-promise-components) |
+| **Filter block in your theme** | Add the `filter-navigator.v3` block to the search layouts and enable `showDeliveryPromiseFacets`. Before that, create your Delivery Options in **Storefront > Intelligent Search**. | Your team | [Delivery Options](https://help.vtex.com/en/docs/tutorials/delivery-options), [Search delivery filters](https://developers.vtex.com/docs/guides/search-delivery-filters) |
 
 #### Personalization
 
@@ -95,7 +96,7 @@ Available only on Discovery Max.
 | Action | Description | Owner | Learn more |
 | :-- | :-- | :-- | :-- |
 | **Model training** | VTEX prepares your account's recommendations environment, syncs your catalog, and trains the models once shopper data starts coming in. | VTEX | — |
-| **Recommendation lists** | In Storefront > Recommendations, create a list for each place where a shelf will appear. Choose the strategy, set filters, boosts, and A/B tests, and copy each list's ID. | Your team | [Creating recommendation lists](https://help.vtex.com/en/docs/tutorials/creating-recommendation-lists), [Product recommendations](https://help.vtex.com/en/docs/tutorials/product-recommendations-beta) |
+| **Recommendation lists** | In **Storefront > Recommendations**, create a list for each place where a shelf will appear. Choose the strategy, set filters, boosts, and A/B tests, and copy each list's ID. | Your team | [Creating recommendation lists](https://help.vtex.com/en/docs/tutorials/creating-recommendation-lists), [Product recommendations](https://help.vtex.com/en/docs/tutorials/product-recommendations-beta) |
 | **Recommendation Shelf** | Add the app to your theme and place the block on the home page, product list, product page, and minicart, each with your list's ID. | Your team | [Recommendation Shelf app](https://developers.vtex.com/docs/apps/vtex.recommendation-shelf) |
 
 ### Manage subscription
@@ -112,8 +113,8 @@ On the VTEX Discovery page, the **Your plan** section shows your current subscri
 
 To change to another plan, follow the steps below.
 
-1. Click **Update plan**.
-2. Review the information and click **Switch to** the plan you want, for example, **Switch to Discovery Max**.
+1. Click `Update plan`.
+2. Review the information and click `Switch to` the plan you want, for example, `Switch to Discovery Max`.
 
 The new plan takes effect from the moment you confirm. Billing starts on the date shown on the screen, at the new plan's price.
 
@@ -121,6 +122,6 @@ The new plan takes effect from the moment you confirm. Billing starts on the dat
 
 To end your subscription, follow the steps below.
 
-1. Click **Cancel subscription**.
+1. Click `Cancel subscription`.
 2. Fill in the requested information. The reason and comments are optional.
 3. Click **Contact Sales**. The sales team will contact you to end your subscription.
