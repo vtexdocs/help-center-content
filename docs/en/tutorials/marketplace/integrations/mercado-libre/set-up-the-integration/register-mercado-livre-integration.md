@@ -3,7 +3,7 @@ title: 'Adding Mercado Livre conector'
 id: 4YvYdgICMosaEgISOYogsi
 status: PUBLISHED
 createdAt: 2018-08-13T12:33:55.818Z
-updatedAt: 2023-07-06T20:21:00.334Z
+updatedAt: 2026-12-10T12:00:00.000Z
 publishedAt: 2023-07-06T20:21:00.334Z
 firstPublishedAt: 2018-08-13T14:28:06.574Z
 contentType: trackArticle
