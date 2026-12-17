@@ -36,7 +36,7 @@ Creamos un nuevo recurso llamado **Create Franchise Account**, un [recurso de Li
 
 El recurso **Create Franchise Account** pertenece al producto **Billing** (categoría **Franchise Account**), y el recurso **Save Seller** pertenece al producto **Seller Register** (categoría **Seller Administration**).
 
-Si deseas otorgar estos permisos a un usuario que no sea Super Admin, incluye los recursos **Create Franchise Account** y **Save Seller** en un [rol](https://help.vtex.com/es/docs/tutorials/roles) de ese usuario. Consulta cómo hacerlo en [Crear un rol](https://help.vtex.com/es/docs/tutorials/crear-rol#crear-rol-personalizado).
+Si deseas otorgar estos permisos a un usuario que no sea Super Admin, incluye los recursos **Create Franchise Account** y **Save Seller** en un [rol](https://help.vtex.com/es/docs/tutorials/roles) de ese usuario. Consulta cómo hacerlo en [Crear un rol](https://help.vtex.com/es/docs/tutorials/crear-nuevo-rol#rol-personalizado).
 
 > ⚠️ Cada cuenta franquicia creada se agrega a tu contrato y puede generar cobros. Si no has acordado en el contrato el valor de una cuenta franquicia, abre un ticket con soporte y selecciona **Comercial**.
 
