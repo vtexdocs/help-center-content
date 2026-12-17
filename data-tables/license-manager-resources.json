@@ -1,6 +1,24 @@
 {
   "en": [
     {
+      "product": "AI Workspace",
+      "category": "Settings",
+      "resource": "View Instructions",
+      "description": "View agent instructions",
+      "key": "ai_workspace.settings.view_instructions",
+      "resourceId": "2165644",
+      "productId": "134"
+    },
+    {
+      "product": "AI Workspace",
+      "category": "Settings",
+      "resource": "Edit Instructions",
+      "description": "Edit agent instructions",
+      "key": "ai_workspace.settings.edit_instructions",
+      "resourceId": "2165645",
+      "productId": "134"
+    },
+    {
       "product": "Application Logs Stream",
       "category": "Logs",
       "resource": "Read logs stream",
@@ -137,6 +155,15 @@
     },
     {
       "product": "Billing",
+      "category": "Credit",
+      "resource": "Transfer Credits",
+      "description": "Allows the transfer of credits between companies within the same economic group.",
+      "key": "billing.credit.transfer",
+      "resourceId": "2170356",
+      "productId": "43"
+    },
+    {
+      "product": "Billing",
       "category": "Invoice",
       "resource": "Invoices List ",
       "description": "Viewing the customer's invoice list, as well as the invoice details, which includes information such as GMV and take rate.",
@@ -148,7 +175,7 @@
       "product": "Billing",
       "category": "Invoice",
       "resource": "Generate new Invoice",
-      "description": "Create an invoice for a client, but only when a contract has already been created and has a defined value. The feature does not allow the user to set the invoice amount.",
+      "description": "Create an invoice for a customer, but only when a contract has already been created and has a defined value. The feature does not allow the user to set the invoice amount.",
       "key": "put_invoices",
       "resourceId": "120233",
       "productId": "43"
@@ -616,7 +643,7 @@
       "product": "Catalog",
       "category": "Content",
       "resource": "Fields list",
-      "description": "Lists all fields in the system.",
+      "description": "List all the fields in the system.",
       "key": "Campo.aspx",
       "resourceId": "891",
       "productId": "2"
@@ -895,7 +922,7 @@
       "product": "Catalog",
       "category": "Marketplace",
       "resource": "Seller SKUs",
-      "description": "SKU List Sellers",
+      "description": "SKU Sellers List",
       "key": "SkuSeller.aspx",
       "resourceId": "1229",
       "productId": "2"
@@ -1585,24 +1612,6 @@
       "productId": "127"
     },
     {
-      "product": "Fraud Prevention",
-      "category": "Transaction Attempts",
-      "resource": "Edit transaction attempt action settings",
-      "description": "Enable or disable actions related to attempted transactions on the Fraud Prevention page.",
-      "key": "EditTransactionAttemptActionSettings",
-      "resourceId": "2134013",
-      "productId": "127"
-    },
-    {
-      "product": "Fraud Prevention",
-      "category": "Transaction Attempts",
-      "resource": "Edit transaction attempt score settings",
-      "description": "Modify scoring settings for transaction attempts on the Fraud Prevention page.",
-      "key": "EditTransactionAttemptScoreSettings",
-      "resourceId": "2134014",
-      "productId": "127"
-    },
-    {
       "product": "GiftCard",
       "category": "GiftCard",
       "resource": "Gift card full access",
@@ -1615,7 +1624,7 @@
       "product": "GiftCard",
       "category": "GiftCard",
       "resource": "Gift card viewer",
-      "description": "Reads all functions of gift cards, their providers and transactions.",
+      "description": "Reading information for all gift card functions, their providers, and transactions.",
       "key": "GiftCardReadOnly",
       "resourceId": "472961",
       "productId": "70"
@@ -1813,7 +1822,7 @@
       "product": "License Manager",
       "category": "Services access control",
       "resource": "Get account by host",
-      "description": "[Internal] Returns all authorized hosts for an account and the account hosts that it authorized.",
+      "description": "[Internal] Returns all authorized hosts for an account and hosts of accounts that it has authorized.",
       "key": "Get_Hosts_By_Account",
       "resourceId": "1210",
       "productId": "1"
@@ -2611,6 +2620,15 @@
       "productId": "89"
     },
     {
+      "product": "Quotes",
+      "category": "Quotes",
+      "resource": "Edit Quote Expiration Date.",
+      "description": "Change the expiration date of a quote, regardless of who created it or which salesperson is associated with it.",
+      "key": "quotes.quote.edit_expiration",
+      "resourceId": "2169446",
+      "productId": "146"
+    },
+    {
       "product": "Rates and Benefits",
       "category": "Promotions",
       "resource": "Manage benefits and rates",
@@ -2708,33 +2726,6 @@
       "key": "general-settings",
       "resourceId": "719379",
       "productId": "76"
-    },
-    {
-      "product": "Security Monitor",
-      "category": "findings",
-      "resource": "View Findings",
-      "description": "Obtain, list and view information about findings and types of findings in the Security Monitor.",
-      "key": "ViewFindings",
-      "resourceId": "2000228",
-      "productId": "103"
-    },
-    {
-      "product": "Security Monitor",
-      "category": "findings",
-      "resource": "Edit Findings",
-      "description": "Snooze or unsnooze a finding in the Security Monitor.",
-      "key": "EditFindings",
-      "resourceId": "2000236",
-      "productId": "103"
-    },
-    {
-      "product": "Security Monitor",
-      "category": "notifications settings",
-      "resource": "Edit Notification Settings",
-      "description": "Edit the notification recipient settings on Security Monitor alerts.",
-      "key": "EditNotificationSettings",
-      "resourceId": "2000244",
-      "productId": "103"
     },
     {
       "product": "Security Monitor",
@@ -3243,6 +3234,24 @@
   ],
   "es": [
     {
+      "product": "AI Workspace",
+      "category": "Settings",
+      "resource": "View Instructions",
+      "description": "Ver instrucciones para el agente",
+      "key": "ai_workspace.settings.view_instructions",
+      "resourceId": "2165644",
+      "productId": "134"
+    },
+    {
+      "product": "AI Workspace",
+      "category": "Settings",
+      "resource": "Edit Instructions",
+      "description": "Editar instrucciones del agente",
+      "key": "ai_workspace.settings.edit_instructions",
+      "resourceId": "2165645",
+      "productId": "134"
+    },
+    {
       "product": "Application Logs Stream",
       "category": "Logs",
       "resource": "Read logs stream",
@@ -3375,6 +3384,15 @@
       "description": "Permite ver los créditos de facturación de una empresa.",
       "key": "billing.credit.view",
       "resourceId": "2165290",
+      "productId": "43"
+    },
+    {
+      "product": "Billing",
+      "category": "Credit",
+      "resource": "Transfer Credits",
+      "description": "Permite la transferencia de créditos entre empresas pertenecientes al mismo grupo económico.",
+      "key": "billing.credit.transfer",
+      "resourceId": "2170356",
       "productId": "43"
     },
     {
@@ -4137,7 +4155,7 @@
       "product": "Catalog",
       "category": "Marketplace",
       "resource": "Seller SKUs",
-      "description": "Lista de SKU de vendedores",
+      "description": "Lista de vendedores de SKU",
       "key": "SkuSeller.aspx",
       "resourceId": "1229",
       "productId": "2"
@@ -4398,7 +4416,7 @@
       "product": "Checkout",
       "category": "CheckoutResources",
       "resource": "Save OrderForm Configuration",
-      "description": "Guardar la configuración del carrito de compra.",
+      "description": "Guardar la configuración del carrito de compras.",
       "key": "SaveOrderFormConfiguration",
       "resourceId": "600073",
       "productId": "5"
@@ -4827,24 +4845,6 @@
       "productId": "127"
     },
     {
-      "product": "Fraud Prevention",
-      "category": "Transaction Attempts",
-      "resource": "Edit transaction attempt action settings",
-      "description": "Habilite o deshabilite las acciones relacionadas con los intentos de transacción en la página de Prevención de Fraude.",
-      "key": "EditTransactionAttemptActionSettings",
-      "resourceId": "2134013",
-      "productId": "127"
-    },
-    {
-      "product": "Fraud Prevention",
-      "category": "Transaction Attempts",
-      "resource": "Edit transaction attempt score settings",
-      "description": "Modifique la configuración de puntuación para los intentos de transacción en la página de Prevención de Fraude.",
-      "key": "EditTransactionAttemptScoreSettings",
-      "resourceId": "2134014",
-      "productId": "127"
-    },
-    {
       "product": "GiftCard",
       "category": "GiftCard",
       "resource": "Gift card full access",
@@ -4857,7 +4857,7 @@
       "product": "GiftCard",
       "category": "GiftCard",
       "resource": "Gift card viewer",
-      "description": "Lee todas las funciones de las tarjetas de regalo, sus proveedores y las transacciones.",
+      "description": "Información de lectura sobre todas las funciones de las tarjetas de regalo, sus proveedores y las transacciones.",
       "key": "GiftCardReadOnly",
       "resourceId": "472961",
       "productId": "70"
@@ -5055,7 +5055,7 @@
       "product": "License Manager",
       "category": "Services access control",
       "resource": "Get account by host",
-      "description": "[Interno] Devuelve todos los hosts autorizados para una cuenta y los hosts de la cuenta que autorizó.",
+      "description": "[Interno] Devuelve todos los hosts autorizados para una cuenta y los hosts de las cuentas que ha autorizado.",
       "key": "Get_Hosts_By_Account",
       "resourceId": "1210",
       "productId": "1"
@@ -5586,7 +5586,7 @@
       "product": "PCI Gateway",
       "category": "Payment-ManageInfrastructure",
       "resource": "Manage Infrastructure",
-      "description": "Realizar configuraciones críticas en la infraestructura de Gateway. Solo disponible para administradores.",
+      "description": "Realizar configuraciones críticas en la infraestructura de Gateway. Disponible solo para administradores.",
       "key": "ManageInfrastructure",
       "resourceId": "1157",
       "productId": "6"
@@ -5853,6 +5853,15 @@
       "productId": "89"
     },
     {
+      "product": "Quotes",
+      "category": "Quotes",
+      "resource": "Edit Quote Expiration Date.",
+      "description": "Modifique la fecha de vencimiento de una cotización, independientemente de quién la haya creado o qué vendedor esté asociado a ella.",
+      "key": "quotes.quote.edit_expiration",
+      "resourceId": "2169446",
+      "productId": "146"
+    },
+    {
       "product": "Rates and Benefits",
       "category": "Promotions",
       "resource": "Manage benefits and rates",
@@ -5950,33 +5959,6 @@
       "key": "general-settings",
       "resourceId": "719379",
       "productId": "76"
-    },
-    {
-      "product": "Security Monitor",
-      "category": "findings",
-      "resource": "View Findings",
-      "description": "Obtener, enumerar y ver información sobre hallazgos y tipos de hallazgos en Security Monitor.",
-      "key": "ViewFindings",
-      "resourceId": "2000228",
-      "productId": "103"
-    },
-    {
-      "product": "Security Monitor",
-      "category": "findings",
-      "resource": "Edit Findings",
-      "description": "Posponer o reactivar alerta para un hallazgo en Security Monitor.",
-      "key": "EditFindings",
-      "resourceId": "2000236",
-      "productId": "103"
-    },
-    {
-      "product": "Security Monitor",
-      "category": "notifications settings",
-      "resource": "Edit Notification Settings",
-      "description": "Editar la configuración de los destinatarios de las notificaciones sobre alertas de seguridad en Security Monitor.",
-      "key": "EditNotificationSettings",
-      "resourceId": "2000244",
-      "productId": "103"
     },
     {
       "product": "Security Monitor",
@@ -6315,7 +6297,7 @@
       "product": "VTEX IO",
       "category": "Infrastructure",
       "resource": "Read Published Service",
-      "description": "Lectura de datos procedentes de los servicios de registro de infraestructura.",
+      "description": "Lectura de datos de los servicios de registro de infraestructura.",
       "key": "read-infra-service",
       "resourceId": "259251",
       "productId": "66"
@@ -6485,6 +6467,24 @@
   ],
   "pt": [
     {
+      "product": "AI Workspace",
+      "category": "Settings",
+      "resource": "View Instructions",
+      "description": "Visualizar instruções do agente",
+      "key": "ai_workspace.settings.view_instructions",
+      "resourceId": "2165644",
+      "productId": "134"
+    },
+    {
+      "product": "AI Workspace",
+      "category": "Settings",
+      "resource": "Edit Instructions",
+      "description": "Editar instruções do agente",
+      "key": "ai_workspace.settings.edit_instructions",
+      "resourceId": "2165645",
+      "productId": "134"
+    },
+    {
       "product": "Application Logs Stream",
       "category": "Logs",
       "resource": "Read logs stream",
@@ -6617,6 +6617,15 @@
       "description": "Permite visualizar os créditos de faturamento de uma empresa.",
       "key": "billing.credit.view",
       "resourceId": "2165290",
+      "productId": "43"
+    },
+    {
+      "product": "Billing",
+      "category": "Credit",
+      "resource": "Transfer Credits",
+      "description": "Permite a transferência de créditos entre empresas do mesmo grupo econômico.",
+      "key": "billing.credit.transfer",
+      "resourceId": "2170356",
       "productId": "43"
     },
     {
@@ -8069,24 +8078,6 @@
       "productId": "127"
     },
     {
-      "product": "Fraud Prevention",
-      "category": "Transaction Attempts",
-      "resource": "Edit transaction attempt action settings",
-      "description": "Ativar ou desativar ações relacionadas a tentativas de transações na página Prevenção de Fraudes.",
-      "key": "EditTransactionAttemptActionSettings",
-      "resourceId": "2134013",
-      "productId": "127"
-    },
-    {
-      "product": "Fraud Prevention",
-      "category": "Transaction Attempts",
-      "resource": "Edit transaction attempt score settings",
-      "description": "Modificar configurações de pontuação para tentativas de transações na página Prevenção de Fraudes.",
-      "key": "EditTransactionAttemptScoreSettings",
-      "resourceId": "2134014",
-      "productId": "127"
-    },
-    {
       "product": "GiftCard",
       "category": "GiftCard",
       "resource": "Gift card full access",
@@ -9095,6 +9086,15 @@
       "productId": "89"
     },
     {
+      "product": "Quotes",
+      "category": "Quotes",
+      "resource": "Edit Quote Expiration Date.",
+      "description": "Alterar a data de validade de uma cotação, independentemente de quem a criou ou de qual vendedor está associado a ela.",
+      "key": "quotes.quote.edit_expiration",
+      "resourceId": "2169446",
+      "productId": "146"
+    },
+    {
       "product": "Rates and Benefits",
       "category": "Promotions",
       "resource": "Manage benefits and rates",
@@ -9192,33 +9192,6 @@
       "key": "general-settings",
       "resourceId": "719379",
       "productId": "76"
-    },
-    {
-      "product": "Security Monitor",
-      "category": "findings",
-      "resource": "View Findings",
-      "description": "Obter, listar e visualizar as informações sobre descobertas e tipos de descobertas no Security Monitor.",
-      "key": "ViewFindings",
-      "resourceId": "2000228",
-      "productId": "103"
-    },
-    {
-      "product": "Security Monitor",
-      "category": "findings",
-      "resource": "Edit Findings",
-      "description": "Silenciar ou voltar a alertar sobre uma descoberta no Security Monitor.",
-      "key": "EditFindings",
-      "resourceId": "2000236",
-      "productId": "103"
-    },
-    {
-      "product": "Security Monitor",
-      "category": "notifications settings",
-      "resource": "Edit Notification Settings",
-      "description": "Editar as configurações de destinatários de notificações sobre alertas de segurança no Security Monitor.",
-      "key": "EditNotificationSettings",
-      "resourceId": "2000244",
-      "productId": "103"
     },
     {
       "product": "Security Monitor",

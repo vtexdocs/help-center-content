@@ -74,7 +74,8 @@ Para encontrar un registro específico, escribe el ID del pedido o del SKU en la
 También puedes filtrar la tabla por **Estado** y por **Canal**. Cada filtro muestra la cantidad de registros de cada opción, lo que ayuda a identificar dónde están los errores incluso antes de abrir los registros, y puedes combinar búsqueda y filtros. Para filtrar la tabla, sigue los pasos a continuación:
 
 1. Haz clic en **Estado** o en **Canal**.
-2. Selecciona las opciones deseadas.
+2. Selecciona la opción deseada. Cada filtro acepta una opción a la vez.
+3. Haz clic en `Aplicar`. Para quitar el filtro, haz clic en `Limpiar`.
 
 Los registros que se muestran en cada pantalla se pueden exportar. Para descargar los registros de la pantalla abierta, haz clic en `Exportar`.
 

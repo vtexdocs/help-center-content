@@ -1,7 +1,7 @@
 ---
 title: 'Importing and exporting product and SKU images using a spreadsheet'
 createdAt: 2025-09-26T15:59:03.761Z
-updatedAt: 2026-03-09T14:19:35.695Z
+updatedAt: 2026-12-16T14:19:35.695Z
 contentType: tutorial
 productTeam: Marketing & Merchandising
 slugEN: importing-and-exporting-product-and-sku-images-using-a-spreadsheet
@@ -66,7 +66,7 @@ The following table describes and includes an example of each field in the impor
 | Image label | Image label name, for internal merchant use to reference values common to images. | Side view |
 | Image text | Text that will be associated with the image, for internal store use. Don't use special characters or diacritical marks, and don't repeat values from the **Image name** and **Image label** fields. | side summer26 tshirt |
 | Image path | Name that is part of the image URL hosted on the VTEX platform. It displays after the last slash `/`, including the file extension. If the field isn't completed, leave it blank. | blue_tshirt_round_collar.jpg |
-| Image import URL | Image that will be associated with the SKU. To import a new image, this field must be [completed with the URL](/en/docs/tutorials/how-to-define-the-url-for-a-product-page) of the hosted file. It must start with the HTTP protocol identifier (`http://`) and end with one of the following extensions:<ul><li>jpg</li><li>png</li><li>gif</li><li>ico</li><li>svg</li><li>webp</li></ul>To update an existing image, leave the field blank. Otherwise, the image will be created again, which duplicates it. | `http://files.com/ids/image/blue_tshirt_round_collar.jpg` |
+| Image import URL | Image that will be associated with the SKU. To import a new image, this field must be [completed with the URL](/en/docs/tutorials/how-to-define-the-url-for-a-product-page) of the hosted file. It must start with the HTTP protocol identifier (`http://`) and end with one of the following extensions:<ul><li>jpg</li><li>png</li><li>gif</li><li>ico</li><li>svg</li><li>webp</li></ul>To update an existing image, leave the field blank. If the field is filled in, the specified URL will be ignored. | `http://files.com/ids/image/blue_tshirt_round_collar.jpg` |
 
 ## Learn more
 

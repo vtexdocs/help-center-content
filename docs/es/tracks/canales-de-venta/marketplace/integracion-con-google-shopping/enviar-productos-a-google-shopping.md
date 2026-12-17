@@ -45,6 +45,10 @@ Sin embargo, no es algo que le deba preocupar ya que en la integración con la p
 
 > ℹ️ Puede haber un retraso de hasta 30 minutos entre que se procesa el cambio de los datos de un producto y la actualización en el _feed_.
 
+## Actualizar los precios
+
+> ℹ️ Para actualizar la información de precios en Google Shopping, debes configurar el precio fijo de los productos enviados. Para entenderlo mejor, consulta las siguientes configuraciones: [Actualizar precios en el marketplace](/es/docs/tutorials/actualizar-precios-en-el-marketplace) y [Regla de Precio – Definición de Concepto](/es/docs/tracks/regla-de-precio-definicion-de-concepto).
+
 ## Uso de etiquetas personalizadas
 
 Además de la información básica del producto, puedes enviar etiquetas personalizadas a Google Shopping. Este recurso se llama *etiquetas personalizadas* y permite clasificar ofertas basadas en criterios definidos por ti, como campañas promocionales, estacionalidad, márgenes o público objetivo.  
