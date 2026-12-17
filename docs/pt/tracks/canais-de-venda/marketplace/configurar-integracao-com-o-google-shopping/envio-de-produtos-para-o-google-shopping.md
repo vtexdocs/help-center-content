@@ -44,6 +44,10 @@ Entretanto, não é algo com o qual você precise se preocupar, pois na integra�
 
 > ℹ️ É possível haver um delay de até 30 minutos entre o processamento da alteração de dados de um produto e sua atualização no feed.
 
+## Atualização de preços
+
+> ℹ️ Para que seja possível atualizar as informações de preço no Google Shopping, é necessário configurar preço fixo dos produtos enviados. Para entender melhor, confira as seguintes configurações: [Atualizar preço para marketplace](/pt/docs/tutorials/atualizando-preco-para-marketplace) e [Regra de preço - Definição de conceito](/pt/docs/tracks/regra-de-preco-definicao-de-conceito).
+
 ## Uso de custom labels 
 
 Além das informações básicas dos produtos, você pode enviar rótulos personalizados para o Google Shopping. Esse recurso é chamado de *custom labels* e permite classificar ofertas com base em critérios definidos por você, como campanhas promocionais, sazonalidade, margens ou público-alvo.  
