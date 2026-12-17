@@ -24,7 +24,7 @@ Para ver o indicador, faça login no painel Admin do **VTEX Ads** e clique na ab
 - **Lista de anúncios:** na aba **Anúncios**, a sugestão de valor aparece abaixo do lance, mas é apenas informativa. Ao passar o mouse sobre ela, um texto indica que é preciso acessar a campanha para alterar o lance. Ao passar o mouse sobre o cabeçalho da coluna **CPC** ou **CPM**, uma explicação informa que o anel mostra a competitividade do lance em relação aos concorrentes da categoria.
 - **Tabela de anúncios da campanha:** ao clicar em `Ver campanha`, a sugestão aparece abaixo do lance e pode ser clicada para alterar o valor.
 
-<!-- TODO: Add a screenshot of a Network campaign in the Ads list showing the Bid Monitor ring and the CPC/CPM column-header hover explanation. -->
+![Lista de anúncios com o anel do Bid Monitor ao lado do valor do CPC](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-ads/ads-list-strong-bid-ring-pt.png)
 
 ## Como funciona
 
@@ -43,7 +43,9 @@ Por isso, o nível de um anúncio pode mudar sem que você altere o lance: se os
 
 Em campanhas Network, a experiência é a mesma das campanhas 1:1: o **Bid Monitor** usa o mesmo anel, os mesmos quatro níveis de competitividade e o mesmo fluxo com a opção `Aplicar`.
 
-A comparação considera apenas os publishers em que a campanha está sendo veiculada. Publishers com mais disputas de leilão têm mais peso no resultado, enquanto publishers com volume muito baixo de leilões ficam fora da comparação. O resultado é um único indicador e uma única sugestão por campanha, com base nos leilões dos quais ela participou nos últimos 14 dias.
+A comparação considera apenas os publishers em que a campanha está sendo veiculada. Publishers com mais disputas de leilão têm mais peso no resultado, enquanto publishers com volume muito baixo de leilões ficam fora da comparação.
+
+Diferente das campanhas 1:1, em que o indicador é calculado para cada anúncio, campanhas Network têm um único indicador e uma única sugestão para toda a campanha, exibidos da mesma forma em todos os anúncios dela. Além disso, em vez de refletir apenas o momento atual, o cálculo considera os leilões dos quais a campanha participou nos últimos 14 dias.
 
 ## Níveis de competitividade
 
@@ -58,12 +60,13 @@ O **Bid Monitor** classifica o lance em quatro níveis, indicados pela cor e pel
 
 Ao passar o mouse sobre o anel ou navegar até ele pelo teclado, uma explicação descreve o nível de competitividade do lance.
 
-<!-- TODO: Add a screenshot of the ring hover explanation for one competitiveness level. -->
+![Explicação exibida ao passar o mouse sobre o anel de um anúncio com Lance forte](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-ads/ads-list-strong-bid-ring-tooltip-pt.png)
 
 ## Quando o indicador não aparece
 
 O anel não é exibido nos seguintes casos:
 
+- **Campanha com estratégia automática por objetivo:** quando o sistema controla o CPC ou CPM automaticamente, a célula exibe um traço no lugar do indicador, porque uma sugestão de valor fixo não se aplica a um lance dinâmico. Isso vale para campanhas 1:1 e Network.
 - **Dados insuficientes para comparação:** quando não há dados de mercado suficientes, o **Bid Monitor** não exibe o anel nem uma sugestão. Apenas o valor do lance aparece. Isso vale para campanhas 1:1 e Network. O indicador pode voltar a aparecer conforme surjam dados suficientes para comparação.
 - **Anúncio pausado ou em rascunho:** o indicador não é exibido para anúncios que não estão ativos.
 
@@ -73,6 +76,9 @@ O anunciante aplica a sugestão de valor dentro da campanha, pelo editor de lanc
 
 1. Faça login no painel Admin do **VTEX Ads** e clique na aba **Anúncios**.
 2. Na **Lista de anúncios**, localize o anúncio com uma sugestão de valor abaixo do CPC ou CPM.
+
+   ![Anúncio com Lance fraco e sugestão de valor abaixo do CPC na Lista de anúncios](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/vtex-ads/ads-list-weak-bid-with-suggestion-pt.png)
+
 3. Clique no nome da campanha.
 4. Na tabela de anúncios da campanha, clique na sugestão abaixo do valor do lance.
 5. No editor de lance, que abre com o valor sugerido preenchido, confira o valor ou edite-o, se necessário.
@@ -80,13 +86,11 @@ O anunciante aplica a sugestão de valor dentro da campanha, pelo editor de lanc
 
 O CPC ou CPM do anúncio é atualizado com o valor confirmado. Para fechar o editor sem alterar o lance, clique em `Cancelar`.
 
-> ℹ️ O valor do lance é alterado imediatamente, mas o anel não é atualizado no mesmo instante. O indicador é atualizado quando a lista de anúncios é carregada novamente.
+> ℹ️ O valor do lance é alterado imediatamente, mas o anel não é atualizado no mesmo instante. O indicador é atualizado quando a página é carregada novamente.
 
 Publishers veem o mesmo indicador e a mesma sugestão que o anunciante, mas não têm a opção `Aplicar`.
 
 Quando o anunciante aplica uma sugestão, o **Histórico de alterações** da campanha identifica que a mudança do lance foi originada por uma sugestão do **Bid Monitor**.
-
-<!-- TODO: Add a screenshot of the campaign change history entry that identifies a bid change from a Bid Monitor suggestion. -->
 
 ## Desfazer uma sugestão aplicada
 
@@ -103,7 +107,7 @@ A classificação no leilão depende do lance e da qualidade do anúncio. Por is
 
 | Cenário                                                                                                                                                                                                                    | O que está acontecendo                                                                                                                                                                                                        | O que fazer                                                                                                                                     |
 | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Lance forte** e **[percentual de impressões perdidas (por classificação)](https://help.vtex.com/pt/docs/tutorials/metricas-e-atribuicao-do-vtex-ads#metricas-de-percentual-de-impressoes)** baixo.                      | O lance está competitivo na categoria e o anúncio ganha a maioria dos leilões que disputa.                                                                                                                                    | Manter o lance. Se o nível mudar para **Lance razoável** ou **Lance fraco**, aplique a nova sugestão para acompanhar as mudanças do mercado.    |
+| **Lance forte** ou **Lance razoável** e **[percentual de impressões perdidas (por classificação)](https://help.vtex.com/pt/docs/tutorials/metricas-e-atribuicao-do-vtex-ads#metricas-de-percentual-de-impressoes)** baixo. | O lance está competitivo na categoria e o anúncio ganha a maioria dos leilões que disputa.                                                                                                                                    | Manter o lance. Se o nível mudar para **Lance fraco** ou **Lance muito fraco**, aplique a nova sugestão para acompanhar as mudanças do mercado. |
 | **Lance fraco** ou **Lance muito fraco** e **percentual de impressões perdidas (por classificação)** alto.                                                                                                                 | O lance está abaixo da maioria dos concorrentes da categoria. O anúncio disputa muitos leilões, mas perde para concorrentes com lances maiores.                                                                               | Aplicar a sugestão do **Bid Monitor**. Um lance mais competitivo ajuda a ganhar parte dos leilões perdidos.                                     |
 | **Lance forte** e **percentual de impressões perdidas (por classificação)** alto                                                                                                                                           | O lance está entre os mais competitivos da categoria, mas o anúncio perde muitos leilões. A classificação do leilão também considera a qualidade e a relevância do anúncio, como taxa de cliques, taxa de conversão e imagem. | Melhorar a qualidade do anúncio (imagem, descrição, categoria e precificação). Aumentar o lance não resolve quando o problema é relevância.     |
 
