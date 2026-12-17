@@ -1,28 +1,30 @@
 ---
 title: 'Bid Monitor (competitividad de ofertas)'
 createdAt: 2026-11-25T00:00:00.000Z
-updatedAt: 2026-11-25T00:00:00.000Z
+updatedAt: 2026-12-09T02:57:44.000Z
 contentType: tutorial
 productTeam: Others
 slugEN: bid-monitor-bid-competitiveness
 locale: es
 ---
 
-> ⚠️ **Bid Monitor** está en Open Beta y disponible para todas las cuentas en campañas 1:1. Las campañas Network no muestran **Bid Monitor**.
+**Bid Monitor** es el indicador de competitividad de [VTEX Ads](https://help.vtex.com/es/docs/tracks/vtex-ads-primeros-pasos) que muestra, en el panel de Admin de **VTEX Ads**, si la oferta de un anuncio está bien posicionada frente a la competencia. La funcionalidad está en disponibilidad general (GA) para campañas 1:1 y campañas Network.
 
-**Bid Monitor** es el indicador de competitividad de [VTEX Ads](https://help.vtex.com/es/docs/tracks/vtex-ads-primeros-pasos) que muestra, en el panel de Admin de **VTEX Ads**, si la oferta de un anuncio está bien posicionada frente a la competencia. El indicador es un anillo que se muestra junto al valor del CPC (costo por clic) o del CPM (costo por mil impresiones). Cuando la oferta puede ser más competitiva, **Bid Monitor** también muestra una sugerencia de valor, que el anunciante aplica dentro de la campaña, como se describe en [Aplicar una sugerencia](#aplicar-una-sugerencia).
+El indicador es un anillo que se muestra junto al valor del CPC (costo por clic) o del CPM (costo por mil impresiones). Cuando la oferta puede ser más competitiva, **Bid Monitor** también muestra una sugerencia de valor, que el anunciante aplica dentro de la campaña, como se describe en [Aplicar una sugerencia](#aplicar-una-sugerencia).
 
 El indicador está disponible para los dos perfiles que operan campañas en **VTEX Ads**:
 
 - **Anunciante:** ve el anillo y la sugerencia de valor, y puede aplicar la sugerencia dentro de la campaña.
-- **Publicador:** ve el mismo anillo y la misma sugerencia en los anuncios 1:1 que publica, sin la opción `Aplicar`.
+- **Publicador:** ve el mismo anillo y la misma sugerencia que el anunciante, en modo de solo lectura y sin la opción `Aplicar`. En las campañas Network, el publicador ve el indicador y la sugerencia únicos de la campaña.
 
 ## Dónde aparece el indicador
 
 Para ver el indicador, inicia sesión en el panel de Admin de **VTEX Ads** y haz clic en la pestaña **Anuncios**. El anillo aparece junto al valor en la columna **CPC** o **CPM** en dos lugares:
 
-- **Lista de anuncios:** en la pestaña **Anuncios**, la sugerencia de valor aparece debajo de la oferta, pero es solo informativa. Al pasar el mouse sobre ella, un texto indica que es necesario acceder a la campaña para modificar la oferta.
+- **Lista de anuncios:** en la pestaña **Anuncios**, la sugerencia de valor aparece debajo de la oferta, pero es solo informativa. Al pasar el mouse sobre ella, un texto indica que es necesario acceder a la campaña para modificar la oferta. Al pasar el mouse sobre el encabezado de la columna **CPC** o **CPM**, una explicación indica que el anillo muestra la competitividad de la oferta frente a los competidores de la categoría.
 - **Tabla de anuncios de la campaña:** al hacer clic en `Ver campaña`, la sugerencia aparece debajo de la oferta y se puede hacer clic en ella para modificar el valor.
+
+![Lista de anuncios con el anillo de Bid Monitor junto al valor del CPC](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/vtex-ads/ads-list-strong-bid-ring-es.png)
 
 ## Cómo funciona
 
@@ -37,6 +39,14 @@ Por eso, el nivel de un anuncio puede cambiar sin que modifiques la oferta: si l
 
 > ℹ️ El indicador es una referencia de mercado, no una garantía. Refleja la posición de la oferta frente a la competencia, pero el resultado de la subasta de anuncios también depende de la calidad y la relevancia del anuncio, no solo del valor de la oferta.
 
+### Campañas Network
+
+En las campañas Network, la experiencia es la misma que en las campañas 1:1: **Bid Monitor** usa el mismo anillo, los mismos cuatro niveles de competitividad y el mismo flujo con la opción `Aplicar`.
+
+La comparación considera solo los publicadores en los que se está mostrando la campaña. Los publicadores con más subastas en disputa tienen más peso en el resultado, mientras que los publicadores con un volumen muy bajo de subastas quedan fuera de la comparación.
+
+A diferencia de las campañas 1:1, en las que el indicador se calcula para cada anuncio, las campañas Network tienen un único indicador y una única sugerencia para toda la campaña, que se muestran de la misma forma en todos sus anuncios. Además, en lugar de reflejar solo el momento actual, el cálculo considera las subastas en las que participó la campaña en los últimos 14 días.
+
 ## Niveles de competitividad
 
 **Bid Monitor** clasifica la oferta en cuatro niveles, indicados por el color y el relleno del anillo:
@@ -48,13 +58,16 @@ Por eso, el nivel de un anuncio puede cambiar sin que modifiques la oferta: si l
 | **Oferta débil**       | Naranja           | La oferta está por debajo de la mayoría de los competidores de la categoría. Se muestra una sugerencia de valor más competitivo. |
 | **Oferta muy débil**   | Rojo              | La oferta está muy por debajo del mercado. Se muestra una sugerencia de valor más competitivo.                         |
 
+Al pasar el mouse sobre el anillo o navegar hasta él con el teclado, una explicación describe el nivel de competitividad de la oferta.
+
+![Explicación que se muestra al pasar el mouse sobre el anillo de un anuncio con Oferta fuerte](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/vtex-ads/ads-list-strong-bid-ring-tooltip-es.png)
+
 ## Cuándo no aparece el indicador
 
 El anillo no se muestra en los siguientes casos:
 
-- **Campaña Network:** **Bid Monitor** está disponible solo en campañas 1:1.
-- **Campaña con estrategia automática por objetivo:** cuando el sistema controla el CPC o el CPM automáticamente, la celda muestra un guion en lugar del indicador, porque una sugerencia de valor fijo no aplica a una oferta dinámica.
-- **Menos de dos campañas que compiten:** cuando hay menos de dos campañas que compiten en el mismo publicador, en la misma categoría de producto y en el mismo tipo de anuncio, solo se muestra el valor de la oferta. El anillo comienza a aparecer a medida que aumenta la competencia.
+- **Campaña con estrategia automática por objetivo:** cuando el sistema controla el CPC o el CPM automáticamente, la celda muestra un guion en lugar del indicador, porque una sugerencia de valor fijo no aplica a una oferta dinámica. Esto aplica a campañas 1:1 y Network.
+- **Datos insuficientes para la comparación:** cuando no hay suficientes datos de mercado, **Bid Monitor** no muestra el anillo ni una sugerencia. Solo se muestra el valor de la oferta. Esto aplica a campañas 1:1 y Network. El indicador puede volver a aparecer a medida que haya datos suficientes para la comparación.
 - **Anuncio pausado o en borrador:** el indicador no se muestra para los anuncios que no están activos.
 
 ## Aplicar una sugerencia
@@ -63,6 +76,9 @@ El anunciante aplica la sugerencia de valor dentro de la campaña, en el editor 
 
 1. Inicia sesión en el panel de Admin de **VTEX Ads** y haz clic en la pestaña **Anuncios**.
 2. En la **Lista de anuncios**, localiza el anuncio con una sugerencia de valor debajo del CPC o del CPM.
+
+   ![Anuncio con Oferta débil y sugerencia de valor debajo del CPC en la Lista de anuncios](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/vtex-ads/ads-list-weak-bid-with-suggestion-es.png)
+
 3. Haz clic en el nombre de la campaña.
 4. En la tabla de anuncios de la campaña, haz clic en la sugerencia debajo del valor de la oferta.
 5. En el editor de oferta, que se abre con el valor sugerido completado, confirma el valor o edítalo, si es necesario.
@@ -70,11 +86,15 @@ El anunciante aplica la sugerencia de valor dentro de la campaña, en el editor 
 
 El CPC o el CPM del anuncio se actualiza con el valor confirmado. Para cerrar el editor sin modificar la oferta, haz clic en `Cancelar`.
 
-Los publicadores ven la sugerencia de valor, pero no tienen la opción `Aplicar`.
+> ℹ️ El valor de la oferta se modifica inmediatamente, pero el anillo no se actualiza en el mismo instante. El indicador se actualiza cuando se vuelve a cargar la página.
+
+Los publicadores ven el mismo indicador y la misma sugerencia que el anunciante, pero no tienen la opción `Aplicar`.
+
+Cuando el anunciante aplica una sugerencia, el **Historial de cambios** de la campaña identifica que el cambio de la oferta se originó a partir de una sugerencia de **Bid Monitor**.
 
 ## Deshacer una sugerencia aplicada
 
-**Bid Monitor** no tiene un botón para deshacer una sugerencia aplicada. Para volver a la oferta anterior, haz clic en el ícono de lápiz junto al valor del CPC o del CPM en la tabla de anuncios de la pantalla de la campaña y edita la oferta manualmente.
+**Bid Monitor** no tiene un botón para deshacer una sugerencia aplicada. Consulta el **Historial de cambios** de la campaña para identificar el valor anterior. Luego, haz clic en el ícono de lápiz junto al valor del CPC o del CPM en la tabla de anuncios de la campaña y edita la oferta manualmente.
 
 ## Bid Monitor y **porcentaje de impresiones**
 
