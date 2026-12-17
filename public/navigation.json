@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "VTEX Discovery: search and personalization for the AI era",
+                    "es": "VTEX Discovery: búsqueda y personalización para la era de la IA",
+                    "pt": "VTEX Discovery: busca e personalização para a era da IA"
+                  },
+                  "slug": {
+                    "en": "2026-12-17-vtex-discovery-search-and-personalization-for-the-ai-era",
+                    "es": "2026-12-17-vtex-discovery-busqueda-y-personalizacion-para-la-era-de-la-ia",
+                    "pt": "2026-12-17-vtex-discovery-busca-e-personalizacao-para-a-era-da-ia"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "VTEX Ads: New to Brand (NTB) metrics",
                     "es": "VTEX Ads: métricas de nuevos compradores de la marca (NTB)",
                     "pt": "VTEX Ads: métricas de novos compradores da marca (NCM)"
@@ -59755,6 +59770,21 @@
             },
             {
               "name": {
+                "en": "Order stuck in Payment Pending status due to missing payment approved notification",
+                "es": "El pedido se encuentra en estado de pago pendiente debido a la falta de notificación de aprobación del pago.",
+                "pt": "O pedido está com o status \"Pagamento Pendente\" devido à falta de notificação de aprovação de pagamento."
+              },
+              "slug": {
+                "en": "order-stuck-in-payment-pending-status-due-to-missing-payment-approved-notification",
+                "es": "el-pedido-se-encuentra-en-estado-de-pago-pendiente-debido-a-la-falta-de-notificacion-de-aprobacion-del-pago",
+                "pt": "o-pedido-esta-com-o-status-pagamento-pendente-devido-a-falta-de-notificacao-de-aprovacao-de-pagamento"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Order stuck in an intermediate workflow status due to a workflow desynchronization",
                 "es": "El pedido se encuentra atascado en un estado de flujo de trabajo intermedio debido a una desincronización del flujo de trabajo.",
                 "pt": "O pedido ficou preso em um status intermediário do fluxo de trabalho devido a uma dessincronização do fluxo de trabalho."
@@ -60145,6 +60175,21 @@
             },
             {
               "name": {
+                "en": "Order not updated after SNO notifications: invoiced status, tracking data and return invoice not propagated",
+                "es": "El pedido no se actualizó tras las notificaciones de SNO: el estado de la factura, los datos de seguimiento y la factura de devolución no se propagaron.",
+                "pt": "Pedido não atualizado após notificações de SNO: status de faturado, dados de rastreamento e fatura de devolução não propagados."
+              },
+              "slug": {
+                "en": "order-not-updated-after-sno-notifications-invoiced-status-tracking-data-and-return-invoice-not-propagated",
+                "es": "el-pedido-no-se-actualizo-tras-las-notificaciones-de-sno-el-estado-de-la-factura-los-datos-de-seguimiento-y-la-factura-de-devolucion-no-se-propagaron",
+                "pt": "pedido-nao-atualizado-apos-notificacoes-de-sno-status-de-faturado-dados-de-rastreamento-e-fatura-de-devolucao-nao-propagados"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Order stuck at seller status cancellation-request-denied-ffm",
                 "es": "Pedido atascado en estado de vendedor: solicitud de cancelación denegada (ffm)",
                 "pt": "Pedido preso com status de vendedor cancellation-request-denied-ffm"
@@ -60168,21 +60213,6 @@
                 "en": "order-stuck-in-onordercompletedffm-fulfillment-or-onordercompleted-marketplace-even-after-successful-creation-iscompleted-true",
                 "es": "pedido-atascado-en-onordercompletedffm-cumplimiento-o-en-onordercompleted-mercado-incluso-despues-de-una-creacion-correcta-iscompleted-true",
                 "pt": "pedido-preso-em-onordercompletedffm-fulfillment-ou-onordercompleted-marketplace-mesmo-apos-a-criacao-bemsucedida-iscompleted-true"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Order stuck in Payment Pending status due to missing payment approved notification",
-                "es": "Pedido bloqueado en estado Pendiente de pago por falta de notificación de pago aprobado",
-                "pt": "Pedido preso no status Pendente de pagamento devido à falta de notificação de pagamento aprovado"
-              },
-              "slug": {
-                "en": "order-stuck-in-payment-pending-status-due-to-missing-payment-approved-notification",
-                "es": "pedido-bloqueado-en-estado-pendiente-de-pago-por-falta-de-notificacion-de-pago-aprobado",
-                "pt": "pedido-preso-no-status-pendente-de-pagamento-devido-a-falta-de-notificacao-de-pagamento-aprovado"
               },
               "origin": "",
               "type": "markdown",
@@ -60288,21 +60318,6 @@
                 "en": "orders-stuck-in-cancel-status-in-fulfillment-but-with-marketplace-canceled",
                 "es": "pedidos-atascados-en-estado-cancelado-en-cumplimiento-pero-con-mercado-cancelado",
                 "pt": "pedidos-presos-no-status-de-cancelamento-no-atendimento-mas-com-o-marketplace-cancelado"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Orders that fail to reach the \"invoiced\" status even after the invoice has been correctly entered.",
-                "es": "Pedidos que no alcanzan el estado «facturado» incluso después de que la factura se haya introducido correctamente.",
-                "pt": "Pedidos que não alcançam o status \"faturado\" mesmo após a fatura ter sido inserida corretamente."
-              },
-              "slug": {
-                "en": "orders-that-fail-to-reach-the-invoiced-status-even-after-the-invoice-has-been-correctly-entered",
-                "es": "pedidos-que-no-alcanzan-el-estado-facturado-incluso-despues-de-que-la-factura-se-haya-introducido-correctamente",
-                "pt": "pedidos-que-nao-alcancam-o-status-faturado-mesmo-apos-a-fatura-ter-sido-inserida-corretamente"
               },
               "origin": "",
               "type": "markdown",
@@ -69833,13 +69848,13 @@
             {
               "name": {
                 "en": "Segment Cookie updated only after refreshing the page",
-                "es": "La cookie de segmento solo se actualiza tras actualizar la página",
-                "pt": "O cookie de segmento só é atualizado após a atualização da página"
+                "es": "La cookie de Segment se actualiza solo después de actualizar la página.",
+                "pt": "O cookie de segmento é atualizado somente após a atualização da página."
               },
               "slug": {
                 "en": "segment-cookie-updated-only-after-refreshing-the-page",
-                "es": "la-cookie-de-segmento-solo-se-actualiza-tras-actualizar-la-pagina",
-                "pt": "o-cookie-de-segmento-so-e-atualizado-apos-a-atualizacao-da-pagina"
+                "es": "la-cookie-de-segment-se-actualiza-solo-despues-de-actualizar-la-pagina",
+                "pt": "o-cookie-de-segmento-e-atualizado-somente-apos-a-atualizacao-da-pagina"
               },
               "origin": "",
               "type": "markdown",
