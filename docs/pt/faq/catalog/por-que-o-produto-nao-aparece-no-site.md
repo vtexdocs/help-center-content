@@ -4,7 +4,7 @@ excerpt: "O produto só aparece se estiver ativo, com preço, estoque e logísti
 id: frequentlyAskedQuestions_382
 status: PUBLISHED
 createdAt: 2017-04-27T22:36:11.456Z
-updatedAt: 2026-11-27T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 publishedAt: 2025-09-04T18:05:35.252Z
 firstPublishedAt: 2017-04-27T23:01:46.278Z
 contentType: frequentlyAskedQuestion
@@ -34,8 +34,9 @@ O artigo atual explica como investigar erros de indisponibilidade do produto na 
 * [Preços](#precos)
 * [Logística](#logistica)
 * [CMS](#cms)
+* [Resolução de problemas](#resolucao-de-problemas)
 
-> ⚠️ Após ajustar as informações de produto e SKU, ou alterar configurações de logística, é necessário aguardar a indexação do produto. Você pode acompanhar o status por meio da [fila de indexação](/pt/docs/tutorials/entendendo-o-funcionamento-da-indexacao) do Admin VTEX, em **Catálogo > Relatórios > Produtos indexados**. Após a conclusão da indexação, recomendamos acessar a página do produto no site da loja usando uma aba anônima do navegador, para visualizar a versão atualizada e sem cache.
+> ⚠️ Após ajustar as informações de produto e SKU, ou alterar configurações de logística, é necessário aguardar a [indexação](/pt/docs/tutorials/entendendo-o-funcionamento-da-indexacao) do produto. Se a sua loja utiliza o [Intelligent Search](/pt/docs/tracks/visao-geral-intelligent-search), acompanhe o status no [Histórico da Indexação](/pt/docs/tutorials/historico-da-indexacao). Se utiliza a busca do [CMS - Portal Legado](/pt/docs/tracks/cms-portal-legado), consulte o [Indexed Info](#indexed-info) do produto. Após a conclusão da indexação, recomendamos acessar a página do produto no site da loja usando uma aba anônima do navegador, para visualizar a versão atualizada e sem cache.
 
 Existem situações nas quais o produto aparece na vitrine, mas se torna indisponível quando adicionado ao carrinho. Diversas configurações da sua logística podem estar envolvidas, saiba mais no artigo [Quais configurações logísticas impactam na disponibilidade do produto no carrinho?](/pt/docs/tutorials/quais-configuracoes-logisticas-impactam-na-disponibilidade-do-produto-no-carrinho).
 
@@ -249,6 +250,24 @@ Nos arquivos do [tema da sua loja](https://developers.vtex.com/vtex-developer-do
 
 * Conferir se a página de produto (`product.jsonc`) está declarada com todos os blocos necessários para o seu funcionamento correto – [`product-images`](https://developers.vtex.com/docs/apps/vtex.store-components/productimages?_ga=2.124137738.1894771692.1651492195-816806259.1637870241), [`product-price`](https://developers.vtex.com/docs/apps/vtex.product-price), [`product-name`](https://developers.vtex.com/docs/apps/vtex.store-components/productname) e [`buy-button`](https://developers.vtex.com/docs/apps/vtex.store-components/buybutton) – conforme descrito em [Página de produto](https://learn.vtex.com/docs/course-basic-blocks-step04pdp-lang-pt). 
 * Conferir se o app de [Search Result](https://developers.vtex.com/docs/apps/vtex.search-result) e seu bloco `search-result-layout` estão devidamente declarados no código do template, conforme a documentação do Search Result indica.
+
+## Resolução de problemas
+
+Um produto pode não aparecer no site por uma escolha de configuração da loja, como ocultar itens sem estoque. Se esse não for o comportamento esperado, encontre na tabela abaixo o cenário mais próximo do seu e siga a ação indicada.
+
+| **Cenário** | **Causa possível** | **O que fazer** |
+| :--- | :--- | :--- |
+| O produto está ativo, mas não aparece no site | O produto não está configurado para ser exibido, não tem SKU ativo, não está associado à política comercial da loja ou tem marca ou categoria inativa. | Revise os campos de [Produto](#produto) e confirme se há pelo menos um SKU ativo em [SKUs](#skus). |
+| O **Indexed Info** mostra `Sku is UNAVAILABLE` | O SKU está indisponível pelo motivo informado no próprio registro, como falta de estoque. | Identifique o motivo no [Indexed Info](#indexed-info) e ajuste a configuração correspondente em [Preços](#precos) ou [Logística](#logistica). |
+| O produto deixou de aparecer quando o estoque acabou | O campo **Mostrar produto esgotado** não está marcado como **Sim**. | Atualize a contagem de itens ou configure o produto para aparecer quando esgotado, conforme descrito em [Inventário](#inventario). |
+| O produto tem estoque, mas está indisponível | Os itens estão reservados ou nenhuma política de envio atende a localidade do cliente. | Verifique a contagem disponível em [Inventário](#inventario) e teste a entrega no [Simulador de envio](#simulador-de-envio). |
+| A lista de preços mostra _Preço não cadastrado_ | O SKU não tem preço na política comercial. | [Crie um preço base](#criar-preco-base) para o SKU. |
+| O produto é vendido por um seller ou por uma conta franquia e está sem preço | O preço não foi cadastrado na conta do seller ou a herança de preços não está configurada. | Confirme o preço na conta do seller e revise as opções **Herdar preços da conta-pai** e **Sobrescrever preços de sellers** em [Configurações de preços](/pt/docs/tutorials/configuracoes-de-precos). |
+| As configurações de **Catálogo**, **Preços** e **Logística** estão corretas, mas o produto não aparece | O template ou uma customização da loja pode estar impedindo a exibição. | Adicione o item ao carrinho pelo ID do SKU com o [Cartman](/pt/docs/tutorials/configurar-o-cartman#adicionar-itens-especificos-no-carrinho). Se ele estiver disponível para compra, peça à equipe de desenvolvedores da sua loja para verificar o [CMS](#cms). |
+| O produto foi alterado, mas o site mostra a versão anterior | A indexação ainda não terminou ou o navegador está exibindo uma versão em [cache](/pt/docs/tutorials/entendendo-o-funcionamento-do-cache). | Aguarde alguns minutos e acesse a página em uma aba anônima. Se a indexação não for concluída, consulte [Não consigo indexar um produto do catálogo](/pt/troubleshooting/nao-consigo-indexar-um-produto-do-catalogo). |
+| A página do produto retorna erro `404` | A URL mudou, o produto não está disponível ou a rota da página está desatualizada. | Siga as soluções de [Minha página de produto ou categoria exibe "Página não encontrada"](/pt/troubleshooting/minha-pagina-de-produto-ou-categoria-exibe-pagina-nao-encontrada). |
+
+Se o produto continuar sem aparecer após todas as verificações, [abra um chamado para o Suporte VTEX](/pt/docs/tutorials/abrir-chamados-para-o-suporte-vtex). Informe o ID do produto, o ID do SKU e as verificações que você já fez.
 
 ## Saiba mais
 
