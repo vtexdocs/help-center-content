@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "VTEX Discovery: search and personalization for the AI era",
+                    "es": "VTEX Discovery: búsqueda y personalización para la era de la IA",
+                    "pt": "VTEX Discovery: busca e personalização para a era da IA"
+                  },
+                  "slug": {
+                    "en": "2026-12-17-vtex-discovery-search-and-personalization-for-the-ai-era",
+                    "es": "2026-12-17-vtex-discovery-busqueda-y-personalizacion-para-la-era-de-la-ia",
+                    "pt": "2026-12-17-vtex-discovery-busca-e-personalizacao-para-a-era-da-ia"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "VTEX Ads: New to Brand (NTB) metrics",
                     "es": "VTEX Ads: métricas de nuevos compradores de la marca (NTB)",
                     "pt": "VTEX Ads: métricas de novos compradores da marca (NCM)"
@@ -152,37 +167,6 @@
                     "en": "2026-12-01-indeva-lista-da-vez-app-deprecation",
                     "es": "2026-12-01-descontinuacion-de-la-aplicacion-indeva-lista-da-vez",
                     "pt": "2026-12-01-descontinuacao-do-aplicativo-indeva-lista-da-vez"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                }
-              ]
-            },
-            {
-              "name": {
-                "en": "Dezembro",
-                "es": "Dezembro",
-                "pt": "Dezembro"
-              },
-              "slug": {
-                "en": "dezembro",
-                "es": "dezembro",
-                "pt": "2026-dezembro"
-              },
-              "origin": "",
-              "type": "category",
-              "children": [
-                {
-                  "name": {
-                    "en": "VTEX Discovery: busca e personalização para a era da IA",
-                    "es": "VTEX Discovery: busca e personalização para a era da IA",
-                    "pt": "VTEX Discovery: busca e personalização para a era da IA"
-                  },
-                  "slug": {
-                    "en": "",
-                    "es": "",
-                    "pt": "2026-12-17-vtex-discovery-busca-e-personalizacao-para-a-era-da-ia"
                   },
                   "origin": "",
                   "type": "markdown",
