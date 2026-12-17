@@ -1,7 +1,7 @@
 ---
 title: 'VTEX Discovery'
 createdAt: 2026-12-03T19:45:08.000Z
-updatedAt: 2026-12-11T15:00:00.000Z
+updatedAt: 2026-12-17T12:20:26.000Z
 contentType: tutorial
 productTeam: Intelligent Search
 slugEN: vtex-discovery
@@ -25,7 +25,7 @@ Discovery Pro includes the following features:
 | Purchase Signal Reranking | Reranks semantic search results based on purchase signals. | [Purchase Signal Reranking](https://help.vtex.com/en/docs/tutorials/intelligent-search-semantic-search#purchase-signal-reranking) |
 | Search Monitoring Agent | Agent that monitors the store's search performance and generates insights on improvement opportunities. | [Search Monitoring Agent](https://help.vtex.com/en/docs/tutorials/search-agents#search-monitoring-agent) |
 | Search Delivery Filters | Delivery filters in search results. | [Delivery Promise](https://developers.vtex.com/docs/guides/delivery-promise), [Search Delivery Filters](https://developers.vtex.com/docs/guides/search-delivery-filters), [Search Delivery Filters headless](https://developers.vtex.com/docs/guides/search-delivery-filters-headless) |
-| VTEX Ads | Monetize your discovery journey, at no extra cost. | [VTEX Ads](https://help.vtex.com/en/docs/tracks/vtex-ads-first-steps) |
+| VTEX Ads | Monetize your discovery journey. Adding it does not cost extra on the Discovery plan, but VTEX Ads is billed separately. | [VTEX Ads](https://help.vtex.com/en/docs/tracks/vtex-ads-first-steps) |
 
 ## Discovery Max
 
@@ -48,7 +48,7 @@ On the subscription page, follow these steps:
 
 1. Choose the plan that fits your store: **Discovery Pro** or **Discovery Max**.
 2. Enter your monthly search and session volumes, in millions. Based on this data, the page displays the plan price.
-3. (Optional) Select **Add VTEX Ads** to generate revenue with ads in search and shelves, at no extra cost. Learn more in the [VTEX Ads: First steps](https://help.vtex.com/en/docs/tracks/vtex-ads-first-steps) track.
+3. (Optional) Select **Add VTEX Ads** to generate revenue with ads in search and shelves. Selecting it adds no cost to the Discovery plan, but VTEX Ads is billed separately, per click (CPC), per thousand impressions (CPM), or per day, depending on the model you choose. Values vary by retailer, category, positioning, and demand. Learn more in the [VTEX Ads: First steps](https://help.vtex.com/en/docs/tracks/vtex-ads-first-steps) track.
 4. Click `Review and subscribe`.
 5. Click `Subscribe to Discovery Pro` or `Subscribe to Discovery Max`, depending on the plan you chose, to confirm the purchase.
 6. Answer the quick questions about your store. Questions marked with * are required: where you heard about VTEX Discovery, your store's architecture (Store Framework, FastStore, or Headless), and whether Activity Flow is configured. The other questions are optional.
