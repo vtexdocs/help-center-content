@@ -1,7 +1,7 @@
 ---
 title: 'Events available in Audit'
 createdAt: 2022-06-22T16:05:16.214Z
-updatedAt: 2026-09-17T00:00:00.000Z
+updatedAt: 2026-12-04T00:00:00.000Z
 contentType: tutorial
 productTeam: Master Data
 author: 1malnhMX0vPThsaJaZMYm2
@@ -125,6 +125,8 @@ Below, you will find a list of the potential events available in [Audit](/en/doc
 | SKU Seller Binding Inactivation | SKU binding inactivation. | SKU ID in seller and seller ID. |
 | GiftCard Create | Creation of a native gift card. | Gift card ID and action author ID. |
 | GiftCard List All Paged | Query for listing gift cards. | Action author ID and gift card IDs. |
+| Create Sales Channel | Sales channel creation. | Sales channel ID. |
+| Update Sales Channel | Sales channel update. | Sales channel ID. |
 
 ## Catalog (Control Plane)
 
@@ -346,6 +348,10 @@ Below, you will find a list of the potential events available in [Audit](/en/doc
 | Create Storefront Custom Role | Creation of a storefront custom role. | Storefront custom role created. |
 | Delete Storefront Custom Role | Deletion of a storefront custom role. | Storefront custom role deleted. |
 | Update Storefront Custom Role | Update of a storefront custom role. | Storefront custom role updated. |
+| DeleteApiKey | Deletion of an API key. | API key ID and deleted roles. |
+| Change Account Status | Change of account status. | Account name, previous status, and new status. |
+| Go Live | Account transition to production (live) status. | Account name and user ID. |
+| Admin Roles Report | Generation of a report of administrative roles across all tenants of the main account. | Main account name and user ID. |
 
 ## VTEX ID
 
@@ -356,6 +362,13 @@ Below, you will find a list of the potential events available in [Audit](/en/doc
 | UserLogin | User login to the VTEX Admin. | User ID, user login, IP address, audience, whether the user is an admin, identity provider, whether MFA was used, host, X-Forwarded-For header, user agent, and referer. |
 | UserLogout | User logout from the VTEX Admin. | User ID, user login, audience, whether the user is an admin, host, X-Forwarded-For header, user agent, and referer. |
 | IdentityProviderChanged | Identity provider configuration change. For example: Creating a customized OAuth integration and changing information in an existing OAuth configuration. | Identity provider. |
+| DeleteApiToken | Deletion of an API token or its one-time access link. | API key name, API key user ID, author, IP address, host, and whether the token or one-time link was removed. |
+| RenewApiToken | Renewal of an API token, generating a new token for the API key. | API key name, author, IP address, and host. |
+| DeleteOldApiToken | Deletion of the previous API token after completing an API token renewal. | API key name, author, IP address, and host. |
+| RollbackApiTokenRenewal | Rollback of an API token renewal, discarding the new token and keeping the previous one. | API key name, author, IP address, and host. |
+| Visit API token view link | Access to the one-time access link to view an API token. | API key user ID, Referer header, user agent, X-Forwarded-For header, and X-Real-IP header. |
+| AddUserToOrganizationUnit | Addition of a user to an organizational unit. | User ID, organizational unit ID, and author. |
+| ApiTokenExpirationChanged | Change of the API token expiration reminder period for the account. | Previous period, new period, and author. |
 
 ## Master Data
 
@@ -493,6 +506,8 @@ In the **Action** column, all Headless CMS (Legacy) events also display the foll
 | ActivateSynonymRule | Activation of a synonym rule. | Rule ID. |
 | DeactivateSynonymRule | Deactivation of a synonym rule. | Rule ID. |
 | CreateRedirect | Creation of a search redirect rule. | Redirect ID, source terms, destination path, conjunction, match mode, locales, and whether the redirect is active. |
+| CreateMerchandisingRule | Creation of a merchandising rule. | Rule ID, rule name, conditions, actions, period, locales, and whether the rule is active. |
+| DeactivateMerchandisingRule | Deactivation of a merchandising rule. | Rule ID, rule name, trigger terms, period, locales, and whether the rule is active. |
 
 ## Authenticator
 

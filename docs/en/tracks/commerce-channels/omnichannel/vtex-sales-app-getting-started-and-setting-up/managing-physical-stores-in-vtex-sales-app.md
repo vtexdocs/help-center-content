@@ -12,7 +12,7 @@ slugEN: managing-physical-stores-in-vtex-sales-app
 locale: en
 trackId: zav76TFEZlAjnyBVL5tRc
 trackSlugEN: vtex-sales-app-getting-started-and-setting-up
-order: 5
+order: 6
 ---
 
 After configuring the [VTEX Sales App basic settings](/en/docs/tracks/vtex-sales-app-basic-settings), you can add more physical stores to the system or manage the existing ones in the VTEX Admin.

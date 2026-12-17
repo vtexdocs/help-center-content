@@ -41,5 +41,3 @@ A funcionalidade de Filtros apresenta as seguintes funções:
    - Entrada de valores: permite ao cliente informar o preço “De” e “Até” que será usado para filtragem.
 
 Confira o guia [Search Result](https://developers.vtex.com/docs/apps/vtex.search-result#:~:text=%7D-,filter%2Dnavigator.v3%20block,-This%20block%20renders) no Developer Portal para mais detalhes técnicos sobre a utilização de filtros.
-
-> ⚠️ Apesar de lojas regionalizadas mostrarem apenas produtos disponíveis em uma determinada região na página de listagem de produtos, os filtros não levam em consideração a regionalização. Por conta dessa limitação, é possível que os clientes da loja selecionem valores de filtros que resultam em produtos indisponíveis em sua região.

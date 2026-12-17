@@ -1,61 +1,33 @@
 ---
 title: 'VTEX Sales App - Configuración básica'
-id: 4L5SoLxE8O3YkxF7FKymrO
-status: PUBLISHED
 createdAt: 2020-06-28T13:51:53.895Z
-updatedAt: 2026-10-01T16:50:00.000Z
-publishedAt: 2025-02-20T23:01:37.261Z
-firstPublishedAt: 2020-06-28T14:01:36.462Z
+updatedAt: 2026-12-15T16:50:00.000Z
 contentType: trackArticle
 productTeam: Shopping
 slugEN: vtex-sales-app-basic-settings
 locale: es
-trackId: zav76TFEZlAjnyBVL5tRc
 trackSlugEN: vtex-sales-app-getting-started-and-setting-up
-order: 4
+order: 5
 ---
 
-**VTEX Sales App** es uno de los principales productos de VTEX para las operaciones de [comercio unificado](/es/docs/tracks/comercio-unificado-101). Esta aplicación te permite ofrecer una experiencia omnichannel real en tu tienda, integrando los canales online y físicos y poniendo a tus clientes en el centro de tu negocio.
-
-> ℹ️ Antes de comenzar, verifica que tu tienda cumpla con todos los [requisitos para utilizar VTEX Sales App](https://help.vtex.com/es/docs/tracks/requisitos-previos-para-usar-vtex-sales-app).
-
-Para utilizar **VTEX Sales App**, debes seguir los pasos descritos a continuación en tu cuenta principal.
-
-> ⚠️ No es necesario instalar o configurar **VTEX Sales App** en las cuentas franquicia que representan tiendas físicas, solo en la cuenta principal.
-
-## Instalar VTEX Sales App
-
-Realiza la instalación de la aplicación según los pasos descritos a continuación:
-
-1. Accede a la página de [VTEX Sales App](https://apps.vtex.com/vtex-assisted-sales-admin/p) en VTEX App Store.
-2. Haz clic en `Obtener app`.
-3. Ingresa el nombre de tu cuenta principal y haz clic en `Confirmar`.
-4. Haz clic en `Finalizar compra`.
-5. Haz clic en `Ir a la página de instalación`. Se te redirigirá a la página de la aplicación **VTEX Sales App** en el Admin VTEX.
-6. Haz clic en `Instalar`.
-
-Al instalar **VTEX Sales App**, la página de `checkout/instore` y sus respectivos archivos (`checkout-instore-custom.js` y `checkout-instore-custom.css`) se crean automáticamente en el sitio web `default` dentro de **Checkout**. La configuración predeterminada es siempre utilizar **VTEX Sales App** dentro del sitio web `default` de la cuenta principal para simplificar la operación de ecommerce y evitar errores.
-
-Para verificar el sitio web `default`, accede a **Configuración de la tienda > Storefront > Checkout** y haz clic en <i class="fas fa-cog"></i>. Comprueba que la URL contenga la palabra `default`, como en este ejemplo: `https://{{accountName}}.myvtex.com/admin/portal/#/sites/default/`. Otra opción es es confirmar en **Storefront > Layout > CMS > Sites and channels**.
-
-## Configurar VTEX Sales App
-
-Después de la instalación, realiza la configuración básica según se describe a continuación:
+Después de la [instalación](https://help.vtex.com/es/docs/tracks/instalar-vtex-sales-app), realiza la configuración básica según se describe a continuación:
 
 1. En el Admin VTEX, accede a **Apps > Hub de extensiones > Gestión de aplicaciones**, o escribe **Gestión de aplicaciones** en la barra de búsqueda en la parte superior de la página.
-2. En la pestaña **Instaladas**, busca **VTEX Sales App** y haz clic en <i class="fa-solid fa-gear"></i> `Configuración`.
-4. Haz clic en `Avanzado`.
-5. [Registra la dirección de la tienda](#registrar-la-direccion-de-la-tienda).
-6. [Registra el vendedor](#registrar-vendedor).
-7. [Configura los medios de pago](#configurar-los-medios-de-pago).
+2. En la pestaña `Instaladas`, busca **VTEX Sales App** y haz clic en <i class="fa-solid fa-gear"></i> `Configuración`.
+3. Haz clic en `Avanzado`.
+4. [Registra la dirección de la tienda](#registrar-la-direccion-de-la-tienda).
+5. [Registra el vendedor](#registrar-vendedor).
+6. [Configura los medios de pago](#configurar-los-medios-de-pago).
+7. [Vincula el catálogo de productos a una vitrina de tienda](#vincular-el-catalogo-de-productos-a-una-vitrina-de-tienda).
+8. [Configura la logística](#configurar-logistica).
 
-### Registrar la dirección de la tienda
+## Registrar la dirección de la tienda
 
 En la pantalla **Registro tienda**, ingresa el nombre de la primera tienda física donde se utilizará **VTEX Sales App** y su dirección completa. Después de rellenar todos los campos, haz clic en `Continuar`.
 
 Después puedes agregar otras tiendas si lo deseas.
 
-### Registrar vendedor
+## Registrar vendedor
 
 En esta sección, debes definir un email y un nombre que se utilizarán como credenciales de inicio de sesión del vendedor. Si lo deseas, puedes incluir un código de identificación. Luego, haz clic en `Continuar`.
 
@@ -63,7 +35,7 @@ En esta sección, debes definir un email y un nombre que se utilizarán como cre
 
 En esta etapa, debes registrar solo a uno de tus vendedores. Después de realizar la configuración básica, puedes [añadir otros vendedores](https://help.vtex.com/es/docs/tracks/gestionar-vendedores-en-vtex-sales-app#registrar-vendedor). Para que el vendedor obtenga acceso a **Sales App**, consulta la sección [Primer acceso del vendedor](https://help.vtex.com/es/docs/tracks/gestionar-vendedores-en-vtex-sales-app#primer-acceso-del-vendedor).
 
-### Configurar los medios de pago
+## Configurar los medios de pago
 
 El siguiente paso es configurar los medios de pago que aceptarás en **VTEX Sales App**. Activa las opciones deseadas utilizando el botón <i class="fas fa-toggle-on"></i>.
 
@@ -74,7 +46,7 @@ Hay dos opciones:
 
 Después de seleccionar las opciones deseadas, haz clic en `Continuar`.
 
-## Configurar condiciones de pago
+### Configurar condiciones de pago
 
 Después de realizar la configuración básica descrita en los pasos anteriores, debes configurar las condiciones de pago para **VTEX Sales App** en el módulo de **Pagos**. Para configurarlas, consulta la guía [Configuración de métodos de pago VTEX Sales App](https://help.vtex.com/es/docs/tracks/configuracion-de-metodos-de-pago-vtex-sales-app).
 

@@ -32,7 +32,8 @@ To configure Culqi, follow the steps below:
 - **Disabled**: Capture takes place only when the order is invoiced. If you select this behavior, it is important to pay attention to the invoicing time, as invoicing can exceed the capture time agreed with the payment provider and lead to the cancellation of the transaction.
 
 8. In **Provider Fields**, complete the field **platform** according to the provider's  instructions.
-9. Click `Save`.
+9. If you want to use [payment split](/en/docs/tutorials/split-payment) in your store, select the option **Enable payout split and send payment recipients** and indicate the **Accountable for payment processing charges** and **Accountable for chargebacks** (marketplace, sellers or marketplaces and sellers).
+10. Click `Save`.
 
 ## Setting up the payment condition
 
@@ -42,7 +43,7 @@ To configure Culqi, follow the steps below:
 4. Fill the **Rule Name** field with a name of your choice for identification.
 5. Activate the condition in the **Status** field.
 6. If you want to use an anti-fraud system, select the option **Use anti-fraud**.
-7. If you want, you can also [configure special payment conditions](/en/tutorial/condiciones-especiales--tutorials_456?&utm_source=autocomplete#).
+7. If you want, you can also [configure special payment conditions](/en/docs/tutorials/special-conditions?&utm_source=autocomplete#).
 8. Click `Save`.
 
 After following the indicated steps, Culqi may take up to 10 minutes to appear at your store's checkout as a payment option.

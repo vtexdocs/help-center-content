@@ -3,7 +3,7 @@ title: 'Erros de integração de estoque com a Amazon'
 id: 3t05cXK2vDbKCA6rifMMWj
 status: PUBLISHED
 createdAt: 2021-10-28T13:54:04.797Z
-updatedAt: 2026-10-07T22:20:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T14:38:55.490Z
 firstPublishedAt: 2021-10-28T18:41:30.731Z
 contentType: tutorial
@@ -22,7 +22,7 @@ symptomFilters:
   - Configuração incorreta
 ---
 
-Quando ocorre um erro de integração de estoque entre a **Amazon** e uma loja, uma mensagem de erro é informada para cada SKU. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Estoque** ou digite **Estoque** na barra de busca.
+Quando ocorre um erro de integração de estoque entre a **Amazon** e uma loja, uma mensagem de erro é informada para cada SKU. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Inventário**.
 
 Os erros mais comuns de integração de estoque com a Amazon são:
 
@@ -40,7 +40,7 @@ Para corrigir erros de integração de estoque com a Amazon, considere as opçõ
 
 |Mensagem de erro|Significado|Ação requerida|
 |---|---|---|
-|**Invalid seller id**|O seller ID usado na configuração da integração foi considerado inválido.|Confirme o código correto com a Amazon pelo [Amazon Seller Central](https://sellercentral.amazon.com.br/). No Admin VTEX, acesse **Marketplace > Conexões > Configurações**, clique no ícone de engrenagem do card da Amazon, escolha **Editar configuração**, preencha o campo _Amazon Seller Id_ e clique em **Salvar configuração**. Depois, reprocesse o SKU em **Marketplace > Conexões > Estoque**, clicando em **Ações > Reprocessar**.|
+|**Invalid seller id**|O seller ID usado na configuração da integração foi considerado inválido.|Confirme o código correto com a Amazon pelo [Amazon Seller Central](https://sellercentral.amazon.com.br/). No Admin VTEX, acesse **Marketplace > Conexões > Configurações**, clique no ícone de engrenagem do card da Amazon, escolha **Editar configuração**, preencha o campo _Amazon Seller Id_ e clique em **Salvar configuração**. Depois, reprocesse o SKU em **Marketplace > Conexões > Central de sincronização**, na aba **Inventário**, clicando no menu de ações da linha do registro e em **Reprocessar**.|
 |**This SKU is not in the Amazon catalog. If you are receiving this message after submitting a multi-marketplace inventory file and the designated marketplace for this error is different than the marketplace in which you submitted your file, this error is an indication that the Detail page for this item does not exist in the designated marketplace. Amazon is attempting to create the Detail Page for this item on your behalf. If successful, your listing will be created in the designated marketplace within 48 hours.**|O SKU não foi exportado para o catálogo da Amazon, em geral porque a planilha de mapeamento não foi preenchida corretamente.|Exporte novamente a categoria do SKU, conforme [Envio de produtos para a Amazon](/pt/docs/tracks/envio-de-produtos-para-amazon), e [atualize o estoque](/pt/docs/tutorials/atualizacao-da-quantidade-de-itens-em-estoque). A atualização é refletida automaticamente na Amazon, sem reprocessamento manual.|
 |**Amazon must approve your brand before you can use it to list products. Brands should be registered through Brand Registry, but if your brand is not eligible for Brand Registry, you can obtain an exception by contacting Seller Support and mentioning error code 5665.**|A Amazon só veicula o produto depois de aprovar a marca.|Registre a marca no [Cadastro de marcas da Amazon](https://brandservices.amazon.com.br/eligibility). Se a marca não for elegível, conforme a [Política de nome de marca da Amazon](https://sellercentral.amazon.com.br/gp/help/external/G2N3GKE5SGSHWYRZ), solicite uma exceção pelo [Amazon Seller Central](https://sellercentral.amazon.com.br/) informando o código de erro 5665 e os dados pedidos pela política.|
 |**We have identified you may be misusing the Brand field and not complying with the Brand Name Policy. If you believe you are complying with our policy, please contact Seller Support and mention error code 5661.**|A marca do produto foi considerada em desacordo com a política de nome de marca da Amazon.|Confira a [Política de nome de marca da Amazon](https://sellercentral.amazon.com.br/gp/help/external/G2N3GKE5SGSHWYRZ). Se a origem do problema não ficar clara, entre em contato pelo [Amazon Seller Central](https://sellercentral.amazon.com.br/) e informe o código de erro 5661 e as demais informações pedidas pela política.|

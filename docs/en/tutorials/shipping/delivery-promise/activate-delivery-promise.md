@@ -144,4 +144,4 @@ If your account doesn't meet the Delivery Promise requirements, the page shows t
 
 - [Delivery Promise](https://help.vtex.com/en/docs/tutorials/delivery-promise)
 - [Delivery Promise: FAQ](https://help.vtex.com/en/docs/tutorials/delivery-promise-faq)
-- [Delivery Options (Beta)](https://help.vtex.com/en/docs/tutorials/delivery-options)
+- [Delivery Options](https://help.vtex.com/en/docs/tutorials/delivery-options)

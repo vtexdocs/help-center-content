@@ -3,7 +3,7 @@ title: 'Intelligent Search'
 id: 5o8ixTpYIxx3uJD0B1xp3z
 status: PUBLISHED
 createdAt: 2024-08-22T13:45:31.422Z
-updatedAt: 2024-09-05T16:36:56.579Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-09-05T16:36:56.579Z
 firstPublishedAt: 2024-09-05T16:36:56.579Z
 contentType: tutorial
@@ -29,7 +29,7 @@ The tool has features such as:
 * Autocorrect: Handles typos and spelling mistakes, such as plural and singular variations and gender variations in words that share the same radical.  
 * Customization: Offers customizable features such as Relevance, Synonyms, and Merchandising Rules, which make it possible to improve the customer experience and meet the store's business needs.
 
-> ℹ️ Learn how to get started with Intelligent Search in the [Getting Started track](/en/tracks/vtex-intelligent-search--19wrbB7nEQcmwzDPl1l4Cb).
+> ℹ️ Learn how to get started with Intelligent Search in the [Getting Started track](/en/docs/tracks/implementing-the-search-in-your-store-frontend).
 
 In the articles listed below, you will find an overview of Intelligent Search's main features.
 
@@ -50,7 +50,7 @@ Access settings and features to optimize search results:
 Access reports to monitor Intelligent Search:
 
 * [Search explanation](/en/docs/tutorials/explained-search): Simulates searches and displays all the references used to determine the ranking of the results.  
-* [Analytics](/en/docs/tutorials/intelligent-search-analytics): Organizes data related to the searches performed in the store and allows you to export this data in a CSV file.  
+* [Analytics](https://help.vtex.com/en/docs/tutorials/search-analytics): Organizes data related to the searches performed in the store and allows you to export this data in a CSV file.  
 * [Indexing history](/en/docs/tutorials/indexing-history): Monitors the synchronization status of all products in the [Catalog](/en/docs/tutorials/catalog-overview) sent to Intelligent Search.
 
 ## How search works

@@ -3,7 +3,7 @@ title: 'Minha transportadora não aparece no Checkout'
 id:
 status: PUBLISHED
 createdAt: 2026-02-20T00:00:00.199Z
-updatedAt: 2026-02-20T00:00:00.199Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt: 2026-02-20T00:00:00.199Z
 firstPublishedAt: 2026-02-20T00:00:00.199Z
 contentType: tutorial
@@ -24,11 +24,13 @@ Em algumas situações, a transportadora pode não ser exibida como opção de e
 
 > ℹ️ Antes de prosseguir, certifique-se de que todas as [transportadoras estão cadastradas](https://help.vtex.com/pt/docs/tutorials/transportadoras-na-vtex) corretamente na plataforma.
 
+> ℹ️ O [VTEX Copilot](/pt/docs/tutorials/vtex-copilot-no-admin-vtex), no Admin VTEX, investiga por que a transportadora não aparece: envie o ID do SKU e o CEP e ele simula o frete e revisa políticas de envio, faixas de CEP, docas e armazéns para identificar a causa.
+
 ## Soluções
 
 ### Concorrência entre transportadoras do mesmo tipo
 
-O Checkout exibe os [métodos de envio](https://help.vtex.com/pt/tutorial/como-funciona-o-tipo-de-entrega/) dos produtos, não os nomes das transportadoras. O sistema prioriza a transportadora mais rápida ou com menor custo entre as opções de um mesmo método de envio. Assim, uma transportadora pode não aparecer se outra do mesmo tipo tiver menor prazo ou custo cadastrado.
+O Checkout exibe os [métodos de envio](https://help.vtex.com/pt/docs/tutorials/como-funciona-o-tipo-de-envio) dos produtos, não os nomes das transportadoras. O sistema prioriza a transportadora mais rápida ou com menor custo entre as opções de um mesmo método de envio. Assim, uma transportadora pode não aparecer se outra do mesmo tipo tiver menor prazo ou custo cadastrado.
 
 1. Para exibir todas as transportadoras, acesse **Configurações da Loja > Envio > Configurações**.
 2. Cadastre as transportadoras com métodos de envio diferentes.

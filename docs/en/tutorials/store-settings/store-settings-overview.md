@@ -3,7 +3,7 @@ title: 'Store Settings'
 id: 6VtlMoid6iM9dP14X1CopT
 status: PUBLISHED
 createdAt: 2023-03-29T23:00:51.439Z
-updatedAt: 2023-09-13T22:38:50.560Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2023-09-13T22:38:50.560Z
 firstPublishedAt: 2023-03-29T23:07:38.446Z
 contentType: tutorial
@@ -76,7 +76,7 @@ The Intelligent Search section is where you define general settings for intellig
 - [Merchandising Rules](/en/docs/tutorials/creating-merchandising-rules-manual-editor)
 - [Synonyms](/en/docs/tutorials/creating-synonyms)
 - [Indexing Status](/en/docs/tutorials/indexing-history)
-- [Relevance Rules](/en/tracks/vtex-intelligent-search--19wrbB7nEQcmwzDPl1l4Cb/3nVgV8UuUJYXwV0o2tgZ9g)
-- [Analytics](/en/docs/tutorials/intelligent-search-analytics)
+- [Relevance Rules](/en/docs/tracks/overview-intelligent-search)
+- [Analytics](https://help.vtex.com/en/docs/tutorials/search-analytics)
 - [Redirects](/en/docs/tutorials/configuring-redirects)
 

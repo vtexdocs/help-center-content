@@ -23,7 +23,8 @@ To configure PicPay, follow the steps below:
 2. On the providers screen, click the `New Provider` button.
 3. Type the name **PicPay** in the search bar and click on the name of the provider.
 4. Fill in the **App key** and **App token** fields with your **PicPay** account information.
-5. Click `Save`.
+5. If you want to use [payment split](/en/docs/tutorials/split-payment) in your store, select the option **Enable payout split and send payment recipients** and indicate the **Accountable for payment processing charges** and **Accountable for chargebacks** (marketplace, sellers or marketplaces and sellers).
+6. Click `Save`.
 
 ## Setting up the payment condition
 
