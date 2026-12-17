@@ -1,7 +1,7 @@
 ---
 title: 'Aprobación de campañas y creatividades en VTEX Ads'
 createdAt: 2026-08-13T00:00:00.000Z
-updatedAt: 2026-08-13T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-campaign-and-creative-approval
@@ -16,16 +16,14 @@ Este artículo describe el flujo en el que el anunciante envía sus campañas a 
 
 ## Formatos cubiertos
 
-La aprobación se aplica a las campañas de banner y de marcas patrocinadas (sponsored brands).
+Las campañas y las creatividades de **banner**, **marcas patrocinadas** (sponsored brands) y **Story** siguen el mismo flujo de aprobación. El publicador debe aprobar la campaña o la creatividad individual antes de que se muestre el anuncio.
 
 ## Cómo funciona el flujo
 
 El flujo tiene dos etapas, cada una llevada a cabo por un rol diferente:
 
 1. El anunciante crea la campaña o agrega una nueva creatividad, y confirma el envío al publicador para que la apruebe.
-2. El publicador accede al dashboard Retail Media, revisa el contenido enviado y lo aprueba o rechaza. Consulta las instrucciones en [Cómo revisar y aprobar campañas y creatividades en VTEX Ads](https://help.vtex.com/es/docs/tutorials/como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads).
-
-Ninguna creatividad se publica en el inventario del publicador antes de ser aprobada.
+2. El publicador accede al dashboard Retail Media, revisa el contenido enviado y lo aprueba o rechaza. Consulta las instrucciones en [Cómo revisar y aprobar campañas y creatividades en VTEX Ads](/es/docs/tutorials/como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads).
 
 ## Niveles de aprobación
 
@@ -36,5 +34,5 @@ La aprobación puede ocurrir en dos niveles:
 
 ## Más información
 
-- [Cómo revisar y aprobar campañas y creatividades en VTEX Ads](https://help.vtex.com/es/docs/tutorials/como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads)
+- [Cómo revisar y aprobar campañas y creatividades en VTEX Ads](/es/docs/tutorials/como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads)
 - [Roles en retail media](https://help.vtex.com/es/docs/tracks/roles-en-retail-media)

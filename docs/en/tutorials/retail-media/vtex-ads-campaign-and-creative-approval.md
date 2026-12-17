@@ -1,7 +1,7 @@
 ---
 title: 'Approving campaigns and creatives in VTEX Ads'
 createdAt: 2026-08-13T00:00:00.000Z
-updatedAt: 2026-08-13T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-campaign-and-creative-approval
@@ -16,16 +16,14 @@ This article describes the flow in which an advertiser submits campaigns for rev
 
 ## Covered formats
 
-Approval applies to banner campaigns and sponsored brands campaigns.
+**Banner**, **sponsored brands**, and **Story** campaigns and creatives follow the same approval process. The publisher must approve the campaign or the individual creative before the ad can run.
 
 ## How the flow works
 
 The flow has two steps, each led by a different role:
 
 1. The advertiser creates the campaign or adds a new creative and confirms the submission for the publisher's approval.
-2. The publisher goes to the Retail Media dashboard, reviews the submitted content, and approves or rejects it. See the instructions in [How to review and approve campaigns and creatives in VTEX Ads](vtex-ads-review-and-approve-campaigns-and-creatives).
-
-No creative is served in the publisher's inventory before being approved.
+2. The publisher goes to the Retail Media dashboard, reviews the submitted content, and approves or rejects it. See the instructions in [How to review and approve campaigns and creatives in VTEX Ads](/en/docs/tutorials/vtex-ads-review-and-approve-campaigns-and-creatives).
 
 ## Approval options
 
@@ -36,5 +34,5 @@ Approval can happen at two levels:
 
 ## Learn more
 
-- [How to review and approve campaigns and creatives in VTEX Ads](vtex-ads-review-and-approve-campaigns-and-creatives)
+- [How to review and approve campaigns and creatives in VTEX Ads](/en/docs/tutorials/vtex-ads-review-and-approve-campaigns-and-creatives)
 - [Retail media roles](/docs/tracks/retail-media-roles)

@@ -3,7 +3,7 @@ title: 'Retail Media'
 id: 36ZHI8z0VQjcu5yHeGEvv3
 status: PUBLISHED
 createdAt: 2025-05-29T14:17:24.579Z
-updatedAt: 2026-11-18T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 publishedAt: 2025-07-04T15:53:33.192Z
 firstPublishedAt: 2025-05-29T14:23:22.627Z
 contentType: trackArticle
@@ -37,7 +37,7 @@ Estos formatos se combinan para atraer a los consumidores en las distintas fases
 
 ## Tipos de campaña
 
-Con **VTEX Ads**, pueden configurarse diferentes tipos de campaña para alcanzar objetivos específicos a lo largo de la jornada de compra. A continuación, se detalla cada tipo disponible.
+Con **VTEX Ads**, pueden configurarse diferentes tipos de campaña para alcanzar objetivos específicos a lo largo de la jornada de compra. A continuación, se detalla cada tipo disponible. Para comparar la creatividad, el cobro, la segmentación y la atribución de cada formato, consulta [Formatos de anuncio de **VTEX Ads**](/es/docs/tutorials/formatos-de-anuncio-de-vtex-ads).
 
 ### Productos patrocinados
 
@@ -56,6 +56,12 @@ Los banners y los displays se utilizan para promover productos y promociones esp
 Este formato permite que las marcas coloquen sus anuncios de manera destacada, combinando elementos de banners y productos patrocinados en una única experiencia de publicidad digital.
 
 ![sponsored-brands](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tracks/retail-media/vtex-ads/retail-media_3.png)
+
+### Story
+
+Los anuncios Story son videos verticales cortos que se muestran en un carrusel en la tienda del publicador. Cada video puede llevar al consumidor a un producto de la tienda o a un link del anunciante. Para activar el formato y crear campañas, consulta [Anuncios Story en **VTEX Ads**](/es/docs/tutorials/anuncios-story-en-vtex-ads).
+
+![Carrusel en la tienda con tres tarjetas verticales, el video de una tablet destacado en el centro y flechas a los lados para navegar entre los anuncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
 
 ### Pantalla en tienda
 

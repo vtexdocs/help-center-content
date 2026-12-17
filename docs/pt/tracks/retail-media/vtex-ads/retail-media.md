@@ -1,7 +1,7 @@
 ---
 title: 'Retail Media'
 createdAt: 2025-05-29T14:17:24.579Z
-updatedAt: 2026-11-18T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 contentType: trackArticle
 productTeam: Others
 slugEN: retail-media
@@ -33,7 +33,7 @@ Esses formatos trabalham juntos para engajar os consumidores em diferentes etapa
 
 ## Tipos de campanha
 
-Com o **VTEX Ads**, é possível configurar diferentes tipos de campanha para atingir objetivos específicos ao longo da jornada de compra. A seguir, detalhamos cada tipo disponível.
+Com o **VTEX Ads**, é possível configurar diferentes tipos de campanha para atingir objetivos específicos ao longo da jornada de compra. A seguir, detalhamos cada tipo disponível. Para comparar criativo, cobrança, segmentação e atribuição de cada formato, consulte [Formatos de anúncio do **VTEX Ads**](/pt/docs/tutorials/formatos-de-anuncio-do-vtex-ads).
 
 ### Produtos patrocinados
 
@@ -52,6 +52,12 @@ Os banners ou displays são utilizados para promover produtos e promoções espe
 Esse formato permite que as marcas posicionem seus anúncios de forma destacada, combinando elementos de banners e produtos patrocinados em uma única experiência de publicidade digital.
 
 ![sponsored-brands](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tracks/retail-media/vtex-ads/retail-media_3.png)
+
+### Story
+
+Os anúncios Story são vídeos verticais curtos exibidos em um carrossel na loja do publisher. Cada vídeo pode levar o consumidor a um produto da loja ou a um link do anunciante. Para ativar o formato e criar campanhas, consulte [Anúncios Story no **VTEX Ads**](/pt/docs/tutorials/anuncios-story-no-vtex-ads).
+
+![Carrossel na loja com três cards verticais, o vídeo de um tablet em destaque no centro e setas nas laterais para navegar entre os anúncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
 
 ### Tela em loja
 

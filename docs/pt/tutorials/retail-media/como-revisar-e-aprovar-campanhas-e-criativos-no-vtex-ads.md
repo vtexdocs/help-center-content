@@ -1,7 +1,7 @@
 ---
 title: 'Como revisar e aprovar campanhas e criativos no VTEX Ads'
 createdAt: 2026-08-13T00:00:00.000Z
-updatedAt: 2026-08-13T00:00:00.000Z
+updatedAt: 2026-12-17T00:00:00.000Z
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-review-and-approve-campaigns-and-creatives
@@ -20,6 +20,8 @@ Para revisar campanhas, você precisa ter acesso ao dashboard de Retail Media da
 2. Abra a aba **Revisão de campanhas**.
 3. Localize uma campanha com criativos pendentes de revisão.
 4. Clique na campanha para abrir a tela de revisão.
+
+No caso de **[anúncios Story](/pt/docs/tutorials/anuncios-story-no-vtex-ads)**, revise o vídeo, a capa e o destino (um produto ou um link do anunciante). Para aprovar ou rejeitar o anúncio, siga as mesmas etapas dos demais criativos.
 
 ## Revisão em dois níveis
 
