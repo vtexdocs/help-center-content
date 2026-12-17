@@ -3,7 +3,7 @@ title: 'Synonyms'
 id: um0MRK7KMbE4RZEEbblFJ
 status: PUBLISHED
 createdAt: 2024-08-14T18:10:16.284Z
-updatedAt: 2024-10-29T19:41:49.081Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-10-29T19:41:49.081Z
 firstPublishedAt: 2024-08-14T18:12:53.564Z
 contentType: tutorial
@@ -25,7 +25,7 @@ During a search, Intelligent Search receives the term entered by the customer an
 
 This means that even if the customer doesn't search for the exact word listed in the product, they can still get relevant results. This increases the chances of a successful search and reduces the likelihood of getting no results.
 
-The use of synonyms also complements the search [reports](/en/docs/tutorials/intelligent-search-analytics) without results. This analysis allows the merchant to identify unsuccessful searches and determine which terms would benefit from synonyms.
+The use of synonyms also complements the search [reports](https://help.vtex.com/en/docs/tutorials/search-analytics) without results. This analysis allows the merchant to identify unsuccessful searches and determine which terms would benefit from synonyms.
 
 ## Types of synonyms
 

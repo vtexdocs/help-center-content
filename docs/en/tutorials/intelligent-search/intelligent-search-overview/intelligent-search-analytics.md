@@ -3,7 +3,7 @@ title: 'Intelligent Search - Analytics'
 id: 6qRMAHDL9hvv3oE0bh8mA1
 status: PUBLISHED
 createdAt: 2024-06-27T16:53:32.304Z
-updatedAt: 2026-11-23T12:00:00.000Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-10-31T20:52:06.594Z
 firstPublishedAt: 2024-06-27T16:54:23.587Z
 contentType: tutorial
@@ -22,6 +22,8 @@ subcategoryId: l3DubpOCHBfKyF2ueg2Vs
 It provides insights into the performance of search results and [Autocomplete](/en/docs/tracks/overview-intelligent-search) search terms. This way, you can take actions to improve performance, such as creating redirects or adding synonyms.
 
 > ℹ️ If your store uses a headless web store or a mobile app built with Flutter or React Native, search impressions and clicks must be tracked manually using Activity Flow for this data to be collected. For implementation details, see [Tracking search analytics events in headless web stores](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-headless-web-stores) and [Tracking search analytics events in mobile apps](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-mobile-apps).
+
+> ℹ️ This page will be replaced by the new [Search Analytics](https://help.vtex.com/en/docs/tutorials/search-analytics) page. To activate it, open a ticket with [VTEX Support](https://help.vtex.com/en/support).
 
 Follow the steps below to access the page:
 
