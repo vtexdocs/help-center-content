@@ -3,7 +3,7 @@ title: 'Configurar pagamento com Nubank (NuPay)'
 id: 4nVjWfJw7PwraBHCoS45tc
 status: PUBLISHED
 createdAt: 2022-07-19T17:39:57.710Z
-updatedAt: 2024-01-23T19:13:04.800Z
+updatedAt: 2026-12-14T00:00:00.000Z
 publishedAt: 2024-01-23T19:13:04.800Z
 firstPublishedAt: 2022-07-19T18:24:09.993Z
 contentType: tutorial
@@ -16,6 +16,8 @@ subcategoryId: 3tDGibM2tqMyqIyukqmmMw
 ---
 
 Na VTEX, é possível realizar a integração com o gateway Nubank (NuPay). Por meio desta integração, sua loja pode realizar vendas parceladas por meio do Nubank.
+
+> ℹ️ O Nubank disponibiliza uma nova versão deste conector. Para utilizá-la, veja [Configurar pagamento com o conector NuPay](/pt/docs/tutorials/configurar-pagamento-com-o-conector-nupay).
 
 Para configurar Nubank, siga os passos abaixo:
 
@@ -33,7 +35,7 @@ Para configurar Nubank, siga os passos abaixo:
 3. Clique no meio de pagamento __Nubank__.
 4. Preencha o campo __Nome da regra__ com um nome de sua preferência para identificação.
 5. Ative a condição no campo __Status__.
-6. Se desejar, você também pode [configurar condições especiais de pagamento](/pt/tutorial/condiciones-especiales--tutorials_456?&utm_source=autocomplete#).
+6. Se desejar, você também pode [configurar condições especiais de pagamento](/pt/docs/tutorials/condicoes-especiais?&utm_source=autocomplete#).
 7. Clique em `Salvar`.
 
 Depois de seguir os passos indicados, o Nubank pode demorar até 10 minutos para aparecer no checkout da sua loja como uma opção de pagamento. 
