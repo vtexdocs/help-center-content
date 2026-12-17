@@ -48,3 +48,5 @@ Para contratar o VTEX Discovery, acesse o Admin VTEX e vá para **Storefront > V
 Após a assinatura, você tem 60 dias sem cobrança, enquanto a VTEX e o seu time concluem as etapas de configuração. Depois desse período, o plano começa, com contrato anual.
 
 Para mais detalhes, consulte a [documentação do VTEX Discovery](https://help.vtex.com/pt/docs/tutorials/vtex-discovery).
+
+![vtex-discovery-pt](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/announcements/2026/dezembro/2026-12-17-vtex-discovery-busca-e-personalizacao-para-a-era-da-ia_1.png)
