@@ -30,13 +30,13 @@ Before creating the accounts, check the main account's requirements:
 - Have a contract eligible for creating VTEX Franchises.
 - Be active and have no outstanding invoices.
 - Make the request from the main account, since a franchise account can't create other franchise accounts.
-- Have the "Create franchise accounts" and "Save seller" permissions at the same time to add sellers in the Admin.
+- Have the "Create Franchise Account" and "Save Seller" resources at the same time to add sellers in the Admin.
 
-We created a new permission called **Create franchise accounts**, a [License Manager resource](https://help.vtex.com/en/docs/tutorials/license-manager-resources), which is already enabled by default for users with the **Owner (Admin Super)** role.
+We created a new resource called **Create Franchise Account**, a [License Manager resource](https://help.vtex.com/en/docs/tutorials/license-manager-resources), which is already enabled by default for users with the **Owner (Admin Super)** role.
 
-The **Save seller** permission is within the **Seller register** resource, under License Manager roles and features.
+The **Create Franchise Account** resource belongs to the **Billing** product (**Franchise Account** category), and the **Save Seller** resource belongs to the **Seller Register** product (**Seller Administration** category).
 
-If you want to grant these permissions to a non-Super Admin user, include the **Create franchise accounts** and **Save seller** resources in a [role](https://help.vtex.com/en/docs/tutorials/roles) for that user. See how to do this in [Creating a role](https://help.vtex.com/en/docs/tutorials/creating-a-role#creating-a-custom-role).
+If you want to grant these permissions to a non-Super Admin user, include the **Create Franchise Account** and **Save Seller** resources in a [role](https://help.vtex.com/en/docs/tutorials/roles) for that user. See how to do this in [Creating a role](https://help.vtex.com/en/docs/tutorials/creating-a-role#creating-a-custom-role).
 
 > ⚠️ Each franchise account created is added to your contract and may generate charges. If you haven't agreed on a franchise account price in your contract, open a ticket with support and select **Commercial**.
 

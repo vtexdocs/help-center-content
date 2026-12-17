@@ -30,13 +30,13 @@ Antes de crear las cuentas, revisa los requisitos de la cuenta principal:
 - Tener un contrato elegible para la creación de Franquicias VTEX.
 - Estar activa y sin facturas pendientes.
 - Hacer la solicitud desde la cuenta principal, ya que una cuenta franquicia no puede crear otras cuentas franquicia.
-- Tener los permisos "Create franchise accounts" y "Save seller" al mismo tiempo para agregar sellers en el Admin.
+- Tener los recursos "Create Franchise Account" y "Save Seller" al mismo tiempo para agregar sellers en el Admin.
 
-Creamos un nuevo permiso llamado **Create franchise accounts**, un [recurso de License Manager](https://help.vtex.com/es/docs/tutorials/recursos-del-license-manager), que ya está habilitado de forma predeterminada para usuarios con el rol **Owner (Admin Super)**.
+Creamos un nuevo recurso llamado **Create Franchise Account**, un [recurso de License Manager](https://help.vtex.com/es/docs/tutorials/recursos-del-license-manager), que ya está habilitado de forma predeterminada para usuarios con el rol **Owner (Admin Super)**.
 
-El permiso **Save seller** se encuentra dentro del recurso **Seller register**, en los roles y funciones de License Manager.
+El recurso **Create Franchise Account** pertenece al producto **Billing** (categoría **Franchise Account**), y el recurso **Save Seller** pertenece al producto **Seller Register** (categoría **Seller Administration**).
 
-Si deseas otorgar estos permisos a un usuario que no sea Super Admin, incluye los recursos **Create franchise accounts** y **Save seller** en un [rol](https://help.vtex.com/es/docs/tutorials/roles) de ese usuario. Consulta cómo hacerlo en [Crear un rol](https://help.vtex.com/es/docs/tutorials/crear-rol#crear-rol-personalizado).
+Si deseas otorgar estos permisos a un usuario que no sea Super Admin, incluye los recursos **Create Franchise Account** y **Save Seller** en un [rol](https://help.vtex.com/es/docs/tutorials/roles) de ese usuario. Consulta cómo hacerlo en [Crear un rol](https://help.vtex.com/es/docs/tutorials/crear-rol#crear-rol-personalizado).
 
 > ⚠️ Cada cuenta franquicia creada se agrega a tu contrato y puede generar cobros. Si no has acordado en el contrato el valor de una cuenta franquicia, abre un ticket con soporte y selecciona **Comercial**.
 

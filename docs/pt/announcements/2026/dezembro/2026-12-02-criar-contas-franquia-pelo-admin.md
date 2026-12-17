@@ -30,13 +30,13 @@ Antes de criar as contas, confira os requisitos da conta principal:
 - Ter um contrato elegível para criação de Franquias VTEX.
 - Estar ativa e sem faturas em aberto.
 - Fazer a solicitação a partir da conta principal, já que uma conta franquia não pode criar outras contas franquia.
-- Ter as permissões “Create franchise accounts” e “Save seller” ao mesmo tempo para adicionar sellers no Admin.
+- Ter os recursos “Create Franchise Account” e “Save Seller” ao mesmo tempo para adicionar sellers no Admin.
 
-Criamos uma nova permissão chamada **Create franchise accounts**, um [recurso do License Manager](https://help.vtex.com/pt/docs/tutorials/recursos-do-license-manager), que já vem habilitada por padrão para usuários com o perfil **Owner (Admin Super)**.
+Criamos um novo recurso chamado **Create Franchise Account**, um [recurso do License Manager](https://help.vtex.com/pt/docs/tutorials/recursos-do-license-manager), que já vem habilitada por padrão para usuários com o perfil **Owner (Admin Super)**.
 
-A permissão **Save seller** está dentro do recurso **Seller register**, nas roles e atribuições do License Manager.
+O recurso **Create Franchise Account** é do produto **Billing** (categoria **Franchise Account**), e o recurso **Save Seller** é do produto **Seller Register** (categoria **Seller Administration**).
 
-Caso queira conceder essas permissões a um usuário que não seja Super Admin, inclua os recursos **Create franchise accounts** e **Save seller** em um [perfil de acesso](https://help.vtex.com/pt/docs/tutorials/perfis-de-acesso) desse usuário. Veja como fazer em [Criar perfil de acesso](https://help.vtex.com/pt/docs/tutorials/criar-perfil-de-acesso#criar-perfil-de-acesso-personalizado).
+Caso queira conceder essas permissões a um usuário que não seja Super Admin, inclua os recursos **Create Franchise Account** e **Save Seller** em um [perfil de acesso](https://help.vtex.com/pt/docs/tutorials/perfis-de-acesso) desse usuário. Veja como fazer em [Criar perfil de acesso](https://help.vtex.com/pt/docs/tutorials/criar-perfil-de-acesso#criar-perfil-de-acesso-personalizado).
 
 > ⚠️ Cada conta franquia criada é adicionada ao seu contrato e pode gerar cobrança. Caso você não tenha acordado em contrato o valor de uma conta franquia, abra um ticket com o suporte e selecione **Comercial**.
 
