@@ -23,7 +23,7 @@ A arquitetura da conta depende das estratégias adotadas:
 
 ## Criar contas franquia
 
-Se a estratégia escolhida exigir contas franquia, crie ao menos uma dessas contas antes de seguir com a instalação do **Sales App** e os testes iniciais. É necessário criar todas as contas antes do go-live e da configuração de inventário e dos times das lojas. Para criar contas franquia, abra um ticket para o [Suporte VTEX](https://help.vtex.com/support).
+Se a estratégia escolhida exigir contas franquia, crie ao menos uma dessas contas antes de seguir com a instalação do **Sales App** e os testes iniciais. É necessário criar todas as contas antes do go-live e da configuração de inventário e dos times das lojas. Para criar contas franquia, use o Admin VTEX em **Marketplace > Gerenciamento de sellers**. Veja [Criar contas franquia pelo Admin](/pt/docs/tutorials/criar-contas-franquia-pelo-admin).
 
 Cada conta franquia representa uma loja física, tem um Admin VTEX próprio e logística independente, e herda o catálogo da conta principal. O **Sales App** é instalado apenas na conta principal e busca nas contas franquia as informações de estoque e entrega de cada loja.
 
