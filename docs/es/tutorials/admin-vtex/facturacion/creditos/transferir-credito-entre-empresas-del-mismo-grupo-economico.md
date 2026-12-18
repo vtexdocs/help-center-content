@@ -8,14 +8,14 @@ slugEN: transferring-credit-between-companies-in-the-same-economic-group
 locale: es
 subcategoryId: credit-wallet
 seeAlso:
-  - "/es/docs/tutorials/como-funciona-la-transferencia-de-creditos-entre-empresas"
-  - "/es/docs/tutorials/cartera-de-creditos"
-  - "/es/docs/tutorials/consultar-cartera-de-creditos"
+  - "/es/docs/tutorials/como-funciona-la-transferencia-de-credito-entre-empresas"
+  - "/es/docs/tutorials/cartera-de-credito"
+  - "/es/docs/tutorials/consultar-cartera-de-credito"
 ---
 
-Puedes transferir parte del saldo de la [cartera de créditos](/es/docs/tutorials/cartera-de-creditos) de una empresa a otra del mismo grupo económico desde la página **Créditos** del Admin VTEX. Esto es útil cuando algunas empresas del grupo tienen crédito excedente y otras consumen más [Master Data](/es/docs/tutorials/master-data-es) que el crédito disponible. Para entender la diferencia entre cuenta, empresa y grupo económico consulta [Estructura de facturación](/es/docs/tutorials/cartera-de-creditos#estructura-de-facturacion).
+Puedes transferir parte del saldo de la [cartera de créditos](/es/docs/tutorials/cartera-de-credito) de una empresa a otra del mismo grupo económico desde la página **Créditos** del Admin VTEX. Esto es útil cuando algunas empresas del grupo tienen crédito excedente y otras consumen más [Master Data](/es/docs/tutorials/master-data-es) que el crédito disponible. Para entender la diferencia entre cuenta, empresa y grupo económico consulta [Estructura de facturación](/es/docs/tutorials/cartera-de-credito#estructura-de-facturacion).
 
-Este artículo explica cómo transferir créditos entre empresas, incluso buscando la empresa de destino por el nombre de la cuenta. Para entender las reglas de la transferencia y el plazo para aplicar el crédito a la factura, consulta [Cómo funciona la transferencia de créditos entre empresas](/es/docs/tutorials/como-funciona-la-transferencia-de-creditos-entre-empresas).
+Este artículo explica cómo transferir créditos entre empresas, incluso buscando la empresa de destino por el nombre de la cuenta. Para entender las reglas de la transferencia y el plazo para aplicar el crédito a la factura, consulta [Cómo funciona la transferencia de créditos entre empresas](/es/docs/tutorials/como-funciona-la-transferencia-de-credito-entre-empresas).
 
 ## Antes de comenzar
 
@@ -48,7 +48,7 @@ Para transferir créditos de la empresa de origen a otra empresa del grupo econ�
 
 La transferencia solo se envía después de que la confirmes. Al concluir la transferencia, el modal muestra el identificador de la transferencia, la empresa de destino y el valor transferido. Al cerrar el modal, el sistema actualiza el estado de cuenta y el saldo de la empresa de origen.
 
-> ℹ️ El crédito transferido solo se descuenta de la factura si llega a la empresa de destino antes de que VTEX genere la factura, el primer día del mes siguiente. Más información en [Plazo para aplicar el crédito a la factura](/es/docs/tutorials/como-funciona-la-transferencia-de-creditos-entre-empresas#plazo-para-aplicar-el-credito-a-la-factura).
+> ℹ️ El crédito transferido solo se descuenta de la factura si llega a la empresa de destino antes de que VTEX genere la factura, el primer día del mes siguiente. Más información en [Plazo para aplicar el crédito a la factura](/es/docs/tutorials/como-funciona-la-transferencia-de-credito-entre-empresas#plazo-para-aplicar-el-credito-a-la-factura).
 
 ## Errores comunes
 

@@ -12,7 +12,7 @@ tags:
   - Facturación
 ---
 
-En el Admin VTEX ahora puedes transferir parte del saldo de tu [cartera de créditos](/es/docs/tutorials/cartera-de-creditos) (el crédito que VTEX otorga a tu empresa para descontar Master Data) a otra empresa del mismo grupo económico (empresas de una misma organización) accediendo a la página **Créditos**, en **Información de facturación**. Así optimizas el uso del crédito disponible entre las empresas del grupo.
+En el Admin VTEX ahora puedes transferir parte del saldo de tu [cartera de créditos](/es/docs/tutorials/cartera-de-credito) (el crédito que VTEX otorga a tu empresa para descontar Master Data) a otra empresa del mismo grupo económico (empresas de una misma organización) accediendo a la página **Créditos**, en **Información de facturación**. Así optimizas el uso del crédito disponible entre las empresas del grupo.
 
 ## ¿Qué cambió?
 
@@ -36,4 +36,4 @@ Cada empresa genera y utiliza el crédito de su cartera de créditos en su propi
 
 Para transferir créditos necesitas tener el permiso `Transfer Credits` en la empresa de origen. Esta regla se aplica a usuarios y a claves de aplicación (`appKey`).
 
-Para más información, consulta [Transferir créditos entre empresas del mismo grupo económico](/es/docs/tutorials/transferir-creditos-entre-empresas-del-mismo-grupo-economico).
+Para más información, consulta [Transferir créditos entre empresas del mismo grupo económico](/es/docs/tutorials/transferir-credito-entre-empresas-del-mismo-grupo-economico).

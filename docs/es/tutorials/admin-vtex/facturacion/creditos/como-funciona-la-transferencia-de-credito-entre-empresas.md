@@ -9,19 +9,19 @@ locale: es
 subcategoryId: credit-wallet
 seeAlso:
   - "/es/docs/tutorials/transferir-credito-entre-empresas-del-mismo-grupo-economico"
-  - "/es/docs/tutorials/cartera-de-creditos"
-  - "/es/docs/tutorials/consultar-cartera-de-creditos"
+  - "/es/docs/tutorials/cartera-de-credito"
+  - "/es/docs/tutorials/consultar-cartera-de-credito"
 ---
 
-La transferencia de crédito permite que una empresa envíe parte del saldo de su [cartera de créditos](/es/docs/tutorials/cartera-de-creditos) a otra empresa del mismo grupo económico. Así, el grupo aprovecha mejor el crédito disponible.
+La transferencia de crédito permite que una empresa envíe parte del saldo de su [cartera de créditos](/es/docs/tutorials/cartera-de-credito) a otra empresa del mismo grupo económico. Así, el grupo aprovecha mejor el crédito disponible.
 
 Cada empresa genera y usa su propio crédito de la cartera, que se descuenta del cobro de [Master Data](/es/docs/tutorials/master-data-es) de esa misma empresa. En muchos grupos económicos, algunas empresas generan crédito excedente y otras consumen más Master Data que el crédito disponible. La transferencia resuelve este desequilibrio.
 
-Consulta en este artículo cuándo es posible la transferencia, qué reglas se aplican, cómo afecta la factura y cómo se muestra en el estado de cuenta. Para hacer una transferencia consulta [Transferir créditos entre empresas del mismo grupo económico](/es/docs/tutorials/transferir-creditos-entre-empresas-del-mismo-grupo-economico).
+Consulta en este artículo cuándo es posible la transferencia, qué reglas se aplican, cómo afecta la factura y cómo se muestra en el estado de cuenta. Para hacer una transferencia consulta [Transferir créditos entre empresas del mismo grupo económico](/es/docs/tutorials/transferir-credito-entre-empresas-del-mismo-grupo-economico).
 
 ## Reglas de la transferencia
 
-El crédito de la cartera pertenece a la empresa, y no a la cuenta. Por eso, la transferencia siempre ocurre entre empresas. Para entender cómo se relacionan cuenta, empresa y grupo económico consulta [Estructura de facturación](/es/docs/tutorials/cartera-de-creditos#estructura-de-facturacion).
+El crédito de la cartera pertenece a la empresa, y no a la cuenta. Por eso, la transferencia siempre ocurre entre empresas. Para entender cómo se relacionan cuenta, empresa y grupo económico consulta [Estructura de facturación](/es/docs/tutorials/cartera-de-credito#estructura-de-facturacion).
 
 Tú eliges el valor y no necesitas aprobación. Sin embargo, solo pueden transferirse créditos entre empresas del mismo grupo económico. Además, las transferencias no se pueden revertir. La siguiente tabla presenta las reglas que se aplican a toda transferencia de créditos:
 
@@ -38,7 +38,7 @@ Tú eliges el valor y no necesitas aprobación. Sin embargo, solo pueden transfe
 | Reembolso                         | No hay reembolso. Para recuperar el saldo, la empresa de destino debe hacer una nueva transferencia.                                                                                                                                                                                                 |
 | Retransferencias                  | Permitidas. Por ejemplo, la empresa A transfiere a la B, y la B transfiere a la C.                                                                                                                                                                                                                   |
 | Vencimiento del crédito recibido  | Se rige por la política de vencimiento de la empresa de destino. Cada empresa configura su propia política, no cada crédito.                                                                                                                                                                         |
-| Efecto sobre el crédito del grupo | La transferencia no crea un conjunto de crédito compartido del grupo económico. Tampoco cambia cómo se genera el crédito ni cómo VTEX lo aplica al cobro de Master Data. Para saber cómo el sistema calcula y usa el crédito consulta [Cartera de créditos](/es/docs/tutorials/cartera-de-creditos). |
+| Efecto sobre el crédito del grupo | La transferencia no crea un conjunto de crédito compartido del grupo económico. Tampoco cambia cómo se genera el crédito ni cómo VTEX lo aplica al cobro de Master Data. Para saber cómo el sistema calcula y usa el crédito consulta [Cartera de créditos](/es/docs/tutorials/cartera-de-credito). |
 
 > ⚠️ La transferencia no se puede deshacer.
 
@@ -60,4 +60,4 @@ Cada transferencia genera dos movimientos en el **Estado de cuenta de créditos*
 - **Empresa de origen:** muestra la transferencia enviada a la empresa de destino, con valor, fecha y quién la realizó.
 - **Empresa de destino:** muestra la transferencia recibida de la empresa de origen con el valor, la fecha y quién la realizó. Cuando una integración realiza la transferencia, el estado de cuenta muestra la clave de aplicación (`appKey`) en lugar del email.
 
-Cada empresa ve solo su propio movimiento. Para saber cómo ver el estado de cuenta accede a [Consultar cartera de créditos](/es/docs/tutorials/consultar-cartera-de-creditos).
+Cada empresa ve solo su propio movimiento. Para saber cómo ver el estado de cuenta accede a [Consultar cartera de créditos](/es/docs/tutorials/consultar-cartera-de-credito).
