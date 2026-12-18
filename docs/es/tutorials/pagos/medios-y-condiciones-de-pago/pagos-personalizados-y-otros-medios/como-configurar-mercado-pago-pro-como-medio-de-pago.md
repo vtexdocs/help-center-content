@@ -3,7 +3,7 @@ title: 'Cómo configurar Mercado Pago Pro como medio de pago'
 id: 520AthtalgojtTUKw0La9S
 status: PUBLISHED
 createdAt: 2020-11-17T17:45:31.552Z
-updatedAt: 2025-11-25T00:00:00.000Z
+updatedAt: 2026-12-18T00:00:00.000Z
 publishedAt: 2023-03-26T21:46:46.072Z
 firstPublishedAt: 2020-11-17T19:19:23.749Z
 contentType: tutorial
