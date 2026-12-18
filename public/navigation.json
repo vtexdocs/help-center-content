@@ -159,8 +159,8 @@
                 },
                 {
                   "name": {
-                    "en": "Credit wallet: transfer credit between companies in the same economic group",
-                    "es": "Cartera de crédito: transfiere crédito entre empresas del mismo grupo económico",
+                    "en": "Credit wallet: Transfer credit between companies in the same economic group",
+                    "es": "Cartera de créditos: transfiere créditos entre empresas del mismo grupo económico",
                     "pt": "Carteira de crédito: transfira crédito entre empresas do mesmo grupo econômico"
                   },
                   "slug": {
@@ -17575,7 +17575,7 @@
                     {
                       "name": {
                         "en": "Transferring credit between companies in the same economic group",
-                        "es": "Transferir crédito entre empresas del mismo grupo económico",
+                        "es": "Transferir créditos entre empresas del mismo grupo económico",
                         "pt": "Transferir crédito entre empresas do mesmo grupo econômico"
                       },
                       "slug": {
