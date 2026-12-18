@@ -6,6 +6,7 @@ contentType: tutorial
 productTeam: CMS
 slugEN: reusing-content-with-references
 locale: pt
+categoryCover: true
 ---
 
 Uma referência conecta um campo de uma entrada a um conteúdo gerenciado em outra entrada. Por exemplo, várias páginas podem fazer referência a um único aviso legal, em vez de armazenar cópias separadas do mesmo texto.

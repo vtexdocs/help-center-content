@@ -6,7 +6,6 @@ contentType: tutorial
 productTeam: CMS
 slugEN: sharing-referenced-content-across-stores-and-accounts
 locale: en
-categoryCover: true
 ---
 
 Content sharing allows an entry in one store to reference content owned by another store. For example, a global store can own a legal disclaimer that regional stores add to their pages.

@@ -6,6 +6,7 @@ contentType: tutorial
 productTeam: CMS
 slugEN: reusing-content-with-references
 locale: en
+categoryCover: true
 ---
 
 A reference connects a field in one entry to content managed in another entry. For example, several pages can reference one legal disclaimer instead of storing separate copies of the same text.

@@ -6,7 +6,6 @@ contentType: tutorial
 productTeam: CMS
 slugEN: sharing-referenced-content-across-stores-and-accounts
 locale: pt
-categoryCover: true
 ---
 
 O compartilhamento de conteúdo permite que uma entrada de uma loja faça referência a conteúdo que pertence a outra loja. Por exemplo, uma loja global pode ser proprietária de um aviso legal que as lojas regionais adicionam às suas páginas.
