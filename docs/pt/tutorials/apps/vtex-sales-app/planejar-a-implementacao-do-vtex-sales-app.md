@@ -1,7 +1,7 @@
 ---
 title: 'Planejar a implementação do VTEX Sales App'
 createdAt: 2026-11-10T00:00:00.000Z
-updatedAt: 2026-11-10T00:00:00.000Z
+updatedAt: 2026-12-18T00:00:00.000Z
 contentType: tutorial
 productTeam: Shopping
 slugEN: planning-a-vtex-sales-app-implementation
@@ -123,8 +123,10 @@ Você pode habilitar ou desabilitar algumas ações dos vendedores no **Sales Ap
 ### Performance e comissionamento
 
 - **Acompanhamento no app:** ative a performance de vendas para que os vendedores acompanhem suas métricas básicas no próprio Sales App.
-- **Integração com sistemas internos:** use os campos do pedido para enviar os dados de venda aos seus sistemas internos e calcular o comissionamento. Em [customData.customApps](https://developers.vtex.com/docs/guides/orderform-fields#customdata), o `id` do Sales App é `sales-app`.
+- **Integração com sistemas internos:** use os campos do pedido para enviar os dados de venda aos seus sistemas internos e calcular o comissionamento. Os pedidos do Sales App, incluindo os carrinhos de [Social Selling](/pt/docs/tracks/compartilhar-carrinho-utilizando-o-vtex-sales-app-social-selling) finalizados pelo cliente no site, registram a loja, o vendedor e o código do vendedor. Prefira esses dados às tags de marketing, que podem ser sobrescritas por scripts do checkout.
 - **Modelo de comissionamento:** defina com as áreas internas, lojas próprias e franquias como as vendas omnichannel entrarão nas metas e no repasse de lojas, franquias, gerentes e vendedores. Essa definição não depende de configuração na VTEX, mas é importante para o modelo de repasse e para o engajamento da equipe com o Sales App.
+
+> ℹ️ Nos pedidos do Sales App, a loja (`salesOperationPointId`), o vendedor (`salesAgentId`) e o código do vendedor (`salesAgentCode`) ficam em `customData.customApps`, no item com `id` `sales-app`. Para saber como obtê-los, acesse o guia para desenvolvedores [Enable the sales associate code](https://developers.vtex.com/docs/guides/sales-associate-code#retrieve-the-sales-associate-data-from-orders).
 
 > ⚠️ O **Sales App** não calcula o comissionamento de vendas. Esse cálculo deve ser realizado por um sistema externo com base nos dados do pedido.
 
