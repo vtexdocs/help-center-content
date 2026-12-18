@@ -13,7 +13,7 @@ Compartir contenido permite que una entrada de una tienda haga referencia a cont
 
 En esta guía, la tienda que compartes es la **tienda de origen**. Cuando el uso compartido está activo, aparece en **Tiendas conectadas** para las tiendas que pueden usar su contenido. El uso compartido es direccional: compartir de la tienda A a la tienda B no hace que el contenido de la tienda B esté disponible para la tienda A.
 
-![sharing-source-and-connected-stores](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/sharing-source-and-connected-stores.png)
+![sharing-source-and-connected-stores](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/storefront/cms/reutilizar-contenido-con-referencias/sharing-source-and-connected-stores.png)
 
 Esta guía explica cómo los Content Administrators configuran y detienen el uso compartido. Para saber cómo los editores agregan una referencia después de que el uso compartido está activo, consulta [Reutilizar contenido con referencias](/es/docs/tutorials/reutilizar-contenido-con-referencias).
 

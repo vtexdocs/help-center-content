@@ -22,7 +22,7 @@ Supongamos que varias páginas de producto deben mostrar el mismo aviso legal:
 
 Más adelante, cuando el texto legal cambia, el operador edita únicamente la entrada del aviso. Después de que esa actualización se integre en `main`, todas las páginas de producto muestran automáticamente el nuevo texto.
 
-![reference-overview](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/reference-overview-same-store.png)
+![reference-overview](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/storefront/cms/reutilizar-contenido-con-referencias/reference-overview-same-store.png)
 
 Esta guía explica cómo agregar y gestionar referencias dentro de la misma tienda. Para reutilizar entradas de otra tienda o cuenta, consulta [Compartir contenido referenciado entre tiendas y cuentas](/es/docs/tutorials/compartir-contenido-referenciado-entre-tiendas-y-cuentas).
 
@@ -74,7 +74,7 @@ Para cambiar el contenido, abre directamente la entrada referenciada, edítala e
 
 Cuando previsualizas una entrada en una rama, el CMS determina qué versión de la entrada referenciada mostrar:
 
-![reference-branch-preview-behavior](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/reference-branch-preview-behavior.png)
+![reference-branch-preview-behavior](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/storefront/cms/reutilizar-contenido-con-referencias/reference-branch-preview-behavior.png)
 
 - Si la entrada referenciada se modificó en la rama actual, la vista previa muestra la versión de la rama.
 - Si no se modificó en la rama actual, la vista previa muestra su versión de `main`.

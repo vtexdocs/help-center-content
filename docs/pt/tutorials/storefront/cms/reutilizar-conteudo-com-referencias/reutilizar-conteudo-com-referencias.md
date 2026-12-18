@@ -22,7 +22,7 @@ Suponha que várias páginas de produto precisem exibir o mesmo aviso legal:
 
 Mais tarde, quando o texto legal mudar, o operador edita apenas a entrada do aviso. Depois que essa atualização passar por merge em `main`, todas as páginas de produto exibem automaticamente o novo texto.
 
-![reference-overview](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/reference-overview-same-store.png)
+![reference-overview](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/storefront/cms/reutilizar-conteudo-com-referencias/reference-overview-same-store.png)
 
 Este guia explica como adicionar e gerenciar referências dentro da mesma loja. Para reutilizar entradas de outra loja ou conta, consulte [Compartilhar conteúdo referenciado entre lojas e contas](/pt/docs/tutorials/compartilhar-conteudo-referenciado-entre-lojas-e-contas).
 
@@ -74,7 +74,7 @@ Para alterar o conteúdo, abra diretamente a entrada referenciada, edite-a em um
 
 Ao visualizar uma entrada em uma branch, o CMS determina qual versão da entrada referenciada exibir:
 
-![reference-branch-preview-behavior](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/reference-branch-preview-behavior.png)
+![reference-branch-preview-behavior](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/storefront/cms/reutilizar-conteudo-com-referencias/reference-branch-preview-behavior.png)
 
 - Se a entrada referenciada foi alterada na branch atual, a visualização mostra a versão da branch.
 - Se ela não foi alterada na branch atual, a visualização mostra a versão de `main`.
@@ -91,8 +91,6 @@ Antes de reutilizar uma entrada, verifique se ela oferece suporte às localidade
 ## Verificar onde o conteúdo é usado
 
 Ao abrir uma entrada referenciada por outras entradas, o painel **Referenciado por** mostra onde ela é usada. Consulte essa lista antes de alterar ou excluir conteúdo compartilhado.
-
-![referenced-by-entry](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/referenced-by-entry.gif)
 
 No caso de referências de outras contas, a conta de origem vê apenas o número de entradas externas que usam o conteúdo. Os nomes e IDs das entradas da conta receptora não são exibidos.
 

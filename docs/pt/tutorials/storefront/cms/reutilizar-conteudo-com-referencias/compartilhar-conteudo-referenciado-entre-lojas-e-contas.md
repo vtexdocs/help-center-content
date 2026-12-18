@@ -13,7 +13,7 @@ O compartilhamento de conteúdo permite que uma entrada de uma loja faça refer�
 
 Neste guia, a loja que você compartilha é a **loja de origem**. Depois que o compartilhamento está ativo, ela aparece em **Lojas conectadas** para as lojas que podem usar seu conteúdo. O compartilhamento é direcional: compartilhar da loja A para a loja B não torna o conteúdo da loja B disponível para a loja A.
 
-![sharing-source-and-connected-stores](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/sharing-source-and-connected-stores.png)
+![sharing-source-and-connected-stores](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/storefront/cms/reutilizar-conteudo-com-referencias/sharing-source-and-connected-stores.png)
 
 Este guia explica como os Content Administrators configuram e interrompem o compartilhamento. Para saber como os editores adicionam uma referência depois que o compartilhamento está ativo, consulte [Reutilizar conteúdo com referências](/pt/docs/tutorials/reutilizar-conteudo-com-referencias).
 
