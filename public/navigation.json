@@ -42577,6 +42577,21 @@
             },
             {
               "name": {
+                "en": "Admin | SKU Inactive SKU specification values can be selected in the SKU form",
+                "es": "Administrador | SKU Los valores de especificación de SKU inactivos se pueden seleccionar en el formulario de SKU.",
+                "pt": "Administrador | SKU Valores de especificação de SKU inativos podem ser selecionados no formulário de SKU."
+              },
+              "slug": {
+                "en": "admin-sku-inactive-sku-specification-values-can-be-selected-in-the-sku-form",
+                "es": "administrador-sku-los-valores-de-especificacion-de-sku-inactivos-se-pueden-seleccionar-en-el-formulario-de-sku",
+                "pt": "administrador-sku-valores-de-especificacao-de-sku-inativos-podem-ser-selecionados-no-formulario-de-sku"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Some Specs are not displayed in Admin but are visible via API",
                 "es": "Algunas especificaciones no se muestran en el panel de administración, pero se pueden consultar a través de la API",
                 "pt": "Algumas especificações não são exibidas no Admin, mas podem ser visualizadas por meio da API"
@@ -42690,6 +42705,21 @@
                 "en": "catalog-api-create-sku-file-only-work-with-an-url",
                 "es": "la-api-del-catalogo-crear-archivo-sku-solo-funciona-con-una-url",
                 "pt": "api-do-catalogo-criar-arquivo-sku-so-funciona-com-uma-url"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "XML files with multi-language feature create wrong URL links",
+                "es": "Los archivos XML con función multilingüe crean enlaces URL incorrectos.",
+                "pt": "Arquivos XML com recurso multilíngue criam links de URL incorretos"
+              },
+              "slug": {
+                "en": "xml-files-with-multilanguage-feature-create-wrong-url-links",
+                "es": "los-archivos-xml-con-funcion-multilingue-crean-enlaces-url-incorrectos",
+                "pt": "arquivos-xml-com-recurso-multilingue-criam-links-de-url-incorretos"
               },
               "origin": "",
               "type": "markdown",
@@ -42847,29 +42877,14 @@
             },
             {
               "name": {
-                "en": "Catalog Search inconsistencies may not return products due to an indexing issue",
-                "es": "Es posible que la búsqueda en el catálogo no devuelva los productos debido a un problema de indexación.",
-                "pt": "As inconsistências da Pesquisa de catálogo podem não retornar produtos devido a um problema de indexação"
-              },
-              "slug": {
-                "en": "catalog-search-inconsistencies-may-not-return-products-due-to-an-indexing-issue",
-                "es": "es-posible-que-la-busqueda-en-el-catalogo-no-devuelva-los-productos-debido-a-un-problema-de-indexacion",
-                "pt": "as-inconsistencias-da-pesquisa-de-catalogo-podem-nao-retornar-produtos-devido-a-um-problema-de-indexacao"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
                 "en": "Offers Management sku's interactions are not stable",
-                "es": "Ofertas Las interacciones de sku's de gestión no son estables",
-                "pt": "As interações do Sku de Gestão de Ofertas não são estáveis"
+                "es": "Las interacciones de los SKU de Gestión de Ofertas no son estables.",
+                "pt": "As interações entre os SKUs de gerenciamento de ofertas não são estáveis."
               },
               "slug": {
-                "en": "offers-management-sku-status-is-not-reliable-in-vtexvtex-integrations",
-                "es": "el-estado-de-la-sku-de-gestion-de-ofertas-no-es-fiable-en-las-integraciones-vtexvtex",
-                "pt": "o-status-do-sku-de-gerenciamento-de-ofertas-nao-e-confiavel-nas-integracoes-vtexvtex"
+                "en": "offers-management-skus-interactions-are-not-stable",
+                "es": "las-interacciones-de-los-sku-de-gestion-de-ofertas-no-son-estables",
+                "pt": "as-interacoes-entre-os-skus-de-gerenciamento-de-ofertas-nao-sao-estaveis"
               },
               "origin": "",
               "type": "markdown",
@@ -43942,6 +43957,21 @@
             },
             {
               "name": {
+                "en": "Catalog Search inconsistencies may not return products due to an indexing issue",
+                "es": "Las inconsistencias en la búsqueda del catálogo pueden impedir que se muestren los productos debido a un problema de indexación.",
+                "pt": "Inconsistências na busca do catálogo podem impedir a exibição de produtos devido a um problema de indexação."
+              },
+              "slug": {
+                "en": "catalog-search-inconsistencies-may-not-return-products-due-to-an-indexing-issue",
+                "es": "las-inconsistencias-en-la-busqueda-del-catalogo-pueden-impedir-que-se-muestren-los-productos-debido-a-un-problema-de-indexacion",
+                "pt": "inconsistencias-na-busca-do-catalogo-podem-impedir-a-exibicao-de-produtos-devido-a-um-problema-de-indexacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Incorrect/Lacking indexings for accounts where the accountname is different from the one registered on the fulfillmentEndpoint",
                 "es": "Indexaciones incorrectas/faltantes para cuentas en las que el nombre de cuenta es diferente del registrado en el fulfillmentEndpoint.",
                 "pt": "Indexações incorretas/faltas para contas em que o nome da conta é diferente do registrado no fulfillmentEndpoint"
@@ -44880,6 +44910,21 @@
                 "en": "diacritics-are-removed-on-catalogapi",
                 "es": "los-diacriticos-se-eliminan-en-catalogapi",
                 "pt": "os-diacriticos-sao-removidos-no-catalogapi"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Admin filters stuck on error query",
+                "es": "Los filtros de administración se quedan atascados en una consulta de error.",
+                "pt": "Os filtros administrativos estão travados em uma consulta de erro."
+              },
+              "slug": {
+                "en": "admin-filters-stuck-on-error-query",
+                "es": "los-filtros-de-administracion-se-quedan-atascados-en-una-consulta-de-error",
+                "pt": "os-filtros-administrativos-estao-travados-em-uma-consulta-de-erro"
               },
               "origin": "",
               "type": "markdown",
@@ -47199,14 +47244,14 @@
             },
             {
               "name": {
-                "en": "Pickup point options in the checkout shows even inactive or invalid options",
-                "es": "Las opciones del punto de recogida en la caja muestran incluso las opciones inactivas o no válidas",
-                "pt": "As opções de pontos de retirada na caixa mostram até mesmo opções inativas ou inválidas"
+                "en": "Installments Options persistence after items removal even with cart value 0",
+                "es": "Las opciones de pago a plazos se mantienen después de eliminar artículos, incluso con un valor de carrito de 0.",
+                "pt": "As opções de parcelamento permanecem válidas mesmo após a remoção de itens, mesmo com o valor do carrinho zerado."
               },
               "slug": {
-                "en": "pickup-point-options-in-the-checkout-shows-even-inactive-or-invalid-options",
-                "es": "las-opciones-del-punto-de-recogida-en-la-caja-muestran-incluso-las-opciones-inactivas-o-no-validas",
-                "pt": "as-opcoes-de-pontos-de-retirada-na-caixa-mostram-ate-mesmo-opcoes-inativas-ou-invalidas"
+                "en": "installments-options-persistence-after-items-removal-even-with-cart-value-0",
+                "es": "las-opciones-de-pago-a-plazos-se-mantienen-despues-de-eliminar-articulos-incluso-con-un-valor-de-carrito-de-0",
+                "pt": "as-opcoes-de-parcelamento-permanecem-validas-mesmo-apos-a-remocao-de-itens-mesmo-com-o-valor-do-carrinho-zerado"
               },
               "origin": "",
               "type": "markdown",
@@ -47920,13 +47965,13 @@
             {
               "name": {
                 "en": "Inconsistency in the quantity of items with assembly options in the cart",
-                "es": "Inconsistencia en la cantidad de ítems con Assembly options en el carrito",
-                "pt": "Inconsistência na quantidade de itens com Assembly options no carrinho"
+                "es": "Incoherencia en la cantidad de artículos con opciones de montaje en el carrito",
+                "pt": "Inconsistência na quantidade de itens com opções de montagem no carrinho"
               },
               "slug": {
                 "en": "inconsistency-in-the-quantity-of-items-with-assembly-options-in-the-cart",
-                "es": "inconsistencia-en-la-cantidad-de-items-con-assembly-options-en-el-carrito",
-                "pt": "inconsistencia-na-quantidade-de-itens-com-assembly-options-no-carrinho"
+                "es": "incoherencia-en-la-cantidad-de-articulos-con-opciones-de-montaje-en-el-carrito",
+                "pt": "inconsistencia-na-quantidade-de-itens-com-opcoes-de-montagem-no-carrinho"
               },
               "origin": "",
               "type": "markdown",
@@ -48287,6 +48332,21 @@
                 "en": "alert-freight-value-has-changed-appears-even-when-the-value-remains-the-same",
                 "es": "la-alerta-el-valor-del-flete-ha-cambiado-aparece-incluso-cuando-el-valor-permanece-igual",
                 "pt": "o-alerta-o-valor-do-frete-foi-alterado-aparece-mesmo-quando-o-valor-permanece-o-mesmo"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Benefit with restricted number of installments displays discount in other installments in the combo box",
+                "es": "La ventaja de un número limitado de cuotas muestra el descuento en las demás cuotas en el cuadro combinado",
+                "pt": "O benefício com número limitado de parcelas exibe o desconto nas demais parcelas na caixa de combinação"
+              },
+              "slug": {
+                "en": "benefit-with-restricted-number-of-installments-displays-discount-in-other-installments-in-the-combo-box",
+                "es": "la-ventaja-de-un-numero-limitado-de-cuotas-muestra-el-descuento-en-las-demas-cuotas-en-el-cuadro-combinado",
+                "pt": "o-beneficio-com-numero-limitado-de-parcelas-exibe-o-desconto-nas-demais-parcelas-na-caixa-de-combinacao"
               },
               "origin": "",
               "type": "markdown",
@@ -48737,6 +48797,21 @@
                 "en": "buyer-unintentionally-purchases-from-two-different-pickup-points",
                 "es": "el-comprador-realiza-compras-involuntariamente-en-dos-puntos-de-recogida-diferentes",
                 "pt": "o-comprador-sem-intencao-efetua-compras-em-dois-pontos-de-coleta-diferentes"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Loyalty credit includes only one cumulative reward value promotion (values overwritten, not summed)",
+                "es": "El crédito de fidelidad incluye solo una promoción de valor de recompensa acumulativo (los valores se sobrescriben, no se suman).",
+                "pt": "O crédito de fidelidade inclui apenas uma promoção de recompensa cumulativa (os valores são sobrescritos, não somados)."
+              },
+              "slug": {
+                "en": "loyalty-credit-includes-only-one-cumulative-reward-value-promotion-values-overwritten-not-summed",
+                "es": "el-credito-de-fidelidad-incluye-solo-una-promocion-de-valor-de-recompensa-acumulativo-los-valores-se-sobrescriben-no-se-suman",
+                "pt": "o-credito-de-fidelidade-inclui-apenas-uma-promocao-de-recompensa-cumulativa-os-valores-sao-sobrescritos-nao-somados"
               },
               "origin": "",
               "type": "markdown",
@@ -49539,6 +49614,21 @@
             },
             {
               "name": {
+                "en": "Orders blocked in carts with split items and divergent SLA options",
+                "es": "Pedidos bloqueados en carritos con artículos divididos y opciones de SLA divergentes.",
+                "pt": "Pedidos bloqueados em carrinhos com itens divididos e opções de SLA divergentes."
+              },
+              "slug": {
+                "en": "orders-blocked-in-carts-with-split-items-and-divergent-sla-options",
+                "es": "pedidos-bloqueados-en-carritos-con-articulos-divididos-y-opciones-de-sla-divergentes",
+                "pt": "pedidos-bloqueados-em-carrinhos-com-itens-divididos-e-opcoes-de-sla-divergentes"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Orders with asterisks in the address and profile",
                 "es": "Pedidos con asteriscos en la dirección y el perfil.",
                 "pt": "Pedidos com asteriscos no endereço e no perfil."
@@ -49802,21 +49892,6 @@
                 "en": "problems-adding-items-to-cart-in-io-that-have-attachments",
                 "es": "problemas-para-anadir-articulos-al-carrito-en-io-que-tienen-adjuntos",
                 "pt": "problemas-em-adicionar-itens-com-tem-anexos-ao-carrinho-do-io"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Benefit with restricted number of installments displays discount in other installments in the combo box",
-                "es": "Promoción con restricción de número de parcelas muestra descuento en otras parcelas en el combo box",
-                "pt": "Promoção com restrição de número de parcelas exibe desconto em demais parcelas no combo de seleção"
-              },
-              "slug": {
-                "en": "benefit-with-restricted-number-of-installments-displays-discount-in-other-installments-in-the-combo-box",
-                "es": "promocion-con-restriccion-de-numero-de-parcelas-muestra-descuento-en-otras-parcelas-en-el-combo-box",
-                "pt": "promocao-com-restricao-de-numero-de-parcelas-exibe-desconto-em-demais-parcelas-no-combo-de-selecao"
               },
               "origin": "",
               "type": "markdown",
@@ -55833,6 +55908,21 @@
             },
             {
               "name": {
+                "en": "Pickup point options in the checkout shows even inactive or invalid options",
+                "es": "Las opciones de punto de recogida en el proceso de pago muestran incluso opciones inactivas o no válidas.",
+                "pt": "As opções de ponto de coleta no checkout mostram até mesmo opções inativas ou inválidas."
+              },
+              "slug": {
+                "en": "pickup-point-options-in-the-checkout-shows-even-inactive-or-invalid-options",
+                "es": "las-opciones-de-punto-de-recogida-en-el-proceso-de-pago-muestran-incluso-opciones-inactivas-o-no-validas",
+                "pt": "as-opcoes-de-ponto-de-coleta-no-checkout-mostram-ate-mesmo-opcoes-inativas-ou-invalidas"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Pickup point tags continue to be displayed in the shipping policy after deletion.",
                 "es": "Las etiquetas de punto de recogida se siguen mostrando en la política de envíos tras la eliminación.",
                 "pt": "As tags de ponto de coleta continuam a ser exibidas na política de remessa após a exclusão."
@@ -56297,21 +56387,6 @@
           "origin": "",
           "type": "category",
           "children": [
-            {
-              "name": {
-                "en": "Price range disregards sales policy",
-                "es": "El rango de precios no tiene en cuenta la política de ventas",
-                "pt": "A faixa de preço não leva em conta a política de vendas"
-              },
-              "slug": {
-                "en": "price-range-disregards-sales-policy",
-                "es": "el-rango-de-precios-no-tiene-en-cuenta-la-politica-de-ventas",
-                "pt": "a-faixa-de-preco-nao-leva-em-conta-a-politica-de-vendas"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
             {
               "name": {
                 "en": "Ordering of product fields and SKUs is not saved",
@@ -57679,21 +57754,6 @@
             },
             {
               "name": {
-                "en": "When a component of the kit look is out of stock, the kit is shown as sold out on searching",
-                "es": "Cuando un componente del conjunto está agotado, el conjunto aparece como «agotado» en los resultados de búsqueda",
-                "pt": "Quando um item do conjunto está em falta, o conjunto aparece como esgotado na pesquisa"
-              },
-              "slug": {
-                "en": "when-a-component-of-the-kit-look-is-out-of-stock-the-kit-is-shown-as-sold-out-on-searching",
-                "es": "cuando-un-componente-del-conjunto-esta-agotado-el-conjunto-aparece-como-agotado-en-los-resultados-de-busqueda",
-                "pt": "quando-um-item-do-conjunto-esta-em-falta-o-conjunto-aparece-como-esgotado-na-pesquisa"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
                 "en": "When a schedule price expires, the fixed price is not reenabled",
                 "es": "Cuando un precio agendado vence, no reactiva el precio fijo",
                 "pt": "Quando um preço agendado é atingido, não reativa o preço fixo"
@@ -58814,21 +58874,6 @@
                 "en": "form-ordering-does-not-insert-field-in-indexer",
                 "es": "ordenacion-de-formulario-no-coloca-campo-en-el-indizador",
                 "pt": "ordenacao-de-formulario-nao-coloca-campo-no-indexador"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Problems with triggers that contain attachments",
-                "es": "Problemas con los disparadores que contienen archivos adjuntos",
-                "pt": "Problemas com gatilhos que contêm anexos"
-              },
-              "slug": {
-                "en": "problems-with-triggers-that-contain-attachments",
-                "es": "problemas-con-los-disparadores-que-contienen-archivos-adjuntos",
-                "pt": "problemas-com-gatilhos-que-contem-anexos"
               },
               "origin": "",
               "type": "markdown",
@@ -60053,6 +60098,21 @@
             },
             {
               "name": {
+                "en": "Full cancellation after capture does not refund the interest of orders paid in installments with interest",
+                "es": "La cancelación total después de la captura no reembolsa los intereses de los pedidos pagados a plazos con intereses.",
+                "pt": "O cancelamento total após a captura não reembolsa os juros de pedidos pagos em prestações com juros."
+              },
+              "slug": {
+                "en": "full-cancellation-after-capture-does-not-refund-the-interest-of-orders-paid-in-installments-with-interest",
+                "es": "la-cancelacion-total-despues-de-la-captura-no-reembolsa-los-intereses-de-los-pedidos-pagados-a-plazos-con-intereses",
+                "pt": "o-cancelamento-total-apos-a-captura-nao-reembolsa-os-juros-de-pedidos-pagos-em-prestacoes-com-juros"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "The promotion usage counter is not working as expected involving order splits and incomplete orders.",
                 "es": "El contador de uso de promociones no funciona como se esperaba en el caso de las divisiones de pedidos y los pedidos incompletos.",
                 "pt": "O contador de uso da promoção não está funcionando como esperado, envolvendo divisões de pedidos e pedidos incompletos."
@@ -60256,6 +60316,21 @@
                 "en": "request-for-settlement-of-orders-does-not-account-for-the-value-of-interest",
                 "es": "la-solicitud-de-liquidacion-de-ordenes-no-tiene-en-cuenta-el-valor-de-los-intereses",
                 "pt": "o-pedido-de-liquidacao-de-ordens-nao-leva-em-consideracao-o-valor-dos-juros"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Order stuck in Payment Pending status due to missing payment approved notification",
+                "es": "El pedido se encuentra en estado de pago pendiente debido a la falta de notificación de aprobación del pago.",
+                "pt": "O pedido está com o status \"Pagamento Pendente\" devido à falta de notificação de aprovação de pagamento."
+              },
+              "slug": {
+                "en": "order-stuck-in-payment-pending-status-due-to-missing-payment-approved-notification",
+                "es": "el-pedido-se-encuentra-en-estado-de-pago-pendiente-debido-a-la-falta-de-notificacion-de-aprobacion-del-pago",
+                "pt": "o-pedido-esta-com-o-status-pagamento-pendente-devido-a-falta-de-notificacao-de-aprovacao-de-pagamento"
               },
               "origin": "",
               "type": "markdown",
@@ -60653,6 +60728,21 @@
             },
             {
               "name": {
+                "en": "Order not updated after SNO notifications: invoiced status, tracking data and return invoice not propagated",
+                "es": "El pedido no se actualizó tras las notificaciones de SNO: el estado de la factura, los datos de seguimiento y la factura de devolución no se propagaron.",
+                "pt": "Pedido não atualizado após notificações de SNO: status de faturado, dados de rastreamento e fatura de devolução não propagados."
+              },
+              "slug": {
+                "en": "order-not-updated-after-sno-notifications-invoiced-status-tracking-data-and-return-invoice-not-propagated",
+                "es": "el-pedido-no-se-actualizo-tras-las-notificaciones-de-sno-el-estado-de-la-factura-los-datos-de-seguimiento-y-la-factura-de-devolucion-no-se-propagaron",
+                "pt": "pedido-nao-atualizado-apos-notificacoes-de-sno-status-de-faturado-dados-de-rastreamento-e-fatura-de-devolucao-nao-propagados"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Order stuck at seller status cancellation-request-denied-ffm",
                 "es": "Pedido atascado en estado de vendedor: solicitud de cancelación denegada (ffm)",
                 "pt": "Pedido preso com status de vendedor cancellation-request-denied-ffm"
@@ -60676,21 +60766,6 @@
                 "en": "order-stuck-in-onordercompletedffm-fulfillment-or-onordercompleted-marketplace-even-after-successful-creation-iscompleted-true",
                 "es": "pedido-atascado-en-onordercompletedffm-cumplimiento-o-en-onordercompleted-mercado-incluso-despues-de-una-creacion-correcta-iscompleted-true",
                 "pt": "pedido-preso-em-onordercompletedffm-fulfillment-ou-onordercompleted-marketplace-mesmo-apos-a-criacao-bemsucedida-iscompleted-true"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Order stuck in Payment Pending status due to missing payment approved notification",
-                "es": "Pedido bloqueado en estado Pendiente de pago por falta de notificación de pago aprobado",
-                "pt": "Pedido preso no status Pendente de pagamento devido à falta de notificação de pagamento aprovado"
-              },
-              "slug": {
-                "en": "order-stuck-in-payment-pending-status-due-to-missing-payment-approved-notification",
-                "es": "pedido-bloqueado-en-estado-pendiente-de-pago-por-falta-de-notificacion-de-pago-aprobado",
-                "pt": "pedido-preso-no-status-pendente-de-pagamento-devido-a-falta-de-notificacao-de-pagamento-aprovado"
               },
               "origin": "",
               "type": "markdown",
@@ -60773,14 +60848,14 @@
             },
             {
               "name": {
-                "en": "Orders stuck in “Verifying Invoice”",
-                "es": "Pedidos atascados en “Verificando factura”",
-                "pt": "Pedidos presos em “Verificando fatura”"
+                "en": "Orders stuck in “Verifying Invoice” or \"Cancel\" and Seller Invoiced",
+                "es": "Pedidos atascados en “Verificando factura” o “Cancelar” y facturado por el vendedor",
+                "pt": "Pedidos presos em “Verificando fatura” ou “Cancelar” e o vendedor já foi faturado."
               },
               "slug": {
-                "en": "orders-stuck-in-verifying-invoice",
-                "es": "pedidos-atascados-en-verificando-factura",
-                "pt": "pedidos-presos-em-verificando-fatura"
+                "en": "orders-stuck-in-verifying-invoice-or-cancel-and-seller-invoiced",
+                "es": "pedidos-atascados-en-verificando-factura-o-cancelar-y-facturado-por-el-vendedor",
+                "pt": "pedidos-presos-em-verificando-fatura-ou-cancelar-e-o-vendedor-ja-foi-faturado"
               },
               "origin": "",
               "type": "markdown",
@@ -60796,21 +60871,6 @@
                 "en": "orders-stuck-in-cancel-status-in-fulfillment-but-with-marketplace-canceled",
                 "es": "pedidos-atascados-en-estado-cancelado-en-cumplimiento-pero-con-mercado-cancelado",
                 "pt": "pedidos-presos-no-status-de-cancelamento-no-atendimento-mas-com-o-marketplace-cancelado"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Orders that fail to reach the \"invoiced\" status even after the invoice has been correctly entered.",
-                "es": "Pedidos que no alcanzan el estado «facturado» incluso después de que la factura se haya introducido correctamente.",
-                "pt": "Pedidos que não alcançam o status \"faturado\" mesmo após a fatura ter sido inserida corretamente."
-              },
-              "slug": {
-                "en": "orders-that-fail-to-reach-the-invoiced-status-even-after-the-invoice-has-been-correctly-entered",
-                "es": "pedidos-que-no-alcanzan-el-estado-facturado-incluso-despues-de-que-la-factura-se-haya-introducido-correctamente",
-                "pt": "pedidos-que-nao-alcancam-o-status-faturado-mesmo-apos-a-fatura-ter-sido-inserida-corretamente"
               },
               "origin": "",
               "type": "markdown",
@@ -62224,6 +62284,21 @@
                 "en": "payment-cancellation-delayed-over-one-hour-after-antifraud-rejection-in-native-split-transactions",
                 "es": "la-cancelacion-del-pago-se-retraso-mas-de-una-hora-tras-el-rechazo-por-parte-del-sistema-antifraude-en-transacciones-divididas-nativas",
                 "pt": "cancelamento-de-pagamento-atrasado-em-mais-de-uma-hora-apos-rejeicao-antifraude-em-transacoes-nativas-divididas"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Partial cancellation not refunded after automatic capture",
+                "es": "Cancelación parcial no reembolsable tras captura automática",
+                "pt": "Cancelamentos parciais não são reembolsáveis ​​após a captura automática."
+              },
+              "slug": {
+                "en": "partial-cancellation-not-refunded-after-automatic-capture",
+                "es": "cancelacion-parcial-no-reembolsable-tras-captura-automatica",
+                "pt": "cancelamentos-parciais-nao-sao-reembolsaveis-apos-a-captura-automatica"
               },
               "origin": "",
               "type": "markdown",
@@ -64316,6 +64391,21 @@
             },
             {
               "name": {
+                "en": "Payment back to Authorizing after authorization timeout",
+                "es": "Reembolso a Authorizing después de que expire el tiempo de autorización.",
+                "pt": "Pagamento devolvido após o tempo limite de autorização."
+              },
+              "slug": {
+                "en": "payment-back-to-authorizing-after-authorization-timeout",
+                "es": "reembolso-a-authorizing-despues-de-que-expire-el-tiempo-de-autorizacion",
+                "pt": "pagamento-devolvido-apos-o-tempo-limite-de-autorizacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "NULL payment when converting Payment Rules during the transaction creation process",
                 "es": "Pago «NULL» al convertir las reglas de pago durante el proceso de creación de la transacción",
                 "pt": "Pagamento NULL ao converter regras de pagamento durante o processo de criação da transação"
@@ -64354,6 +64444,21 @@
                 "en": "payment-received-while-transaction-approved",
                 "es": "pago-recibido-con-transaccion-aprobada",
                 "pt": "pagamento-recebido-durante-a-aprovacao-da-transacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Approved payments cancelled after redirect when Checkout cannot read the transaction (intermittent ConnectionRefused to Payment Gateway)",
+                "es": "Pagos aprobados cancelados tras redirección cuando Checkout no puede leer la transacción (ConnectionRefused intermitente a Payment Gateway).",
+                "pt": "Pagamentos aprovados cancelados após redirecionamento quando o Checkout não consegue ler a transação (conexão recusada intermitente ao gateway de pagamento)."
+              },
+              "slug": {
+                "en": "approved-payments-cancelled-after-redirect-when-checkout-cannot-read-the-transaction-intermittent-connectionrefused-to-payment-gateway",
+                "es": "pagos-aprobados-cancelados-tras-redireccion-cuando-checkout-no-puede-leer-la-transaccion-connectionrefused-intermitente-a-payment-gateway",
+                "pt": "pagamentos-aprovados-cancelados-apos-redirecionamento-quando-o-checkout-nao-consegue-ler-a-transacao-conexao-recusada-intermitente-ao-gateway-de-pagamento"
               },
               "origin": "",
               "type": "markdown",
@@ -64429,6 +64534,21 @@
                 "en": "paypal-plus-transacoes-nao-sao-canceladas-com-sucesso",
                 "es": "paypal-plus-las-transacciones-no-se-cancelan-correctamente",
                 "pt": "paypal-plus-transacoes-nao-sao-canceladas-com-sucesso"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Order stuck in Payment Pending after antifraud approval (payment flow halts at Risk Approved)",
+                "es": "El pedido se queda atascado en \"Pago pendiente\" tras la aprobación antifraude (el flujo de pago se detiene en \"Riesgo aprobado\").",
+                "pt": "Pedido preso em \"Pagamento Pendente\" após aprovação antifraude (fluxo de pagamento interrompido em \"Risco Aprovado\")"
+              },
+              "slug": {
+                "en": "order-stuck-in-payment-pending-after-antifraud-approval-payment-flow-halts-at-risk-approved",
+                "es": "el-pedido-se-queda-atascado-en-pago-pendiente-tras-la-aprobacion-antifraude-el-flujo-de-pago-se-detiene-en-riesgo-aprobado",
+                "pt": "pedido-preso-em-pagamento-pendente-apos-aprovacao-antifraude-fluxo-de-pagamento-interrompido-em-risco-aprovado"
               },
               "origin": "",
               "type": "markdown",
@@ -64729,6 +64849,21 @@
                 "en": "incorrect-refund-for-purchases-with-3-payment-methods-one-of-them-being-gc",
                 "es": "reembolso-incorrecto-de-las-compras-con-3-metodos-de-pago-uno-de-ellos-es-gc",
                 "pt": "reembolso-incorreto-para-compras-com-3-metodos-de-pagamento-um-deles-e-gc"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Refunds of the same operation sent to the connector with the same requestId",
+                "es": "Reembolsos de la misma operación enviados al conector con el mismo requestId",
+                "pt": "Reembolsos da mesma operação enviados ao conector com o mesmo requestId"
+              },
+              "slug": {
+                "en": "refunds-of-the-same-operation-sent-to-the-connector-with-the-same-requestid",
+                "es": "reembolsos-de-la-misma-operacion-enviados-al-conector-con-el-mismo-requestid",
+                "pt": "reembolsos-da-mesma-operacao-enviados-ao-conector-com-o-mesmo-requestid"
               },
               "origin": "",
               "type": "markdown",
@@ -65291,6 +65426,21 @@
             },
             {
               "name": {
+                "en": "Negative split amount after partial cancellation in multi-card payments",
+                "es": "Importe dividido negativo tras cancelación parcial en pagos con varias tarjetas",
+                "pt": "Valor negativo dividido após cancelamento parcial em pagamentos com vários cartões."
+              },
+              "slug": {
+                "en": "negative-split-amount-after-partial-cancellation-in-multicard-payments",
+                "es": "importe-dividido-negativo-tras-cancelacion-parcial-en-pagos-con-varias-tarjetas",
+                "pt": "valor-negativo-dividido-apos-cancelamento-parcial-em-pagamentos-com-varios-cartoes"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Wrong values in recipients of a transaction split with partial cancellation.",
                 "es": "Valores erróneos en los destinatarios de una transacción dividida con cancelación parcial.",
                 "pt": "Valores errados nos destinatários de uma transação dividida com cancelamento parcial."
@@ -65737,6 +65887,21 @@
                 "en": "redirects-export-from-cms-url-builder-limted-to-65536-records",
                 "es": "la-exportacion-de-redireccionamientos-desde-el-generador-de-url-del-cms-esta-limitada-a-65-536-registros",
                 "pt": "a-exportacao-de-redirecionamentos-do-cms-url-builder-esta-limitada-a-65536-registros"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Price range disregards sales policy",
+                "es": "El rango de precios no tiene en cuenta la política de ventas",
+                "pt": "A faixa de preço não leva em conta a política de vendas"
+              },
+              "slug": {
+                "en": "price-range-disregards-sales-policy",
+                "es": "el-rango-de-precios-no-tiene-en-cuenta-la-politica-de-ventas",
+                "pt": "a-faixa-de-preco-nao-leva-em-conta-a-politica-de-vendas"
               },
               "origin": "",
               "type": "markdown",
@@ -66382,6 +66547,21 @@
                 "en": "boolean-videoaudio-html-properties-not-being-validated-on-legacy-cms",
                 "es": "las-propiedades-html-booleanas-de-videoaudio-no-se-validan-en-el-cms-heredado",
                 "pt": "propriedades-booleanas-de-videoaudio-html-nao-validadas-no-cms-legacy"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "When a component of the kit look is out of stock, the kit is shown as sold out on searching",
+                "es": "Cuando un componente del conjunto está agotado, el conjunto aparece como «agotado» en los resultados de búsqueda",
+                "pt": "Quando um item do conjunto está em falta, o conjunto aparece como esgotado na pesquisa"
+              },
+              "slug": {
+                "en": "when-a-component-of-the-kit-look-is-out-of-stock-the-kit-is-shown-as-sold-out-on-searching",
+                "es": "cuando-un-componente-del-conjunto-esta-agotado-el-conjunto-aparece-como-agotado-en-los-resultados-de-busqueda",
+                "pt": "quando-um-item-do-conjunto-esta-em-falta-o-conjunto-aparece-como-esgotado-na-pesquisa"
               },
               "origin": "",
               "type": "markdown",
@@ -68748,21 +68928,6 @@
             },
             {
               "name": {
-                "en": "Products in the 'product-list' that have an 'itemAttachment' duplicate when the quantity is increased",
-                "es": "Los productos de la 'product-list' que tienen un 'itemAttachment' se duplican al aumentar la cantidad",
-                "pt": "Produtos na 'product-list' que têm um 'itemAttachment' duplicado quando a quantidade é aumentada"
-              },
-              "slug": {
-                "en": "products-in-the-productlist-that-have-an-itemattachment-duplicate-when-the-quantity-is-increased",
-                "es": "los-productos-de-la-productlist-que-tienen-un-itemattachment-se-duplican-al-aumentar-la-cantidad",
-                "pt": "produtos-na-productlist-que-tem-um-itemattachment-duplicado-quando-a-quantidade-e-aumentada"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
                 "en": "Incorrect apportionment of kit value when discount is applied",
                 "es": "Rateo incorrecto del valor del kit cuando se aplica un descuento",
                 "pt": "Rateio incorreto do valor do kit quando desconto é aplicado"
@@ -69267,6 +69432,21 @@
                 "en": "pickup-points-not-indexed-in-master-data",
                 "es": "puntos-de-recogida-no-indexados-en-los-datos-maestros",
                 "pt": "pontos-de-coleta-nao-indexados-nos-dados-mestre"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Problems with triggers that contain attachments",
+                "es": "Problemas con los disparadores que contienen archivos adjuntos",
+                "pt": "Problemas com gatilhos que contêm anexos"
+              },
+              "slug": {
+                "en": "problems-with-triggers-that-contain-attachments",
+                "es": "problemas-con-los-disparadores-que-contienen-archivos-adjuntos",
+                "pt": "problemas-com-gatilhos-que-contem-anexos"
               },
               "origin": "",
               "type": "markdown",
@@ -70221,13 +70401,13 @@
             {
               "name": {
                 "en": "Segment Cookie updated only after refreshing the page",
-                "es": "La cookie de segmento solo se actualiza tras actualizar la página",
-                "pt": "O cookie de segmento só é atualizado após a atualização da página"
+                "es": "La cookie de Segment se actualiza solo después de actualizar la página.",
+                "pt": "O cookie de segmento é atualizado somente após a atualização da página."
               },
               "slug": {
                 "en": "segment-cookie-updated-only-after-refreshing-the-page",
-                "es": "la-cookie-de-segmento-solo-se-actualiza-tras-actualizar-la-pagina",
-                "pt": "o-cookie-de-segmento-so-e-atualizado-apos-a-atualizacao-da-pagina"
+                "es": "la-cookie-de-segment-se-actualiza-solo-despues-de-actualizar-la-pagina",
+                "pt": "o-cookie-de-segmento-e-atualizado-somente-apos-a-atualizacao-da-pagina"
               },
               "origin": "",
               "type": "markdown",
@@ -70618,6 +70798,21 @@
                 "en": "pdp-does-not-load-when-special-characters-are-passed-on-the-link",
                 "es": "pdp-no-carga-cuando-se-pasan-caracteres-especiales-en-el-enlace",
                 "pt": "o-pdp-nao-carrega-quando-caracteres-especiais-sao-passados-no-link"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "PDP served from CDN cache ignores skuId",
+                "es": "El PDP servido desde la caché de CDN ignora el skuId.",
+                "pt": "O PDP servido a partir do cache da CDN ignora o skuId."
+              },
+              "slug": {
+                "en": "pdp-served-from-cdn-cache-ignores-skuid",
+                "es": "el-pdp-servido-desde-la-cache-de-cdn-ignora-el-skuid",
+                "pt": "o-pdp-servido-a-partir-do-cache-da-cdn-ignora-o-skuid"
               },
               "origin": "",
               "type": "markdown",
@@ -71038,6 +71233,21 @@
                 "en": "product-with-show-when-out-of-stock-set-as-false-returns-200-instead-of-404",
                 "es": "producto-con-mostrar-si-no-hay-existencias-configurado-como-falso-devuelve-200-en-lugar-de-404",
                 "pt": "produto-com-show-when-out-of-stock-definido-como-falso-retorna-200-em-vez-de-404"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Products in the 'product-list' that have an 'itemAttachment' duplicate when the quantity is increased",
+                "es": "Los productos de la 'product-list' que tienen un 'itemAttachment' se duplican al aumentar la cantidad",
+                "pt": "Produtos na 'product-list' que têm um 'itemAttachment' duplicado quando a quantidade é aumentada"
+              },
+              "slug": {
+                "en": "products-in-the-productlist-that-have-an-itemattachment-duplicate-when-the-quantity-is-increased",
+                "es": "los-productos-de-la-productlist-que-tienen-un-itemattachment-se-duplican-al-aumentar-la-cantidad",
+                "pt": "produtos-na-productlist-que-tem-um-itemattachment-duplicado-quando-a-quantidade-e-aumentada"
               },
               "origin": "",
               "type": "markdown",
@@ -71964,6 +72174,36 @@
             },
             {
               "name": {
+                "en": "Shopee Stock update rejected due to \"reserve stock number\" (campaign) may generate orders without SLA",
+                "es": "Shopee La actualización de stock rechazada debido a la \"reserva de número de stock\" (campaña) puede generar pedidos sin SLA",
+                "pt": "Shopee A atualização de estoque rejeitada devido ao \"número de estoque reservado\" (campanha) pode gerar pedidos sem SLA."
+              },
+              "slug": {
+                "en": "shopee-stock-update-rejected-due-to-reserve-stock-number-campaign-may-generate-orders-without-sla",
+                "es": "shopee-la-actualizacion-de-stock-rechazada-debido-a-la-reserva-de-numero-de-stock-campana-puede-generar-pedidos-sin-sla",
+                "pt": "shopee-a-atualizacao-de-estoque-rejeitada-devido-ao-numero-de-estoque-reservado-campanha-pode-gerar-pedidos-sem-sla"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Shopee Stock update rejected due to \"reserve stock number\" (campaign)",
+                "es": "Shopee Actualización de stock rechazada debido a \"número de stock reservado\" (campaña)",
+                "pt": "Shopee Atualização de estoque rejeitada devido a \"número de estoque reservado\" (campanha)"
+              },
+              "slug": {
+                "en": "shopee-stock-update-rejected-due-to-reserve-stock-number-campaign",
+                "es": "shopee-actualizacion-de-stock-rechazada-debido-a-numero-de-stock-reservado-campana",
+                "pt": "shopee-atualizacao-de-estoque-rejeitada-devido-a-numero-de-estoque-reservado-campanha"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Shopee Order code: 001 / Invalid Email",
                 "es": "Shopee Código de pedido: 001 / Correo electrónico no válido",
                 "pt": "Shopee Código do pedido: 001 / E-mail inválido"
@@ -72017,6 +72257,21 @@
                 "en": "shopee-product-protection-amount-is-added-to-the-order-total-of-integrated-orders",
                 "es": "shopee-el-importe-de-la-proteccion-del-producto-se-anade-al-total-del-pedido-en-los-pedidos-integrados",
                 "pt": "shopee-o-valor-da-protecao-do-produto-e-adicionado-ao-total-do-pedido-em-pedidos-integrados"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Shopee Tracking/invoice not sent while order logistics has not started",
+                "es": "Shopee No se ha enviado el número de seguimiento ni la factura mientras no se haya iniciado la logística del pedido.",
+                "pt": "Shopee Rastreamento/nota fiscal não enviados, embora a logística do pedido ainda não tenha começado."
+              },
+              "slug": {
+                "en": "shopee-trackinginvoice-not-sent-while-order-logistics-has-not-started",
+                "es": "shopee-no-se-ha-enviado-el-numero-de-seguimiento-ni-la-factura-mientras-no-se-haya-iniciado-la-logistica-del-pedido",
+                "pt": "shopee-rastreamentonota-fiscal-nao-enviados-embora-a-logistica-do-pedido-ainda-nao-tenha-comecado"
               },
               "origin": "",
               "type": "markdown",
