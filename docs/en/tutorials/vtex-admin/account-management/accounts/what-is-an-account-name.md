@@ -1,9 +1,9 @@
 ---
-title: 'What is an account name?'
+title: 'Account name'
 id: i0mIGLcg3QyEy8OCicEoC
 status: PUBLISHED
 createdAt: 2018-02-06T13:36:20.742Z
-updatedAt: 2023-06-07T19:11:02.587Z
+updatedAt: 2026-12-18T12:59:06.658Z
 publishedAt: 2023-06-07T19:11:02.587Z
 firstPublishedAt: 2018-02-06T21:34:07.524Z
 contentType: tutorial
@@ -14,17 +14,24 @@ legacySlug: what-is-an-account-name
 locale: en
 subcategoryId: yMp6sKDiJEi66CGAIQ4ma
 order: 1
+seeAlso:
+  - "/en/docs/tutorials/account-management"
+  - "/en/docs/tutorials/what-is-the-store-name"
+  - "/en/docs/tutorials/choosing-between-a-multistore-architecture-or-an-additional-environment"
+  - "/en/docs/tutorials/configuring-the-store-domain"
 ---
 
-An __account name__ is your business identification on the VTEX system. 
+The **account name** identifies your main VTEX account, where you configure and manage your stores.
 
-Just like the business name (which is how your customers know your brand), the __account name__ is how the system recognizes your business and processes your information, settings, and stores that are linked to it.
+To access your account's VTEX Admin, replace `{accountName}` with your account name in `https://{accountName}.myvtex.com/admin`.
 
-In other words, the __account name__ identifies your account in VTEX and allows you to set up your stores. To do this, you must first define the [__store names__](/en/docs/tutorials/what-is-the-store-name) action which is performed in the [Account management](/en/docs/tutorials/account-management) page.
+## Where to find your account name
 
-With your account name setted and at least one store name created (each account name can have multiple store names linked to it), you may already put your store live. 
+In the VTEX Admin, click your profile avatar and go to **Account Settings > Account > General**. In the [Details](/en/docs/tutorials/account-management#details) section, look for **Main account name**. The **Account ID** in the same section is a separate identifier.
 
-All you have to do is create a [web site](/en/docs/tutorials/how-to-create-a-web-site) for it and perform what we call [binding](/en/docs/tutorials/what-is-binding). 
+## Account name vs. store name
 
-This process is nothing more than establishing a link between a web site, a __store name__ and a sales channel. It is essential to make your store available.
+The **account name** identifies the account, while the [**store name**](/en/docs/tutorials/what-is-the-store-name) identifies a store linked to that account. In a [multistore architecture](/en/docs/tutorials/choosing-between-a-multistore-architecture-or-an-additional-environment), you can manage multiple stores in the same VTEX Admin, each with its own store name.
+
+To add a store to the account, go to **Account Settings > Account > Stores** and fill in the **Store name** field when creating the store. For step-by-step instructions, see [Creating a store](/en/docs/tutorials/account-management#creating-a-store).
 

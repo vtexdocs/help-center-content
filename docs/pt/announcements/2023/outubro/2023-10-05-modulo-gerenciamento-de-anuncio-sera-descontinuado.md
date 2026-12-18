@@ -15,6 +15,8 @@ announcementImageID: 'undefined'
 announcementSynopsisPT: 'O módulo de Gerenciamento de anúncios estará disponível apenas para integração com o Mercado Livre.'
 ---
 
+> ℹ️ As páginas de logs em **Marketplace > Conexões** foram unificadas na **Central de sincronização**. Saiba mais no announcement [Central de sincronização: nova experiência para os logs de integração](/pt/announcements/2026-12-09-central-de-sincronizacao-nova-experiencia-para-os-logs-de-integracao).
+
 Visando proporcionar a melhor experiência aos nossos clientes, anunciamos a deprecação do módulo de Gerenciamento de anúncios do Admin VTEX.
 
 Os anúncios enviados aos marketplaces não serão afetados e ainda é possível visualizar o status de cada um acessando **Marketplace > Conexões > Produtos no Admin VTEX.**

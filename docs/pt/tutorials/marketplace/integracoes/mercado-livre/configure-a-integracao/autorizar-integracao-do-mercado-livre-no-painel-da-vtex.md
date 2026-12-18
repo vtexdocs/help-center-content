@@ -15,7 +15,7 @@ trackSlugEN: configurar-integracao-do-mercado-livre
 order: 8
 ---
 
-> ℹ️ Teste o novo agente de ativação de canais para integrar sua loja ao Mercado Livre e começar a vender mais rápido, com um passo a passo guiado e respostas para todas as suas dúvidas. Para participar dos testes entre em contato com o time de [suporte VTEX](https://supporticket.vtex.com/support).
+> ℹ️ O **Agente de Ativação de Canais** está em open beta para integrar sua loja ao Mercado Livre e começar a vender mais rápido, com um passo a passo guiado e respostas para todas as suas dúvidas. Saiba mais no [anúncio](https://help.vtex.com/pt/announcements/2026-12-08-channel-activation-agent-for-mercado-libre-in-open-beta).
 
 Após configurar o conector Mercado Livre, você deve autorizar a sua conta VTEX no Mercado Livre. A autorização é necessária para que seja feita a autenticação da sua loja VTEX na plataforma do marketplace.
 

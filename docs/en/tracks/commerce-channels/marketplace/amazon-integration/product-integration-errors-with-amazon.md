@@ -3,7 +3,7 @@ title: 'Product integration errors with Amazon'
 id: 4HsdzgoYxgQNtCBCRttKDA
 status: PUBLISHED
 createdAt: 2023-06-29T19:08:38.476Z
-updatedAt: 2023-09-26T15:02:03.011Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-09-26T15:02:03.011Z
 firstPublishedAt: 2023-06-29T22:27:35.313Z
 contentType: trackArticle

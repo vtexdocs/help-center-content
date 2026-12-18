@@ -3,7 +3,7 @@ title: 'Como funciona a integração com o Carrefour'
 id: UbtveAQnoQGKOkQIYG0uQ
 status: PUBLISHED
 createdAt: 2018-09-26T13:35:41.191Z
-updatedAt: 2023-09-22T20:09:43.231Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-09-22T20:09:43.231Z
 firstPublishedAt: 2018-10-11T20:58:12.080Z
 contentType: tutorial
@@ -133,7 +133,7 @@ Os pedidos realizados no Carrefour têm um status próprio. Na tabela abaixo est
 
 A VTEX lê o feed de pedidos do Carrefour e faz a integração daqueles que estão com status __Staging__ no marketplace. Os pedidos que estão com qualquer outro status __não são integrados__ e __não aparecem nos logs__ de integração de pedido (seção Integrações no Admin da VTEX). 
 
-Durante o processo, pode ser que o pedido não seja integrado por algum motivo. Você pode conferir o que deu errado clicando na opção _Pedidos_, que fica embaixo do item _Integrações_ da seção _Marketplace_ do menu lateral do Admin. Para resolver o problema, descubra o que deve ser feito em cada um dos [principais erros de integração de pedidos no Carrefour](/pt/faq/erros-de-pedidos-no-bridge-como-resolver--3LmQY3zPfiMYy4m2M0Ak2y#carrefour) e tome a ação necessária. Com tudo feito, basta reprocessar o pedido.
+Durante o processo, pode ser que o pedido não seja integrado por algum motivo. Você pode conferir o que deu errado na aba **Pedidos** da **Central de sincronização**, que pode ser acessada em **Marketplace > Conexões > Central de sincronização** no Admin. Para resolver o problema, descubra o que deve ser feito em cada um dos [principais erros de integração de pedidos no Carrefour](/pt/faq/erros-de-pedidos-no-bridge-como-resolver--3LmQY3zPfiMYy4m2M0Ak2y#carrefour) e tome a ação necessária. Com tudo feito, basta reprocessar o pedido.
 
 Depois que a integração acontece, os pedidos continuam sendo tratados com o mesmo ID usado no Carrefour.
 
