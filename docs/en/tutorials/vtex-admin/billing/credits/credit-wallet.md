@@ -22,15 +22,16 @@ This article explains how credit from the credit wallet is calculated, how it's 
 ## Billing structure
 
 The VTEX billing structure follows this hierarchy: **account → company → economic group**.
+
 - **Account:** A VTEX store or environment. Each account belongs to a single company. Credit is stored in the company that owns the account, not in the account itself.
-- **Company:** The unit that owns the credit wallet, the **Credit statement**, and the consolidated invoice. It groups one or more accounts and has its own credit expiration policy.
-- **Economic group:** Groups the companies that belong to the same customer.
+- **Company:** The unit that owns the credit wallet, the credit statement, and the consolidated invoice. It groups one or more accounts and has its own credit expiration policy.
+- **Economic group:** A set of companies that belong to the same customer.
 
 ## How credit is calculated
 
 When a company operates with more than one account on VTEX (for example, [franchise accounts](/en/docs/tutorials/what-is-a-franchise-account) or additional environments), all of them are grouped under a single company for billing purposes. This company receives a consolidated invoice, and credit from the credit wallet is calculated and applied at this level, not per individual account.
 
-For each invoice the company pays — considering all accounts grouped under it — VTEX records a credit equal to 2% of the amount paid. The credit accumulates throughout the month (from the 1st to the last day) and the accumulated total can be used on the following month's invoice.
+For each invoice the company pays — considering all accounts grouped under it — VTEX records a credit equal to 2% of the amount paid. The credit accumulates throughout the month (from the 1st to the last day), and the accumulated total can be used on the invoice for the following month.
 
 > ⚠️ Payments related to Ads, Professional Services, and consulting in general aren't included in this calculation base.
 
