@@ -1,7 +1,7 @@
 ---
 title: "Supported languages and regions"
 createdAt: 2026-03-27T17:08:52.219Z
-updatedAt: 2026-04-01T17:08:52.219Z
+updatedAt: 2026-12-07T20:27:54.000Z
 contentType: tutorial
 productTeam: CMS
 slugEN: supported-languages-and-regions
@@ -24,6 +24,7 @@ Below is the complete list of supported languages and regions.
 You can configure locales using the following languages:
 
 * Bulgarian (bg)
+* Catalan (ca)
 * Chinese (zh)
 * Croatian (hr)
 * Czech (cs)

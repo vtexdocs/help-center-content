@@ -1,9 +1,9 @@
 ---
-title: 'Configurar Samsung Pay como medio de pago'
+title: 'Configurar pagos con Samsung Pay'
 id: 5Yj9rgzOCVYuGmAumQlfpP
 status: PUBLISHED
 createdAt: 2020-08-26T13:40:16.356Z
-updatedAt: 2024-07-24T13:36:58.723Z
+updatedAt: 2026-11-11T00:00:00.000Z
 publishedAt: 2024-07-24T13:36:58.723Z
 firstPublishedAt: 2020-08-26T16:30:52.180Z
 contentType: tutorial
@@ -15,21 +15,19 @@ locale: es
 subcategoryId: 3tDGibM2tqMyqIyukqmmMw
 ---
 
-En VTEX puedes utilizar la cartera digital Samsung Pay como medio de pago en tu tienda.
+Puedes ofrecer Samsung Pay, la [cartera digital](https://help.vtex.com/es/docs/tutorials/que-es-una-cartera-digital) de Samsung, como medio de pago en tu tienda. En el checkout, el cliente que tiene Samsung Pay instalado y configurado en su dispositivo móvil selecciona este medio de pago y autoriza la compra en la aplicación, por biometría o contraseña.
 
-En primer lugar, debes configurar el proveedor de pagos [Adyen](/es/tutorial/configurar-pagos-con-adyenv3--7xAz67E2Eg63LWCQNjVdwv) en tu tienda, ya que será el responsable de procesar los pagos. recibido a través de Samsung Pay.
+## Configurar Samsung Pay
 
-Después debes configurar Samsung Pay de acuerdo con los pasos a continuación:
+Para configurar Samsung Pay, sigue los pasos a continuación:
 
-Siga las instrucciones:
+1. En el Admin VTEX, accede a **Configuración de la tienda** > **Pago** > **Configuración**, o escribe **Configuración** en la barra de búsqueda en la parte superior de la página.
+2. En la pestaña **Condiciones de pago**, haz clic en el botón `+`.
+3. Haz clic en la opción **Samsung Pay**.
+4. Activa la condición en el campo **Status**.
+5. En **Procesar con proveedor**, selecciona el proveedor que procesará los pagos.
+6. (Opcional) Para usar un sistema antifraude, selecciona la opción **Utilizar antifraude**.
+7. (Opcional) [Configura condiciones especiales de pago](/es/docs/tutorials/condiciones-especiales).
+8. Haz clic en **Guardar**.
 
-1. En el Admin VTEX, accede a __Configuración de la tienda > Pago > Configuración__, o escribe __Configuración__ en la barra de búsqueda en la parte superior de la página.
-2. En la pestana __Condiciones de pago__, haga clic en el botón `+`.
-3. Haga clic en la opción __Samsung Pay__.
-4. Active la condición en el campo __Status__.
-5. En __Procesar con proveedor__, seleccione la opción __Adyen__.
-6. Si desea utilizar un sistema antifraude, seleccione la opción __Utilizar antifraude__.
-7. Si desea, puede [configurar condiciones especiales de pago](/es/tutorial/condiciones-especiales--tutorials_456?&utm_source=autocomplete#).
-8. Haga clic en `Guardar`.
-
-Después de seguir los pasos indicados, Samsung Pay puede tardar hasta 10 minutos en aparecer en el checkout de tu tienda como una opción de pago.
+Después de guardar, Samsung Pay puede tardar hasta 10 minutos en mostrarse como opción de pago en el checkout de tu tienda.

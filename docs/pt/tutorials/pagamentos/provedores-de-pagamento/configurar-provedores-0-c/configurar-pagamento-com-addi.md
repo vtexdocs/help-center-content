@@ -24,7 +24,8 @@ Para configurar Addi, siga os passos abaixo:
 3. Digite o nome __Addi__ na barra de busca e clique sobre o nome do provedor.
 4. Preencha os campos __Application Key__ e __Application Token__ com as informações da sua conta Addi.
 5. Em __Country of Operation__, selecione o país onde o conector irá operar.
-6. Clique em __Salvar__.
+6. Caso deseje utilizar o [split de pagamento](/pt/docs/tutorials/split-de-pagamento) em sua loja, selecione a opção __Ativar split de recebíveis e enviar recebedores de pagamento__ e indique o __Responsável pelas tarifas de processamento de pagamentos__ e __Responsável pelos estornos__ (marketplace, sellers ou marketplaces e sellers).
+7. Clique em __Salvar__.
 
 ## Configurar condição de pagamento
 

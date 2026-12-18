@@ -3,7 +3,7 @@ title: 'Erros de falta de estoque na integração de pedidos de marketplace'
 id: s1i5OCcPFslrMkZJLDnfP
 status: PUBLISHED
 createdAt: 2021-07-28T19:50:13.475Z
-updatedAt: 2026-10-07T22:21:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-28T14:41:11.666Z
 firstPublishedAt: 2021-07-28T19:55:21.464Z
 contentType: tutorial
@@ -22,7 +22,7 @@ symptomFilters:
   - Configuração incorreta
 ---
 
-Quando um pedido realizado em um marketplace não é integrado à VTEX por falta de estoque, uma mensagem de erro é informada em cada pedido. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Pedidos** ou digite **Pedidos** na barra de busca.
+Quando um pedido realizado em um marketplace não é integrado à VTEX por falta de estoque, uma mensagem de erro é informada em cada pedido. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.
 
 Para conferir se o SKU está disponível, faça uma [simulação de envio](/pt/docs/tutorials/simulador-de-envio). O simulador mostra as condições de entrega do produto sem abrir um pedido.
 
@@ -35,7 +35,7 @@ Os erros mais comuns de falta de estoque na integração de pedidos de marketpla
 
 ## Solução
 
-Para corrigir erros de falta de estoque na integração de pedidos de marketplace, considere as opções apresentadas na tabela a seguir. Depois de corrigir a causa, reprocesse o pedido em **Marketplace > Conexões > Pedidos**, clicando em **Ações > Reprocessar**. Se o erro persistir, abra um [chamado para o suporte VTEX](/pt/docs/tutorials/abrir-chamados-para-o-suporte-vtex).
+Para corrigir erros de falta de estoque na integração de pedidos de marketplace, considere as opções apresentadas na tabela a seguir. Depois de corrigir a causa, reprocesse o pedido em **Marketplace > Conexões > Central de sincronização**, na aba **Pedidos**, clicando no menu de ações da linha do registro e em **Reprocessar**. Se o erro persistir, abra um [chamado para o suporte VTEX](/pt/docs/tutorials/abrir-chamados-para-o-suporte-vtex).
 
 |Mensagem de erro|Significado|Ação requerida|
 |---|---|---|

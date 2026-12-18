@@ -140,7 +140,7 @@ Currently, on the VTEX platform, you can find the following marketplaces:
 - [Renner](/en/docs/tutorials/integrating-with-renner-and-camicado)  
 - [Enjoei](/en/docs/tutorials/integrating-with-enjoei)  
 - [Wish](/en/docs/tracks/wish-integration)  
-- [Shopee](/en/tutorial/integracao-com-a-shopee-beta--5OV9idUY6fHu3P8grnCnqj)  
+- [Shopee](/en/docs/tracks/integration-overview-shopee)  
 - [Facebook](/en/docs/tracks/facebook-integration)  
 - [Google Shopping](/en/docs/tracks/integrating-with-google-shopping)  
 - [Google Shopping Ads](/en/docs/tracks/how-to-campaign-through-google-ads)  

@@ -3,7 +3,7 @@ title: 'VTEX Shield'
 id: 2CVk6H9eY2CBtHjtDI7BFh
 status: PUBLISHED
 createdAt: 2024-04-25T00:31:01.895Z
-updatedAt: 2026-10-13T19:34:16.000Z
+updatedAt: 2026-12-01T21:51:17.000Z
 publishedAt: 2025-05-21T23:32:42.108Z
 firstPublishedAt: 2024-04-25T01:19:00.025Z
 contentType: tutorial
@@ -51,7 +51,7 @@ Only stores with VTEX Shield that request this feature can request WAF activatio
 
 [Data Protection Plus](https://developers.vtex.com/docs/guides/data-protection-plus) is a data architecture that offers an additional layer of protection for personal data. In this architecture, all PII (Personally Identifiable Information) data is stored in the [Profile System](https://developers.vtex.com/docs/guides/profile-system), a service developed specifically for processing PII following a [set of rules and processes](https://developers.vtex.com/docs/guides/pii-data-architecture-specifications) appropriate for this purpose. 
 
-Other platform modules, such as Orders and Checkout, only store anonymized data associated with a Profile System token, increasing the security of this information.
+Other platform modules, such as Orders and Checkout, only store pseudonymized data associated with a Profile System token, increasing the security of this information.
 
 See the set of guides for the [Data Protection Plus](https://developers.vtex.com/docs/guides/data-protection-plus) category in the Developer Portal for more details and specifications about this architecture.
 

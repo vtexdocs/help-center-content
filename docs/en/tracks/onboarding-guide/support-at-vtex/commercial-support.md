@@ -17,7 +17,7 @@ order: 6
 
 Besides the resources provided in the initial agreement with VTEX, you can purchase solutions and activate other features to expand your business operation. To do so, commercial support will guide you on:
 
-- Requesting an [additional sales channel](#requesting-an-additional-trade-policy), [additional environment](#requesting-a-new-environment), and franchise account.
+- Requesting an [additional sales channel](#requesting-an-additional-trade-policy), [additional environment](#requesting-a-new-environment), and validating franchise account contract eligibility. To create franchise accounts, use the VTEX Admin. See [Create franchise accounts from Admin](/en/docs/tutorials/create-franchise-accounts-from-admin).
 - Changing the [Sponsor user](/en/docs/tutorials/what-is-the-sponsor-user).
 - Requesting [add-on solutions](/en/docs/tracks/add-on-products).
 
