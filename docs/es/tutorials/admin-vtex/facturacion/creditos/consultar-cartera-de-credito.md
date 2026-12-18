@@ -9,7 +9,7 @@ locale: es
 subcategoryId: credit-wallet
 ---
 
-Para acceder a la cartera de crédito, haz clic en tu avatar, identificado por la inicial de tu email, en la esquina superior derecha de la pantalla. Luego, haz clic en **Facturación > Créditos**.
+Para acceder a la cartera de créditos haz clic en tu avatar, identificado por la inicial de tu email, en la esquina superior derecha de la pantalla. Luego, haz clic en **Facturación > Créditos**.
 
 > ⚠️ Solo los usuarios con el rol [Finance](/es/docs/tutorials/roles-de-usuario-predefinidos#finance), [Finance - Full access](/es/docs/tutorials/roles-de-usuario-predefinidos#finance-full-access) o con el recurso `View Credits` de [Billing](/es/docs/tutorials/roles-de-usuario-predefinidos#billing) vinculado al rol pueden acceder a la página **Créditos** en el Admin VTEX.
 
@@ -26,7 +26,7 @@ En la página **Créditos** puedes consultar la siguiente información:
   - **Tasa de consumo**: porcentaje del crédito acumulado consumido en el periodo. Como el crédito no utilizado continúa acumulándose para los meses siguientes, cuanto más bajo sea este porcentaje mayor será el margen de tu saldo con relación al consumo de Master Data.
 - **Estado de cuenta de créditos**: estado de cuenta mes a mes con saldo inicial, crédito generado, valor usado, valor vencido y saldo final. Haz clic en el ícono `>` de un mes para expandir la fila y ver los movimientos individuales de ese periodo (fecha, descripción, valor de crédito y saldo actualizado). Si hubo consumo de Master Data en el mes, la fila expandida también muestra la sección **Consumo por add-on** en la esquina inferior izquierda de la pantalla, con una tarjeta por cada add-on con consumo.
 
-En la esquina superior derecha de la página, el botón `Transferir crédito` te permite transferir parte del saldo a otra empresa del mismo grupo económico. Solo aparece si tienes el permiso necesario para transferir desde la empresa actual. Obtén más información en [Transferir crédito entre empresas del mismo grupo económico](/es/docs/tutorials/transferir-credito-entre-empresas-del-mismo-grupo-economico).
+En la esquina superior derecha de la página, el botón `Transferir crédito` te permite transferir parte del saldo a otra empresa del mismo grupo económico. Solo se muestra a usuarios con el permiso necesario para transferir desde la empresa actual. Consulta más información en [Transferir créditos entre empresas del mismo grupo económico](/es/docs/tutorials/transferir-creditos-entre-empresas-del-mismo-grupo-economico).
 
 ### Consumo de Master Data
 
