@@ -20851,28 +20851,28 @@
                 },
                 {
                   "name": {
-                    "en": "Sharing referenced content across stores and accounts",
-                    "es": "Compartir contenido referenciado entre tiendas y cuentas",
-                    "pt": "Compartilhar conteúdo referenciado entre lojas e contas"
+                    "en": "Reusing content with references",
+                    "es": "Reutilizar contenido con referencias",
+                    "pt": "Reutilizar conteúdo com referências"
                   },
                   "slug": {
-                    "en": "sharing-referenced-content-across-stores-and-accounts",
-                    "es": "compartir-contenido-referenciado-entre-tiendas-y-cuentas",
-                    "pt": "compartilhar-conteudo-referenciado-entre-lojas-e-contas"
+                    "en": "reusing-content-with-references",
+                    "es": "reutilizar-contenido-con-referencias",
+                    "pt": "reutilizar-conteudo-com-referencias"
                   },
                   "origin": "",
                   "type": "markdown",
                   "children": [
                     {
                       "name": {
-                        "en": "Reusing content with references",
-                        "es": "Reutilizar contenido con referencias",
-                        "pt": "Reutilizar conteúdo com referências"
+                        "en": "Sharing referenced content across stores and accounts",
+                        "es": "Compartir contenido referenciado entre tiendas y cuentas",
+                        "pt": "Compartilhar conteúdo referenciado entre lojas e contas"
                       },
                       "slug": {
-                        "en": "reusing-content-with-references",
-                        "es": "reutilizar-contenido-con-referencias",
-                        "pt": "reutilizar-conteudo-com-referencias"
+                        "en": "sharing-referenced-content-across-stores-and-accounts",
+                        "es": "compartir-contenido-referenciado-entre-tiendas-y-cuentas",
+                        "pt": "compartilhar-conteudo-referenciado-entre-lojas-e-contas"
                       },
                       "origin": "",
                       "type": "markdown",
