@@ -6,6 +6,7 @@ contentType: tutorial
 productTeam: CMS
 slugEN: sharing-referenced-content-across-stores-and-accounts
 locale: es
+categoryCover: true
 ---
 
 Compartir contenido permite que una entrada de una tienda haga referencia a contenido que pertenece a otra tienda. Por ejemplo, una tienda global puede ser propietaria de un aviso legal que las tiendas regionales agregan a sus páginas.
