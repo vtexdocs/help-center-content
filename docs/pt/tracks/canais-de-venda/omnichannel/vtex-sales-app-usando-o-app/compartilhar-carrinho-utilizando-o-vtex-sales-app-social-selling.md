@@ -3,7 +3,7 @@ title: 'Compartilhar carrinho utilizando o VTEX Sales App Social Selling'
 id: 6deiffo22iKkY27PkfstXy
 status: PUBLISHED
 createdAt: 2021-08-05T14:57:10.773Z
-updatedAt: 2025-11-12T19:00:02.450Z
+updatedAt: 2026-12-18T00:00:00.000Z
 publishedAt: 2023-07-26T19:00:02.450Z
 firstPublishedAt: 2021-08-05T15:08:06.961Z
 contentType: trackArticle
@@ -41,6 +41,8 @@ Veja o passo a passo ilustrado a seguir.
 ![socialselling-sugestaocarrinho-pt](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tracks/canais-de-venda/omnichannel/vtex-sales-app-usando-o-app/compartilhar-carrinho-utilizando-o-instore-social-selling_1.gif)
 
 O vendedor pode enviar o mesmo link para vários clientes, quantas vezes desejar. Cada vez que uma pessoa acessar esse link, um novo carrinho será gerado, exatamente igual ao criado no inStore. Cada carrinho acessado também fica associado à conta do vendedor e, se houver, ao código do vendedor.
+
+Quando o cliente finaliza a compra no site, o pedido mantém essa associação: a loja, o vendedor e o código do vendedor ficam registrados no pedido e podem ser usados em integrações e no cálculo de comissões. Para mais informações, acesse [Planejar a implementação do VTEX Sales App](/pt/docs/tutorials/planejar-a-implementacao-do-vtex-sales-app#performance-e-comissionamento).
 
 > ℹ️ Se o código do vendedor estiver habilitado, será obrigatório preenchê-lo antes de compartilhar o carrinho. Para mais informações sobre o código do vendedor, acesse o guia [Customizar o inStore](/pt/docs/tracks/customizar-o-vtex-sales-app) e o guia para desenvolvedores [Enable the Sales Rep Code](https://developers.vtex.com/vtex-rest-api/docs/sales-rep-code).
 
