@@ -93,8 +93,6 @@ Antes de reutilizar una entrada, asegúrate de que admita las configuraciones re
 
 Cuando abres una entrada referenciada por otras entradas, el panel **Referenciado por** muestra dónde se utiliza. Revisa esta lista antes de modificar o eliminar contenido compartido.
 
-![referenced-by-entry](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/referenced-by-entry.gif)
-
 En el caso de las referencias de otras cuentas, la cuenta de origen solo ve el número de entradas externas que utilizan el contenido. No se muestran los nombres ni los IDs de las entradas de la cuenta receptora.
 
 Cuando eliminas una entrada referenciada, el CMS advierte cuántas entradas hacen referencia a ella y explica que mostrarán un campo vacío. La eliminación sigue siendo posible. Los storefronts muestran el campo afectado en blanco, mientras que el resto de cada página continúa cargándose.

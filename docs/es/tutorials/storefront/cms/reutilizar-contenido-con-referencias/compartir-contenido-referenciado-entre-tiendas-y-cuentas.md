@@ -45,8 +45,6 @@ Para compartir contenido con otras tiendas de la misma cuenta:
 5. Selecciona **En esta cuenta**.
 6. Haz clic en `Compartir`.
 
-![content-sharing-within-account](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/content-sharing-within-account.gif)
-
 La conexión se activa de inmediato. Comparte el contenido de la tienda de origen con todas las tiendas de la cuenta, incluidas las que se creen después de activar el uso compartido.
 
 El modal lo describe como **Comparte el contenido de esta tienda con tus tiendas existentes**, pero la conexión también se aplica a las tiendas creadas posteriormente.
@@ -80,8 +78,6 @@ En la cuenta receptora:
 2. Abre la solicitud de uso compartido pendiente y selecciona **Conectar**.
 3. En el modal **Conectar tienda externa**, revisa la cuenta de origen, las tiendas, los tipos de contenido y las configuraciones regionales.
 4. Confirma la conexión.
-
-![content-sharing-across-accounts](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/content-sharing-across-accounts.gif)
 
 > ℹ️ El modal puede mostrar la advertencia **Faltan {count} configuraciones regionales en las tiendas proveedoras**. No bloquea la conexión, ya que la cadena de resguardo de la tienda receptora puede cubrir las configuraciones regionales faltantes. Consulta [Idiomas y resguardo](#idiomas-y-resguardo).
 

@@ -45,8 +45,6 @@ Para compartilhar conteúdo com outras lojas da mesma conta:
 5. Selecione **Nesta conta**.
 6. Clique em `Compartilhar`.
 
-![content-sharing-within-account](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/content-sharing-within-account.gif)
-
 A conexão é ativada imediatamente. Ela compartilha o conteúdo da loja de origem com todas as lojas da conta, incluindo as lojas criadas depois que o compartilhamento é ativado.
 
 O modal descreve isso como **Compartilha o conteúdo desta loja com suas lojas existentes**, mas a conexão também se aplica às lojas criadas posteriormente.
@@ -80,8 +78,6 @@ Na conta receptora:
 2. Abra a solicitação de compartilhamento pendente e selecione **Conectar**.
 3. No modal **Conectar loja externa**, revise a conta de origem, as lojas, os tipos de conteúdo e as localidades.
 4. Confirme a conexão.
-
-![content-sharing-across-accounts](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/storefront/cms/reusing-content-with-references/content-sharing-across-accounts.gif)
 
 > ℹ️ O modal pode exibir o aviso **{count} localidades estão ausentes nas lojas provedoras**. Ele não bloqueia a conexão, pois a cadeia de fallback da loja receptora pode cobrir as localidades ausentes. Consulte [Idiomas e fallback](#idiomas-e-fallback).
 
