@@ -3,7 +3,7 @@ title: 'Cómo elegir el tipo de interés de una condición de pago'
 id: 2erloDXDuI6yawWqqcmgIo
 status: PUBLISHED
 createdAt: 2019-01-02T19:05:30.818Z
-updatedAt: 2023-03-29T00:46:08.673Z
+updatedAt: 2026-12-04T17:31:00.000Z
 publishedAt: 2023-03-29T00:46:08.673Z
 firstPublishedAt: 2019-01-25T17:28:18.911Z
 contentType: tutorial
