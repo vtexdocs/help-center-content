@@ -29,7 +29,7 @@ La lista de medios de pago que se muestra en el checkout no se modifica.
 
 El nuevo formato se activará el 15 de febrero de 2027. Las tiendas que personalizan el contenido de las plantillas de pago deben adaptar sus personalizaciones en o antes de esa fecha.
 
-Para más información consulta la nota de release [Checkout: Change in payment templates may impact CSS and JavaScript customizations](https://developers.vtex.com/updates/release-notes/2026-12-18-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations) (en inglés).
+Para más información consulta la nota de release [Checkout: Change in payment templates may impact CSS and JavaScript customizations](https://developers.vtex.com/updates/release-notes/2026-12-18-checkout-change-in-payment-templates-may-impact-css-and-javascript-customizations).
 
 ## ¿Cómo afecta esto a mi tienda?
 
