@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Breaking change: Changes to Checkout payment templates may affect store customizations",
+                    "es": "Breaking change: cambios en las plantillas de pago del módulo Checkout pueden afectar personalizaciones de la tienda",
+                    "pt": "Breaking change: Mudanças nos templates de pagamento do Checkout podem afetar customizações da loja"
+                  },
+                  "slug": {
+                    "en": "2026-12-18-breaking-change-changes-to-checkout-payment-templates-may-affect-store-customizations",
+                    "es": "2026-12-18-breaking-change-cambios-en-las-plantillas-de-pago-del-modulo-checkout-pueden-afectar-personalizaciones-de-la-tienda",
+                    "pt": "2026-12-18-breaking-change-mudancas-nos-templates-de-pagamento-do-checkout-podem-afetar-customizacoes-da-loja"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Franchise account creation directly in VTEX Admin",
                     "es": "Creación de cuentas franquicia directamente en el Admin de VTEX",
                     "pt": "Criação de contas franquia diretamente no Admin VTEX"
