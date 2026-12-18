@@ -16952,9 +16952,9 @@
                   "children": [
                     {
                       "name": {
-                        "en": "What is the store name?",
-                        "es": "¿Qué es el store name?",
-                        "pt": "O que é  store name?"
+                        "en": "Store name",
+                        "es": "Store name",
+                        "pt": "Store name"
                       },
                       "slug": {
                         "en": "what-is-the-store-name",
@@ -16967,9 +16967,9 @@
                     },
                     {
                       "name": {
-                        "en": "What is an account name?",
-                        "es": "¿Qué es account name?",
-                        "pt": "O que é account name?"
+                        "en": "Account name",
+                        "es": "Account name",
+                        "pt": "Account name"
                       },
                       "slug": {
                         "en": "what-is-an-account-name",
