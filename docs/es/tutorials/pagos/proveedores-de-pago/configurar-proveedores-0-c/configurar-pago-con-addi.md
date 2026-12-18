@@ -24,7 +24,8 @@ Para configurar Addi, siga los pasos a continuación:
 3. Escriba el nombre __Addi__ en la barra de búsqueda y haga clic en el nombre del proveedor.
 4. Rellene los campos de registro __Application Key__ y __Application Token__ con los datos proporcionados por Addi.
 5. En __Country of Operation__, seleccione el país donde operará el conector.
-6. Haga clic en __Guardar__.
+6. Si desea utilizar [split de pagos](/es/docs/tutorials/split-de-pagos) en su tienda, seleccione la opción __Activar split de cobros y enviar destinatarios de pago__ e indique el __Responsable de cargos de procesamiento de pagos__ y el __Responsable de contracargos__ (marketplace, sellers o marketplace y sellers).
+7. Haga clic en __Guardar__.
 
 ## Configurar condición de pago
 1. En el Admin VTEX, accede a **Configuración de la tienda** > **Pago** > **Configuración**, o escribe **Configuración** en la barra de búsqueda en la parte superior de la página.

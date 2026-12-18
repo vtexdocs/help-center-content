@@ -15,7 +15,7 @@ trackSlugEN: configurar-integracao-do-mercado-livre
 order: 3
 ---
 
-> ℹ️ Teste o novo agente de ativação de canais para integrar sua loja ao Mercado Livre e começar a vender mais rápido, com um passo a passo guiado e respostas para todas as suas dúvidas. Para participar dos testes entre em contato com o time de [suporte VTEX](https://supporticket.vtex.com/support).
+> ℹ️ O **Agente de Ativação de Canais** está em open beta para integrar sua loja ao Mercado Livre e começar a vender mais rápido, com um passo a passo guiado e respostas para todas as suas dúvidas. Saiba mais no [anúncio](https://help.vtex.com/pt/announcements/2026-12-08-channel-activation-agent-for-mercado-libre-in-open-beta).
 
 O Mercado Livre possui dois tipos de anúncio: Clássico e Premium. Você pode ver um [comparativo detalhado entre os tipos de anúncio](https://www.mercadolivre.com.br/ajuda/quanto-custa-vender-um-produto_1338) na Central de Ajuda do Mercado Livre - consulte a tabela a seguir para encontrar o artigo correto para cada país.
 

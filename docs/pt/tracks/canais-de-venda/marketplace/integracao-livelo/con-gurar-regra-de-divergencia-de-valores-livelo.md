@@ -3,7 +3,7 @@ title: 'Conﬁgurar regra de Divergência de valores Livelo'
 id: 4kocvdsHiLcLLcX6eQIVmD
 status: PUBLISHED
 createdAt: 2023-08-10T22:45:01.497Z
-updatedAt: 2024-02-19T19:09:00.244Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-02-19T19:09:00.244Z
 firstPublishedAt: 2023-08-11T01:56:55.359Z
 contentType: trackArticle
@@ -24,6 +24,6 @@ automaticamente, aprovar automaticamente, ou exigir autorização manual do pedi
 
 > ⚠️ Para que a regra de Divergência de valores seja válida, após a conﬁguração é necessário enviar o campo `isCreatedAsync` na API [Place fulfillment order](https://developers.vtex.com/docs/api-reference/marketplace-protocol-external-marketplace-orders#post-/api/fulfillment/pvt/orders), independente do tipo de conector utilizado, seja ele, marketplace externo, [conector certificado (parceiro)](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-certificado-parceiro) ou outros [conectores nativos](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-nativo-vtex) além da Livelo.  
 
-É recomendável que a conﬁguração da regra de Divergência de valores seja feita antes de você seguir para a próxima etapa da conﬁguração da integração com a Livelo. Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ﬁcarão retidos até a criação da regra de Divergência de valores e o envio do campo `isCreatedAsync` na API [Place fulfillment order](https://developers.vtex.com/docs/api-reference/marketplace-protocol-external-marketplace-orders#post-/api/fulfillment/pvt/orders). Será possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Pedidos,** ou digite **Pedidos** na barra de busca.  
+É recomendável que a conﬁguração da regra de Divergência de valores seja feita antes de você seguir para a próxima etapa da conﬁguração da integração com a Livelo. Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ﬁcarão retidos até a criação da regra de Divergência de valores e o envio do campo `isCreatedAsync` na API [Place fulfillment order](https://developers.vtex.com/docs/api-reference/marketplace-protocol-external-marketplace-orders#post-/api/fulfillment/pvt/orders). Será possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.  
 
 > ⚠️ Incrementos de preço superiores a 20% do valor atual do produto só serão atualizados no sistema se realizados de forma gradual.  

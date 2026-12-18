@@ -3,7 +3,7 @@ title: 'Erros de integração de estoque com o Carrefour'
 id: 4oDrYCkrIvWETCW34I2CKF
 status: PUBLISHED
 createdAt: 2021-10-25T22:15:47.447Z
-updatedAt: 2026-10-07T22:20:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-06-17T15:05:00.226Z
 firstPublishedAt: 2021-10-25T22:30:07.082Z
 contentType: tutorial
@@ -22,7 +22,7 @@ symptomFilters:
   - Configuração incorreta
 ---
 
-Quando ocorre um erro de integração de estoque entre o **Carrefour** e uma loja, uma mensagem de erro é informada para cada SKU. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Estoque** ou digite **Estoque** na barra de busca.
+Quando ocorre um erro de integração de estoque entre o **Carrefour** e uma loja, uma mensagem de erro é informada para cada SKU. Para verificar os erros, no Admin VTEX, acesse **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Inventário**.
 
 Os erros mais comuns de integração de estoque com o Carrefour são:
 

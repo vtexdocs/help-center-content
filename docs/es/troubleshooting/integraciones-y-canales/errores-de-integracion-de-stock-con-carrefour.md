@@ -3,7 +3,7 @@ title: 'Errores de integración de stock con Carrefour'
 id: 4oDrYCkrIvWETCW34I2CKF
 status: PUBLISHED
 createdAt: 2021-10-25T22:15:47.447Z
-updatedAt: 2026-10-07T22:20:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-06-17T15:05:00.226Z
 firstPublishedAt: 2021-10-25T22:30:07.082Z
 contentType: tutorial

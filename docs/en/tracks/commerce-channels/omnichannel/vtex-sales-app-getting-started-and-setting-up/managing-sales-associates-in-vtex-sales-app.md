@@ -12,7 +12,7 @@ slugEN: managing-sales-associates-in-vtex-sales-app
 locale: en
 trackId: zav76TFEZlAjnyBVL5tRc
 trackSlugEN: vtex-sales-app-getting-started-and-setting-up
-order: 6
+order: 7
 ---
 
 After configuring the [VTEX Sales App basic settings](https://help.vtex.com/en/docs/tracks/vtex-sales-app-basic-settings), you can add sales associates to the system or manage the existing ones in the VTEX Admin.

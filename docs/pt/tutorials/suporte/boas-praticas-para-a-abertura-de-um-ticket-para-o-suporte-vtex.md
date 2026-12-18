@@ -3,7 +3,7 @@ title: 'Boas práticas para a abertura de um ticket para o Suporte VTEX'
 id: 6u4ehk6F0ksuDgYuCbFDRX
 status: PUBLISHED
 createdAt: 2023-03-23T22:00:24.560Z
-updatedAt: 2025-02-27T12:14:39.320Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-02-27T12:14:39.320Z
 firstPublishedAt: 2023-03-23T22:57:50.828Z
 contentType: tutorial
@@ -86,7 +86,7 @@ Você pode adaptar essas informações ao seu cenário específico e também us�
 
 | Cenários | Informações |
 | ----------- | ----------- |
-| Pedidos |  - ID do pedido ou do `orderForm `.   - URL do pedido no **Gerenciamento de pedidos** ou no **Bridge** (em casos de pedidos de marketplaces com integrações nativas).  |
+| Pedidos |  - ID do pedido ou do `orderForm `.   - URL do pedido no **Gerenciamento de pedidos** ou na **Central de sincronização** (em casos de pedidos de marketplaces com integrações nativas).  |
 | Checkout |  - URL do carrinho gerado pelo [Cartman](/pt/docs/tutorials/configurar-o-cartman).   - IDs dos SKUs e CEP para reprodução do carrinho.   - [HAR](/pt/docs/tutorials/gerar-arquivo-har-para-debugar-problemas-na-loja). 
 | Logística |  - ID do seller.   - URL de estoque, doca ou transportadora do seller.   - Informações para simular entrega, como IDs dos SKUs e CEP. |
 | Pagamentos |  - ID da transação.   - Link da transação, acessando no Admin VTEX **Pagamentos > Transações**. 

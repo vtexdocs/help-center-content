@@ -125,7 +125,7 @@ Comprueba regularmente tu bandeja de entrada, incluyendo la carpeta de spam. Par
 
 El soporte financiero ayuda a resolver problemas relacionados con contratos o asuntos financieros de tiendas que operan con VTEX.
 
-El soporte comercial ayuda con solicitudes sobre entornos adicionales, sellers white label y cambio de Master Admin.
+El soporte comercial ayuda con solicitudes sobre entornos adicionales y cambio de Master Admin.
 
 Para solicitar soporte financiero o comercial sigue los pasos a continuación y proporciona la información necesaria.
 
@@ -176,15 +176,14 @@ Para solicitar este tipo de soporte sigue los pasos a continuación:
 
 #### Comercial (Sales)
 
-El soporte comercial asiste al usuario en solicitudes relacionadas con [entornos adicionales](https://help.vtex.com/es/docs/tutorials/contratar-nuevo-entorno), [sellers white label](https://help.vtex.com/es/docs/tutorials/seller-white-label) o [cambio de usuario](https://help.vtex.com/es/docs/tutorials/gestionar-usuarios-administradores) con el rol Sponsor user (Master Admin user).
+El soporte comercial asiste al usuario en solicitudes relacionadas con [entornos adicionales](https://help.vtex.com/es/docs/tutorials/contratar-nuevo-entorno) o [cambio de usuario](https://help.vtex.com/es/docs/tutorials/gestionar-usuarios-administradores) con el rol Sponsor user (Master Admin user).
 
 > ℹ️ La creación de una [política comercial](https://help.vtex.com/es/docs/tutorials/como-funciona-una-politica-comercial) no requiere abrir un ticket: puedes crear una política comercial directamente desde el Admin VTEX. Más información en [Crear una política comercial](/es/docs/tutorials/crear-una-politica-comercial).
 
 Para solicitar este tipo de soporte sigue los pasos a continuación:
 
 1. En el campo del tipo de solicitud (**Request type**), selecciona la opción que describe el asunto de tu consulta. Las opciones son las siguientes:
-   - _New white label environment - Franchise account_ (Nuevo entorno white label - Cuenta de franquicia)
-   - _New seller environment_ (Nuevo entorno seller)
+      - _New seller environment_ (Nuevo entorno seller)
    - _New additional environment_ (Nuevo entorno adicional)
    - _Change master admin_ (Cambio de Master Admin)
 2. Haz clic en `Continue`. Se te dirigirá a la siguiente página.
