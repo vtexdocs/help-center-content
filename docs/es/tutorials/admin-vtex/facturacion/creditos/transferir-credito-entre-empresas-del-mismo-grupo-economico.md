@@ -1,7 +1,7 @@
 ---
 title: 'Transferir créditos entre empresas del mismo grupo económico'
 createdAt: '2026-12-02T00:00:00.000Z'
-updatedAt: '2026-12-02T00:00:00.000Z'
+updatedAt: '2026-12-18T00:00:00.000Z'
 contentType: tutorial
 productTeam: Billing
 slugEN: transferring-credit-between-companies-in-the-same-economic-group

@@ -1,7 +1,7 @@
 ---
 title: 'Cartera de créditos: transfiere créditos entre empresas del mismo grupo económico'
 createdAt: 2026-12-02T00:00:00.000Z
-updatedAt: 2026-12-02T00:00:00.000Z
+updatedAt: 2026-12-18T00:00:00.000Z
 contentType: updates
 productTeam: Billing
 slugEN: 2026-12-02-credit-wallet-transfer-credit-between-companies-in-the-same-economic-group
