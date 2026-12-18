@@ -39,6 +39,126 @@
               "children": [
                 {
                   "name": {
+                    "en": "Breaking change: Changes to Checkout payment templates may affect store customizations",
+                    "es": "Breaking change: cambios en las plantillas de pago del módulo Checkout pueden afectar personalizaciones de la tienda",
+                    "pt": "Breaking change: Mudanças nos templates de pagamento do Checkout podem afetar customizações da loja"
+                  },
+                  "slug": {
+                    "en": "2026-12-18-breaking-change-changes-to-checkout-payment-templates-may-affect-store-customizations",
+                    "es": "2026-12-18-breaking-change-cambios-en-las-plantillas-de-pago-del-modulo-checkout-pueden-afectar-personalizaciones-de-la-tienda",
+                    "pt": "2026-12-18-breaking-change-mudancas-nos-templates-de-pagamento-do-checkout-podem-afetar-customizacoes-da-loja"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Franchise account creation directly in VTEX Admin",
+                    "es": "Creación de cuentas franquicia directamente en el Admin de VTEX",
+                    "pt": "Criação de contas franquia diretamente no Admin VTEX"
+                  },
+                  "slug": {
+                    "en": "2026-12-16-create-franchise-accounts-from-admin",
+                    "es": "2026-12-16-crear-cuentas-franquicia-desde-el-admin",
+                    "pt": "2026-12-16-criar-contas-franquia-pelo-admin"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "VTEX Ads: New to Brand (NTB) metrics",
+                    "es": "VTEX Ads: métricas de nuevos compradores de la marca (NTB)",
+                    "pt": "VTEX Ads: métricas de novos compradores da marca (NCM)"
+                  },
+                  "slug": {
+                    "en": "2026-12-14-new-to-brand-metrics-in-vtex-ads",
+                    "es": "2026-12-14-metricas-de-nuevos-compradores-de-la-marca-en-vtex-ads",
+                    "pt": "2026-12-14-metricas-de-novos-compradores-da-marca-no-vtex-ads"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Orders: New orders list available for all accounts",
+                    "es": "Pedidos: nueva lista de pedidos disponible para todas las cuentas",
+                    "pt": "Pedidos: nova lista de pedidos disponível para todas as contas"
+                  },
+                  "slug": {
+                    "en": "2026-12-11-orders-new-orders-list-available-for-all-stores",
+                    "es": "2026-12-11-pedidos-nueva-lista-de-pedidos-disponible-para-todas-las-cuentas",
+                    "pt": "2026-12-11-pedidos-nova-lista-de-pedidos-disponivel-para-todas-as-contas"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Pickup points: Maximum radius extended to 1,000 km",
+                    "es": "Puntos de recogida: radio máximo ampliado a 1000 km",
+                    "pt": "Pontos de retirada: Raio máximo ampliado para 1.000 km"
+                  },
+                  "slug": {
+                    "en": "2026-12-10-maximum-pickup-point-radius-extended-to-1000-km",
+                    "es": "2026-12-10-puntos-de-recogida-radio-maximo-ampliado-a-1000-km",
+                    "pt": "2026-12-10-raio-maximo-de-pontos-de-retirada-ampliado-para-1000-km"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Sync Center: new experience for integration logs",
+                    "es": "Centro de sincronización: nueva experiencia para los logs de integración",
+                    "pt": "Central de sincronização: nova experiência para os logs de integração"
+                  },
+                  "slug": {
+                    "en": "2026-12-09-sync-center-new-experience-for-integration-logs",
+                    "es": "2026-12-09-centro-de-sincronizacion-nueva-experiencia-para-los-logs-de-integracion",
+                    "pt": "2026-12-09-central-de-sincronizacao-nova-experiencia-para-os-logs-de-integracao"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Channel Activation Agent for Mercado Libre in open beta",
+                    "es": "Agente de Activación de Canales para Mercado Libre en open beta",
+                    "pt": "Agente de Ativação de Canais para Mercado Livre em open beta"
+                  },
+                  "slug": {
+                    "en": "2026-12-08-channel-activation-agent-for-mercado-libre-in-open-beta",
+                    "es": "2026-12-08-agente-de-activacion-de-canales-para-mercado-libre-en-open-beta",
+                    "pt": "2026-12-08-agente-de-ativacao-de-canais-para-mercado-livre-em-open-beta"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Muse, the Meta agent, in VTEX stores",
+                    "es": "Muse, el agente de Meta, en tiendas VTEX",
+                    "pt": "Muse, agente da Meta, nas lojas VTEX "
+                  },
+                  "slug": {
+                    "en": "2026-12-03-muse-the-meta-agent-in-vtex-stores",
+                    "es": "2026-12-03-muse-agente-de-meta-en-tiendas-vtex",
+                    "pt": "2026-12-03-muse-agente-da-meta-nas-lojas-vtex"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Credit wallet: Transfer credit between companies in the same economic group",
                     "es": "Cartera de créditos: transfiere créditos entre empresas del mismo grupo económico",
                     "pt": "Carteira de crédito: transfira crédito entre empresas do mesmo grupo econômico"
@@ -100,9 +220,9 @@
                 },
                 {
                   "name": {
-                    "en": "Channel Activation Assistant for Mercado Libre in Closed Beta",
-                    "es": "Asistente de activación Mercado Libre en closed beta",
-                    "pt": "Assistente de ativação Mercado Livre em closed beta"
+                    "en": "Channel Activation Agent for Mercado Libre in Closed Beta",
+                    "es": "Agente de Activación de Canales para Mercado Libre en closed beta",
+                    "pt": "Agente de Ativação de Canais para Mercado Livre em closed beta"
                   },
                   "slug": {
                     "en": "2026-11-19-channel-activation-assistant-for-mercado-libre-in-closed-beta",
@@ -115,7 +235,7 @@
                 },
                 {
                   "name": {
-                    "en": "Desk Copilot: suggestions for human representatives in Live Desk",
+                    "en": "Desk Copilot: Suggestions for human representatives in Live Desk",
                     "es": "Desk Copilot: sugerencias para representantes humanos en Live Desk",
                     "pt": "Desk Copilot: sugestões para atendentes humanos no Live Desk"
                   },
@@ -12479,9 +12599,9 @@
                   "children": [
                     {
                       "name": {
-                        "en": "1. What is VTEX Sales App?",
-                        "es": "1. ¿Qué es VTEX Sales App?",
-                        "pt": "1. O que é o VTEX Sales App?"
+                        "en": "1. What is VTEX Sales App",
+                        "es": "1. Qué es VTEX Sales App",
+                        "pt": "1. O que é o VTEX Sales App"
                       },
                       "slug": {
                         "en": "what-is-vtex-sales-app",
@@ -12494,14 +12614,14 @@
                     },
                     {
                       "name": {
-                        "en": "2. Prerequisites for using VTEX Sales App",
-                        "es": "2. Requisitos previos para usar VTEX Sales App",
-                        "pt": "2. Pré-requisitos para usar o VTEX Sales App"
+                        "en": "2. Technical requirements for using VTEX Sales App",
+                        "es": "2. Requisitos técnicos para utilizar VTEX Sales App",
+                        "pt": "2. Requisitos técnicos para usar o VTEX Sales App"
                       },
                       "slug": {
-                        "en": "prerequisites-for-using-vtex-sales-app",
-                        "es": "requisitos-previos-para-usar-vtex-sales-app",
-                        "pt": "pre-requisitos-para-usar-o-vtex-sales-app"
+                        "en": "technical-requirements-for-using-vtex-sales-app",
+                        "es": "requisitos-tecnicos-para-utilizar-vtex-sales-app",
+                        "pt": "requisitos-tecnicos-para-usar-o-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -12509,14 +12629,14 @@
                     },
                     {
                       "name": {
-                        "en": "3. Creating franchise accounts",
-                        "es": "3. Crear cuentas franquicia",
-                        "pt": "3. Criar contas franquias"
+                        "en": "3. Defining VTEX Sales App account architecture",
+                        "es": "3. Definir la arquitectura de la cuenta para VTEX Sales App",
+                        "pt": "3. Definir a arquitetura da conta para o VTEX Sales App"
                       },
                       "slug": {
-                        "en": "creating-franchise-accounts",
-                        "es": "crear-cuentas-franquicia",
-                        "pt": "criar-contas-franquias"
+                        "en": "defining-vtex-sales-app-account-architecture",
+                        "es": "definir-la-arquitectura-de-la-cuenta-para-vtex-sales-app",
+                        "pt": "definir-a-arquitetura-da-conta-para-o-vtex-sales-app"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -12524,9 +12644,24 @@
                     },
                     {
                       "name": {
-                        "en": "4. VTEX Sales App - Basic settings",
-                        "es": "4. VTEX Sales App - Configuración básica",
-                        "pt": "4. VTEX Sales App - Configurações Básicas"
+                        "en": "4. Installing VTEX Sales App",
+                        "es": "4. Instalar VTEX Sales App",
+                        "pt": "4. Instalar o VTEX Sales App"
+                      },
+                      "slug": {
+                        "en": "installing-vtex-sales-app",
+                        "es": "instalar-vtex-sales-app",
+                        "pt": "instalar-o-vtex-sales-app"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "5. VTEX Sales App - Basic settings",
+                        "es": "5. VTEX Sales App - Configuración básica",
+                        "pt": "5. VTEX Sales App - Configurações Básicas"
                       },
                       "slug": {
                         "en": "vtex-sales-app-basic-settings",
@@ -12539,9 +12674,9 @@
                     },
                     {
                       "name": {
-                        "en": "5. Managing physical stores in VTEX Sales App",
-                        "es": "5. Gestionar tiendas físicas en VTEX Sales App",
-                        "pt": "5. Gerenciar lojas físicas no VTEX Sales App"
+                        "en": "6. Managing physical stores in VTEX Sales App",
+                        "es": "6. Gestionar tiendas físicas en VTEX Sales App",
+                        "pt": "6. Gerenciar lojas físicas no VTEX Sales App"
                       },
                       "slug": {
                         "en": "managing-physical-stores-in-vtex-sales-app",
@@ -12554,9 +12689,9 @@
                     },
                     {
                       "name": {
-                        "en": "6. Managing sales associates in VTEX Sales App",
-                        "es": "6. Gestionar vendedores en VTEX Sales App",
-                        "pt": "6. Gerenciar vendedores no VTEX Sales App"
+                        "en": "7. Managing sales associates in VTEX Sales App",
+                        "es": "7. Gestionar vendedores en VTEX Sales App",
+                        "pt": "7. Gerenciar vendedores no VTEX Sales App"
                       },
                       "slug": {
                         "en": "managing-sales-associates-in-vtex-sales-app",
@@ -12569,9 +12704,9 @@
                     },
                     {
                       "name": {
-                        "en": "7. Register the barcode of the SKUs for VTEX Sales App",
-                        "es": "7. Registrar el código de barras de los SKUs para VTEX Sales App",
-                        "pt": "7. Cadastrar o código de barras dos SKUs para o VTEX Sales App"
+                        "en": "8. Register the barcode of the SKUs for VTEX Sales App",
+                        "es": "8. Registrar el código de barras de los SKUs para VTEX Sales App",
+                        "pt": "8. Cadastrar o código de barras dos SKUs para o VTEX Sales App"
                       },
                       "slug": {
                         "en": "register-the-barcode-of-the-skus-for-vtex-sales-app",
@@ -12584,9 +12719,9 @@
                     },
                     {
                       "name": {
-                        "en": "8. Customizing VTEX Sales App",
-                        "es": "8. Personalización de VTEX Sales App",
-                        "pt": "8. Customizar o VTEX Sales App"
+                        "en": "9. Customizing VTEX Sales App",
+                        "es": "9. Personalización de VTEX Sales App",
+                        "pt": "9. Customizar o VTEX Sales App"
                       },
                       "slug": {
                         "en": "customizing-vtex-sales-app",
@@ -16832,9 +16967,9 @@
                   "children": [
                     {
                       "name": {
-                        "en": "What is the store name?",
-                        "es": "¿Qué es el store name?",
-                        "pt": "O que é  store name?"
+                        "en": "Store name",
+                        "es": "Store name",
+                        "pt": "Store name"
                       },
                       "slug": {
                         "en": "what-is-the-store-name",
@@ -16847,9 +16982,9 @@
                     },
                     {
                       "name": {
-                        "en": "What is an account name?",
-                        "es": "¿Qué es account name?",
-                        "pt": "O que é account name?"
+                        "en": "Account name",
+                        "es": "Account name",
+                        "pt": "Account name"
                       },
                       "slug": {
                         "en": "what-is-an-account-name",
@@ -24680,6 +24815,21 @@
                 },
                 {
                   "name": {
+                    "en": "Sync Center",
+                    "es": "Centro de sincronización",
+                    "pt": "Central de sincronização"
+                  },
+                  "slug": {
+                    "en": "checking-integrations-in-bridge",
+                    "es": "como-verificar-la-integracion-en-bridge",
+                    "pt": "verificando-integracao-no-bridge"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Find Sellers",
                     "es": "Encontrar sellers",
                     "pt": "Encontrar Sellers"
@@ -24778,21 +24928,6 @@
                     "en": "store-profile",
                     "es": "perfil-de-la-tienda",
                     "pt": "perfil-da-loja"
-                  },
-                  "origin": "",
-                  "type": "markdown",
-                  "children": []
-                },
-                {
-                  "name": {
-                    "en": "Integration status",
-                    "es": "Status de integraciones",
-                    "pt": "Status de integrações"
-                  },
-                  "slug": {
-                    "en": "checking-integrations-in-bridge",
-                    "es": "como-verificar-la-integracion-en-bridge",
-                    "pt": "verificando-integracao-no-bridge"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -27615,66 +27750,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with 55PAY",
-                        "es": "Configurar pago con 55PAY",
-                        "pt": "Configurar pagamento com 55PAY"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-55pay",
-                        "es": "configurar-pago-con-55pay",
-                        "pt": "configurar-pagamento-com-55pay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with 99Pay",
-                        "es": "Configurar pago con 99Pay",
-                        "pt": "Configurar pagamento com 99Pay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-99pay",
-                        "es": "configurar-pago-con-99pay",
-                        "pt": "configurar-pagamento-com-99pay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Ame Digital",
-                        "es": "Configurar pago con Ame Digital",
-                        "pt": "Configurar pagamento com a Ame Digital"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-ame-digital",
-                        "es": "configurar-pago-con-ame-digital",
-                        "pt": "configurar-pagamento-com-a-ame-digital"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Aarin",
-                        "es": "Configurar pago con Aarin",
-                        "pt": "Configurar pagamento com Aarin"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-aarin",
-                        "es": "configurar-pago-con-aarin",
-                        "pt": "configurar-pagamento-com-aarin"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with actX",
                         "es": "Configurar pago con actX",
                         "pt": "Configurar pagamento com actX"
@@ -27765,21 +27840,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with AdyenV2",
-                        "es": "Configurar pago con AdyenV2",
-                        "pt": "Configurar pagamento com AdyenV2"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-adyenv2",
-                        "es": "configurar-pago-con-adyenv2",
-                        "pt": "configurar-pagamento-com-adyenv2"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Affirm",
                         "es": "Configurar pago con Affirm",
                         "pt": "Configurar pagamento com Affirm"
@@ -27803,6 +27863,21 @@
                         "en": "setting-up-payments-with-almacenessi",
                         "es": "configurar-pago-con-almacenessi",
                         "pt": "configurar-pagamento-com-almacenessi"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with ANTOM BR",
+                        "es": "Configurar pago con ANTOM BR",
+                        "pt": "Configurar pagamento com ANTOM BR"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-antombr",
+                        "es": "configurar-pago-con-antombr",
+                        "pt": "configurar-pagamento-com-antombr"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -27863,36 +27938,6 @@
                         "en": "setting-up-payments-with-appmaxv1",
                         "es": "configurar-pago-con-appmaxv1",
                         "pt": "configurar-pagamento-com-appmaxv1"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with argonPAY",
-                        "es": "Configurar pago con argonPAY",
-                        "pt": "Configurar pagamento com argonPAY"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-argonpay",
-                        "es": "configurar-pago-con-argonpay",
-                        "pt": "configurar-pagamento-com-argonpay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with AstroPayOneTouch",
-                        "es": "Configurar pago con AstroPayOneTouch",
-                        "pt": "Configurar pagamento com AstroPayOneTouch"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-astropayonetouch",
-                        "es": "configurar-pago-con-astropayonetouch",
-                        "pt": "configurar-pagamento-com-astropayonetouch"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -27975,36 +28020,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Bancolombia BNPL",
-                        "es": "Configurar pago con Bancolombia BNPL",
-                        "pt": "Configurar pagamento com Bancolombia BNPL"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-bancolombia-bnpl",
-                        "es": "configurar-pago-con-bancolombia-bnpl",
-                        "pt": "configurar-pagamento-com-bancolombia-bnpl"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with banQi",
-                        "es": "Configurar pago con banQi",
-                        "pt": "Configurar pagamento com banQi"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-banqi",
-                        "es": "configurar-pago-con-banqi",
-                        "pt": "configurar-pagamento-com-banqi"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Barte",
                         "es": "Configurar pago con Barte",
                         "pt": "Configurar pagamento com Barte"
@@ -28013,21 +28028,6 @@
                         "en": "setting-up-payments-with-barte",
                         "es": "configurar-pago-con-barte",
                         "pt": "configurar-pagamento-com-barte"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with BCI",
-                        "es": "Configurar pago con BCI",
-                        "pt": "Configurar pagamento com BCI"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-bci",
-                        "es": "configurar-pago-con-bci",
-                        "pt": "configurar-pagamento-com-bci"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28095,21 +28095,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with BluePay",
-                        "es": "Configurar pago con BluePay",
-                        "pt": "Configurar pagamento com BluePay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-bluepay",
-                        "es": "configurar-pago-con-bluepay",
-                        "pt": "configurar-pagamento-com-bluepay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Bold",
                         "es": "Configurar pago con Bold",
                         "pt": "Configurar pagamento com Bold"
@@ -28118,21 +28103,6 @@
                         "en": "setting-up-payments-with-bold",
                         "es": "configurar-pago-con-bold",
                         "pt": "configurar-pagamento-com-bold"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Bom Pra Credito",
-                        "es": "Configurar pago con Bom Pra Credito",
-                        "pt": "Configurar pagamento com Bom Pra Crédito"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-bom-pra-credito",
-                        "es": "configurar-pago-con-bom-pra-credito",
-                        "pt": "configurar-pagamento-com-bom-pra-credito"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28185,14 +28155,14 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Brinks Cash Ecommerce",
-                        "es": "Configurar pago con Brinks Cash Ecommerce",
-                        "pt": "Configurar pagamento com Brinks Cash Ecommerce"
+                        "en": "Setting up payments with Brilla",
+                        "es": "Configurar pago con Brilla",
+                        "pt": "Configurar pagamento com Brilla"
                       },
                       "slug": {
-                        "en": "setting-up-payments-with-brinks-cash-ecommerce",
-                        "es": "configurar-pago-con-brinks-cash-ecommerce",
-                        "pt": "configurar-pagamento-com-brinks-cash-ecommerce"
+                        "en": "setting-up-payments-with-brilla",
+                        "es": "configurar-pago-con-brilla",
+                        "pt": "configurar-pagamento-com-brilla"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28230,21 +28200,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Cielo Orquestrador",
-                        "es": "Configurar pago con Cielo Orquestrador",
-                        "pt": "Configurar pagamento com Cielo Orquestrador"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-cielo-orquestrador",
-                        "es": "configurar-pago-con-cielo-orquestrador",
-                        "pt": "configurar-pagamento-com-cielo-orquestrador"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with CieloEcommerce",
                         "es": "Configurar pago con CieloEcommerce",
                         "pt": "Configurar pagamento com CieloEcommerce"
@@ -28253,21 +28208,6 @@
                         "en": "setting-up-payments-with-cieloecommerce",
                         "es": "configurar-pago-con-cieloecommerce",
                         "pt": "configurar-pagamento-com-cieloecommerce"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Cleo",
-                        "es": "Configurar pago con Cleo",
-                        "pt": "Configurar pagamento com Cleo"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-cleo",
-                        "es": "configurar-pago-con-cleo",
-                        "pt": "configurar-pagamento-com-cleo"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28305,21 +28245,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Conekta",
-                        "es": "Configurar pago con Conekta",
-                        "pt": "Configurar pagamento com Conekta"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-conekta",
-                        "es": "configurar-pago-con-conekta",
-                        "pt": "configurar-pagamento-com-conekta"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Convênios Clamed",
                         "es": "Configurar pago con Convênios Clamed",
                         "pt": "Configurar pagamento com Convênios Clamed"
@@ -28328,21 +28253,6 @@
                         "en": "setting-up-payments-with-convenios-clamed",
                         "es": "configurar-pago-con-convenios-clamed",
                         "pt": "configurar-pagamento-com-convenios-clamed"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with CrecosCorp",
-                        "es": "Configurar pago con CrecosCorp",
-                        "pt": "Configurar pagamento com CrecosCorp"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-crecoscorp",
-                        "es": "configurar-pago-con-crecoscorp",
-                        "pt": "configurar-pagamento-com-crecoscorp"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28388,21 +28298,6 @@
                         "en": "setting-up-payments-with-credipay",
                         "es": "configurar-pago-con-credipay",
                         "pt": "configurar-pagamento-com-credipay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Credit Key",
-                        "es": "Configurar pago con Credit Key",
-                        "pt": "Configurar pagamento com Credit Key"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-credit-key",
-                        "es": "configurar-pago-con-credit-key",
-                        "pt": "configurar-pagamento-com-credit-key"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28531,21 +28426,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Digital River V2",
-                        "es": "Configurar pago con Digital River V2",
-                        "pt": "Configurar pagamento com Digital River V2"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-digital-river-v2",
-                        "es": "configurar-pago-con-digital-river-v2",
-                        "pt": "configurar-pagamento-com-digital-river-v2"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Dimo",
                         "es": "Configurar pago con Dimo",
                         "pt": "Configurar pagamento com Dimo"
@@ -28554,21 +28434,6 @@
                         "en": "setting-up-payments-with-dimo",
                         "es": "configurar-pago-con-dimo",
                         "pt": "configurar-pagamento-com-dimo"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Dinelco",
-                        "es": "Configurar pago con Dinelco",
-                        "pt": "Configurar pagamento com Dinelco"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-dinelco",
-                        "es": "configurar-pago-con-dinelco",
-                        "pt": "configurar-pagamento-com-dinelco"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28711,21 +28576,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Ecart Pay",
-                        "es": "Configurar pago con Ecart Pay",
-                        "pt": "Configurar pagamento com Ecart Pay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-ecart-pay",
-                        "es": "configurar-pago-con-ecart-pay",
-                        "pt": "configurar-pagamento-com-ecart-pay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Egetnet",
                         "es": "Configurar pago con Egetnet",
                         "pt": "Configurar pagamento com Egetnet"
@@ -28846,36 +28696,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with FastPayBrasil",
-                        "es": "Configurar pago con FastPayBrasil",
-                        "pt": "Configurar pagamento com FastPayBrasil"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-fastpaybrasil",
-                        "es": "configurar-pago-con-fastpaybrasil",
-                        "pt": "configurar-pagamento-com-fastpaybrasil"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with FCamara (Payment initiator)",
-                        "es": "Configurar pago con FCamara (Iniciador de pagos)",
-                        "pt": "Configurar pagamento com FCamara (Iniciador de pagamentos)"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-fcamara-payment-initiator",
-                        "es": "configurar-pago-con-fcamara-iniciador-de-pagos",
-                        "pt": "configurar-pagamento-com-fcamara-iniciador-de-pagamentos"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Fintoc",
                         "es": "Configurar pago con Fintoc",
                         "pt": "Configurar pagamento com Fintoc"
@@ -28884,21 +28704,6 @@
                         "en": "setting-up-payments-with-fintoc",
                         "es": "configurar-pago-con-fintoc",
                         "pt": "configurar-pagamento-com-fintoc"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with FintocMX",
-                        "es": "Configurar pago con FintocMX",
-                        "pt": "Configurar pagamento com FintocMX"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-fintocmx",
-                        "es": "configurar-pago-con-fintocmx",
-                        "pt": "configurar-pagamento-com-fintocmx"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -28921,21 +28726,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Fiserv MX",
-                        "es": "Configurar pago con Fiserv MX",
-                        "pt": "Configurar pagamento com Fiserv MX"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-fiserv-mx",
-                        "es": "configurar-pago-con-fiserv-mx",
-                        "pt": "configurar-pagamento-com-fiserv-mx"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Flow",
                         "es": "Configurar pago con Flow",
                         "pt": "Configurar pagamento com Flow"
@@ -28951,21 +28741,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Flywire",
-                        "es": "Configurar pago con Flywire",
-                        "pt": "Configurar pagamento com Flywire"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-flywire",
-                        "es": "configurar-pago-con-flywire",
-                        "pt": "configurar-pagamento-com-flywire"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with GangPay",
                         "es": "Configurar pago con GangPay",
                         "pt": "Configurar pagamento com GangPay"
@@ -28974,21 +28749,6 @@
                         "en": "setting-up-payments-with-gangpay",
                         "es": "configurar-pago-con-gangpay",
                         "pt": "configurar-pagamento-com-gangpay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Geru",
-                        "es": "Configurar pago con Geru",
-                        "pt": "Configurar pagamento com Geru"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-geru",
-                        "es": "configurar-pago-con-geru",
-                        "pt": "configurar-pagamento-com-geru"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -29071,6 +28831,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with GlobalPayEntreCuentas",
+                        "es": "Configurar pago con GlobalPayEntreCuentas",
+                        "pt": "Configurar pagamento com GlobalPayEntreCuentas"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-globalpayentrecuentas",
+                        "es": "configurar-pago-con-globalpayentrecuentas",
+                        "pt": "configurar-pagamento-com-globalpayentrecuentas"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with GlobalPayments",
                         "es": "Configurar pago con GlobalPayments",
                         "pt": "Configurar pagamento com GlobalPayments"
@@ -29086,6 +28861,21 @@
                     },
                     {
                       "name": {
+                        "en": "Setting up payments with GlobalPayNequi",
+                        "es": "Configurar pago con GlobalPayNequi",
+                        "pt": "Configurar pagamento com GlobalPayNequi"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-globalpaynequi",
+                        "es": "configurar-pago-con-globalpaynequi",
+                        "pt": "configurar-pagamento-com-globalpaynequi"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
                         "en": "Setting up payments with GlobalPayNiqui",
                         "es": "Configurar pago con GlobalPayNiqui",
                         "pt": "Configurar pagamento com GlobalPayNiqui"
@@ -29094,6 +28884,21 @@
                         "en": "setting-up-payments-with-globalpayniqui",
                         "es": "configurar-pago-con-globalpayniqui",
                         "pt": "configurar-pagamento-com-globalpayniqui"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with GlobalPayPPS",
+                        "es": "Configurar pago con GlobalPayPPS",
+                        "pt": "Configurar pagamento com GlobalPayPPS"
+                      },
+                      "slug": {
+                        "en": "setting-up-payments-with-globalpaypps",
+                        "es": "configurar-pago-con-globalpaypps",
+                        "pt": "configurar-pagamento-com-globalpaypps"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -29128,21 +28933,6 @@
                       "origin": "",
                       "type": "markdown",
                       "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with HibouPay",
-                        "es": "Configurar pago con HibouPay",
-                        "pt": "Configurar pagamento com HibouPay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-hiboupay",
-                        "es": "configurar-pago-con-hiboupay",
-                        "pt": "configurar-pagamento-com-hiboupay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
                     }
                   ]
                 },
@@ -29160,51 +28950,6 @@
                   "origin": "",
                   "type": "category",
                   "children": [
-                    {
-                      "name": {
-                        "en": "Configuring Kushki gateway",
-                        "es": "Configurar gateway Kushki",
-                        "pt": "Configurar gateway Kushki"
-                      },
-                      "slug": {
-                        "en": "configuring-kushki-gateway",
-                        "es": "configurar-gateway-kushki",
-                        "pt": "configurar-gateway-kushki"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with InstaPago",
-                        "es": "Configurar pago con InstaPago",
-                        "pt": "Configurar pagamento com InstaPago"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-instapago",
-                        "es": "configurar-pago-con-instapago",
-                        "pt": "configurar-pagamento-com-instapago"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with InstaPagoU",
-                        "es": "Configurar pago con InstaPagoU",
-                        "pt": "Configurar pagamento com InstaPagoU"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-instapagou",
-                        "es": "configurar-pago-con-instapagou",
-                        "pt": "configurar-pagamento-com-instapagou"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
                     {
                       "name": {
                         "en": "Setting up payments with Inswitch",
@@ -29447,29 +29192,14 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Liquido Payment",
-                        "es": "Configurar pago con Liquido Payment",
-                        "pt": "Configurar pagamento com Liquido Payment"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-liquido-payment",
-                        "es": "configurar-pago-con-liquido-payment",
-                        "pt": "configurar-pagamento-com-liquido-payment"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with LyraNetwork",
                         "es": "Configurar pago con LyraNetwork",
                         "pt": "Configurar pagamento com LyraNetwork"
                       },
                       "slug": {
-                        "en": "setting-up-payments-with-lyra",
-                        "es": "configurar-pago-con-lyra",
-                        "pt": "configurar-pagamento-com-lyra"
+                        "en": "setting-up-payments-with-lyranetwork",
+                        "es": "configurar-pago-con-lyranetwork",
+                        "pt": "configurar-pagamento-com-lyranetwork"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -29733,21 +29463,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with NetPay and NetPay Checkout",
-                        "es": "Configurar pago con NetPay y NetPay Checkout",
-                        "pt": "Configurar pagamento com NetPay e NetPay Checkout"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-netpay-and-netpay-checkout",
-                        "es": "configurar-pago-con-netpay-y-netpay-checkout",
-                        "pt": "configurar-pagamento-com-netpay-e-netpay-checkout"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Niubiz",
                         "es": "Configurar pago con Niubiz",
                         "pt": "Configurar pagamento com Niubiz"
@@ -29793,14 +29508,14 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with OderoPay",
-                        "es": "Configurar pago con OderoPay",
-                        "pt": "Configurar pagamento com OderoPay"
+                        "en": "Setting up payments with the NuPay connector",
+                        "es": "Configurar pago con el conector NuPay",
+                        "pt": "Configurar pagamento com o conector NuPay"
                       },
                       "slug": {
-                        "en": "setting-up-payments-with-oderopay",
-                        "es": "configurar-pago-con-oderopay",
-                        "pt": "configurar-pagamento-com-oderopay"
+                        "en": "setting-up-payments-with-nupay-connector",
+                        "es": "configurar-pago-con-el-conector-nupay",
+                        "pt": "configurar-pagamento-com-o-conector-nupay"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -29913,21 +29628,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with PagHiperV2",
-                        "es": "Configurar pago con PagHiperV2",
-                        "pt": "Configurar pagamento com PagHiperV2"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-paghiperv2",
-                        "es": "configurar-pago-con-paghiperv2",
-                        "pt": "configurar-pagamento-com-paghiperv2"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with PagHiperV3",
                         "es": "Configurar pago con PagHiperV3",
                         "pt": "Configurar pagamento com PagHiperV3"
@@ -29958,21 +29658,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with PagoExpress",
-                        "es": "Configurar pago con PagoExpress",
-                        "pt": "Configurar pagamento com PagoExpress"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-pagoexpress",
-                        "es": "configurar-pago-con-pagoexpress",
-                        "pt": "configurar-pagamento-com-pagoexpress"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Pagoplux",
                         "es": "Configurar pago con Pagoplux",
                         "pt": "Configurar pagamento com Pagoplux"
@@ -29981,21 +29666,6 @@
                         "en": "setting-up-payments-with-pagoplux",
                         "es": "configurar-pago-con-pagoplux",
                         "pt": "configurar-pagamento-com-pagoplux"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with PagoWebPE",
-                        "es": "Configurar pago con PagoWebPE",
-                        "pt": "Configurar pagamento com PagoWebPE"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-pagowebpe",
-                        "es": "configurar-pago-con-pagowebpe",
-                        "pt": "configurar-pagamento-com-pagowebpe"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -30063,51 +29733,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Pay4Fun",
-                        "es": "Configurar pago con Pay4Fun",
-                        "pt": "Configurar pagamento com Pay4Fun"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-pay4fun",
-                        "es": "configurar-pago-con-pay4fun",
-                        "pt": "configurar-pagamento-com-pay4fun"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Paycash",
-                        "es": "Configurar pago con Paycash",
-                        "pt": "Configurar pagamento com Paycash"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-paycash",
-                        "es": "configurar-pago-con-paycash",
-                        "pt": "configurar-pagamento-com-paycash"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with PayJoy",
-                        "es": "Configurar pago con PayJoy",
-                        "pt": "Configurar pagamento com PayJoy"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-payjoy",
-                        "es": "configurar-pago-con-payjoy",
-                        "pt": "configurar-pagamento-com-payjoy"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with PaymentezV2",
                         "es": "Configurar pago con PaymentezV2",
                         "pt": "Configurar pagamento com PaymentezV2"
@@ -30116,21 +29741,6 @@
                         "en": "setting-up-payments-with-paymentezv2",
                         "es": "configurar-pago-con-paymentezv2",
                         "pt": "configurar-pagamento-com-paymentezv2"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with PaymentsWay",
-                        "es": "Configurar pago con PaymentsWay",
-                        "pt": "Configurar pagamento com PaymentsWay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-paymentsway",
-                        "es": "configurar-pago-con-paymentsway",
-                        "pt": "configurar-pagamento-com-paymentsway"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -30243,21 +29853,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Payzen",
-                        "es": "Configurar pago con Payzen",
-                        "pt": "Configurar pagamento com Payzen"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-payzen",
-                        "es": "configurar-pago-con-payzen",
-                        "pt": "configurar-pagamento-com-payzen"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with PicPay",
                         "es": "Configurar pago con PicPay",
                         "pt": "Configurar pagamento com PicPay"
@@ -30333,21 +29928,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with PoleCMS",
-                        "es": "Configurar pago con PoleCMS",
-                        "pt": "Configurar pagamento com PoleCMS"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-polecms",
-                        "es": "configurar-pago-con-polecms",
-                        "pt": "configurar-pagamento-com-polecms"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with PompeiaPay",
                         "es": "Configurar pago con PompeiaPay",
                         "pt": "Configurar pagamento com PompeiaPay"
@@ -30363,21 +29943,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with PoolPay",
-                        "es": "Configurar pago con PoolPay",
-                        "pt": "Configurar pagamento com PoolPay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-poolpay",
-                        "es": "configurar-pago-con-poolpay",
-                        "pt": "configurar-pagamento-com-poolpay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Powerpay",
                         "es": "Configurar pago con Powerpay",
                         "pt": "Configurar pagamento com Powerpay"
@@ -30386,21 +29951,6 @@
                         "en": "setting-up-payments-with-powerpay",
                         "es": "configurar-pago-con-powerpay",
                         "pt": "configurar-pagamento-com-powerpay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Prometeo",
-                        "es": "Configurar pago con Prometeo",
-                        "pt": "Configurar pagamento com Prometeo"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-prometeo",
-                        "es": "configurar-pago-con-prometeo",
-                        "pt": "configurar-pagamento-com-prometeo"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -30461,36 +30011,6 @@
                         "en": "setting-up-payments-with-qpaypro",
                         "es": "configurar-pago-con-qpaypro",
                         "pt": "configurar-pagamento-com-qpaypro"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with RedebanConnector",
-                        "es": "Configurar pago con RedebanConnector",
-                        "pt": "Configurar pagamento com RedebanConnector"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-redebanconnector",
-                        "es": "configurar-pago-con-redebanconnector",
-                        "pt": "configurar-pagamento-com-redebanconnector"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with RedPayV2",
-                        "es": "Configurar pago con RedPayV2",
-                        "pt": "Configurar pagamento com RedPayV2"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-redpayv2",
-                        "es": "configurar-pago-con-redpayv2",
-                        "pt": "configurar-pagamento-com-redpayv2"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -30619,21 +30139,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up the YamiSplitMoipV1 gateway",
-                        "es": "Configurar el gateway YamiSplitMoipV1",
-                        "pt": "Configurar o gateway YamiSplitMoipV1"
-                      },
-                      "slug": {
-                        "en": "setting-up-the-yamisplitmoipv1-gateway",
-                        "es": "configurar-el-gateway-yamisplitmoipv1",
-                        "pt": "configurar-o-gateway-yamisplitmoipv1"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with SafetyPayV2",
                         "es": "Configurar pago con SafetyPayV2",
                         "pt": "Configurar pagamento com SafetyPayV2"
@@ -30747,21 +30252,6 @@
                         "en": "setting-up-payments-with-sibs",
                         "es": "configurar-pago-con-sibs",
                         "pt": "configurar-pagamento-com-sibs"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Sicoob",
-                        "es": "Configurar pago con Sicoob",
-                        "pt": "Configurar pagamento com Sicoob"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-sicoob",
-                        "es": "configurar-pago-con-sicoob",
-                        "pt": "configurar-pagamento-com-sicoob"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -30889,21 +30379,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with TiendaCrypto",
-                        "es": "Configurar pago con TiendaCrypto",
-                        "pt": "Configurar pagamento com TiendaCrypto"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-tyendacrypto",
-                        "es": "configurar-pago-con-tyendacrypto",
-                        "pt": "configurar-pagamento-com-tyendacrypto"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Tilopay",
                         "es": "Configurar pago con Tilopay",
                         "pt": "Configurar pagamento com Tilopay"
@@ -30934,51 +30409,6 @@
                     },
                     {
                       "name": {
-                        "en": "Configuring payment with Tino",
-                        "es": "Configurar pagos con Tino",
-                        "pt": "Configurar pagamento com Tino"
-                      },
-                      "slug": {
-                        "en": "configuring-payment-with-tino",
-                        "es": "configurar-pagos-con-tino",
-                        "pt": "configurar-pagamento-com-tino"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with TipTopPay",
-                        "es": "Configurar pago con TipTopPay",
-                        "pt": "Configurar pagamento com TipTopPay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-tiptoppay",
-                        "es": "configurar-pago-con-tiptoppay",
-                        "pt": "configurar-pagamento-com-tiptoppay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Toku",
-                        "es": "Configurar pago con Toku",
-                        "pt": "Configurar pagamento com Toku"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-toku",
-                        "es": "configurar-pago-con-toku",
-                        "pt": "configurar-pagamento-com-toku"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Transbank Webpay",
                         "es": "Configurar pago con Transbank Webpay",
                         "pt": "Configurar pagamento com Transbank Webpay"
@@ -30987,51 +30417,6 @@
                         "en": "setting-up-payments-with-transbank-webpay",
                         "es": "configurar-pago-con-transbank-webpay",
                         "pt": "configurar-pagamento-com-transbank-webpay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Transfero Crypto Checkout",
-                        "es": "Configurar pago con Transfero Crypto Checkout",
-                        "pt": "Configurar pagamento com Transfero Crypto Checkout"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-transfero-crypto-checkout",
-                        "es": "configurar-pago-con-transfero-crypto-checkout",
-                        "pt": "configurar-pagamento-com-transfero-crypto-checkout"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Tupay",
-                        "es": "Configurar pago con Tupay",
-                        "pt": "Configurar pagamento com Tupay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-tupay",
-                        "es": "configurar-pago-con-tupay",
-                        "pt": "configurar-pagamento-com-tupay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Unlimit",
-                        "es": "Configurar pago con Unlimit",
-                        "pt": "Configurar pagamento com Unlimit"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-unlimit",
-                        "es": "configurar-pago-con-unlimit",
-                        "pt": "configurar-pagamento-com-unlimit"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31099,21 +30484,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Visa Conecta",
-                        "es": "Configurar pago con Visa Conecta",
-                        "pt": "Configurar pagamento com Visa Conecta"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-visa-conecta",
-                        "es": "configurar-pago-con-visa-conecta",
-                        "pt": "configurar-pagamento-com-visa-conecta"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with VisaNetGuatemala",
                         "es": "Configurar pago con VisaNetGuatemala",
                         "pt": "Configurar pagamento com VisaNetGuatemala"
@@ -31137,21 +30507,6 @@
                         "en": "setting-up-payments-with-wabi",
                         "es": "configurar-pago-con-wabi",
                         "pt": "configurar-pagamento-com-wabi"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Wepay4u",
-                        "es": "Configurar pago con Wepay4u",
-                        "pt": "Configurar pagamento com Wepay4u"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-wepay4u",
-                        "es": "configurar-pago-con-wepay4u",
-                        "pt": "configurar-pagamento-com-wepay4u"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31249,21 +30604,6 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with WompiCoV2",
-                        "es": "Configurar pago con WompiCoV2",
-                        "pt": "Configurar pagamento com WompiCoV2"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-wompicov2",
-                        "es": "configurar-pago-con-wompicov2",
-                        "pt": "configurar-pagamento-com-wompicov2"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Worldline Global Collect",
                         "es": "Configurar pago con Worldline Global Collect",
                         "pt": "Configurar pagamento com Worldline Global Collect"
@@ -31272,36 +30612,6 @@
                         "en": "setting-up-payments-with-worldline-global-collect",
                         "es": "configurar-pago-con-worldline-global-collect",
                         "pt": "configurar-pagamento-com-worldline-global-collect"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Worldline Global Online Pay",
-                        "es": "Configurar pago con Worldline Global Online Pay",
-                        "pt": "Configurar pagamento com Worldline Global Online Pay"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-worldline-global-online-pay",
-                        "es": "configurar-pago-con-worldline-global-online-pay",
-                        "pt": "configurar-pagamento-com-worldline-global-online-pay"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up payments with Worldpay-Payments-Via-WPG",
-                        "es": "Configurar pago con Worldpay-Payments-Via-WPG",
-                        "pt": "Configurar pagamento com Worldpay-Payments-Via-WPG"
-                      },
-                      "slug": {
-                        "en": "setting-up-payments-with-worldpay-payments-via-wpg",
-                        "es": "configurar-pago-con-worldpay-payments-via-wpg",
-                        "pt": "configurar-pagamento-com-worldpay-payments-via-wpg"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31461,8 +30771,8 @@
                     },
                     {
                       "name": {
-                        "en": "How are the payments made through Boletos approved?",
-                        "es": "¿Cómo se hace la aprobación de  pago del boleto?",
+                        "en": "How are boleto payments approved?",
+                        "es": "¿Cómo se realiza el pago de boletos?",
                         "pt": "Como é feita a aprovação de pagamento do boleto?"
                       },
                       "slug": {
@@ -31522,21 +30832,6 @@
                   "children": [
                     {
                       "name": {
-                        "en": "Setting up Mercado Pago Offline and Wallet as payment methods",
-                        "es": "Configurar Mercado Pago Offline y Wallet como métodos de pago",
-                        "pt": "Configurar Mercado Pago Offline e Wallet como métodos de pagamentos"
-                      },
-                      "slug": {
-                        "en": "setting-up-mercado-pago-offline-and-wallet-as-payment-methods",
-                        "es": "configurar-mercado-pago-offline-y-wallet-como-metodos-de-pago",
-                        "pt": "configurar-mercado-pago-offline-e-wallet-como-metodos-de-pagamentos"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "Setting up payments with Apple Pay",
                         "es": "Configurar pagos con Apple Pay",
                         "pt": "Configurar pagamentos com Apple Pay"
@@ -31552,9 +30847,24 @@
                     },
                     {
                       "name": {
-                        "en": "Configuring Samsung Pay as a payment method",
-                        "es": "Configurar Samsung Pay como medio de pago",
-                        "pt": "Configurar Samsung Pay como meio de pagamento"
+                        "en": "Setting up payments with Mercado Pago Offline and Mercado Pago Wallet",
+                        "es": "Configurar pagos con Mercado Pago Offline y Mercado Pago Wallet",
+                        "pt": "Configurar pagamentos com Mercado Pago Offline e Wallet"
+                      },
+                      "slug": {
+                        "en": "setting-up-mercado-pago-offline-and-wallet-as-payment-methods",
+                        "es": "configurar-mercado-pago-offline-y-wallet-como-metodos-de-pago",
+                        "pt": "configurar-mercado-pago-offline-e-wallet-como-metodos-de-pagamentos"
+                      },
+                      "origin": "",
+                      "type": "markdown",
+                      "children": []
+                    },
+                    {
+                      "name": {
+                        "en": "Setting up payments with Samsung Pay",
+                        "es": "Configurar pagos con Samsung Pay",
+                        "pt": "Configurar pagamentos com Samsung Pay"
                       },
                       "slug": {
                         "en": "configuring-samsung-pay-as-a-payment-method",
@@ -31598,36 +30908,6 @@
                     },
                     {
                       "name": {
-                        "en": "How to configure the Caixa Virtual Debit Card",
-                        "es": "Cómo configurar la Tarjeta de Débito Virtual de Caixa",
-                        "pt": "Como configurar o Cartão de Débito Virtual da Caixa"
-                      },
-                      "slug": {
-                        "en": "how-to-configure-the-caixa-virtual-debit-card",
-                        "es": "como-configurar-la-tarjeta-de-debito-virtual-de-caixa",
-                        "pt": "como-configurar-o-cartao-de-debito-virtual-da-caixa"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "How to set up Visa Debit",
-                        "es": "Cómo configurar Visa Débito",
-                        "pt": "Como configurar Visa Débito"
-                      },
-                      "slug": {
-                        "en": "how-to-set-up-visa-debit",
-                        "es": "como-configurar-visa-debito",
-                        "pt": "como-configurar-visa-debito"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
                         "en": "How to integrate an external Gift Card provider with VTEX",
                         "es": "Cómo integrar un proveedor externo de Tarjeta de Regalo a VTEX",
                         "pt": "Como integrar um provedor de Gift Card externo à VTEX"
@@ -31643,24 +30923,9 @@
                     },
                     {
                       "name": {
-                        "en": "Set up Alelo payment method for Cielo V3",
-                        "es": "Configurar el medio de pago Alelo para Cielo V3",
-                        "pt": "Configurar meio de pagamento Alelo para Cielo V3"
-                      },
-                      "slug": {
-                        "en": "set-up-alelo-payment-method-for-cielo-v3",
-                        "es": "configurar-el-medio-de-pago-alelo-para-cielo-v3",
-                        "pt": "configurar-meio-de-pagamento-alelo-para-cielo-v3"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up Private Label payments",
-                        "es": "Configurar pagos con Private Label (bandera propia)",
-                        "pt": "Configurar pagamentos com Cartões de Loja (bandeira própria)"
+                        "en": "Configuring private label card payments",
+                        "es": "Configurar pagos con tarjetas de tienda de marca privada",
+                        "pt": "Configurar pagamentos com cartões de loja (bandeira própria)"
                       },
                       "slug": {
                         "en": "setting-up-private-label-payments",
@@ -31673,9 +30938,9 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up payments with Store Card (cobranded)",
-                        "es": "Configurar pagos con Tarjeta de Tienda (cobranded)",
-                        "pt": "Configurar pagamentos com Cartões de Loja (co-branded)"
+                        "en": "Configuring payments with co-branded store cards",
+                        "es": "Configurar pagos con tarjetas de tienda de marca compartida",
+                        "pt": "Configurar pagamentos com cartões de loja (co-branded)"
                       },
                       "slug": {
                         "en": "setting-up-payments-with-store-card-cobranded",
@@ -31688,9 +30953,9 @@
                     },
                     {
                       "name": {
-                        "en": "Setting up Gift cards",
-                        "es": "Configurar Tarjeta de regalo",
-                        "pt": "Configurar Vale-presente"
+                        "en": "Configuring gift cards",
+                        "es": "Configurar tarjeta de regalo",
+                        "pt": "Configurar vale-presente"
                       },
                       "slug": {
                         "en": "gift-card",
@@ -31757,21 +31022,6 @@
                         "en": "how-to-configure-payment-conditions",
                         "es": "condiciones-de-pago",
                         "pt": "condicoes-de-pagamento"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up offline payment conditions using MercadoPago (Latin America)",
-                        "es": "Configurar condiciones de pago offline mediante MercadoPago (América Latina)",
-                        "pt": "Configurar condições de pagamento offline usando MercadoPago (América Latina)"
-                      },
-                      "slug": {
-                        "en": "setting-up-offline-payment-conditions-using-mercadopago",
-                        "es": "configurar-condiciones-de-pago-offline-mediante-mercadopago",
-                        "pt": "configurar-condicoes-de-pagamento-offline-usando-mercadopago-latam"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -31893,21 +31143,6 @@
                         "en": "setting-up-payments-with-notes-payable",
                         "es": "configurar-pagos-con-pagare",
                         "pt": "configurar-pagamentos-com-promissoria"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    },
-                    {
-                      "name": {
-                        "en": "Setting up customized payments using MercadoPago (Latin America)",
-                        "es": "Configurar pagos personalizados utilizando MercadoPago (América Latina)",
-                        "pt": "Configurar pagamentos customizados usando MercadoPago (América Latina)"
-                      },
-                      "slug": {
-                        "en": "setting-up-customized-payments-using-mercadopago-latin-america",
-                        "es": "configurar-pagos-personalizados-utilizando-mercadopago-latam",
-                        "pt": "configurar-pagamentos-customizados-usando-mercadopago-latam"
                       },
                       "origin": "",
                       "type": "markdown",
@@ -33513,6 +32748,21 @@
           "children": [
             {
               "name": {
+                "en": "Approving campaigns and creatives in VTEX Ads",
+                "es": "Aprobación de campañas y creatividades en VTEX Ads",
+                "pt": "Aprovação de campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-campaign-and-creative-approval",
+                "es": "aprobacion-de-campanas-y-creativos-en-vtex-ads",
+                "pt": "aprovacao-de-campanhas-e-criativos-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "VTEX Ads offsite campaigns",
                 "es": "Campañas offsite en VTEX Ads",
                 "pt": "Campanhas offsite no VTEX Ads"
@@ -33521,6 +32771,51 @@
                 "en": "vtex-ads-offsite-campaigns",
                 "es": "campanas-offsite-en-vtex-ads",
                 "pt": "campanhas-offsite-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "How to review and approve campaigns and creatives in VTEX Ads",
+                "es": "Cómo revisar y aprobar campañas y creatividades en VTEX Ads",
+                "pt": "Como revisar e aprovar campanhas e criativos no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-review-and-approve-campaigns-and-creatives",
+                "es": "como-revisar-y-aprobar-campanas-y-creativos-en-vtex-ads",
+                "pt": "como-revisar-e-aprovar-campanhas-e-criativos-no-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "Mapping products and brands in the VTEX Ads catalog",
+                "es": "Mapear productos y marcas en el catálogo de VTEX Ads",
+                "pt": "Mapear produtos e marcas no catálogo do VTEX Ads"
+              },
+              "slug": {
+                "en": "map-products-and-brands-in-vtex-ads-catalog",
+                "es": "mapear-productos-y-marcas-en-el-catalogo-de-vtex-ads",
+                "pt": "mapear-produtos-e-marcas-no-catalogo-do-vtex-ads"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
+                "en": "New to Brand (NTB) metrics in VTEX Ads",
+                "es": "Métricas de nuevos compradores de la marca (NTB) en VTEX Ads",
+                "pt": "Métricas de novos compradores da marca (NCM) no VTEX Ads"
+              },
+              "slug": {
+                "en": "vtex-ads-new-to-brand-metrics",
+                "es": "metricas-de-nuevos-compradores-de-la-marca-en-vtex-ads",
+                "pt": "metricas-de-novos-compradores-da-marca-no-vtex-ads"
               },
               "origin": "",
               "type": "markdown",
@@ -34649,6 +33944,21 @@
                 },
                 {
                   "name": {
+                    "en": "Create franchise accounts from Admin",
+                    "es": "Crear cuentas franquicia desde el Admin",
+                    "pt": "Criar contas franquia pelo Admin"
+                  },
+                  "slug": {
+                    "en": "create-franchise-accounts-from-admin",
+                    "es": "crear-cuentas-franquicia-desde-el-admin",
+                    "pt": "criar-contas-franquia-pelo-admin"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "White label sellers selection",
                     "es": "Selección de sellers white label",
                     "pt": "Seleção de sellers white label"
@@ -35275,8 +34585,8 @@
                   "children": [
                     {
                       "name": {
-                        "en": "Using Desk Copilot to support agents in Live Desk",
-                        "es": "Uso de Desk Copilot para apoyar a los agentes en Live Desk",
+                        "en": "Using Desk Copilot to support representatives in Live Desk",
+                        "es": "Uso de Desk Copilot para apoyar a los representantes en Live Desk",
                         "pt": "Usando o Desk Copilot para apoiar atendentes no Live Desk"
                       },
                       "slug": {
@@ -36520,6 +35830,21 @@
               "origin": "",
               "type": "markdown",
               "children": []
+            },
+            {
+              "name": {
+                "en": "VTEX Copilot in the VTEX Admin",
+                "es": "VTEX Copilot en el Admin VTEX",
+                "pt": "VTEX Copilot no Admin VTEX"
+              },
+              "slug": {
+                "en": "vtex-copilot-in-the-vtex-admin",
+                "es": "vtex-copilot-en-el-admin-de-vtex",
+                "pt": "vtex-copilot-no-admin-vtex"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
             }
           ]
         },
@@ -37192,9 +36517,9 @@
           "children": [
             {
               "name": {
-                "en": "AI Workspace and Agents - Overview",
-                "es": "AI Workspace y Agentes - Visión general",
-                "pt": "AI Workspace e Agentes - Visão geral"
+                "en": "AI Workspace and agents - Overview",
+                "es": "AI Workspace y agentes - Información general",
+                "pt": "AI Workspace e agentes - Visão geral"
               },
               "slug": {
                 "en": "ai-workspace-overview",
@@ -37297,8 +36622,23 @@
                 },
                 {
                   "name": {
+                    "en": "Search Agents",
+                    "es": "Agentes de Búsqueda",
+                    "pt": "Agentes de Busca"
+                  },
+                  "slug": {
+                    "en": "search-agents",
+                    "es": "agentes-de-busqueda",
+                    "pt": "agentes-de-busca"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "AI Workspace and Agents - Glossary",
-                    "es": "AI Workspace y Agentes - Glosario",
+                    "es": "AI Workspace y agentes - Glosario",
                     "pt": "AI Workspace e Agentes - Glossário"
                   },
                   "slug": {
@@ -37312,9 +36652,9 @@
                 },
                 {
                   "name": {
-                    "en": "VTEX Agents list",
-                    "es": "Lista de Agentes de VTEX",
-                    "pt": "Lista de Agentes da VTEX"
+                    "en": "VTEX agents list",
+                    "es": "Lista de agentes VTEX",
+                    "pt": "Lista de agentes da VTEX"
                   },
                   "slug": {
                     "en": "agents-list",
@@ -37341,6 +36681,21 @@
               "origin": "",
               "type": "category",
               "children": [
+                {
+                  "name": {
+                    "en": "Catalog Agent",
+                    "es": "Agente de Catálogo",
+                    "pt": "Agente de Catálogo"
+                  },
+                  "slug": {
+                    "en": "catalog-agent",
+                    "es": "agente-de-catalogo",
+                    "pt": "agente-de-catalogo"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
                 {
                   "name": {
                     "en": "Collections Agent",
@@ -37428,6 +36783,37 @@
                     "en": "data-insights-agent",
                     "es": "data-insights-agent",
                     "pt": "data-insights-agent"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "en": "Intelligent Search Beta",
+                "es": "Intelligent Search Beta",
+                "pt": "Intelligent Search Beta"
+              },
+              "slug": {
+                "en": "intelligent-search-beta-subcategory",
+                "es": "intelligent-search-beta-subcategoria",
+                "pt": "intelligent-search-beta-subcategoria"
+              },
+              "origin": "",
+              "type": "category",
+              "children": [
+                {
+                  "name": {
+                    "en": "Search Analytics (Beta)",
+                    "es": "Analytics de la búsqueda (beta)",
+                    "pt": "Analytics da busca (Beta)"
+                  },
+                  "slug": {
+                    "en": "search-analytics",
+                    "es": "analytics-de-la-busqueda",
+                    "pt": "analytics-da-busca"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -37913,6 +37299,21 @@
                     "en": "order-to-delivery",
                     "es": "pedidos-de-entrega",
                     "pt": "pedidos-para-entrega"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Sales Operations Agent on VTEX Sales App",
+                    "es": "Sales Operations Agent en VTEX Sales App",
+                    "pt": "Sales Operations Agent no VTEX Sales App"
+                  },
+                  "slug": {
+                    "en": "sales-operations-agent-on-vtex-sales-app",
+                    "es": "sales-operations-agent-en-vtex-sales-app",
+                    "pt": "sales-operations-agent-no-vtex-sales-app"
                   },
                   "origin": "",
                   "type": "markdown",
@@ -40139,6 +39540,37 @@
                 "en": "budget-pacing",
                 "es": "budget-pacing-es",
                 "pt": "budget-pacing-pt"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "VTEX discovery",
+            "es": "VTEX discovery",
+            "pt": "VTEX discovery"
+          },
+          "slug": {
+            "en": "vtex-discovery-category",
+            "es": "vtex-discovery-category",
+            "pt": "vtex-discovery-category"
+          },
+          "origin": "",
+          "type": "category",
+          "children": [
+            {
+              "name": {
+                "en": "VTEX Discovery",
+                "es": "VTEX Discovery",
+                "pt": "VTEX Discovery"
+              },
+              "slug": {
+                "en": "vtex-discovery",
+                "es": "vtex-discovery",
+                "pt": "vtex-discovery"
               },
               "origin": "",
               "type": "markdown",

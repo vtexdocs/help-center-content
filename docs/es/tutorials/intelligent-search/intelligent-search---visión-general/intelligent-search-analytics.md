@@ -3,7 +3,7 @@ title: 'Intelligent Search - Analytics'
 id: 6qRMAHDL9hvv3oE0bh8mA1
 status: PUBLISHED
 createdAt: 2024-06-27T16:53:32.304Z
-updatedAt: 2024-10-31T20:52:06.594Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-10-31T20:52:06.594Z
 firstPublishedAt: 2024-06-27T16:54:23.587Z
 contentType: tutorial
@@ -15,11 +15,15 @@ locale: es
 subcategoryId: l3DubpOCHBfKyF2ueg2Vs
 ---
 
+> ℹ️ Este artículo se refiere a la versión anterior de la página **Analytics de la búsqueda**. Una nueva versión está en fase Beta cerrada, con acceso restringido a clientes seleccionados. Para más información, consulta [Analytics de la búsqueda (Beta)](https://help.vtex.com/es/docs/tutorials/analytics-de-la-busqueda).
+
 **Analytics** es una pantalla en el VTEX Intelligent Search que organiza los datos relacionados con las búsquedas realizadas en la tienda y permite exportar esos datos en un archivo .csv.
 
 Con esta información, podrá ver el desempeño de los resultados de la búsqueda y de los términos de búsqueda de [Autocomplete](/es/tracks/vtex-intelligent-search--19wrbB7nEQcmwzDPl1l4Cb/4gXFsEWjF7QF7UtI2GAvhL?&utm_source=autocomplete) y realizar acciones para mejorar el rendimiento, como configurar una redirección o registrar un nuevo sinónimo.
 
 > ℹ️ Si tu tienda es headless o una aplicación móvil desarrollada en Flutter o React Native, las impresiones y los clics de búsqueda deben rastrearse manualmente usando Activity Flow para que estos datos se recopilen. Para más detalles de implementación, consulta [Tracking search analytics events in headless web stores](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-headless-web-stores) y [Tracking search analytics events in mobile apps](https://developers.vtex.com/docs/guides/tracking-search-analytics-events-in-mobile-apps) (en inglés).
+
+> ℹ️ Esta página será reemplazada por la nueva página de [Search Analytics](https://help.vtex.com/es/docs/tutorials/analytics-de-la-busqueda). Para activarla, abre un ticket con [VTEX Support](https://help.vtex.com/es/support).
 
 A continuación se indican los pasos necesarios para acceder a la página:
 

@@ -21,7 +21,7 @@ Com a **Delivery Promise**, sua loja é capaz de fazer uma “promessa de entreg
 
 ## Funcionalidades disponíveis
 
-Quando o comprador fornece seu endereço, uma seleção inicial é exibida somente com os produtos que podem ser entregues nessa localidade ou retirados em pontos de retirada elegíveis dentro do [raio de retirada do Checkout](https://help.vtex.com/pt/docs/tutorials/pontos-de-retirada#como-funcionam-pontos-de-retirada). Esse raio é configurável pelo lojista até o máximo de 50 km (padrão: 50 km).
+Quando o comprador fornece seu endereço, uma seleção inicial é exibida somente com os produtos que podem ser entregues nessa localidade ou retirados em pontos de retirada elegíveis dentro do [raio de retirada do Checkout](https://help.vtex.com/pt/docs/tutorials/pontos-de-retirada#como-funcionam-pontos-de-retirada). Esse raio é configurável pelo lojista até o máximo de 1.000 km (padrão: 100 km).
 
 Além de ter acesso a todos os produtos visualizados, o comprador pode filtrar os produtos na vitrine para visualizar somente os resultados que atendam a determinados critérios. Isso permite ao comprador uma experiência personalizada de navegação de acordo com os próprios objetivos:
 
@@ -38,7 +38,7 @@ A experiência de [filtros](#filtros) por CEP, método de envio, prazo, ponto de
 A **Delivery Promise** permite que os compradores da sua loja filtrem os produtos exibidos na navegação usando os seguintes filtros:
 
 * **Entregar em:** produtos disponíveis para entrega no endereço fornecido.  
-* **Retirada:** produtos disponíveis para retirada em pontos de retirada dentro do [mesmo raio de retirada do Checkout](https://help.vtex.com/pt/docs/tutorials/pontos-de-retirada#como-funcionam-pontos-de-retirada), que é configurável pelo lojista até o máximo de 50 km (padrão: 50 km).  
+* **Retirada:** produtos disponíveis para retirada em pontos de retirada dentro do [mesmo raio de retirada do Checkout](https://help.vtex.com/pt/docs/tutorials/pontos-de-retirada#como-funcionam-pontos-de-retirada), que é configurável pelo lojista até o máximo de 1.000 km (padrão: 100 km).  
 * **Retirada em lojas próximas:** produtos disponíveis para retirada em pontos de retirada num raio fixo de até 10 km de distância do endereço fornecido. Este filtro não usa o raio de retirada do Checkout.  
 * **Retirada em {{nome}}:** produtos disponíveis para retirada no [ponto de retirada](https://help.vtex.com/pt/docs/tutorials/cadastro-de-pontos-de-retirada) de escolha do comprador.  
 * **Prazo de envio ([Opções de envio](https://help.vtex.com/pt/tutorial/opcoes-de-envio))**: produtos disponíveis conforme o prazo, método de envio e zonas geográficas configuradas pelo lojista no módulo de [**Opções de envio**](https://help.vtex.com/pt/tutorial/opcoes-de-envio).  
@@ -85,6 +85,6 @@ Se a sua conta atender a essas condições, você pode ativar a Delivery Promise
 
 * [Ativar o Delivery Promise](https://help.vtex.com/pt/docs/tutorials/ativar-delivery-promise)
 * [Delivery Promise: FAQ](/pt/docs/tutorials/delivery-promise-faq)
-* [Setting up Delivery Promise components (Beta)](https://developers.vtex.com/docs/guides/setting-up-delivery-promise-components)
+* [Setting up Delivery Promise components](https://developers.vtex.com/docs/guides/setting-up-delivery-promise-components)
 * [Delivery Promise for FastStore](https://developers.vtex.com/docs/guides/faststore/features-delivery-promise)
-* [Delivery promise for headless stores (Beta)](https://developers.vtex.com/docs/guides/delivery-promise-for-headless-stores)
+* [Delivery promise for headless stores](https://developers.vtex.com/docs/guides/delivery-promise-for-headless-stores)

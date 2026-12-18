@@ -3,7 +3,7 @@ title: 'Regra de Divergência de valores'
 id: 6RlFLhD1rIRRshl83KnCjW
 status: PUBLISHED
 createdAt: 2021-12-25T20:10:25.853Z
-updatedAt: 2024-03-22T15:11:31.300Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-03-22T15:11:31.300Z
 firstPublishedAt: 2021-12-25T21:05:20.600Z
 contentType: tutorial
@@ -31,7 +31,7 @@ A regra de Divergência de valores é composta de uma ou mais regras de autoriza
 
 Quando a [configuração de uma regra de Divergência de valores](/pt/docs/tutorials/configuracao-da-regra-de-divergencia-de-valores) não foi feita, pedidos com erro de divergência de preço são aprovados automaticamente. Isso vale para marketplaces VTEX, marketplaces externos e conectores certificados (parceiros), mas não para [conectores nativos](/pt/docs/tutorials/estrategias-de-marketplace-na-vtex#integrado-a-conector-nativo-vtex).
 
-> ⚠️ Quando um seller está integrado a um conector nativo, como o Mercado Livre ou a B2W, mas não configurou uma regra de Divergência de valores, pedidos com erro por diferença de preço ficam pendentes até a criação da regra. É possível acompanhá-los no seu Admin VTEX, em **Marketplace > Conexões > Pedidos**.
+> ⚠️ Quando um seller está integrado a um conector nativo, como o Mercado Livre ou a B2W, mas não configurou uma regra de Divergência de valores, pedidos com erro por diferença de preço ficam pendentes até a criação da regra. É possível acompanhá-los no seu Admin VTEX, em **Marketplace > Conexões > Central de sincronização**, na aba **Pedidos**.
 
 Após a criação da regra de Divergência de valores, pedidos de integrações com conectores nativos que apresentem diferença de preço passam a ser exibidos na página [Todos os pedidos](/pt/docs/tutorials/todos-os-pedidos).
 

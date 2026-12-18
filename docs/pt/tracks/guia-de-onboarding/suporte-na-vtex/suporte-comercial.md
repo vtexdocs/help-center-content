@@ -17,7 +17,7 @@ order: 6
 
 Além dos recursos já previstos no contrato inicial com a VTEX, é possível adquirir soluções e ativar outras funcionalidades, para expandir a operação do negócio. Para isso, o suporte comercial orienta sobre:
 
-- Contratar [política comercial adicional](#contratar-politica-comercial-adicional), [ambiente adicional](#contratar-novo-ambiente) e conta franquia.
+- Contratar [política comercial adicional](#contratar-politica-comercial-adicional), [ambiente adicional](#contratar-novo-ambiente) e validar contrato para conta franquia. Para criar contas franquia, use o Admin VTEX. Veja [Criar contas franquia pelo Admin](/pt/docs/tutorials/criar-contas-franquia-pelo-admin).
 - Alterar [usuário titular](/pt/docs/tutorials/o-que-e-o-usuario-titular).
 - Adquirir [Produtos add-on](/pt/docs/tracks/produtos-add-on).
 

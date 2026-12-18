@@ -1,7 +1,7 @@
 ---
 title: 'Planificar la implementación de VTEX Sales App'
 createdAt: 2026-11-10T00:00:00.000Z
-updatedAt: 2026-11-10T00:00:00.000Z
+updatedAt: 2026-12-14T00:00:00.000Z
 contentType: tutorial
 productTeam: Shopping
 slugEN: planning-a-vtex-sales-app-implementation
@@ -31,7 +31,7 @@ Los casos de uso más frecuentes de **Sales App** son:
 - **Servicio al cliente remoto:** los vendedores usan Sales App para cerrar ventas asistidas por canales digitales.
 - **Eventos y tiendas pop-up:** Sales App se puede llevar a donde esté el cliente, como en ferias o kioscos temporales.
 
-> ℹ️ Si tienes un caso de uso específico o quieres ampliar tus ventas asistidas, abre un ticket con el [Soporte VTEX](https://help.vtex.com/es/support). Nuestro equipo te ayudará a entender cómo **Sales App** puede responder a las necesidades de tu negocio.
+> ℹ️ Si tienes un caso de uso específico o quieres ampliar tus ventas asistidas, abre un ticket con el [Soporte VTEX](https://help.vtex.com/support). Nuestro equipo te ayudará a entender cómo **Sales App** puede responder a las necesidades de tu negocio.
 
 ### Extensibilidad en Sales App
 
@@ -57,16 +57,16 @@ Elige la configuración según la arquitectura de la operación:
 - **Con arquitectura omnichannel y multialmacén:** registra cada tienda física como un almacén en la cuenta principal. Esta opción se recomienda si no se necesita gestionar los precios por tienda de forma separada.
 - **Con cuentas franquicia:** crea una cuenta franquicia para cada tienda. Las cuentas franquicia tienen obligatoriamente el mismo catálogo que la cuenta principal, pero pueden tener configuración logística propia.
 
-### Envío desde la tienda
+### Ship From Store
 
-El [Envío desde la tienda](/es/docs/tracks/configurar-ship-from-store) permite que el cliente reciba a domicilio pedidos con productos que salen del almacén de una tienda física. Es decir, la tienda funciona como un centro de distribución.
+[Ship From Store](/es/docs/tracks/configurar-ship-from-store) permite que el cliente reciba a domicilio pedidos con productos que salen del almacén de una tienda física. Es decir, la tienda funciona como un centro de distribución.
 
 - **Público objetivo:** marcas que desean reducir costos y plazos de entrega usando las tiendas físicas más cercanas al cliente como origen de los pedidos.
 - **Decisiones:** qué tiendas harán envíos, qué transportadoras atenderán cada tienda y cómo integrar el ERP para que el stock de cada tienda esté siempre actualizado.
 
-#### Configuración de envío desde la tienda
+#### Configuración de Ship From Store
 
-- **Arquitectura de cuenta franquicia:** recomendamos crear una [cuenta franquicia](/es/docs/tutorials/que-es-una-cuenta-franquicia) para cada tienda para que cada una tenga su propia logística.
+- **Arquitectura de cuenta franquicia:** recomendamos crear una [cuenta franquicia](/es/docs/tutorials/que-es-una-cuenta-franquicia) para cada tienda para que cada una tenga su propia logística. Para crear cuentas franquicia desde el Admin, consulta [Crear cuentas franquicia desde el Admin](/es/docs/tutorials/crear-cuentas-franquicia-desde-el-admin).
 - **Configuración logística:** en la cuenta franquicia registra la transportadora como una [política de envío](/es/docs/tutorials/politica-de-envio), asocia esa política a un muelle e indica el muelle como origen del almacén de la tienda.
 - **Integración con ERP:** obligatoria para que el stock de la tienda esté siempre actualizado.
 

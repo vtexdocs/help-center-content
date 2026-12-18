@@ -3,7 +3,7 @@ title: 'Logs do Bridge Data Pipeline'
 id: 2RFVJZL19nsWBSB4IXA0Z
 status: PUBLISHED
 createdAt: 2024-09-13T16:45:05.348Z
-updatedAt: 2025-03-07T11:30:01.974Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-03-07T11:30:01.974Z
 firstPublishedAt: 2024-09-13T17:17:56.608Z
 contentType: tutorial
@@ -30,7 +30,7 @@ Nesta seção você encontra as seguintes informações:
 
 | Característica | Descrição |
 |---|---|
-| Fonte de dados | Obtido a partir das informações presentes no módulo **Conexões > Pedidos** e **Conexões > Rastreamento**. |
+| Fonte de dados | Obtido a partir das informações presentes nas abas **Pedidos** e **Rastreamento** da **Central de sincronização**, em **Marketplace > Conexões > Central de sincronização**. |
 | Disponibilidade | VTEX Admin. |
 | Histórico | Os dados são mantidos por dois anos, a partir de 2024 para clientes que já utilizam a plataforma VTEX. |
 | Intervalo mínimo de atualização | Uma hora. |

@@ -3,7 +3,7 @@ title: 'Errores de integración de pedidos de B2W'
 id: 2iQqCJIfySN0JsCJkOG2h8
 status: PUBLISHED
 createdAt: 2021-08-26T15:31:43.878Z
-updatedAt: 2026-10-07T22:36:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T21:25:20.723Z
 firstPublishedAt: 2021-08-26T15:57:34.837Z
 contentType: tutorial

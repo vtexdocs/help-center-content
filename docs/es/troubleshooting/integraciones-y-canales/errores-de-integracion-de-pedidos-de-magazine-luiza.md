@@ -3,7 +3,7 @@ title: 'Errores de integración de pedidos de Magazine Luiza'
 id: 7j5iw0eqtZOfC5LDgSnkBa
 status: PUBLISHED
 createdAt: 2021-08-10T21:10:16.895Z
-updatedAt: 2026-10-07T22:36:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T23:39:16.700Z
 firstPublishedAt: 2021-08-10T21:29:47.059Z
 contentType: tutorial

@@ -91,10 +91,10 @@ Después de crear el proyecto, invita a tu equipo y asigna solo los permisos nec
 Si ya tienes proyectos en VTEX CX Platform, puedes conectarlos al Admin VTEX.
 
 1. En el Admin VTEX, accede a **Storefront > VTEX CX Platform > Dashboard**.
-2. Haz clic en `Seleccionar proyecto existente`, en la tarjeta **Conectar proyecto existente**.
-3. Elige la organización que contiene el proyecto. Serás redirigido al Dashboard del Admin VTEX.
+2. Haz clic en `Seleccionar proyecto existente`, en la tarjeta **Asociar a proyecto registrado**.
+3. Elige la organización que contiene el proyecto. Se te redirigirá al Dashboard en el Admin VTEX.
 
-> ℹ️ Algunas funcionalidades avanzadas pueden tener limitaciones en el Dashboard del Admin VTEX. Para configuraciones avanzadas, usa [VTEX CX Platform](https://dash.weni.ai).
+> ℹ️ Algunos recursos avanzados pueden presentar limitaciones en la sección Dashboard del Admin VTEX. Para configuraciones avanzadas, usa [VTEX CX Platform](https://dash.weni.ai).
 
 ## Roles y permisos
 

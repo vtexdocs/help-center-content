@@ -1,7 +1,7 @@
 ---
 title: 'Importar y exportar imágenes de productos y SKUs mediante plantilla'
 createdAt: 2025-09-26T15:59:03.761Z
-updatedAt: 2026-03-09T14:19:35.695Z
+updatedAt: 2026-12-16T14:19:35.695Z
 contentType: tutorial
 productTeam: Marketing & Merchandising
 slugEN: importing-and-exporting-product-and-sku-images-using-a-spreadsheet
@@ -66,7 +66,7 @@ La siguiente tabla muestra la descripción y un ejemplo de valor de los campos d
 | Etiqueta | Nombre que identifica la etiqueta de la imagen y que se utiliza internamente para relacionar valores comunes entre imágenes. | Vista lateral |
 | Texto de imagen | Texto que se asociará a la imagen, utilizado internamente en la tienda. No utilices caracteres especiales ni acentos, y no repitas valores de los campos **Nombre de imagen** y **Etiqueta**. | lateral camiseta verano26 |
 | URL de imagen | Nombre que compone parte de la URL de la imagen que está alojada en la plataforma VTEX. Se muestra después de la última barra `/`, incluyendo la extensión del archivo. Si el campo no tiene valor, déjalo en blanco. | camiseta_azul_cuello_redondo.jpg |
-| URL de importación Imagen | Imagen que se asociará al SKU. Para importar una nueva imagen, este campo es obligatorio y debe [completarse con la URL](/es/docs/tutorials/como-definir-la-url-de-un-producto) del archivo alojado. Debe comenzar con el identificador de protocolo HTTP (`http://`) y terminar con una de las siguientes extensiones:<ul><li>jpg</li><li>png</li><li>gif</li><li>ico</li><li>svg</li><li>webp</li></ul>Para actualizar una imagen existente, deja el campo en blanco. De lo contrario, la imagen se creará nuevamente, generando una duplicación. | `http://archivos.com/ids/image/camiseta_azul_cuello_redondo.jpg` |
+| URL de importación Imagen | Imagen que se asociará al SKU. Para importar una nueva imagen, este campo es obligatorio y debe [completarse con la URL](/es/docs/tutorials/como-definir-la-url-de-un-producto) del archivo alojado. Debe comenzar con el identificador de protocolo HTTP (`http://`) y terminar con una de las siguientes extensiones:<ul><li>jpg</li><li>png</li><li>gif</li><li>ico</li><li>svg</li><li>webp</li></ul>Para actualizar una imagen existente, deja el campo en blanco. Si el campo está completado, se ignorará la URL proporcionada. | `http://archivos.com/ids/image/camiseta_azul_cuello_redondo.jpg` |
 
 ## Más información
 

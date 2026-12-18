@@ -3,7 +3,7 @@ title: 'Control de stock mínimo para integraciones'
 id: 5hvUNIiSeJ5QCaZQYpYf1D
 status: PUBLISHED
 createdAt: 2020-10-16T15:25:46.901Z
-updatedAt: 2024-09-13T19:35:42.177Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-09-13T19:35:42.177Z
 firstPublishedAt: 2020-10-16T17:29:32.622Z
 contentType: tutorial

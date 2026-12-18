@@ -3,7 +3,7 @@ title: 'Configurar pagamento com Nubank (NuPay)'
 id: 4nVjWfJw7PwraBHCoS45tc
 status: PUBLISHED
 createdAt: 2022-07-19T17:39:57.710Z
-updatedAt: 2024-01-23T19:13:04.800Z
+updatedAt: 2026-12-14T00:00:00.000Z
 publishedAt: 2024-01-23T19:13:04.800Z
 firstPublishedAt: 2022-07-19T18:24:09.993Z
 contentType: tutorial
@@ -16,6 +16,8 @@ subcategoryId: 3tDGibM2tqMyqIyukqmmMw
 ---
 
 Na VTEX, é possível realizar a integração com o gateway Nubank (NuPay). Por meio desta integração, sua loja pode realizar vendas parceladas por meio do Nubank.
+
+> ℹ️ O Nubank disponibiliza uma nova versão deste conector. Para utilizá-la, veja [Configurar pagamento com o conector NuPay](/pt/docs/tutorials/configurar-pagamento-com-o-conector-nupay).
 
 Para configurar Nubank, siga os passos abaixo:
 
