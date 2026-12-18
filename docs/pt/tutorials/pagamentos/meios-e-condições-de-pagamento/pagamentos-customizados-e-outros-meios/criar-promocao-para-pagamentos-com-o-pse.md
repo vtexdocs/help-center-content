@@ -1,37 +1,38 @@
 ---
 title: 'Criar promoção para pagamentos com o PSE'
-id: 6YIp1fJ76gq667PQWjuj5T
-status: PUBLISHED
 createdAt: 2024-09-30T13:01:24.631Z
-updatedAt: 2024-09-30T15:14:12.455Z
-publishedAt: 2024-09-30T15:14:12.455Z
-firstPublishedAt: 2024-09-30T14:20:52.605Z
+updatedAt: 2026-12-17T00:00:00.000Z
 contentType: tutorial
 productTeam: Financial
-author: 6DODK49lJPk3yvcoe6GB6g
 slugEN: creating-promotions-for-pse-payments
-legacySlug: criar-promocao-para-pagamentos-com-o-pse
 locale: pt
-subcategoryId: 3tDGibM2tqMyqIyukqmmMw
+hidden: false
 ---
 
-O [PSE (Pagos Seguros en Línea)](/pt/docs/tutorials/configurar-pagamento-com-pse) é um meio de pagamento disponível nas lojas VTEX para transações na Colômbia. Caso você já utilize o PSE em sua loja e deseja oferecer uma condição especial de pagamento ao cliente de acordo com o tipo de banco selecionado, é possível criar uma promoção regular para o PSE.
+O [PSE (Pagos Seguros en Línea)](/pt/docs/tutorials/configurar-pagamento-com-pse) é um meio de pagamento disponível nas lojas VTEX para transações na Colômbia. Caso você já utilize o PSE em sua loja e deseje oferecer uma condição especial de pagamento de acordo com o banco selecionado pelo cliente, é possível criar uma [promoção regular](/pt/docs/tutorials/promocao-regular-pt) válida apenas para pagamentos com esse banco.
 
 Para configurar promoções por banco no PSE, é necessário:
 
-- [Identificar o código do banco](#identificando-o-codigo-do-banco)
-- [Criar uma nova promoção](#criando-uma-promocao-pse)
+- [Identificar o código do banco](#identificar-o-codigo-do-banco)
+- [Criar a promoção para o PSE](#criar-promocao-para-o-pse)
 
-## Identificando o código do banco
+## Antes de começar
 
-Cada banco que realiza transações de pagamento associadas ao PSE possui um código específico de identificação. Para localizar o código do banco para o qual deseja criar uma nova promoção regular, siga os passos abaixo:
+Para identificar o código do banco, você precisa acessar o checkout da loja. Antes de seguir os passos, verifique se:
+
+- O PSE está configurado e ativo na loja, com o aplicativo Banks for PSE instalado e a condição de pagamento PSE ativa, conforme descrito em [Configurar pagamento com PSE](/pt/docs/tutorials/configurar-pagamento-com-pse).
+- Há pelo menos um produto no carrinho e o PSE aparece entre os meios de pagamento do checkout.
+
+## Identificar o código do banco
+
+Cada banco que realiza transações de pagamento associadas ao PSE possui um código específico de identificação. Para localizar o código do banco para o qual deseja criar a promoção, siga os passos abaixo:
 
 1. Acesse o checkout da sua loja.
 2. Na seção de pagamentos, clique sobre a opção __PSE__.
 3. Abra a página __Web Developer Tools__ do seu navegador. Caso tenha alguma dúvida, veja abaixo como realizar este procedimento de acordo com o tipo de navegador:
    - [Google Chrome](https://developer.chrome.com/docs/devtools/open#inspect)
    - [Firefox](https://firefox-source-docs.mozilla.org/devtools-user/page_inspector/how_to/open_the_inspector/index.html)
-   - [Safari](https://firefox-source-docs.mozilla.org/devtools-user/page_inspector/how_to/open_the_inspector/index.html)
+   - [Safari](https://developer.apple.com/documentation/safari-developer-tools/web-inspector)
 
 4. Clique sobre a aba __Rede__.
 5. Atualize a página pressionando a tecla __F5__ ou o botão de atualizar do seu navegador.
@@ -43,24 +44,28 @@ Cada banco que realiza transações de pagamento associadas ao PSE possui um có
 
 ![PSE Dev Tool pt](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/pagamentos/meios-e-condições-de-pagamento/pagamentos-customizados-e-outros-meios/criar-promocao-para-pagamentos-com-o-pse_1.png)
 
-## Criando uma promoção PSE
+## Criar promoção para o PSE
 
-Após obter o código do banco, crie a promoção regular conforme os passos abaixo:
+Após obter o código do banco, crie a promoção regular. Ela combina duas condições: o meio de pagamento PSE e a tag de marketing `pse-discount-for-bank-code-{bankCode}`, em que `bankCode` é o código de 4 dígitos que você anotou. Assim, o desconto só é aplicado aos pedidos pagos com o PSE que tenham a tag do banco configurado. Para criar a promoção, siga os passos abaixo:
 
 1. No Admin VTEX, acesse **Promoções > Promoções**, ou digite **Promoções** na barra de busca no topo da página.
-2. Clique no botão **Criar promoção**.
+2. Clique em `Criar promoção`.
 3. Selecione a opção **Regular**.
 4. No campo **Nome**, preencha como você deseja identificar a promoção.
-5. Em **Data de expiração**, configure o período no qual o desconto será aplicado para os clientes que utilizarem o PSE com o banco configurado.
-6. Em **Tipo e valor de desconto?**, defina o tipo de desconto da promoção e preencha o valor.
+5. Em **Data de início e horário de início** e **Data e horário de término**, defina o período em que o desconto será aplicado aos clientes que pagarem com o PSE pelo banco configurado.
+6. Na seção **Na compra de**, selecione **Aplicar a todos os itens da loja** para oferecer o desconto em todos os produtos ou **Aplicar aos itens que atendem a todas as restrições a seguir:** para limitá-lo a alguns produtos.
+7. Se escolheu limitar a promoção, configure as restrições por SKUs, produtos, coleções, categorias ou marcas.
+8. Em **O cliente ganha**, selecione **Desconto** e defina o tipo e o valor do desconto.
 
-> ℹ️ A promoção do tipo "Porcentagem" é a mais comum para promoções realizadas com bancos.
+> ℹ️ O desconto **Percentual** é o mais comum em promoções realizadas com bancos.
 
-7. Na seção **A quais itens esta promoção será aplicada?**, selecione se o desconto para pagamento com banco desejado via PSE deve ser aplicado a todos os produtos da loja ou somente para alguns tipos de produtos. Caso deseje restringir a promoção, configure os demais campos desta seção.
-8. Na seção **Quais as condições para a promoção ser válida?**, selecione a opção Tags de marketing e escreva **pse-discount-for-bank-code-XXXX**, substituindo o **XXXX** pelo código do banco desejado.
-9. Selecione a opção **Meio de pagamento** e escolha **PSE**.
-10. Na seção **Restrições e limitações de uso**, se você deseja que a promoção seja aplicada de forma acumulada com outras promoções da loja, selecione a opção **Permitir acumular promoções**.
+9. Nas condições de aplicação da promoção, selecione a opção **Tags de marketing**.
+10. Digite a tag `pse-discount-for-bank-code-{bankCode}`, substituindo `{bankCode}` pelo código do banco.
+11. Selecione a opção **Meios de pagamento** e escolha **PSE**.
+12. Se quiser que a promoção do PSE seja aplicada junto com as outras promoções ativas nos produtos, selecione a opção **Permitir acumular com outras promoções**.
 
-> ⚠️ A promoção PSE sempre será adicionada ao carrinho quando a opção **Permitir acumular promoções** estiver selecionada e houver outras promoções aplicadas nos produtos. Caso a opção **Permitir acumular promoções** não esteja marcada, o checkout irá utilizar apenas a promoção que permite o maior desconto nos produtos.
+> ⚠️ Sem a opção **Permitir acumular com outras promoções**, o checkout aplica apenas a promoção com o maior desconto nos produtos, que pode não ser a promoção do PSE.
 
-11. Clique em **Salvar**.
+13. Clique em `Salvar`.
+
+Para confirmar que a promoção funciona, acesse o checkout com um produto incluído na promoção, selecione o PSE e o banco configurado e verifique se o desconto aparece no resumo da compra.
