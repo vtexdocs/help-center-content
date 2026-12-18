@@ -14,7 +14,7 @@ locale: en
 
 In the default carousel, only the highlighted card plays the video. The other cards show the video covers.
 
-![Storefront carousel with three vertical cards, a tablet video highlighted in the center, and arrows on the sides to navigate between ads.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
+![Storefront carousel with three vertical cards, a facial cream video highlighted in the center, and arrows on the sides to navigate between ads.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/retail-media/vtex-ads-story-ads_1.png)
 
 When the customer selects the highlighted card on a large screen, a mini player opens, and the customer can expand it. On smaller screens, the video opens directly in the expanded player.
 
@@ -55,9 +55,9 @@ With the files ready, follow these steps:
 
 > ⚠️ Check the video, cover, destination, and products for attribution before submitting the campaign. After submission, you can't change these items.
 
-In the following example, the `Shop now` button opens the link defined by the advertiser.
+In the following example, the `Check this` button opens the link defined by the advertiser.
 
-![Expanded player over the store, with the Shop now button at the bottom of the video and arrows to navigate between Stories.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_2.png)
+![Expanded player over the store, with the Check this button at the bottom of the video and arrows to navigate between Stories.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/retail-media/vtex-ads-story-ads_2.png)
 
 ## Reviewing the campaign
 

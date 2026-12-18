@@ -20,7 +20,7 @@ Os publishers podem oferecer um novo espaço publicitário na loja: um carrossel
 
 Ao selecionar o **Story** em destaque, o cliente abre o vídeo em um player. Em telas maiores, pode assistir ao vídeo em um mini player flutuante sem sair da página.
 
-![Carrossel de anúncios Story na loja com o vídeo de um tablet aberto em um mini player flutuante no canto inferior direito.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/announcements/2026/dezembro/2026-12-17-anuncios-story-no-vtex-ads_1.png)
+![Carrossel de anúncios Story na loja com o vídeo de um creme facial aberto em um mini player flutuante no canto inferior direito.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/announcements/2026/dezembro/2026-12-17-anuncios-story-no-vtex-ads_1.png)
 
 ## O que precisa ser feito?
 

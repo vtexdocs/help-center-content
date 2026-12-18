@@ -20,7 +20,7 @@ Publishers can offer a new ad space in their store: a carousel of short vertical
 
 When customers select the highlighted **Story**, the video opens in a player. On larger screens, they can watch the video in a floating mini player without leaving the page.
 
-![Story ads carousel in the store with a tablet video open in a floating mini player in the lower-right corner.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/announcements/2026/dezembro/2026-12-17-anuncios-story-no-vtex-ads_1.png)
+![Story ads carousel in the store with a facial cream video open in a floating mini player in the lower-right corner.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/announcements/2026/december/2026-12-17-story-ads-in-vtex-ads_1.png)
 
 ## What needs to be done?
 

@@ -57,7 +57,7 @@ Esse formato permite que as marcas posicionem seus anúncios de forma destacada,
 
 Os anúncios Story são vídeos verticais curtos exibidos em um carrossel na loja do publisher. Cada vídeo pode levar o consumidor a um produto da loja ou a um link do anunciante. Para ativar o formato e criar campanhas, consulte [Anúncios Story no **VTEX Ads**](/pt/docs/tutorials/anuncios-story-no-vtex-ads).
 
-![Carrossel na loja com três cards verticais, o vídeo de um tablet em destaque no centro e setas nas laterais para navegar entre os anúncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
+![Carrossel na loja com três cards verticais, o vídeo de um creme facial em destaque no centro e setas nas laterais para navegar entre os anúncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
 
 ### Tela em loja
 

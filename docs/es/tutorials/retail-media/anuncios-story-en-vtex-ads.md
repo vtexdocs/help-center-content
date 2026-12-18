@@ -14,7 +14,7 @@ Los anuncios **Story** de **[VTEX Ads](/es/docs/tracks/retail-media)** son video
 
 En el carrusel predeterminado, solo la tarjeta destacada reproduce el video. Las demás muestran las portadas de los videos.
 
-![Carrusel en la tienda con tres tarjetas verticales, el video de una tablet destacado en el centro y flechas a los lados para navegar entre los anuncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
+![Carrusel en la tienda con tres tarjetas verticales, el video de una crema facial destacado en el centro y flechas a los lados para navegar entre los anuncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/retail-media/anuncios-story-en-vtex-ads_1.png)
 
 Al seleccionar la tarjeta destacada en una pantalla grande, el cliente abre un minirreproductor que puede ampliarse. En pantallas más pequeñas, el video se abre directamente en el reproductor ampliado.
 
@@ -55,9 +55,9 @@ Con los archivos listos, sigue estos pasos:
 
 > ⚠️ Revisa el video, la portada, el destino y los productos para atribución antes de enviar la campaña. Después del envío, no es posible modificar estos elementos.
 
-En el siguiente ejemplo, el botón `Shop now` abre el link definido por el anunciante.
+En el siguiente ejemplo, el botón `Descúbrelo` abre el link definido por el anunciante.
 
-![Reproductor ampliado sobre la tienda, con el botón Shop now en la parte inferior del video y flechas para navegar entre los Stories.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_2.png)
+![Reproductor ampliado sobre la tienda, con el botón Descúbrelo en la parte inferior del video y flechas para navegar entre los Stories.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/tutorials/retail-media/anuncios-story-en-vtex-ads_2.png)
 
 ## Revisar la campaña
 

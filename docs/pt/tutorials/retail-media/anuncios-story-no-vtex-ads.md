@@ -14,7 +14,7 @@ Os anúncios **Story** do **[VTEX Ads](/pt/docs/tracks/retail-media)** são víd
 
 No carrossel padrão, apenas o card em destaque reproduz o vídeo. Os demais mostram as capas dos vídeos.
 
-![Carrossel na loja com três cards verticais, o vídeo de um tablet em destaque no centro e setas nas laterais para navegar entre os anúncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
+![Carrossel na loja com três cards verticais, o vídeo de um creme facial em destaque no centro e setas nas laterais para navegar entre os anúncios.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_1.png)
 
 Ao selecionar o card em destaque em uma tela grande, o cliente abre um mini player que pode expandir. Em telas menores, o vídeo já abre no player expandido.
 
@@ -55,9 +55,9 @@ Com os arquivos prontos, siga estas etapas:
 
 > ⚠️ Confira o vídeo, a capa, o destino e os produtos para atribuição antes de enviar a campanha. Depois do envio, não é possível alterar esses itens.
 
-No exemplo a seguir, o botão `Shop now` abre o link definido pelo anunciante.
+No exemplo a seguir, o botão `Confira` abre o link definido pelo anunciante.
 
-![Player expandido sobre a loja, com o botão Shop now na parte inferior do vídeo e setas para navegar entre os Stories.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_2.png)
+![Player expandido sobre a loja, com o botão Confira na parte inferior do vídeo e setas para navegar entre os Stories.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/retail-media/anuncios-story-no-vtex-ads_2.png)
 
 ## Revisar a campanha
 

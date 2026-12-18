@@ -20,7 +20,7 @@ Los publicadores pueden ofrecer un nuevo espacio publicitario en la tienda: un c
 
 Al seleccionar el **Story** destacado, el cliente abre el video en un reproductor. En pantallas más grandes, puede ver el video en un minirreproductor flotante sin salir de la página.
 
-![Carrusel de anuncios Story en la tienda con el video de una tablet abierto en un minirreproductor flotante en la esquina inferior derecha.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/announcements/2026/dezembro/2026-12-17-anuncios-story-no-vtex-ads_1.png)
+![Carrusel de anuncios Story en la tienda con el video de una crema facial abierto en un minirreproductor flotante en la esquina inferior derecha.](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/es/announcements/2026/diciembre/2026-12-17-anuncios-story-en-vtex-ads_1.png)
 
 ## ¿Qué se necesita hacer?
 
