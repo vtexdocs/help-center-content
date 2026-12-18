@@ -48,7 +48,7 @@ To add a reference:
 
 4. Search for the entry you want to reference. The picker only lists entries whose content type is accepted by the field.  
 5. Select the entry and confirm.  
-6. Review the page and save it to a branch. For more information, see [Versions and branches](http:///en/docs/tutorials/managing-versions-and-branches).  
+6. Review the page and save it to a branch. For more information, see [Versions and branches](/en/docs/tutorials/managing-versions-and-branches).  
 7. When the change is ready, merge the branch into `main`.
 
 The referenced content appears in its configured position on the page.

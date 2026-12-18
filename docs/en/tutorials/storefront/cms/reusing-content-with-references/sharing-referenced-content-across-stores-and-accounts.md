@@ -158,7 +158,7 @@ Scenarios:
   - Content reference from Store C, no risk  
 - Shoppers cannot shop in French, since it’s not available in Store A, despite content being available for Store B
 
-As described in [Connect or deny the shared store](/en/docs/tutorials/reusing-content-with-references), a locale warning doesn't block the connection because the receiving store's fallback chain may cover the missing locales.
+As described in [Connect or deny the shared store](#step-2-connect-or-deny-the-shared-store), a locale warning doesn't block the connection because the receiving store's fallback chain may cover the missing locales.
 
 Before connecting, compare the receiving store's requested locales and fallback chain with the content available in the source stores. Add missing translations or adjust the fallback configuration when needed.
 
