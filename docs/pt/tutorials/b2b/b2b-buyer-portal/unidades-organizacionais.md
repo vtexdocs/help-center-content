@@ -1,7 +1,7 @@
 ---
 title: 'Unidades organizacionais'
 createdAt: '2026-03-05T10:00:00.000Z'
-updatedAt: '2026-03-05T10:00:00.000Z'
+updatedAt: '2026-12-18T00:00:00.000Z'
 contentType: tutorial
 productTeam: B2B
 slugEN: organizational-units
@@ -18,7 +18,7 @@ Empresas geralmente possuem múltiplas filiais, departamentos, centros de custo 
 
 Uma loja VTEX com operação B2B pode conter múltiplas organizações compradoras. Cada organização:
 
-* Possui seu próprio contrato
+* Possui um ou mais contratos B2B
 * Opera de forma independente das demais organizações
 * Pode ter múltiplas subdivisões internas (unidades organizacionais)
 
@@ -63,17 +63,33 @@ A unidade raiz é o nível mais alto da hierarquia. As unidades filhas podem exi
 
 ## Contrato
 
-Cada organização compradora possui seu próprio contrato B2B. Esse contrato é associado à **unidade raiz** da organização.
+Os contratos B2B de uma organização compradora são associados à unidade raiz pelo lojista, via API. Uma unidade organizacional pode ter até 20 contratos, como descrito em [Unidades com mais de um contrato](#unidades-com-mais-de-um-contrato).
 
-As condições comerciais definidas no contrato são herdadas pelas unidades filhas. Isso significa que preços, políticas e acordos comerciais negociados com a empresa são aplicados a toda a estrutura. Após essa herança, é possível definir [configurações por unidade](#configuracoes-por-unidade-organizacional), permitindo segmentação interna sem necessidade de múltiplos contratos ou contas separadas.
+As condições comerciais definidas nos contratos da unidade raiz são herdadas pelas unidades filhas. Isso significa que preços, políticas e acordos comerciais negociados com a empresa são aplicados a toda a estrutura. Em unidades com mais de um contrato, o usuário opera sob um único contrato ativo em cada sessão, e as condições aplicadas seguem esse contrato, como descrito em [Usuários de unidades organizacionais](#usuarios-de-unidades-organizacionais). Além disso, é possível definir [configurações por unidade](#configuracoes-por-unidade-organizacional), permitindo segmentação interna sem necessidade de criar contas ou organizações compradoras separadas.
 
 Para entender como contratos são configurados e gerenciados, consulte:
 
 * [Contratos B2B](https://help.vtex.com/pt/docs/tutorials/contratos-b2b-pt)
 
+### Unidades com mais de um contrato
+
+Com **[Multi-Entity Purchasing](https://help.vtex.com/pt/docs/tutorials/gerenciar-contratos-da-unidade-organizacional)**, uma unidade organizacional pode operar com mais de um contrato, até o limite de 20 contratos.
+
+> ⚠️ Esta funcionalidade está disponível apenas para contas selecionadas entre as lojas que usam o [B2B Buyer Portal](https://help.vtex.com/pt/docs/tutorials/b2b-buyer-portal-pt).
+
+Nesse modelo, valem as seguintes regras:
+
+* **Contratos da unidade raiz:** são associados pelo lojista via API. Não é possível adicionar ou remover contratos da unidade raiz pela [Conta da Organização](https://help.vtex.com/pt/docs/tutorials/conta-da-organizacao).
+* **Contratos das unidades filhas:** uma unidade filha só pode receber contratos da unidade raiz, e não da unidade à qual está subordinada. Também é possível remover contratos de uma unidade filha, desde que pelo menos um contrato permaneça associado a ela.
+* **Contrato padrão:** um dos contratos da unidade é o padrão. Ele aparece primeiro na lista de contratos e no seletor de contratos da loja.
+
+**Multi-Entity Purchasing** atende usuários de uma organização compradora que compram sob diferentes contratos na mesma loja. Representantes de vendas e agentes de atendimento que compram em nome de uma empresa devem usar a personificação de usuários. **Multi-Entity Purchasing** também é diferente das funcionalidades **Order on Behalf** e **Remote Buyer Support**.
+
+Para adicionar ou remover contratos e definir o contrato padrão, consulte [Gerenciar contratos da unidade organizacional](https://help.vtex.com/pt/docs/tutorials/gerenciar-contratos-da-unidade-organizacional).
+
 ## Configurações por unidade organizacional
 
-Mesmo compartilhando o mesmo contrato, cada unidade pode operar com regras próprias. Entre as configurações que podem variar por unidade organizacional estão:
+Além das condições definidas nos contratos, cada unidade pode operar com regras próprias. Entre as configurações que podem variar por unidade organizacional estão:
 
 * Sortimento de produtos visíveis
 * Métodos e condições de pagamento
@@ -91,7 +107,9 @@ Saiba mais na documentação a seguir:
 
 ## Usuários de unidades organizacionais
 
-A unidade à qual o usuário está vinculado define sua operação dentro da plataforma. No momento do login na loja, a plataforma identifica a unidade organizacional do usuário e aplica automaticamente as regras configuradas para aquela unidade.
+A unidade à qual o usuário está vinculado define sua operação dentro da plataforma. Cada usuário pertence a uma única unidade organizacional. No momento do login na loja, a plataforma identifica a unidade organizacional do usuário e aplica automaticamente as regras configuradas para aquela unidade.
+
+Quando a unidade tem [mais de um contrato](#unidades-com-mais-de-um-contrato), o usuário opera sob um único contrato ativo em cada sessão e pode trocá-lo sem sair da unidade organizacional. Cada carrinho e cada pedido usam um único contrato.
 
 ## Perfis de acesso e permissões do storefront
 
@@ -112,4 +130,4 @@ Cada área da empresa opera com:
 * Permissões compatíveis com seu papel
 * Governança e autonomia
 
-Dessa forma, a plataforma permite que uma única empresa B2B opere com múltiplas estruturas internas, mantendo consistência contratual e controle operacional.
+Dessa forma, a plataforma permite que uma única empresa B2B opere com múltiplas estruturas internas, mantendo as condições comerciais negociadas com a empresa e o controle operacional.
