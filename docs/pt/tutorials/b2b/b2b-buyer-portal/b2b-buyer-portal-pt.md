@@ -1,7 +1,7 @@
 ---
 title: 'B2B Buyer Portal'
 createdAt: '2026-04-06T10:00:00.000Z'
-updatedAt: '2026-12-01T00:00:00.000Z'
+updatedAt: '2026-12-18T00:00:00.000Z'
 contentType: tutorial
 productTeam: B2B
 slugEN: b2b-buyer-portal
@@ -27,6 +27,7 @@ Este artigo resume as principais funcionalidades do **B2B Buyer Portal** e direc
 - [Conta da organização](#conta-da-organizacao)
 - [Punchout](#punchout)
 - [Pedido rápido com IA](#pedido-rapido-com-ia)
+- [Compras com múltiplos contratos](#compras-com-multiplos-contratos)
 
 ## Contratos
 
@@ -36,19 +37,19 @@ Um [contrato](https://help.vtex.com/pt/docs/tutorials/contratos-b2b-pt) define o
 - Quais preços se aplicam (tabelas de preços).
 - Quais métodos de pagamento estão disponíveis.
 
-Os contratos são a base da experiência do comprador. Todas as [unidades organizacionais](#unidades-organizacionais) da empresa herdam as condições do contrato, garantindo consistência em toda a organização. A funcionalidade de [Scopes](#scopes) pode então controlar quais desses atributos cada unidade pode ver e utilizar.
+Os contratos são a base da experiência do comprador. Cada [unidade organizacional](#unidades-organizacionais) opera sob as condições dos contratos associados a ela, o que garante consistência em toda a organização. A funcionalidade de [Scopes](#scopes) pode então controlar quais desses atributos cada unidade pode ver e utilizar. Uma unidade também pode ter mais de um contrato. Nesse caso, em cada sessão o comprador opera sob um único contrato ativo, conforme descrito em [Compras com múltiplos contratos](#compras-com-multiplos-contratos).
 
 Para simplificar a gestão de contratos em escala, o [Agente de Gerenciamento de Contratos](https://help.vtex.com/pt/docs/tutorials/agente-de-gerenciamento-de-contratos) permite que operadores da loja atualizem contratos em massa usando instruções em linguagem natural, como adicionar coleções ou alterar métodos de pagamento em centenas de contratos de uma vez.
 
 ## Gestão organizacional
 
-O **B2B Buyer Portal** permite que organizações compradoras repliquem sua estrutura interna na plataforma, para que cada departamento, filial ou subsidiária possa operar com suas próprias regras, compartilhando um único contrato.
+O **B2B Buyer Portal** permite que organizações compradoras repliquem sua estrutura interna na plataforma, para que cada departamento, filial ou subsidiária possa operar com suas próprias regras dentro das condições dos contratos da organização.
 
 ### Unidades organizacionais
 
 As [unidades organizacionais](https://help.vtex.com/pt/docs/tutorials/unidades-organizacionais) representam as subdivisões de uma organização compradora, como departamentos, escritórios regionais ou subsidiárias. Elas seguem um modelo hierárquico em árvore. Uma unidade raiz representa a organização como um todo, e as unidades filhas refletem suas áreas internas.
 
-Cada unidade pode ter configurações específicas de visibilidade de produtos, métodos de pagamento, endereços de entrega, campos contábeis e regras de aprovação de pedidos, permitindo que a loja se alinhe às políticas internas da empresa compradora sem precisar de múltiplos contratos ou contas. As configurações por unidade estão sempre sujeitas às condições do contrato.
+Cada unidade pode ter configurações específicas de visibilidade de produtos, métodos de pagamento, endereços de entrega, campos contábeis e regras de aprovação de pedidos, permitindo que a loja se alinhe às políticas internas da empresa compradora sem precisar de contas separadas. As configurações por unidade estão sempre sujeitas às condições do contrato ativo.
 
 > ℹ️ Saiba mais sobre configurações em [Adicionar ou editar unidades organizacionais](https://help.vtex.com/pt/docs/tutorials/adicionar-ou-editar-unidades-organizacionais).
 
@@ -99,7 +100,7 @@ Essas regras são avaliadas quando um pedido é enviado, para que ele só avance
 
 ### Campos contábeis
 
-Os [campos contábeis](https://help.vtex.com/pt/docs/tutorials/campos-contabeis) capturam informações de negócio adicionais durante o checkout, como centro de custo, número de PO, códigos de projeto ou classificações de despesas. Os campos podem ser aplicados nos níveis de pedido, item ou endereço e configurados como obrigatórios ou opcionais.
+Os [campos contábeis](https://help.vtex.com/pt/docs/tutorials/campos-contabeis) capturam informações de negócio adicionais durante o checkout, como centro de custo, número do pedido de compra (PO), códigos de projeto ou classificações de despesas. Os campos podem ser aplicados nos níveis de pedido, item ou endereço e configurados como obrigatórios ou opcionais.
 
 As organizações também podem definir valores padrão por unidade organizacional para preencher automaticamente campos do checkout, reduzindo a entrada manual e garantindo consistência dos dados nas compras.
 
@@ -117,15 +118,15 @@ Cartões de pagamento podem ser armazenados no nível do contrato (compartilhado
 
 A [Conta da organização](https://help.vtex.com/pt/docs/tutorials/conta-da-organizacao) é a interface de autoatendimento onde os administradores da organização compradora gerenciam todas as configurações mencionadas acima. Em uma única tela, os admins podem:
 
-- Visualizar e atualizar detalhes do contrato (perfil, endereços, métodos de pagamento, sortimento de produtos).
+- Consultar os contratos da unidade na página **Contracts** e acessar as configurações de cada contrato (endereços, métodos de pagamento, sortimento de produtos).
 - Gerenciar usuários, perfis e unidades organizacionais.
-- Configurar orçamentos, políticas de compras e campos contábeis.
+- Configurar budgets, políticas de compras e campos contábeis.
 
 Essa interface centralizada permite que as organizações compradoras gerenciem suas operações de forma autônoma, sem depender do lojista para tarefas administrativas rotineiras.
 
 ## Punchout
 
-O Punchout permite a integração com sistemas externos de procurement, possibilitando que usuários de compras se autentiquem na loja VTEX e naveguem pelo catálogo diretamente da sua plataforma de procurement. Após selecionar os produtos, os compradores podem transferir o carrinho de volta ao sistema de procurement para aprovação interna.
+O **Punchout** permite a integração com sistemas externos de procurement, possibilitando que usuários de compras se autentiquem na loja VTEX e naveguem pelo catálogo diretamente da sua plataforma de procurement. Após selecionar os produtos, os compradores podem transferir o carrinho de volta ao sistema de procurement para aprovação interna.
 
 Essa funcionalidade atende organizações que utilizam software de procurement centralizado e precisam que as vitrines de seus fornecedores estejam integradas aos fluxos de compra existentes.
 
@@ -133,7 +134,13 @@ Essa funcionalidade atende organizações que utilizam software de procurement c
 
 ## Pedido rápido com IA
 
-Compradores podem criar um carrinho rapidamente enviando um arquivo com os itens. Após o envio, o **Agente de entrada de pedidos** monta o pedido e o comprador pode finalizar a compra em seguida. Essa funcionalidade está disponível apenas para contas selecionadas entre as lojas que usam o B2B Buyer Portal. Saiba mais em [Pedido rápido com IA](https://help.vtex.com/pt/docs/tutorials/pedido-rapido-com-ia).
+Compradores podem criar um carrinho rapidamente enviando um arquivo com os itens. Após o envio, o **Agente de entrada de pedidos** monta o pedido e o comprador pode finalizar a compra em seguida. Essa funcionalidade está disponível apenas para contas selecionadas entre as lojas que usam o **B2B Buyer Portal**. Saiba mais em [Pedido rápido com IA](https://help.vtex.com/pt/docs/tutorials/pedido-rapido-com-ia).
+
+## Compras com múltiplos contratos
+
+Com a funcionalidade **Multi-Entity Purchasing**, usuários de uma organização compradora podem comprar sob diferentes contratos na mesma loja. Uma unidade organizacional pode ter até 20 contratos, e em cada sessão o comprador opera sob um único contrato ativo, que pode ser trocado sem sair da unidade organizacional. A **Multi-Entity Purchasing** é voltada aos usuários da própria organização compradora, e não a representantes de vendas e agentes de suporte, que usam a personificação de usuários. As funcionalidades **Order on Behalf** e **Remote Buyer Support** também são diferentes da **Multi-Entity Purchasing**.
+
+Essa funcionalidade está disponível apenas para contas selecionadas entre as lojas que usam o **B2B Buyer Portal**. Saiba mais em [Unidades organizacionais](https://help.vtex.com/pt/docs/tutorials/unidades-organizacionais) e [Gerenciar contratos da unidade organizacional](https://help.vtex.com/pt/docs/tutorials/gerenciar-contratos-da-unidade-organizacional).
 
 ## Saiba mais
 
