@@ -13112,6 +13112,18 @@
       {
         "from": "/es/docs/tutorials/anadir-soporte-a-3ds-en-la-integracion-con-adyen",
         "to": "https://developers.vtex.com/docs/apps/adyen.payment-provider-v3#3ds-authentication-type-required"
+      },
+      {
+        "from": "/pt/docs/tutorials/configurar-o-conector-promissorias",
+        "to": "/pt/docs/tutorials/configurar-pagamentos-com-promissoria#configurar-provedor-de-pagamento"
+      },
+      {
+        "from": "/en/docs/tutorials/setting-up-the-notes-payable-conector",
+        "to": "/en/docs/tutorials/setting-up-payments-with-notes-payable#setting-up-a-payment-provider"
+      },
+      {
+        "from": "/es/docs/tutorials/configurar-conector-pagares",
+        "to": "/es/docs/tutorials/configurar-pagos-con-pagare#configurar-proveedor-de-pago"
       }
     ]
   }

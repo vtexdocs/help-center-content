@@ -267,7 +267,7 @@ A continuación se presentan los requisitos para cada tema:
   - [Registrar estrategia de envío](https://help.vtex.com/es/docs/tutorials/estrategia-de-envio)
   - [Relacionar la estrategia de envío y almacén con el muelle](https://help.vtex.com/es/docs/tutorials/gestionar-el-muelle)
 - Pagos
-  - [Configurar el conector Pagarés](https://help.vtex.com/es/docs/tutorials/configurar-conector-pagares)
+  - [Configurar pagos con Pagaré](https://help.vtex.com/es/docs/tutorials/configurar-pagos-con-pagare)
   - Registrar proveedores de pagos y antifraude
 
 - Aumentar el desempeño de la tienda utilizando las herramientas de [tecnología](https://developers.vtex.com/docs/guides/faststore/managing-performance-overview) adecuadas.
@@ -312,7 +312,7 @@ A continuación se presentan los requisitos para cada tema:
   - [Registrar estrategia de envío](https://help.vtex.com/es/docs/tutorials/estrategia-de-envio)
   - [Relacionar la estrategia de envío y almacén con el muelle](https://help.vtex.com/es/docs/tutorials/gestionar-el-muelle)
 - Pagos
-  - [Configurar el conector Pagarés](https://help.vtex.com/es/docs/tutorials/configurar-conector-pagares)
+  - [Configurar pagos con Pagaré](https://help.vtex.com/es/docs/tutorials/configurar-pagos-con-pagare)
   - [Registrar afiliaciones de gateway](https://help.vtex.com/es/docs/tutorials/afiliaciones-de-gateway)
 - Desempeño
   - Aumentar el desempeño del sitio web de la tienda usando herramientas de [optimización de desempeño](https://developers.vtex.com/docs/guides/vtex-io-documentation-best-practices-for-optimizing-performance)

@@ -267,7 +267,7 @@ Below are the requirements for each topic:
   - [Adding shipping strategies](/en/docs/tutorials/shipping-strategy)
   - [Associating a shipping strategy and warehouse with a loading dock](/en/docs/tutorials/managing-loading-docks)
 - Payments
-  - [Configuring the Notes Payable provider](/en/docs/tutorials/setting-up-the-notes-payable-conector)
+  - [Setting up payments with Notes Payable](/en/docs/tutorials/setting-up-payments-with-notes-payable)
   - [Adding gateway providers](/en/docs/tutorials/registering-gateway-affiliations/)
 - Improving the store performance using the right[technology](https://developers.vtex.com/docs/guides/faststore/managing-performance-overview) tools.
 - [SEO](https://developers.vtex.com/docs/guides/faststore/seo-overview)
@@ -311,7 +311,7 @@ Below are the requirements for each topic:
   - [Adding shipping strategies](/en/docs/tutorials/shipping-strategy)
   - [Associating a shipping strategy and warehouse with a loading dock](/en/docs/tutorials/managing-loading-docks)
 - Payments
-  - [Configuring the Notes Payable provider](/en/docs/tutorials/setting-up-the-notes-payable-conector)
+  - [Setting up payments with Notes Payable](/en/docs/tutorials/setting-up-payments-with-notes-payable)
   - [Adding gateway providers](/en/docs/tutorials/registering-gateway-affiliations/)
 - Performance
   - Improving the store performance using performance [optimization tools](https://developers.vtex.com/docs/guides/vtex-io-documentation-best-practices-for-optimizing-performance)
