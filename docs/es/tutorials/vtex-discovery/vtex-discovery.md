@@ -13,7 +13,7 @@ VTEX Discovery es el conjunto de soluciones de VTEX para ayudar a tus clientes a
 
 Consulta en este artículo lo que incluye cada plan y los links a la documentación de cada funcionalidad.
 
-> ⚠️ VTEX Discovery está disponible solo para cuentas seleccionadas. Se aplican cargos adicionales.
+> ⚠️ VTEX Discovery está disponible solo para cuentas seleccionadas. Se aplican cargos adicionales. Si te interesa contratarlo, visita la [página de VTEX Discovery](https://www.vtex.com/en-us/products/discovery).
 
 ## Discovery Pro
 
