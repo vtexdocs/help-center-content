@@ -3,7 +3,7 @@ title: 'Cómo funciona la integración con Carrefour'
 id: UbtveAQnoQGKOkQIYG0uQ
 status: PUBLISHED
 createdAt: 2018-09-26T13:35:41.191Z
-updatedAt: 2023-09-22T20:09:43.231Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-09-22T20:09:43.231Z
 firstPublishedAt: 2018-10-11T20:58:12.080Z
 contentType: tutorial

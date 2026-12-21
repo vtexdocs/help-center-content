@@ -138,7 +138,7 @@ Atualmente, na plataforma VTEX você encontra os seguintes marketplaces:
 - [Renner](/pt/docs/tutorials/integracao-com-renner-e-camicado)  
 - [Enjoei](/pt/docs/tutorials/integracao-com-enjoei)  
 - [Wish](/pt/tracks/integracao-com-a-wish--50hbG4bzhSIhjz1lzqI1g4)  
-- [Shopee](/pt/tutorial/integracao-com-a-shopee-beta--5OV9idUY6fHu3P8grnCnqj)  
+- [Shopee](/pt/docs/tracks/visao-geral-da-integracao-shopee)  
 - [Facebook](/pt/tracks/integracao-com-o-facebook--7h8KvIC4DbRRc8VlyJ8PFc) 
 - [Google Shopping](/pt/tracks/configurar-integracao-com-o-google-shopping--25Sl7iOqq58PGfVfTAo8Xw)  
 - [Google Shopping Ads](/pt/tracks/como-fazer-campanhas-atraves-do-google-ads--47kz5PRQPK0IEaqGqiIuA)  

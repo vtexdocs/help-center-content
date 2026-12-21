@@ -19,7 +19,7 @@ subcategoryId: 2xWRgEIlR2ookieEmm4KQu
 
 - VTEX Store [Seller Management](/en/docs/tutorials/seller-management) is the page where marketplace operators add sellers, enter their information, and manage their status. This article will guide you through the steps needed to add a new seller. Information entered when creating a seller is not visible on the marketplace storefront and is only viewed by marketplace users at their VTEX Admin at **Marketplace > Management**.
 
-To add an unidentifiable seller, aka [white label seller](/en/docs/tutorials/white-label-seller), this model must be provided for in your contract with VTEX. In case you need to make changes to your contract, please contact your VTEX sales representative and submit a request to [add a franchise account](/en/docs/tutorials/what-is-a-franchise-account) through our Support. Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation. 
+To add an unidentifiable seller, aka [white label seller](/en/docs/tutorials/white-label-seller), this model must be covered by your contract with VTEX. With an active franchise account contract, create the accounts directly in the VTEX Admin under **Marketplace > Seller Management**. See the step-by-step guide in [Create franchise accounts from Admin](/en/docs/tutorials/create-franchise-accounts-from-admin). Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation. 
 
 > ℹ️ If you want to find new partners to sell in your marketplace, use the **Find sellers,** which facilitates the identification and the communication between marketplaces and sellers operating in the VTEX ecosystem, as well as certified partners.
 

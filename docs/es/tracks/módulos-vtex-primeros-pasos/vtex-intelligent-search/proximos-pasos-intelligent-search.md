@@ -3,7 +3,7 @@ title: 'Próximos pasos'
 id: 70STcbJCGfgNlBQbhp6y7o
 status: PUBLISHED
 createdAt: 2024-09-06T20:27:17.630Z
-updatedAt: 2024-09-06T20:34:12.359Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-09-06T20:34:12.359Z
 firstPublishedAt: 2024-09-06T20:29:24.695Z
 contentType: trackArticle
@@ -32,7 +32,7 @@ Accede a los ajustes y funcionalidades para optimizar los resultados de búsqued
 Accede a informes para monitorear Intelligent Search:
 
 * [Explicación de búsqueda](/es/docs/tutorials/explicacion-de-busqueda): simula búsquedas y muestra todas las referencias que se utilizaron para determinar el orden de los resultados.  
-* [Analytics](/es/docs/tutorials/intelligent-search-analytics): organiza los datos relativos a las búsquedas realizadas en la tienda y permite exportar los datos en un archivo CSV.  
+* [Analytics](https://help.vtex.com/es/docs/tutorials/analytics-de-la-busqueda): organiza los datos relativos a las búsquedas realizadas en la tienda y permite exportar los datos en un archivo CSV.  
 * [Historial de indexación](/es/docs/tutorials/historial-de-indexacion): monitorea la sincronización de todos los productos del [catálogo](/es/docs/tutorials/catalogo-vision-general) enviados a Intelligent Search.
 
 ## Cómo funciona la búsqueda

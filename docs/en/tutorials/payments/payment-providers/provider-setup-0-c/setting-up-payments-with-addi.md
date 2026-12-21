@@ -24,7 +24,8 @@ To configure Addi, follow the steps below:
 3. Type the name __Addi__ in the search bar and click on the name of the provider.
 4. Fill in the __Application Key__ and __Application Token__ fields with data provided by Addi.
 5. In the __Country of Operation__ field, select the country where the connector will operate.
-6. Click on __Save__.
+6. If you want to use [payment split](/en/docs/tutorials/split-payment) in your store, select the option __Enable payout split and send payment recipients__ and indicate the __Accountable for payment processing charges__ and __Accountable for chargebacks__ (marketplace, sellers or marketplaces and sellers).
+7. Click on __Save__.
 
 ## Setting up the payment condition
 

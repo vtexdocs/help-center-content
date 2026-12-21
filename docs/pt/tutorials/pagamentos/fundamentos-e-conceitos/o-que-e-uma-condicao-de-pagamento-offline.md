@@ -21,5 +21,3 @@ Exemplos de condições de pagamento offline:
 
 - **Boleto bancário:** o cliente paga direto ao banco, em agência, caixa eletrônico ou aplicativo, antes de o produto seguir para a entrega. O fluxo completo está em [Boleto bancário registrado: fluxo básico de pagamento](/pt/docs/tutorials/boleto-bancario-registrado-fluxo-basico-de-um-pagamento). Para ativar o boleto na loja, veja [Configurar boleto bancário](/pt/docs/tutorials/como-configurar-boleto-bancario).
 - **Ficha Depósito:** usada no México. O cliente paga em pontos autorizados. O funcionamento está em [O que é Ficha Depósito](/pt/docs/tutorials/o-que-e-ficha-deposito).
-- **Condições offline do Mercado Pago:** disponíveis em países da América Latina. A configuração está em [Configurar condições de pagamento offline usando MercadoPago (América Latina)](/pt/docs/tutorials/configurar-condicoes-de-pagamento-offline-usando-mercadopago-latam).
-

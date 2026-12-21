@@ -3,7 +3,7 @@ title: 'Order errors in the Dafiti integration'
 id: 4t8AIA9R671jGHY8MOwHhS
 status: PUBLISHED
 createdAt: 2021-09-08T14:37:11.608Z
-updatedAt: 2026-10-07T22:36:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2023-03-29T23:37:09.005Z
 firstPublishedAt: 2021-09-08T14:56:15.029Z
 contentType: tutorial

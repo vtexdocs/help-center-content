@@ -12,7 +12,7 @@ slugEN: customizing-vtex-sales-app
 locale: pt
 trackId: zav76TFEZlAjnyBVL5tRc
 trackSlugEN: vtex-sales-app-getting-started-and-setting-up
-order: 8
+order: 9
 ---
 
 A experiência do VTEX Sales App é customizável: você pode aplicar funcionalidades e configurações específicas de acordo com as necessidades do seu negócio, além de adaptar o layout do aplicativo de acordo com a identidade da sua marca.

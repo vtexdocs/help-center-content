@@ -1,7 +1,7 @@
 ---
 title: 'Prevención de Fraude'
 createdAt: 2026-03-27T00:00:00.000Z
-updatedAt: 2026-10-13T20:27:00.000Z
+updatedAt: 2026-12-17T15:56:00.000Z
 contentType: tutorial
 productTeam: Others
 slugEN: fraud-prevention
@@ -47,6 +47,17 @@ La tabla **Historial de detecciones** muestra los detalles de los intentos anali
 | Acción del algoritmo | Acción ejecutada automáticamente con base en la puntuación de fraude (autorizar o bloquear la transacción). La acción ejecutada puede diferir de la acción sugerida si el bloqueo automático está desactivado en el momento del intento. |
 | Acción sugerida | Acción recomendada por el mecanismo de análisis de fraude para ese intento de transacción, de acuerdo con el riesgo identificado. De forma predeterminada, a partir de una puntuación de 0.9 se recomienda bloquear la transacción, pero esta configuración puede modificarse al contratar el producto o contactando al [Soporte](https://help.vtex.com/es/docs/tutorials/abrir-tickets-para-el-soporte-vtex). |
 | Puntuación de fraude | Puntuación de 0 a 1 que indica la probabilidad de fraude. Cuanto más cerca de 1, mayor es la probabilidad. |
+
+## Activación y desactivación automática de las acciones
+
+Prevención contra fraudes analiza todos los intentos de pago, pero no bloquea toda transacción sospechosa. Las transacciones con score alto pueden ser aprobadas, principalmente al inicio de un ataque o cuando son intentos aislados.
+
+Las acciones de bloqueo se activan automáticamente, lo más rápido posible, cuando se identifica un patrón de ataque. Cuando el comportamiento vuelve a la normalidad, se desactivan para no afectar a los compradores legítimos.
+
+El marcador junto al título del dashboard en el Admin muestra el estado actual:
+
+* **Acciones activas:** el bloqueo está activado y se aplica a los intentos sospechosos.
+* **Acciones inactivas:** los intentos continúan siendo analizados y recibiendo score, pero no se bloquean.
 
 ## Permisos requeridos
 

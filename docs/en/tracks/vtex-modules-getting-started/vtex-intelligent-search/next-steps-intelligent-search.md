@@ -3,7 +3,7 @@ title: 'Next steps'
 id: 70STcbJCGfgNlBQbhp6y7o
 status: PUBLISHED
 createdAt: 2024-09-06T20:27:17.630Z
-updatedAt: 2024-09-06T20:34:12.359Z
+updatedAt: 2026-12-09T23:09:07.000Z
 publishedAt: 2024-09-06T20:34:12.359Z
 firstPublishedAt: 2024-09-06T20:29:24.695Z
 contentType: trackArticle
@@ -32,7 +32,7 @@ Access settings and features to optimize search results:
 Access reports to monitor Intelligent Search:
 
 * [Search explanation](/en/docs/tutorials/explained-search): Simulates searches and displays all the references used to determine the ranking of the results.  
-* [Analytics](/en/docs/tutorials/intelligent-search-analytics): Organizes data related to the searches performed in the store and allows you to export this data in a CSV file.  
+* [Analytics](https://help.vtex.com/en/docs/tutorials/search-analytics): Organizes data related to the searches performed in the store and allows you to export this data in a CSV file.  
 * [Indexing history](/en/docs/tutorials/indexing-history): Monitors the synchronization status of all products in the [Catalog](/en/docs/tutorials/catalog-overview) sent to Intelligent Search.
 
 ## How search works
