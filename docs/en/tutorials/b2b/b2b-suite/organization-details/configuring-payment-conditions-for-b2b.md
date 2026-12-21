@@ -17,7 +17,7 @@ subcategoryId: 3b0iTwoSQZq9m3Z2ezbWLd
 
 > ⚠️ This documentation applies to B2B Suite only.
 
-In a B2B operation, [payment conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455?&utm_source=autocomplete) are assigned to the buying organization. You determine the payment options that the organization users see at checkout.
+In a B2B operation, [payment conditions](/en/docs/tutorials/configuring-payment-conditions?&utm_source=autocomplete) are assigned to the buying organization. You determine the payment options that the organization users see at checkout.
 
 An organization administrator user can customize the available payment options by cost center.
 

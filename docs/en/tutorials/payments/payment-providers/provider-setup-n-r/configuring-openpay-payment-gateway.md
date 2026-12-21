@@ -44,7 +44,7 @@ Now you just have to install the Openpay provider in your store. Follow the step
 
 ## Configuring payment conditions
 
-To configure the payment methods to be processed by Openpay, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Openpay, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

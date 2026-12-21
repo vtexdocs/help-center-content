@@ -20,7 +20,7 @@ Mercado Pago offers two exclusive payment methods that you can configure on VTEX
 - **Mercado Pago Offline**: Allows the use of [offline payments available in Latin America (LATAM)](/en/docs/tutorials/list-of-payment-providers-by-country).
 - **Mercado Pago Wallet**: A digital wallet that allows customers to pay using credits from their Mercado Pago account.
 
-Each of them is configured as a payment condition, with the common fields described in [Configuring payment conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+Each of them is configured as a payment condition, with the common fields described in [Configuring payment conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 ## Before you begin
 

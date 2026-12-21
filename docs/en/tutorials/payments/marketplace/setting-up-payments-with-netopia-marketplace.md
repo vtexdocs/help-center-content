@@ -29,7 +29,7 @@ To configure Netopia Marketplace, follow the steps below:
 8. In __Provider Fields__, select or complete the fields __POS ID__, __Environment__, __Delay to auto cancel (hours)__, and __Delay to auto capture (minutes)__ according to the provider's instructions.
 9. Click `Save`.
 
-To configure the payment methods to be processed by Netopia Marketplace, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Netopia Marketplace, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

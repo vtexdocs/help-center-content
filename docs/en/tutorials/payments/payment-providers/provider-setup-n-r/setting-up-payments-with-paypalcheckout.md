@@ -28,7 +28,7 @@ To configure PayPalCheckout, follow the steps below:
 7. In **Provider Fields**, select or complete the fields **FraudNet - Source Web Id**, **Enable STC**, **High Risk Transaction**, **STC Merchant Id**, **Vertical**, **Locale**, **Sandbox**, **Force login (ACDC)**, **Display Powered by PayPal Logo (ACDC)**, **Language**, **AutoClick (Checkout & BCDC)**, **Installments rules**, **T&C Checkbox identifier**, **Invoice ID**, **Account type**, and **Groceries or Subscriptions** according to the provider's  instructions.
 8. Click `Save`.
 
-To configure the payment methods to be processed by PayPalCheckout, access [Configuring Payment Conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by PayPalCheckout, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/docs/tutorials/special-conditions).
 

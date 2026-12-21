@@ -34,7 +34,7 @@ To configure Payway, follow the steps below:
 8. In **Provider Fields**, configure the fields **Site ID**, **Api Key Public**, **Api Key Private**, **Payment type**, **Do you use Cybersource?**, **Cuotas MiPyme**, **Plan Z**, **Límite Superior de Captura Permitido (%)** and **Límite Inferior de Captura Permitido (%)** according to the provider's instructions.
 9. Click `Save`.
 
-To configure the payment methods to be processed by Payway, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Payway, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

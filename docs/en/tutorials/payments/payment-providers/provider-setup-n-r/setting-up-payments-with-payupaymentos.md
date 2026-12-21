@@ -22,7 +22,7 @@ To configure PayuPaymentOS, follow the steps below:
 7. In **Provider Fields**, fill in the **Public API Key**, **Soft descriptor**, **Apple Pay Merchant ID**, **Apple Pay Merchant ID Certificate**, and **Apple Pay Private Key** fields according to the provider's instructions.
 8. Click `Save`.
 
-To configure the payment methods to be processed by PayuPaymentOS, access [Configuring Payment Conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by PayuPaymentOS, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/docs/tutorials/special-conditions).
 

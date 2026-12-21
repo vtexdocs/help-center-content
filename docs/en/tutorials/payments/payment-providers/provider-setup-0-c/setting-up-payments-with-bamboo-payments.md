@@ -35,7 +35,7 @@ To configure Bamboo-Payments, follow the steps below:
 9. In **Habilitar autorización y captura**, **País de operación**, **Límite Superior de Captura Permitido (%)** and **Límite Inferior de Captura Permitido (%)** select the desired options.
 10. Click **Save**.
 
-To configure the payment methods to be processed by Bamboo-Payments, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Bamboo-Payments, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

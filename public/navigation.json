@@ -31065,7 +31065,7 @@
                         "pt": "Configurar condições de pagamento"
                       },
                       "slug": {
-                        "en": "how-to-configure-payment-conditions",
+                        "en": "configuring-payment-conditions",
                         "es": "condiciones-de-pago",
                         "pt": "condicoes-de-pagamento"
                       },
@@ -40389,6 +40389,21 @@
             },
             {
               "name": {
+                "en": "Failure in Organizations Requests status update",
+                "es": "Actualización del estado de las solicitudes de fallos de las organizaciones",
+                "pt": "Atualização do status de falhas nas solicitações da organização"
+              },
+              "slug": {
+                "en": "failure-in-organizations-requests-status-update",
+                "es": "actualizacion-del-estado-de-las-solicitudes-de-fallos-de-las-organizaciones",
+                "pt": "atualizacao-do-status-de-falhas-nas-solicitacoes-da-organizacao"
+              },
+              "origin": "",
+              "type": "markdown",
+              "children": []
+            },
+            {
+              "name": {
                 "en": "Malformed button in B2B Suite Organizations Custom Fields Admin UI",
                 "es": "Botón con un formato incorrecto en la interfaz de administración de campos personalizados de las organizaciones de B2B Suite",
                 "pt": "Botão com formato incorreto na interface de administração de campos personalizados das organizações do B2B Suite"
@@ -40427,21 +40442,6 @@
                 "en": "sku-quantity-miscount-in-checkout-when-more-for-less-promotion-is-applied-in-b2b-quotes",
                 "es": "error-en-el-recuento-de-la-cantidad-de-sku-en-el-proceso-de-pago-cuando-se-aplica-la-promocion-mas-por-menos-en-las-cotizaciones-b2b",
                 "pt": "erro-na-contagem-da-quantidade-de-skus-no-checkout-quando-a-promocao-mais-por-menos-e-aplicada-em-orcamentos-b2b"
-              },
-              "origin": "",
-              "type": "markdown",
-              "children": []
-            },
-            {
-              "name": {
-                "en": "Failure in Organizations Requests status update",
-                "es": "Fallo en la actualización del estado de las solicitudes de organizaciones",
-                "pt": "Falha na atualização do status das solicitações das organizações"
-              },
-              "slug": {
-                "en": "failure-in-organizations-requests-status-update",
-                "es": "fallo-en-la-actualizacion-del-estado-de-las-solicitudes-de-organizaciones",
-                "pt": "falha-na-atualizacao-do-status-das-solicitacoes-das-organizacoes"
               },
               "origin": "",
               "type": "markdown",

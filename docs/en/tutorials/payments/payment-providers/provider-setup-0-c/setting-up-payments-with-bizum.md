@@ -34,7 +34,7 @@ To configure Bizum, follow the steps below:
 8. In **Provider Fields**, select or complete the fields **MerchantCode**, **SignatureKey**, and **Terminal** according to the provider's  instructions.
 9. Click `Save`.
 
-To configure the payment methods to be processed by Bizum, access [Configuring Payment Conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by Bizum, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/docs/tutorials/special-conditions).
 

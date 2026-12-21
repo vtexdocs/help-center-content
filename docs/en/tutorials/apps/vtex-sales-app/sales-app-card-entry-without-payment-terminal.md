@@ -94,7 +94,7 @@ Credit card network IDs need to be enabled for payments in this method. To confi
 
 1. In the VTEX Admin, go to **Store settings > Payment > Settings** or type **Settings** in the search bar at the top of the page.
 2. Check if the IDs of the credit card networks are `Active`. If they aren't, proceed to the next step.
-3. Set up a [credit card payment condition](/en/docs/tutorials/how-to-configure-payment-conditions) for your store.
+3. Set up a [credit card payment condition](/en/docs/tutorials/configuring-payment-conditions) for your store.
 
 ## Using the solution
 

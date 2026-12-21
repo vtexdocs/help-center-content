@@ -306,7 +306,7 @@ Learn more in the [Login (SSO)](https://developers.vtex.com/docs/guides/login-in
 
 ### Payments
 
-VTEX [Payment](/en/tracks/vtex-store-overview--eSDNk26pdvemF3XKM0nK9/3MYcZaojb5HSUg6ufm6GxQ#payments) systems offer extensive features to support various [payment methods](https://developers.vtex.com/docs/guides/payments-integration-payment-methods), [conditions](/en/docs/tutorials/how-to-configure-payment-conditions), and integrations. Payments on VTEX have the following [purchase flow](https://developers.vtex.com/docs/guides/payments-integration-purchase-flows) options:
+VTEX [Payment](/en/tracks/vtex-store-overview--eSDNk26pdvemF3XKM0nK9/3MYcZaojb5HSUg6ufm6GxQ#payments) systems offer extensive features to support various [payment methods](https://developers.vtex.com/docs/guides/payments-integration-payment-methods), [conditions](/en/docs/tutorials/configuring-payment-conditions), and integrations. Payments on VTEX have the following [purchase flow](https://developers.vtex.com/docs/guides/payments-integration-purchase-flows) options:
 
 - **Transparent:** The payment process is integrated directly into the checkout, where the buyer chooses the desired payment method.
 - **Redirect:** Opens a new window in the buyer's browser, where the payment is processed by an external service. After completing the payment, the buyer is redirected back to the checkout to place their order.

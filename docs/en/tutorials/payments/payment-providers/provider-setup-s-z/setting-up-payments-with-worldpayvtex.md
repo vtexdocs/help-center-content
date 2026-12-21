@@ -33,7 +33,7 @@ To configure WorldpayVTEX, follow the steps below:
 
 8. Click `Save`.
 
-To configure the payment methods to be processed by WorldpayVTEX, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by WorldpayVTEX, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 
