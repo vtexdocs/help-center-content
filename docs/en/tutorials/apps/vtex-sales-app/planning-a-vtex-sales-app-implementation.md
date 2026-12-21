@@ -55,7 +55,7 @@ Choose the setting that corresponds to the operation architecture:
 
 - **No [omnichannel architecture](/en/docs/tracks/unified-commerce-101):** Set up Sales App on the main account using the same sales channel and the same warehouses as the ecommerce website.
 - **With omnichannel and multi-warehouse architecture:** Add each physical store as a warehouse on the main account. This option is recommended if you don't need separate price management per store.
-- **With franchise accounts:** Create a franchise account for each store. Franchise accounts must have the same catalog as the main account but can have their own logistics settings.
+- **With franchise accounts:** Create a franchise account for each store. Franchise accounts must have the same catalog as the main account but can have their own logistics settings. To create franchise accounts from the Admin, see [Create franchise accounts from Admin](/en/docs/tutorials/create-franchise-accounts-from-admin).
 
 ### Ship From Store
 

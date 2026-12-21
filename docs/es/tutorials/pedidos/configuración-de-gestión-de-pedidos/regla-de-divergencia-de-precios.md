@@ -3,7 +3,7 @@ title: 'Regla de Divergencia de precios'
 id: 6RlFLhD1rIRRshl83KnCjW
 status: PUBLISHED
 createdAt: 2021-12-25T20:10:25.853Z
-updatedAt: 2024-03-22T15:11:31.300Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-03-22T15:11:31.300Z
 firstPublishedAt: 2021-12-25T21:05:20.600Z
 contentType: tutorial

@@ -1,7 +1,7 @@
 ---
 title: 'Importar e exportar imagens de produtos e SKUs via planilha'
 createdAt: 2025-09-26T15:59:03.761Z
-updatedAt: 2026-03-09T22:58:33.129Z
+updatedAt: 2026-12-16T22:58:33.129Z
 contentType: tutorial
 productTeam: Marketing & Merchandising
 slugEN: importing-and-exporting-product-and-sku-images-using-a-spreadsheet
@@ -60,13 +60,13 @@ A tabela a seguir apresenta a descrição e o exemplo de preenchimento dos campo
 | ID SKU* | Código numérico único que identifica o SKU. | 310119261 |
 | Nome SKU | Nome do SKU, ou seja, que identifica a variação do produto. | M |
 | Código de referência SKU | Código de referência único do SKU, utilizado apenas internamente pela loja. Utilize uma combinação única de letras e/ou números. | camisaVerao26 |
-| ID Imagem | Código numérico que identifica a imagem do SKU. Para a importação de uma nova imagem, deixe o campo em branco, e para uma atualização de imagem existente mantenha o valor. | 167002 |
+| ID Imagem | Código numérico que identifica a imagem do SKU. Para a importação de uma nova imagem, deixe o campo em branco, e para uma atualização de imagem existente, mantenha o valor. | 167002 |
 | Nome Imagem | Nome da imagem, utilizado apenas internamente na loja. Este campo não permite o uso de caracteres especiais, acentos ou espaços em branco. | lateral_camiseta_azul |
 | Posição Imagem | Número da posição de exibição da imagem no site, onde `0` corresponde à primeira posição, `1` à segunda posição, e assim por diante. | 0 |
 | Label Imagem | Nome que identifica a "etiqueta" da imagem, utilizado internamente pelo lojista para referenciar valores comuns às imagens. | Vista lateral |
 | Texto Imagem | Texto que será associado à imagem, usado internamente na loja. Não utilize caracteres especiais ou acentos, e não repita valores dos campos **Nome Imagem** e **Label Imagem**. | lateral camiseta verao26 |
-| Caminho Imagem | Nome que compõem parte da URL da imagem que está hospedada na plataforma VTEX. Ele aparece após a última barra `/`, incluindo a extensão do arquivo. Caso o campo não esteja preenchido, deixe-o em branco. | camiseta_azul_gola_redonda.jpg |
-| URL de importação Imagem | Imagem a ser associada ao SKU. Para importar uma nova imagem, este campo é obrigatório e deve ser [preenchido com a URL](/pt/docs/tutorials/como-definir-a-url-de-um-produto) do arquivo hospedado. Ela deve começar com o identificador de protocolo HTTP (`http://`) e terminar com uma das seguintes extensões:<ul><li>jpg</li><li>png</li><li>gif</li><li>ico</li><li>svg</li><li>webp</li></ul>Para atualizar uma imagem existente, deixe o campo em branco. Caso contrário, a imagem será criada novamente, gerando uma duplicação. | `http://arquivos.com/ids/image/camiseta_azul_gola_redonda.jpg` |
+| Caminho Imagem | Nome que compõe parte da URL da imagem que está hospedada na plataforma VTEX. Ele aparece após a última barra `/`, incluindo a extensão do arquivo. Caso o campo não esteja preenchido, deixe-o em branco. | camiseta_azul_gola_redonda.jpg |
+| URL de importação Imagem | Imagem a ser associada ao SKU. Para importar uma nova imagem, este campo é obrigatório e deve ser [preenchido com a URL](/pt/docs/tutorials/como-definir-a-url-de-um-produto) do arquivo hospedado. Ela deve começar com o identificador de protocolo HTTP (`http://`) e terminar com uma das seguintes extensões:<ul><li>jpg</li><li>png</li><li>gif</li><li>ico</li><li>svg</li><li>webp</li></ul>Para atualizar uma imagem existente, deixe o campo em branco. Caso o campo esteja preenchido, a URL informada será ignorada. | `http://arquivos.com/ids/image/camiseta_azul_gola_redonda.jpg` |
 
 ## Saiba mais
 

@@ -3,7 +3,7 @@ title: 'Bridge Logs Data Pipeline'
 id: 2RFVJZL19nsWBSB4IXA0Z
 status: PUBLISHED
 createdAt: 2024-09-13T16:45:05.348Z
-updatedAt: 2025-03-07T11:30:01.974Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2025-03-07T11:30:01.974Z
 firstPublishedAt: 2024-09-13T17:17:56.608Z
 contentType: tutorial

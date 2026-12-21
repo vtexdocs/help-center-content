@@ -45,6 +45,10 @@ However, you do not have to worry about that. Once the integration with the VTEX
 
 > ℹ️ There may be a delay of up to 30 minutes between processing a product's data change and updating it in the feed.
 
+## Updating prices
+
+> ℹ️ To update price information on Google Shopping, you need to configure a fixed price for the submitted products. To learn more, see the following settings: [Updating prices in marketplaces](/en/docs/tutorials/updating-prices-in-marketplaces) and [Price rule - Concept definition](/en/docs/tracks/regra-de-preco-definicao-de-conceito).
+
 ## Using custom labels
 
 In addition to basic product information, you can upload custom labels to Google Shopping. This feature is called *custom labels* and allows you to classify offers based on criteria you define, such as promotional campaigns, seasonality, margins, or target audience.  

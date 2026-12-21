@@ -1,7 +1,7 @@
 ---
 title: 'B2B Buyer Portal'
 createdAt: '2026-04-06T10:00:00.000Z'
-updatedAt: '2026-04-24T10:00:00.000Z'
+updatedAt: '2026-12-01T00:00:00.000Z'
 contentType: tutorial
 productTeam: B2B
 slugEN: b2b-buyer-portal
@@ -26,6 +26,7 @@ This article summarizes the main **B2B Buyer Portal** features and redirects to 
 - [Address and payment management](#address-and-payment-management)
 - [Organization account](#organization-account)
 - [Punchout](#punchout)
+- [AI Quick Order](#ai-quick-order)
 
 ## Contracts
 
@@ -92,7 +93,7 @@ During checkout, the system automatically verifies applicable allocations, ensur
 - **Approval workflows:** Up to five hierarchical approval levels, where final approval requires all levels' authorization.
 - **Custom criteria:** Order approval rules based on budgets, order origin, and other factors.
 
-This governance layer ensures purchasing activity complies with internal policies before orders are placed.
+These rules are evaluated when an order is submitted, so it only moves forward in the order flow once it complies with internal policies.
 
 > ℹ️ Learn more about settings in [Adding or editing buying policies](https://help.vtex.com/en/docs/tutorials/adding-or-editing-buying-policies).
 
@@ -129,6 +130,10 @@ Punchout allows integration with external procurement systems, enabling purchasi
 This feature serves organizations that use centralized procurement software and need their suppliers' storefronts integrated into existing purchasing workflows.
 
 > ℹ️ This feature is exclusively supported by the [Punchout API](https://developers.vtex.com/docs/api-reference/punchout-api#overview). Learn more in the [Punchout integration guide](https://developers.vtex.com/docs/guides/punchout).
+
+## AI Quick Order
+
+Buyers can quickly create a cart by uploading a file with the items. After the upload, the **Order Entry Agent** creates the order, and the buyer can complete the purchase immediately. This feature is only available to select accounts among stores that use B2B Buyer Portal. Learn more in [AI Quick Order](https://help.vtex.com/en/docs/tutorials/ai-quick-order).
 
 ## Learn more
 

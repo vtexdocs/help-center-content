@@ -56,8 +56,8 @@ Los moderadores del proyecto pueden definir una meta de tiempo opcional para cua
 
 Las mismas metas también pueden notificar a la operación fuera del widget:
 
-- Aparece un toast en **Analytics**, en cualquier dashboard abierto, cuando la cantidad de chats de soporte por encima del límite alcanza el número que configuraste. El valor predeterminado es 5. El toast vuelve a aparecer solo después de que esa cantidad baja del límite y lo alcanza otra vez. Mientras la cantidad se mantiene en el límite o por encima, no vuelve a aparecer.
-- Se puede enviar un correo electrónico a los moderadores y gerentes seleccionados, con un mensaje por meta (tiempo de espera, tiempo hasta la primera respuesta o duración del chat), usando la misma regla de conteo del toast.
+- Cuando el número de atenciones por encima del límite alcanza el valor configurado, aparece una notificación en la pantalla. La notificación solo reaparece después de que el recuento caiga por debajo del límite y alcance el valor configurado nuevamente.
+- Se puede enviar un correo electrónico a los moderadores y gerentes seleccionados, con un mensaje por meta (tiempo de espera, tiempo para la 1ª respuesta o duración de la conversación), siguiendo la misma regla que la notificación.
 
 Para definir las metas, la cantidad de chats de soporte que deben superarlas y los destinatarios de correo electrónico, consulta [Analytics: Configurar alertas operativas](https://help.vtex.com/es/docs/tutorials/analytics-configurar-alertas-operativas).
 
@@ -81,7 +81,7 @@ Para expandir y ver la lista completa de tags, haz clic en `Ver todo`.
 
 #### 6. Volumen por canal
 
-Muestra cómo se distribuyen los chats de soporte entre los canales usados en el proyecto. Selecciona **Esperando** o **En curso** para ver la cantidad de ese estado. Cada canal muestra su ícono y el número de chats de soporte. Con **En curso** seleccionado, el pie de página muestra cuántos canales tienen chats en curso.
+Muestra cómo se distribuyen los chats de soporte entre los canales usados en el proyecto, como Facebook, Instagram, WhatsApp, entre otros. Selecciona **Esperando** o **En curso** para ver la cantidad de ese estado. Cada canal muestra su ícono y el número de chats de soporte. Con **En curso** seleccionado, el pie de página muestra cuántos canales tienen chats en curso.
 
 #### 7. CSAT
 
@@ -109,7 +109,7 @@ Cuando hay una meta de tiempo configurada, la tabla destaca los chats de soporte
 - **Esperando:** destaca los chats cuyo tiempo de espera supera la meta de tiempo de espera promedio.
 - **En curso:** destaca los chats que superan la meta de tiempo hasta la primera respuesta o la meta de duración del chat. Si un chat supera ambas, la fila muestra la alerta de primera respuesta.
 
-Las columnas muestran información como contacto, tiempo de espera, tiempo hasta la primera respuesta, representante responsable, departamento y cola.
+Las columnas muestran información como contacto, tiempo de espera, tiempo hasta la primera respuesta, representante responsable, departamento, cola y canal.
 
 Al hacer clic en uno de los chats de soporte, se te redirigirá a la página de Live Desk en la sección **Operaciones**.
 
@@ -172,8 +172,9 @@ Esta pestaña contiene información sobre los chats de soporte finalizados. Incl
 | **Tiempo hasta la primera respuesta** | Intervalo promedio entre el momento en que el contacto entra en el chat de soporte y el primer mensaje del representante. |
 | **Duración** | Tiempo que duró el chat de soporte del inicio al fin. |
 | **Contacto** | Nombre del cliente que se puso en contacto con el chat de soporte. |
+| **Canal** | Canal donde ocurrió el chat de soporte (como **WhatsApp** o **Shopping Assistant**). |
 | **Protocolo** | Número del protocolo del chat de soporte. |
-| **Puntuación CSAT** | Puntuación de satisfacción del cliente a partir de la respuesta nativa de CSAT de ese chat de soporte finalizado, cuando el contacto respondió la encuesta. |
+| **Puntuación CSAT** | Puntuación de satisfacción del cliente a partir de la respuesta nativa de CSAT de ese chat de soporte cerrado, en caso de que el contacto haya respondido la encuesta. |
 
 ##### Representante
 
@@ -235,6 +236,26 @@ La sección **Conversaciones** muestra un resumen del volumen y la distribución
 | **Atendido por IA** | Porcentaje y número total de conversaciones finalizadas por el agente de IA sin transferirlas a soporte humano. |
 | **No atendido por IA** | Porcentaje y número total de conversaciones en las que el agente de IA no logró finalizar el chat de soporte. |
 | **Transferidas a Live Desk** | Porcentaje y número total de conversaciones que necesitaron soporte humano en Live Desk. |
+
+### Criterios de Atendido por IA
+
+En el cierre diario, los chats de soporte se clasifican como **Atendido por IA** o **No atendido por IA**, según una serie de criterios. Estos criterios se pueden editar al hacer clic en el botón <i class="fas fa-ellipsis-v" aria-hidden="true"></i>.
+
+El panel lateral se abre con dos secciones:
+
+- **Criterios base**: se aplican a todos los proyectos. No puedes editarlos ni removerlos.
+- **Tus criterios**: se aplican solo al proyecto específico. Puedes agregar, editar y eliminar tus criterios. El límite es de 10 criterios.
+
+Para agregar un criterio sigue los pasos a continuación:
+
+1. En la pantalla de **Criterios de Atendido por IA**, haz clic en `Agregar criterio`.
+2. Ingresa tu criterio en el campo de mensaje y haz clic en `Validar`.
+
+> ❗ La IA rechaza criterios vacíos, ofensivos, fuera de alcance, imposibles de evaluar a partir de una conversación o que contradicen un criterio base. El panel explica por qué el criterio no se validó. Reescribe el criterio e intenta validarlo de nuevo.
+
+3. Cuando tu criterio sea validado, haz clic en `Guardar`.
+
+Una vez guardado, este criterio contará para la métrica de **Atendido por IA** a partir de la próxima evaluación diaria. Las conversaciones y métricas anteriores no se modificarán.
 
 ### Contactos
 

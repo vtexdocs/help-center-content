@@ -32,7 +32,8 @@ To configure Culqi, follow the steps below:
 - **Disabled**: Capture takes place only when the order is invoiced. If you select this behavior, it is important to pay attention to the invoicing time, as invoicing can exceed the capture time agreed with the payment provider and lead to the cancellation of the transaction.
 
 8. In **Provider Fields**, complete the field **platform** according to the provider's  instructions.
-9. Click `Save`.
+9. If you want to use [payment split](/en/docs/tutorials/split-payment) in your store, select the option **Enable payout split and send payment recipients** and indicate the **Accountable for payment processing charges** and **Accountable for chargebacks** (marketplace, sellers or marketplaces and sellers).
+10. Click `Save`.
 
 ## Setting up the payment condition
 

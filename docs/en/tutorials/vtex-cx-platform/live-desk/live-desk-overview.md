@@ -81,6 +81,27 @@ To edit a field, follow these steps:
 2. Click the field you want to change.
 3. Enter the new value.
 
+#### Sending quick messages in bulk
+
+You can also send a saved quick message to multiple conversations at once. To do this, follow these steps:
+
+1. In **Live Desk**, click `View options`.
+2. From the options, select `Quick messages`.
+3. In the options menu <i class="fas fa-ellipsis-v" aria-hidden="true"></i> of the message you want, click `Send in bulk`.
+4. Select the contacts who will receive the message.
+
+> ℹ️ By default, all contacts are selected.
+
+5. Select the **I've checked all the fields and I'm ready to send it** checkbox to confirm you've reviewed the bulk send.
+
+> ⚠️ The confirmation checklist is required and helps prevent accidental bulk sends. Review the selected contacts before confirming.
+
+6. Click `Send to all`.
+
+While the message is being sent, a progress bar shows the status in real time. When it's done, a notification confirms how many conversations received the message.
+
+You can also set up department-specific quick messages while you create the department. For more information, see [Configuring Live Desk](https://help.vtex.com/en/docs/tutorials/configure-live-desk).
+
 ### Downloading audio from the contact
 
 You can play an audio message from the contact in the conversation and download the original file. Download the audio when you need to share it with another team, such as logistics or operations, while you escalate a case internally.
@@ -95,6 +116,14 @@ From the contact information panel, you can transfer an ongoing conversation to 
 After you confirm, the conversation goes to the chosen recipient. To see how a transferred room appears in the conversation list, see [Identifying pending conversations](#identifying-pending-conversations).
 
 Each representative in the transfer list shows a status: **Online**, **Paused** (with the custom break name), or **Offline**. The list shows representatives in that order and sorts names alphabetically within each status. Custom breaks and the **Block chat transfers to offline representatives** option are set in [Configuring Live Desk](https://help.vtex.com/en/docs/tutorials/configure-live-desk).
+
+### Alerting and automatically ending inactive chats
+
+If the contact doesn't respond to the representative's last message within the time limit configured for the department, an inactivity alert appears in the Live Desk chat list, and the contact automatically receives a notification message. If the department has the **Automatically end inactive chats** option activated and the contact still doesn't respond after the alert, the chat is automatically ended, and a closing message is sent.
+
+You can set the times and messages by department in the **Conversation inactivity** section. To configure them, see [Configuring Live Desk](https://help.vtex.com/en/docs/tutorials/configure-live-desk#step-3-configure-options-and-messages).
+
+When you view a contact's history, you can see the start of the conversation, the history with the bot, the chat events, and the tags used to classify it. Chats ended automatically due to inactivity are identified as such in the history.
 
 ## Composing messages
 

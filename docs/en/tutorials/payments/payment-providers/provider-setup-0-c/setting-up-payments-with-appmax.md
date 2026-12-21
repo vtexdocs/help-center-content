@@ -24,7 +24,8 @@ To configure Appmax, follow the steps below:
 3. Type the name __Appmax__ in the search bar and click on the name of the provider.
 4. In __Click to authorize VTEX to make payments__, click on __Authorize__. At this moment, you will be redirected to the Appmax webpage, where you will have to access your account, and authorize the connection of VTEX in your Appmax account.
 5. After authorizing, you will automatically return to the VTEX Admin, and the __Application Key__, __Application Token__, __Application Id__ fields will already be filled in.
-6. Click on `Save`.
+6. If you want to use [payment split](/en/docs/tutorials/split-payment) in your store, select the option __Enable payout split and send payment recipients__ and indicate the __Accountable for payment processing charges__ and __Accountable for chargebacks__ (marketplace, sellers or marketplaces and sellers).
+7. Click on `Save`.
 
 To configure the payment methods to be processed by Appmax, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
 

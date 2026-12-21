@@ -1,11 +1,7 @@
 ---
 title: 'Retail media glossary'
-id: 60HoAleRC38rjrhHeDlDDE
-status: PUBLISHED
 createdAt: 2025-05-29T17:46:57.083Z
-updatedAt: 2026-11-06T00:00:00.000Z
-publishedAt: 2025-07-04T16:13:56.687Z
-firstPublishedAt: 2025-05-29T17:48:06.231Z
+updatedAt: 2026-12-10T00:00:00.000Z
 contentType: trackArticle
 productTeam: Others
 slugEN: retail-media-glossary
@@ -32,7 +28,7 @@ The following glossary brings together the main terms and concepts related to re
 | **CAC (Customer Acquisition Cost)** | Average amount spent to acquire a new customer. Formula: `CAC = (Total invested in marketing and sales/Number of new customers)`. |
 | **Churn** | Cancellation rate or customer loss over a period. Formula: `(Lost customers/Total customers at the start of the period) × 100`. |
 | **Data clean room** | Secure environment where stores and partners share anonymized information to enrich campaigns and ensure privacy. |
-| [**Destination retail**](/en/docs/tutorials/vtex-ads-offsite-campaigns) | Store that receives the traffic from an offsite campaign and where the purchase happens. |
+| [**Destination retail**](/en/docs/tutorials/destination-retail) | Store that receives the traffic from an offsite campaign and where the purchase happens. |
 | **Digital signage** | Digital screens used in physical stores to display ads or information, optionally supporting programmatic distribution. |
 | **Display** | Type of offer that combines visual elements and text, possibly containing a redirect button to a destination link. |
 | **DMP (Data Management Platform)** | Platform that collects, organizes, and analyzes details to segment audiences and direct campaigns more efficiently. |
@@ -46,6 +42,7 @@ The following glossary brings together the main terms and concepts related to re
 | **Onsite media** | Advertising run on the store's own property, such as an ecommerce website, app, or physical store. Examples: banners, digital signage, notifications via CRM. |
 | **Offsite media** | Advertising outside the store's channels, such as social media, CTV, and third-party websites. |
 | **Programmatic media** | Automated media purchase based on data and specific criteria. Uses algorithms to optimize results in real-time. |
+| **New to Brand (NTB)** | Buyer who hasn't purchased any products from the brand within the lookback window (three, six, or 12 months) prior to the purchase. The calculation is done by brand, using last touch attribution. Learn more in [New to Brand (NTB) metrics in VTEX Ads](/en/docs/tutorials/vtex-ads-new-to-brand-metrics). |
 | **Omnichannel** | Strategy that integrates online and offline channels, offering a unified experience to the consumer, regardless of the channel used. |
 | **Sponsored products** | Product ads displayed similarly to organic results, but highlighted (with a "sponsored" flag). They're activated by keywords, categories, or context. |
 | **Retail media** | Advertising conducted within retail channels, using consumer information for customization and efficient measurement of results. |
