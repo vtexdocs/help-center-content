@@ -3,7 +3,7 @@ title: 'Configurações da integração'
 id: 6EYEy1jRiAj465WOnhiczD
 status: PUBLISHED
 createdAt: 2019-11-18T13:39:42.709Z
-updatedAt: 2022-04-08T20:49:56.270Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2020-02-13T15:01:19.456Z
 firstPublishedAt: 2019-11-19T17:28:38.037Z
 contentType: trackArticle
@@ -90,7 +90,7 @@ Qualquer pedido que possua uma diferença entre o preço de venda do _marketplac
 
 Neste campo deve ser colocado o valor (em percentual) de até quanto o valor do pedido pode ser divergente do valor original.
 
-_Ex: a taxa definida é de 10%. O valor original do pedido deveria ser de R$ 100,00, mas ele veio da Wish como R$ 109,00, então, considerando a taxa definida, o pedido será integrado. Porém, se o pedido tivesse vindo com R$ 150,00, então ele teria sido barrado e exibido na [aba de pedidos (dentro da seção de integrações no Admin)](/pt/docs/tutorials/verificando-integracao-no-bridge)._
+_Ex: a taxa definida é de 10%. O valor original do pedido deveria ser de R$ 100,00, mas ele veio da Wish como R$ 109,00, então, considerando a taxa definida, o pedido será integrado. Porém, se o pedido tivesse vindo com R$ 150,00, então ele teria sido barrado e exibido na [aba **Pedidos** da Central de sincronização](/pt/docs/tutorials/verificando-integracao-no-bridge)._
 
 ## Conversão de moeda
 

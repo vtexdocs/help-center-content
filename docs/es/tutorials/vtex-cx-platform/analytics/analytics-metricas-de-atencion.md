@@ -237,6 +237,26 @@ La sección **Conversaciones** muestra un resumen del volumen y la distribución
 | **No atendido por IA** | Porcentaje y número total de conversaciones en las que el agente de IA no logró finalizar el chat de soporte. |
 | **Transferidas a Live Desk** | Porcentaje y número total de conversaciones que necesitaron soporte humano en Live Desk. |
 
+### Criterios de Atendido por IA
+
+En el cierre diario, los chats de soporte se clasifican como **Atendido por IA** o **No atendido por IA**, según una serie de criterios. Estos criterios se pueden editar al hacer clic en el botón <i class="fas fa-ellipsis-v" aria-hidden="true"></i>.
+
+El panel lateral se abre con dos secciones:
+
+- **Criterios base**: se aplican a todos los proyectos. No puedes editarlos ni removerlos.
+- **Tus criterios**: se aplican solo al proyecto específico. Puedes agregar, editar y eliminar tus criterios. El límite es de 10 criterios.
+
+Para agregar un criterio sigue los pasos a continuación:
+
+1. En la pantalla de **Criterios de Atendido por IA**, haz clic en `Agregar criterio`.
+2. Ingresa tu criterio en el campo de mensaje y haz clic en `Validar`.
+
+> ❗ La IA rechaza criterios vacíos, ofensivos, fuera de alcance, imposibles de evaluar a partir de una conversación o que contradicen un criterio base. El panel explica por qué el criterio no se validó. Reescribe el criterio e intenta validarlo de nuevo.
+
+3. Cuando tu criterio sea validado, haz clic en `Guardar`.
+
+Una vez guardado, este criterio contará para la métrica de **Atendido por IA** a partir de la próxima evaluación diaria. Las conversaciones y métricas anteriores no se modificarán.
+
 ### Contactos
 
 La sección **Contactos** muestra métricas sobre los contactos que iniciaron conversaciones en el periodo.

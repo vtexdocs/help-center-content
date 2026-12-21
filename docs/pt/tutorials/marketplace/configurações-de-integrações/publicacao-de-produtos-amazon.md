@@ -1,7 +1,7 @@
 ---
 title: 'Publicação de produtos Amazon'
 createdAt: 2026-07-24T18:40:00.000Z
-updatedAt: 2026-07-24T18:40:00.000Z
+updatedAt: 2026-12-14T16:37:00.000Z
 contentType: tutorial
 productTeam: Channels
 slugEN: amazon-product-publishing
@@ -14,7 +14,9 @@ Ao finalizar a [integração com a Amazon](/pt/docs/tracks/configurar-a-integrac
 
 > ℹ️ Todos os produtos precisam ter [Estoque](/pt/docs/tutorials/estoque) e [Preço](/pt/docs/tracks/modulo-de-precos-visao-geral) configurados antes de serem enviados ao marketplace. Também é necessário configurar o [campo EAN](/pt/docs/tutorials/adicionar-ou-editar-produto) dos produtos que você deseja enviar para a Amazon. Para mais detalhes, consulte o tutorial [Envio de produtos à Amazon](/pt/docs/tracks/envio-de-produtos-para-amazon).
 
-A página **Publicação de produtos** organiza os SKUs em duas abas, de acordo com o resultado da busca da Amazon no catálogo do marketplace. Assim, o seller identifica quais produtos devem ser vinculados com um anúncio existente e quais devem ser cadastrados como um novo anúnico.
+A página **Publicação de produtos** organiza os SKUs em duas abas, de acordo com o resultado da busca da Amazon no catálogo do marketplace. Assim, o seller identifica quais produtos devem ser vinculados com um anúncio existente e quais devem ser cadastrados como um novo anúncio.
+
+A publicação é feita por SKU: cada linha das abas corresponde a um SKU, ou seja, cada variação de produto é publicada individualmente. Na Amazon, as variações de um mesmo produto são agrupadas automaticamente em um anúncio *parent/child*. Além disso, ao cadastrar um SKU na aba **Prontos para criar e enviar**, a categoria Amazon e os atributos preenchidos são replicados automaticamente para os demais SKUs do mesmo produto que ainda não foram enviados.
 
 Para acessá-la, no Admin VTEX, clique em **Marketplace > Amazon > Publicação de produtos**, ou digite **Publicação de produtos** na barra de busca no topo da página.
 
@@ -99,7 +101,7 @@ Para confirmar a sugestão de vínculo exibida siga os passos a seguir:
 3. Clique em `Confirmar e publicar`, no canto superior direito.
 4. No modal de confirmação, clique em `Enviar` para confirmar ou em `Cancelar` para voltar sem enviar.
 
-Após a confirmação, o SKU passa para o status **Enviado**. Como o processamento na Amazon é assíncrono, o retorno de sucesso ou falha pode ocorrer depois. Acompanhe o resultado no status do SKU e em [**Status dos anúncios**](/pt/docs/tutorials/status-dos-anuncios).
+Após a confirmação, o SKU passa para o status **Enviado** enquanto a Amazon processa o vínculo. Acompanhe o resultado no status do SKU e na seção [Como consultar erros](#como-consultar-erros).
 
 ### Recusar uma sugestão
 
@@ -178,7 +180,9 @@ O botão `Salvar e enviar` permanece desabilitado até que todos os atributos ne
 
 Ao finalizar o cadastro e enviar o SKU, ele entra em uma fila de processamento. O status muda para **Enviado**, aguardando a Amazon concluir o processamento. Quando aceito, o SKU tem seu status alterado para **Publicado**; se rejeitado, o status é alterado para **Devolvido com erro** para correção do seller.
 
-> ℹ️ O envio dos produtos para a Amazon é assíncrono. O retorno de sucesso ou falha é apresentado apenas quando a Amazon finaliza o processamento de vínculo ou criação de anúncio. O resultado será apresentado no campo **Status** do SKU e também em [**Status dos anúncios**](/pt/docs/tutorials/status-dos-anuncios).
+> ℹ️ O retorno de sucesso ou falha é apresentado assim que a Amazon finaliza o processamento do vínculo ou da criação do anúncio. Para acompanhar detalhes e eventuais falhas, consulte a seção [Como consultar erros](#como-consultar-erros).
+
+> ℹ️ **Atualizações após a publicação:** após a listagem do anúncio, o conector atualiza automaticamente **preço**, **estoque** e **imagens** a partir da VTEX. A edição de conteúdo do anúncio (**título**, **descrição** e **atributos**) não está disponível atualmente.
 
 Ao salvar e enviar, as informações da categoria Amazon e dos atributos são replicadas para os SKUs deste produto que ainda não foram enviados. Se preferir, você pode desativar essa replicação pelo atalho `Desativar replicação`, exibido no banner informativo no topo da página de cadastro.
 
@@ -251,3 +255,27 @@ Para excluir um template, siga os passos abaixo:
 3. Clique no botão `Gerenciar templates`.
 4. No template que deseja excluir, clique no botão <i class="far fa-trash-alt" aria-hidden="true"></i> `lixeira`.
 5. No modal que aparecerá na tela, clique no botão `Concluir`.
+
+## Publicação a partir de produtos existentes na Amazon
+
+Se você já criou anúncios diretamente na Amazon — por exemplo, via ListNow — esses produtos chegam automaticamente na aba **Prontos para vincular** da página **Publicação de produtos** na VTEX.
+
+Ao reconhecer o anúncio correspondente e confirmar o vínculo entre o SKU da VTEX e o ASIN da Amazon:
+
+- A sincronização automática de **preço** e **estoque** (além de **imagens**) a partir da VTEX passa a ficar ativa para aquele anúncio.
+- O vínculo **SKU ↔ ASIN** garante que os pedidos realizados na Amazon para esses anúncios desçam corretamente para a VTEX.
+
+## Métodos de listagem em massa
+
+Atualmente, a listagem em massa é feita pela confirmação de vínculos em lote na aba **Prontos para vincular**, selecionando múltiplos SKUs e enviando-os de uma só vez. Para o passo a passo, consulte a seção [Ações em massa](#acoes-em-massa).
+
+Para a criação de anúncios novos em massa, um módulo de *mass listing* está em desenvolvimento (em fase beta, ainda não disponível).
+
+## Como consultar erros
+
+Caso ocorra algum problema durante o vínculo ou a criação de um anúncio na Amazon, você pode consultar os erros em dois locais no Admin VTEX:
+
+- **Na própria página Publicação de produtos:** SKUs cujo envio falhou aparecem com o status **Devolvido com erro** (ou **Retornado com erro**) nas abas **Prontos para vincular** e **Prontos para criar e enviar**, indicando que o item precisa de correção e reenvio.
+- **Na página de Produtos das Conexões (visão completa):** acesse **Marketplace > Conexões > Produtos** (veja mais em [Status de integrações](/pt/docs/tutorials/verificando-integracao-no-bridge)). Filtre pela origem **Amazon** e pelo status **Erro** ou **Aviso**, e clique no SKU para visualizar o log detalhado. Após corrigir a causa do erro, reprocesse o registro na mesma tela, em **Ações > Reprocessar**. A opção **Ações** aparece somente nas linhas com status **Erro**.
+
+Para consultar os erros mais comuns e como resolvê-los, acesse o artigo [Erros de integração de produtos Amazon](/pt/docs/tracks/erros-de-integracao-de-produtos-amazon).

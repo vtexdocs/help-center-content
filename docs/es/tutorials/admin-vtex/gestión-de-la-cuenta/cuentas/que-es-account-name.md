@@ -1,9 +1,9 @@
 ---
-title: '¿Qué es account name?'
+title: 'Account name'
 id: i0mIGLcg3QyEy8OCicEoC
 status: PUBLISHED
 createdAt: 2018-02-06T13:36:20.742Z
-updatedAt: 2023-06-07T19:11:02.587Z
+updatedAt: 2026-12-18T12:59:06.658Z
 publishedAt: 2023-06-07T19:11:02.587Z
 firstPublishedAt: 2018-02-06T21:34:07.524Z
 contentType: tutorial
@@ -14,15 +14,24 @@ legacySlug: que-es-account-name
 locale: es
 subcategoryId: yMp6sKDiJEi66CGAIQ4ma
 order: 1
+seeAlso:
+  - "/es/docs/tutorials/gestion-de-la-cuenta"
+  - "/es/docs/tutorials/que-es-el-store-name"
+  - "/es/docs/tutorials/elegir-entre-arquitectura-multitienda-o-entorno-adicional"
+  - "/es/docs/tutorials/configurar-dominio-de-la-tienda"
 ---
 
-Un __account name__ (o __nombre de cuenta__) es la identificación de su empresa en el sistema VTEX. 
+El **account name**, o **nombre de la cuenta**, identifica la cuenta principal en VTEX. En esa cuenta puedes configurar y gestionar tus tiendas.
 
-Así como el nombre de fantasía (que es la forma en que sus clientes conocen su marca), el __account name__ es como el sistema reconoce su empresa y procesa su información, configuraciones y las tiendas que están vinculadas a ella.
+Para acceder al Admin VTEX de tu cuenta, sustituye `{accountName}` por el nombre de tu cuenta en `https://{accountName}.myvtex.com/admin`.
 
-En otras palabras, el __account name__ identifica su cuenta en VTEX y le permite configurar sus tiendas. Para ello, primero usted debe definir los [__store names__](/es/docs/tutorials/que-es-el-store-name) (o __nombres de tienda__), acción realizada en la página de [Gestión de la cuenta](/es/docs/tutorials/gestion-de-la-cuenta).
+## Dónde consultar el account name
 
-Con su __nombre de cuenta__ configurado y por lo menos un __nombre de tienda__ creado (cada account name puede tener varios store names vinculados a él), usted puede poner su tienda en producción. Sólo tienes que [crear un web site](/es/docs/tutorials/como-crear-un-web-site) para ella y realizar lo que llamamos [binding](/es/docs/tutorials/que-es-binding).
+En el Admin VTEX, haz clic en el avatar de tu perfil y ve a **Configuración de la cuenta > Cuenta > General**. En la sección [Detalles](/es/docs/tutorials/gestion-de-la-cuenta#detalles), consulta el campo **Nombre de la cuenta principal**. El **ID de la cuenta**, en la misma sección, es un identificador distinto.
 
-Este proceso no es más que establecer una conexión entre un web site, un __store name__ y una política comercial. Es fundamental para hacer su tienda disponible.
+## Diferencia entre account name y store name
+
+El **account name** identifica la cuenta, mientras que el [**store name**](/es/docs/tutorials/que-es-el-store-name) identifica una tienda vinculada a ella. En una [arquitectura multitienda](/es/docs/tutorials/elegir-entre-arquitectura-multitienda-o-entorno-adicional), puedes gestionar varias tiendas en el mismo Admin VTEX, cada una con su propio *store name*.
+
+Para agregar una tienda a la cuenta, ve a **Configuración de la cuenta > Cuenta > Tiendas** y rellena el campo **Nombre de la tienda** al crearla. Consulta las instrucciones en [Crear tienda](/es/docs/tutorials/gestion-de-la-cuenta#crear-tienda).
 

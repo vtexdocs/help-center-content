@@ -1,7 +1,7 @@
 ---
 title: "Idiomas y regiones admitidos"
 createdAt: 2026-03-27T17:08:52.219Z
-updatedAt: 2026-04-01T17:08:52.219Z
+updatedAt: 2026-12-07T20:27:54.000Z
 contentType: tutorial
 productTeam: CMS
 slugEN: supported-languages-and-regions
@@ -25,6 +25,7 @@ Puedes agregar configuraciones regionales utilizando los siguientes idiomas:
 
 * Alemán (de)  
 * Búlgaro (bg)  
+* Catalán (ca)  
 * Checo (cs)  
 * Chino (zh)  
 * Coreano (ko)  

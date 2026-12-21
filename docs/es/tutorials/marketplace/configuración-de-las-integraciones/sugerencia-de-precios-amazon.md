@@ -3,7 +3,7 @@ title: 'Sugerencia de precios en la integración con Amazon'
 id: 5cJ7w2kLQ9mNx3bR8pVzYd
 status: PUBLISHED
 createdAt: 2026-03-06T18:30:00.000Z
-updatedAt: 2026-03-06T18:30:00.000Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2026-03-06T18:30:00.000Z
 firstPublishedAt: 2026-03-06T18:30:00.000Z
 contentType: tutorial

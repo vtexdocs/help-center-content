@@ -3,7 +3,7 @@ title: 'Conﬁgurar regra de Divergência de valores rappi'
 id: VoIvBSldeT2A4MuRVMMi1
 status: PUBLISHED
 createdAt: 2024-05-31T20:36:17.323Z
-updatedAt: 2024-09-04T13:50:40.248Z
+updatedAt: 2026-12-09T12:00:00.000Z
 publishedAt: 2024-09-04T13:50:40.248Z
 firstPublishedAt: 2024-05-31T20:51:50.382Z
 contentType: trackArticle
@@ -29,4 +29,4 @@ automaticamente, aprovar automaticamente, ou exigir autorização manual do pedi
 
 É recomendável que a conﬁguração da regra de **Divergência de valores** seja feita antes de você seguir para a próxima etapa da conﬁguração da integração com a Rappi. Descumprir esta recomendação não impede que a integração seja concluída, mas pedidos com divergência de preço ﬁcarão retidos até a criação da regra de **Divergência de valores** e o envio do campo `isCreatedAsync` na API [Place fulfillment order](https://developers.vtex.com/docs/api-reference/marketplace-protocol-external-marketplace-orders#post-/api/fulfillment/pvt/orders).  
 
-Será possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Pedidos,** ou digite **Pedidos** na barra de busca.  
+Será possível acompanhá-los no Admin VTEX, em **Marketplace > Conexões > Central de sincronização** ou digite **Central de sincronização** na barra de busca. Na página, clique na aba **Pedidos**.  
