@@ -31,6 +31,6 @@ It allows the use of a store's credit card with its own brand. To configure thi
 
 It allows the use of a store's credit card in partnership with one of the following networks: MasterCard, Visa, Amex and Diners. To configure this payment method, access the documentation [Setting up payments with Store Card (cobranded)](/en/docs/tutorials/setting-up-payments-with-store-card-cobranded).
 
-After this configuration, the creation of a [Payment Condition](/en/docs/tutorials/how-to-configure-payment-conditions) is required.
+After this configuration, the creation of a [Payment Condition](/en/docs/tutorials/configuring-payment-conditions) is required.
 
 > ⚠️ We recommend using the automatic approval only in cases where the payment will be made upon delivery or pickup at the store. This option releases the payment of the order, meaning that the order automatically switches to the Preparing Delivery status, without payment verification.

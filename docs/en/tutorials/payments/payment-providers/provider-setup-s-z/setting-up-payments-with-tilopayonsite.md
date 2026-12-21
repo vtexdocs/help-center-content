@@ -33,7 +33,7 @@ To configure TilopayOnSite, follow the steps below:
 
 8. Click `Save`.
 
-To configure the payment methods to be processed by TilopayOnSite, access [Configuring Payment Conditions](https://help.vtex.com/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by TilopayOnSite, access [Configuring Payment Conditions](https://help.vtex.com/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](https://help.vtex.com/en/docs/tutorials/special-conditions).
 

@@ -37,7 +37,7 @@ To configure PagBankV3, follow the steps below:
 
 > ⚠️ PagBank also offers the option of scheduled automatic capture for up to 5 days. If you wish to use it in your store, follow the steps indicated in this [documentation](/en/known-issues/scheduled-automatic-capture-does-not-appear--1cuvGbgUvd1ATeHEG6Il98).
 
-To configure the payment methods to be processed by PagBankV3, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by PagBankV3, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

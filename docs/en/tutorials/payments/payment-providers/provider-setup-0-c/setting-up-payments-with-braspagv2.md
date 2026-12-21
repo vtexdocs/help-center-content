@@ -29,7 +29,7 @@ To configure BraspagV2, follow the steps below:
 8. In __Provider Fields__, select or complete the fields __Provider__, __IsSplit__, __UseMpi__, __MpiClientId__, __MpiClientSecret__, __MpiMerchantName__, __MpiMCC__, and __MpiEstablishmentCode__ according to the provider`s instructions.
 9. Click `Save`.
 
-To configure the payment methods to be processed by BraspagV2, access [Configuring payment conditions](https://help.vtex.com/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by BraspagV2, access [Configuring payment conditions](https://help.vtex.com/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](https://help.vtex.com/en/docs/tutorials/special-conditions).
 

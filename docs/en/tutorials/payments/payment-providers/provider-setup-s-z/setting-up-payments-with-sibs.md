@@ -34,7 +34,7 @@ To configure SIBS, follow the steps below:
 8. If an alert message appears indicating the need to install the app, click on the **Install app** button and follow the installation instructions.
 9. Click `Save`.
 
-To configure the payment methods to be processed by SIBS, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by SIBS, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

@@ -22,7 +22,7 @@ To configure Pagoplux, follow the steps below:
 7. In **Provider Fields**, select or complete the fields **Merchant's custom field** and **Merchant's custom select field** according to the provider's instructions.
 8. Click `Save`.
 
-To configure the payment methods to be processed by Pagoplux, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Pagoplux, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

@@ -26,7 +26,7 @@ To configure Bancard, follow the steps below:
 5. If you wish to modify the identification name to be displayed for the Bancard provider on the VTEX Admin screen, enter the information in the __Name__ field in __Basic Information__.
 6. Click `Save`.
 
-To configure the payment methods to be processed by Bancard, access [Configuring Payment Conditions](https://help.vtex.com/en/tutorial/how-to-configure-payment-conditions--tutorials_455).
+To configure the payment methods to be processed by Bancard, access [Configuring Payment Conditions](https://help.vtex.com/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](https://help.vtex.com/en/tutorial/special-conditions--tutorials_456).
 

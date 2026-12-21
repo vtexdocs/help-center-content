@@ -34,7 +34,7 @@ To configure K8Bank, follow the steps below:
 9. In **Provider Fields**, select or complete the fields **cnpj** and **CobrancasClientId** according to the provider's instructions.
 10. Click `Save`.
 
-To configure the payment methods to be processed by K8Bank, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by K8Bank, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

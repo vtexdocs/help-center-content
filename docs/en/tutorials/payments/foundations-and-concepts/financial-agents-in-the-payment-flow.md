@@ -31,7 +31,7 @@ An acquirer (also called an acquiring bank) is a company that specializes in pro
 
 The acquirer receives the payment information, processes it, and passes it to the [card network](#card-network) (when the payment method is a credit card) and the [issuing bank](#issuing-bank). Examples of acquirers include Rede, Cielo, GetNet, and Stone.
 
-To receive payments, your store needs to communicate with an acquirer. This is done through a [gateway](#gateway), which must be configured to process the [payment conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+To receive payments, your store needs to communicate with an acquirer. This is done through a [gateway](#gateway), which must be configured to process the [payment conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 When a purchase is authorized by other agents in the purchase flow, the acquirer transfers the funds (which the issuing bank receives from the customer) to your store's account.
 
@@ -94,5 +94,5 @@ The flow formed by the gateway, acquirer, card network, and issuing bank doesn't
 ## Next steps
 
 - [Register payment and anti-fraud providers](/en/docs/tutorials/registering-gateway-affiliations)
-- [Configuring payment conditions](/en/docs/tutorials/how-to-configure-payment-conditions)
+- [Configuring payment conditions](/en/docs/tutorials/configuring-payment-conditions)
 - [Configuring the anti-fraud](https://help.vtex.com/en/docs/tutorials/how-to-configure-the-anti-fraud)

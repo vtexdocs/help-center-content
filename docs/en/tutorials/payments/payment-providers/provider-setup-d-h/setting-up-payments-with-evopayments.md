@@ -30,7 +30,7 @@ To configure EVO Payments, follow the steps below:
 9. In **Habilitar plan Iphone For Life**, select whether you want to activate this option.
 10. Click `Save`.
 
-To configure the payment methods to be processed by EVO Payments, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by EVO Payments, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

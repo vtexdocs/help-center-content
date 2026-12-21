@@ -35,4 +35,4 @@ To set up Pagar.me, follow the steps below:
 ## Setting up the payment condition
 After following the steps indicated above, Pagar.me will be configured in your store. Thus, while you're registering a payment condition, it will be available in the __Process with affiliation__ field (provided that the payment method is compatible with the Pagar.me). 
 
-To learn how to set up payment conditions, visit [this Help article](/en/docs/tutorials/how-to-configure-payment-conditions).
+To learn how to set up payment conditions, visit [this Help article](/en/docs/tutorials/configuring-payment-conditions).

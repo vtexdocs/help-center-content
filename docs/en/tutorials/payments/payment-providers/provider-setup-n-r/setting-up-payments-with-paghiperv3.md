@@ -31,7 +31,7 @@ To configure PagHiperV3, follow the steps below:
 10. In __Frase variável do vendedor__, if desired, configure the phrase to be displayed for each specific bank invoice.
 11. Click `Save`.
 
-To configure the payment methods to be processed by PagHiperV3, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by PagHiperV3, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

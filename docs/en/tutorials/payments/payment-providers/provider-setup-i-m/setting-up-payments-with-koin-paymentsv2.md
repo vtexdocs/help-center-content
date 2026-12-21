@@ -28,7 +28,7 @@ To configure Koin-PaymentsV2, follow the steps below:
 7. If you want to use [payment split](/en/docs/tutorials/split-payment) in your store, select the option **Enable payout split and send payment recipients** and indicate the **Accountable for payment processing charges** and **Accountable for chargebacks** (marketplace, sellers or marketplaces and sellers).
 8. Click `Save`.
 
-To configure the payment methods to be processed by Koin-PaymentsV2, access [Configuring Payment Conditions](https://help.vtex.com/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by Koin-PaymentsV2, access [Configuring Payment Conditions](https://help.vtex.com/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](https://help.vtex.com/en/docs/tutorials/special-conditions).
 

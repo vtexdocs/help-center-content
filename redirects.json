@@ -13112,6 +13112,10 @@
       {
         "from": "/es/docs/tutorials/anadir-soporte-a-3ds-en-la-integracion-con-adyen",
         "to": "https://developers.vtex.com/docs/apps/adyen.payment-provider-v3#3ds-authentication-type-required"
+      },
+      {
+        "from": "/en/docs/tutorials/how-to-configure-payment-conditions",
+        "to": "/en/docs/tutorials/configuring-payment-conditions"
       }
     ]
   }

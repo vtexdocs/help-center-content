@@ -28,7 +28,7 @@ To configure Yuno, follow the steps below:
 8. In **Provider Fields**, configure the fields **Affiliation Name**, **Account ID**, **Public API Key**, **Private Secret Key**, **Main Account Name**, **Main Account App key**, **Main Account App token**, **Soft Descriptor**, **Create Customer**, **VTEX IO orderPlaced page URL**, **Vault Card for Order Modification**, **Enable Network Tokens**, **Use Corporate Buyer Data**, **Payment Mode**, **Headless Payment Handoff**, **Transaction Identification From**, **Antifraud Providers for Split Orders**, **Store Base Path**, **Send Order Sequence as Merchant Reference**, **Sales Channel Domains** and **Delay To Cancel** according to the provider's instructions.
 9. Click `Save`.
 
-To configure the payment methods to be processed by Yuno, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Yuno, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

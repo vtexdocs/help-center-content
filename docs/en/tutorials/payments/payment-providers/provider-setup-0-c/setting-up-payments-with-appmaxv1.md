@@ -21,7 +21,7 @@ To configure AppmaxV1, follow the steps below:
 6. In **Payment Control**, select whether you want to activate the provider in a test environment by clicking **Enable test mode**.
 7. Click `Save`.
 
-To configure the payment methods to be processed by AppmaxV1, access [Configuring Payment Conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by AppmaxV1, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/docs/tutorials/special-conditions).
 

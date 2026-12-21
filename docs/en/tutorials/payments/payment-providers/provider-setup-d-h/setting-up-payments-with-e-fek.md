@@ -20,7 +20,7 @@ To configure E-fek, follow the steps below:
 5. If you wish to modify the identification name to be displayed for the E-fek provider on the VTEX Admin screen, enter the information in the **Name** field in **Basic Information**.
 6. Click `Save`.
 
-To configure the payment methods to be processed by E-fek, access [Configuring Payment Conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by E-fek, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/docs/tutorials/special-conditions).
 

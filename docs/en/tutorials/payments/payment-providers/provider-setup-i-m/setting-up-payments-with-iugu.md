@@ -40,7 +40,7 @@ To process credit card, pix and Boleto payment methods with iugu in your store, 
 4. Fill the __Condition name__ field with a name of your choice for identification.
 5. Activate the condition in the __Status__ field.
 6. In __Process with provider__ select the iugu option.
-7. For credit card payments, select whether you want to use an anti-fraud system by selecting the __Use anti-fraud solution__ option. It is also possible to configure whether credit card payments should be made [in full or in installments (with and without interest)](/en/docs/tutorials/how-to-configure-payment-conditions#payment-in-full).
+7. For credit card payments, select whether you want to use an anti-fraud system by selecting the __Use anti-fraud solution__ option. It is also possible to configure whether credit card payments should be made [in full or in installments (with and without interest)](/en/docs/tutorials/configuring-payment-conditions#in-full).
 8. If you wish, you can also configure [special payment conditions](/en/docs/tutorials/special-conditions).
 9. Click `Save`.
 
