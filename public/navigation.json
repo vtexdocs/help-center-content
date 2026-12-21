@@ -39,6 +39,21 @@
               "children": [
                 {
                   "name": {
+                    "en": "Last Mile available for stores without VTEX Pick and Pack",
+                    "es": "Last Mile disponible para tiendas sin VTEX Pick and Pack",
+                    "pt": "Last Mile disponível para lojas sem VTEX Pick and Pack"
+                  },
+                  "slug": {
+                    "en": "2026-12-21-last-mile-available-for-stores-without-vtex-pick-and-pack",
+                    "es": "2026-12-21-last-mile-disponible-para-tiendas-sin-vtex-pick-and-pack",
+                    "pt": "2026-12-21-last-mile-disponivel-para-lojas-sem-vtex-pick-and-pack"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
                     "en": "Breaking change: Changes to Checkout payment templates may affect store customizations",
                     "es": "Breaking change: cambios en las plantillas de pago del módulo Checkout pueden afectar personalizaciones de la tienda",
                     "pt": "Breaking change: Mudanças nos templates de pagamento do Checkout podem afetar customizações da loja"
