@@ -9,7 +9,7 @@ locale: es
 hidden: false
 ---
 
-Las condiciones de pago son las opciones de pago que se muestran en el checkout de la tienda. Cada condición define cómo se ofrece un medio de pago: al contado, en cuotas con o sin interés, con cuotas automáticas o con [condiciones especiales de pago](/es/docs/tutorials/condiciones-especiales).
+Las condiciones de pago son las opciones de pago que se muestran en el checkout de la tienda. Cada condición define cómo se ofrece un medio de pago: al contado, en cuotas con o sin interés o con [condiciones especiales de pago](/es/docs/tutorials/condiciones-especiales).
 
 ## Antes de comenzar
 
@@ -27,7 +27,7 @@ Los pasos a continuación son los mismos para todas las condiciones de pago y us
 5. Activa la condición en el campo **Status**.
 6. En el campo **Procesar con proveedor**, elige el proveedor que configuraste.
 7. (Opcional) Para utilizar un [sistema antifraude](https://help.vtex.com/es/docs/tutorials/como-configurar-antifraude), selecciona **Utilizar antifraude**.
-8. Sigue las instrucciones para el tipo de condición que deseas crear: [al contado](#al-contado), [cuotas sin interés](#cuotas-sin-interes), [cuotas con interés](#cuotas-con-interes) o [cuotas automáticas](#cuotas-automaticas).
+8. Sigue las instrucciones para el tipo de condición que deseas crear: [al contado](#al-contado), [cuotas sin interés](#cuotas-sin-interes) o [cuotas con interés](#cuotas-con-interes).
 
 > ⚠️ Cualquier cambio en las condiciones de pago puede tardar hasta 10 minutos en mostrarse en el checkout de la tienda.
 
@@ -62,13 +62,6 @@ Los pasos a continuación son los mismos para todas las condiciones de pago y us
 8. Haz clic en **Guardar**.
 
 ![Interés - es](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/pagamentos/meios-e-condições-de-pagamento/condições-de-pagamento/condicoes-de-pagamento_4.png)
-
-### Cuotas automáticas
-
-En las cuotas automáticas las reglas de pago en cuotas se configuran directamente en el proveedor de pago, fuera del entorno VTEX. Para usar esta opción selecciona **Sí** en el campo **Usa cuotas externas** en la [configuración del proveedor](https://help.vtex.com/es/docs/tutorials/afiliaciones-de-gateway). Después, completa los [pasos comunes](#crear-una-condicion-de-pago) y sigue las instrucciones a continuación:
-
-1. En **¿Pago al contado o en cuotas?**, selecciona **Automático**.
-2. Haz clic en **Guardar**.
 
 ## Campos de cuotas e interés
 

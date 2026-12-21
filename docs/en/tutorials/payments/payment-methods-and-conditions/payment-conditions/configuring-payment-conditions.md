@@ -9,7 +9,7 @@ locale: en
 hidden: false
 ---
 
-Payment conditions are the payment options displayed on the store checkout. Each condition defines how a payment method is offered: in full, in installments with or without interest, with automatic installments, or with [special payment conditions](https://help.vtex.com/en/docs/tutorials/special-conditions).
+Payment conditions are the payment options displayed on the store checkout. Each condition defines how a payment method is offered: in full, in installments with or without interest, or with [special payment conditions](https://help.vtex.com/en/docs/tutorials/special-conditions).
 
 ## Before you begin
 
@@ -27,7 +27,7 @@ The following steps are common to all payment conditions and use a credit card a
 5. Activate the condition in the **Status** field.
 6. In the **Process with provider** field, select the provider you configured.
 7. (Optional) To use an [anti-fraud solution](https://help.vtex.com/en/docs/tutorials/how-to-configure-the-anti-fraud), check **Use anti-fraud solution**.
-8. Follow the instructions for the type of condition you want to create: [In full](#in-full), [Installments with no interest](#installments-with-no-interest), [Installments with interest](#installments-with-interest), or [Automatic installments](#automatic-installments).
+8. Follow the instructions for the type of condition you want to create: [In full](#in-full), [Installments with no interest](#installments-with-no-interest), or [Installments with interest](#installments-with-interest).
 
 > ⚠️ Changes to payment conditions may take up to 10 minutes to reflect on the store checkout.
 
@@ -62,13 +62,6 @@ The following steps are common to all payment conditions and use a credit card a
 8. Click **Save**.
 
 ![Interest - pt](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/pagamentos/meios-e-condições-de-pagamento/condições-de-pagamento/condicoes-de-pagamento_4.png)
-
-### Automatic installments
-
-With automatic installments, the installment rules are configured directly with the payment provider outside the VTEX environment. To use this option, select **Yes** in the **Uses external installments** field in the [provider configuration](https://help.vtex.com/en/docs/tutorials/registering-gateway-affiliations). Then complete the [regular steps](#creating-a-payment-condition) and follow these instructions:
-
-1. In the **In full or in installments?**, select **Automatic**.
-2. Click **Save**.
 
 ## Installment and interest fields
 

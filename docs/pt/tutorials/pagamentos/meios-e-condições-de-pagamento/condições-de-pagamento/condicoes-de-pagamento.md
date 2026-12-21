@@ -9,7 +9,7 @@ locale: pt
 hidden: false
 ---
 
-Condições de pagamento são as opções de pagamento exibidas no checkout da loja. Cada condição define como um meio de pagamento é oferecido: à vista, parcelado com ou sem juros, com parcelamento automático ou com [condições especiais de pagamento](/pt/docs/tutorials/condicoes-especiais).
+Condições de pagamento são as opções de pagamento exibidas no checkout da loja. Cada condição define como um meio de pagamento é oferecido: à vista, parcelado com ou sem juros ou com [condições especiais de pagamento](/pt/docs/tutorials/condicoes-especiais).
 
 ## Antes de começar
 
@@ -27,7 +27,7 @@ Os passos a seguir são comuns a todas as condições de pagamento e usam o cart
 5. Em **Status**, ative a condição.
 6. No campo **Processar com o provedor**, escolha o provedor que você cadastrou.
 7. (Opcional) Para usar um [sistema antifraude](/pt/docs/tutorials/como-configurar-antifraude), selecione **Usar solução antifraude**.
-8. Siga as instruções do tipo de condição que deseja criar: [À vista](#a-vista), [Parcelado sem juros](#parcelado-sem-juros), [Parcelado com juros](#parcelado-com-juros) ou [Parcelamento automático](#parcelamento-automatico).
+8. Siga as instruções do tipo de condição que deseja criar: [À vista](#a-vista), [Parcelado sem juros](#parcelado-sem-juros) ou [Parcelado com juros](#parcelado-com-juros).
 
 > ⚠️ Alterações nas condições de pagamento podem levar até 10 minutos para aparecer no checkout da loja.
 
@@ -62,13 +62,6 @@ Os passos a seguir são comuns a todas as condições de pagamento e usam o cart
 8. Clique em `Salvar`.
 
 ![Juros - pt](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/tutorials/pagamentos/meios-e-condições-de-pagamento/condições-de-pagamento/condicoes-de-pagamento_4.png)
-
-### Parcelamento automático
-
-No parcelamento automático, as regras de parcelamento são configuradas diretamente no provedor de pagamento, fora do ambiente VTEX. Para usar essa opção, selecione **Sim** no campo **Usa parcelamento externo** na [configuração do provedor](/pt/docs/tutorials/afiliacoes-de-gateway). Depois, conclua os [passos comuns](#criar-uma-condicao-de-pagamento) e siga estas instruções:
-
-1. Em **À vista ou parcelado?**, selecione **Automático**.
-2. Clique em `Salvar`.
 
 ## Campos de parcelamento e juros
 
