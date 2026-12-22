@@ -20750,12 +20750,12 @@
                 "pt": "CMS para FastStore e Headless Stores"
               },
               "slug": {
-                "en": "cms-overview",
-                "es": "cms-informacion-general",
-                "pt": "cms-visao-geral"
+                "en": "cms-subcategory",
+                "es": "cms-subcategoria-es",
+                "pt": "cms-subcategoria-pt"
               },
               "origin": "",
-              "type": "markdown",
+              "type": "category",
               "children": [
                 {
                   "name": {
@@ -20871,12 +20871,12 @@
                     "pt": "Reutilizar conteúdo com referências"
                   },
                   "slug": {
-                    "en": "reusing-content-with-references",
-                    "es": "reutilizar-contenido-con-referencias",
-                    "pt": "reutilizar-conteudo-com-referencias"
+                    "en": "reusing-content-with-references-subcategory",
+                    "es": "reutilizar-contenido-con-referencias-subcategoria",
+                    "pt": "reutilizar-conteudo-com-referencias-subcategoria"
                   },
                   "origin": "",
-                  "type": "markdown",
+                  "type": "category",
                   "children": [
                     {
                       "name": {
@@ -20894,6 +20894,21 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "name": {
+                    "en": "CMS for FastStore and Headless Stores",
+                    "es": "CMS para FastStore y Headless Stores",
+                    "pt": "CMS para FastStore e Headless Stores"
+                  },
+                  "slug": {
+                    "en": "cms-overview",
+                    "es": "cms-informacion-general",
+                    "pt": "cms-visao-geral"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
                 },
                 {
                   "name": {
@@ -20920,6 +20935,21 @@
                     "en": "cms-configuring-stores",
                     "es": "cms-configurar-tiendas",
                     "pt": "cms-configurar-lojas"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Reusing content with references",
+                    "es": "Reutilizar contenido con referencias",
+                    "pt": "Reutilizar conteúdo com referências"
+                  },
+                  "slug": {
+                    "en": "reusing-content-with-references",
+                    "es": "reutilizar-contenido-con-referencias",
+                    "pt": "reutilizar-conteudo-com-referencias"
                   },
                   "origin": "",
                   "type": "markdown",
