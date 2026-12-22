@@ -29,6 +29,6 @@ Utilizando o agente é possível realizar as seguintes tarefas:
 
 ## O que precisa ser feito?
 
-O agente está disponível para todas as contas VTEX que querem integrar-se ao Mercado Livre a partir do dia 08 de desembro de 2026. Para usar o agente,acesse o **Admin VTEX > Marketplace > Agente de ativação de canais**.
+O agente está disponível para todas as contas VTEX que querem integrar-se ao Mercado Livre a partir do dia 08 de dezembro de 2026. Para usar o agente,acesse o **Admin VTEX > Marketplace > Agente de ativação de canais**.
 
 Para saber mais sobre a integração, confira a trilha [Configurar integração do Mercado Livre](https://help.vtex.com/pt/docs/tracks/configurar-integracao-do-mercado-livre).

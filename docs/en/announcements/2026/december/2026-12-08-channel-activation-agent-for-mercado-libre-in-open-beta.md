@@ -31,4 +31,4 @@ With the agent, you can perform the following tasks:
 
 The agent is available for all VTEX accounts that want to integrate with Mercado Libre starting December 8, 2026. To use the agent, go to **VTEX Admin > Marketplace > Channel Activation Agent**.
 
-To learn more about the integration, check out the [Set up the Mercado Libre integration](https://help.vtex.com/en/docs/tracks/configurar-integracao-do-mercado-livre) track.
+To learn more about the integration, check out the [Set up the Mercado Libre integration](https://help.vtex.com/en/docs/tutorials/mercado-libre) track.
