@@ -41,7 +41,7 @@ To add a new payment or anti-fraud provider to your store, follow the steps belo
 
 > ❗ The credentials used to complete the **App key** and **App token** fields must be provided by the payment provider to identify the store. Don't use [credentials generated in the Admin](/en/docs/tutorials/api-keys), which start with `vtexappkey-`.
 
-After saving, the provider is displayed on the provider management screen. Next, in [Payment conditions](/en/docs/tutorials/how-to-configure-payment-conditions), define which payment methods it will process and, if needed, set up [special conditions](/en/docs/tutorials/special-conditions) for those methods.
+After saving, the provider is displayed on the provider management screen. Next, in [Payment conditions](/en/docs/tutorials/configuring-payment-conditions), define which payment methods it will process and, if needed, set up [special conditions](/en/docs/tutorials/special-conditions) for those methods.
 
 ![interface_provedor_EN_2](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/en/tutorials/payments/payment-providers/registering-gateway-affiliations_2.JPG)
 

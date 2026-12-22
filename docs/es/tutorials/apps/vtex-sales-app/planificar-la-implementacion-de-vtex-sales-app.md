@@ -66,7 +66,7 @@ Elige la configuración según la arquitectura de la operación:
 
 #### Configuración de Ship From Store
 
-- **Arquitectura de cuenta franquicia:** recomendamos crear una [cuenta franquicia](/es/docs/tutorials/que-es-una-cuenta-franquicia) para cada tienda para que cada una tenga su propia logística.
+- **Arquitectura de cuenta franquicia:** recomendamos crear una [cuenta franquicia](/es/docs/tutorials/que-es-una-cuenta-franquicia) para cada tienda para que cada una tenga su propia logística. Para crear cuentas franquicia desde el Admin, consulta [Crear cuentas franquicia desde el Admin](/es/docs/tutorials/crear-cuentas-franquicia-desde-el-admin).
 - **Configuración logística:** en la cuenta franquicia registra la transportadora como una [política de envío](/es/docs/tutorials/politica-de-envio), asocia esa política a un muelle e indica el muelle como origen del almacén de la tienda.
 - **Integración con ERP:** obligatoria para que el stock de la tienda esté siempre actualizado.
 

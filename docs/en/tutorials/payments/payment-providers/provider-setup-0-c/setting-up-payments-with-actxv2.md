@@ -28,7 +28,7 @@ To configure actX-v2, follow the steps below:
 7. In __Provider Fields__, complete the fields __Clase (Opcional)__ according to the provider`s instructions.
 8. Click `Save`.
 
-To configure the payment methods to be processed by actX-v2, access [Configuring Payment Conditions](https://help.vtex.com/en/tutorial/how-to-configure-payment-conditions--tutorials_455).
+To configure the payment methods to be processed by actX-v2, access [Configuring Payment Conditions](https://help.vtex.com/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](https://help.vtex.com/en/tutorial/special-conditions--tutorials_456).
 

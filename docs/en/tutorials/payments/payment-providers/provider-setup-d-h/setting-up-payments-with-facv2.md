@@ -22,7 +22,7 @@ To configure FACv2, follow the steps below:
 7. In **Provider Fields**, fill in the **Delay to auto settle**, **18 Installments Data**, **6 Installments Data**, **24 Installments Data**, **12 Installments Data**, **36 Installments Data**, **3 Installments Data**, **Active 3DSecure**, **9 Installments Data**, **48 Installments Data**, **3 Installments PowertranzID**, **6 Installments PowertranzID**, **9 Installments PowertranzID**, **12 Installments PowertranzID**, **18 Installments PowertranzID**, **24 Installments PowertranzID**, **36 Installments PowertranzID**, **48 Installments PowertranzID**, **12 Installments Token**, **3 Installments Token**, **6 Installments Token**, **9 Installments Token**, **18 Installments Token**, **24 Installments Token**, **36 Installments Token**, **48 Installments Token**, and **Validate PowerTranzID** fields according to the provider's instructions.
 8. Click `Save`.
 
-To configure the payment methods to be processed by FACv2, access [Configuring Payment Conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by FACv2, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/docs/tutorials/special-conditions).
 

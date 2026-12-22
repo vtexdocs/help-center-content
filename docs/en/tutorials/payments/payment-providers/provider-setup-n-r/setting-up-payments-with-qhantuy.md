@@ -35,7 +35,7 @@ To configure Qhantuy, follow the steps below:
 9. If an alert message appears indicating the need to install the app, click on the __Install app__ button and follow the installation instructions.
 10. Click `Save`.
 
-To configure the payment methods to be processed by Qhantuy, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Qhantuy, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

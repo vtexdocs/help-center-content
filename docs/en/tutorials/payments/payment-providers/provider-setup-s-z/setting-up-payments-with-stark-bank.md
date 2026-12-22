@@ -31,7 +31,7 @@ To configure Stark Bank, follow the steps below:
 10. If necessary, fill in the last field of the form with the identification tags for the receipt operations.
 11. Click `Save`.
 
-To configure the payment methods to be processed by Stark Bank, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Stark Bank, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

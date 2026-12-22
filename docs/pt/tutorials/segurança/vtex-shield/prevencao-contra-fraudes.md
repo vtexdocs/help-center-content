@@ -48,6 +48,17 @@ A tabela **Histórico de detecções** exibe os detalhes das tentativas analisad
 | Ação sugerida | Ação recomendada pelo mecanismo de análise de fraude para aquela tentativa de transação, de acordo com o risco identificado. Por padrão, a partir do score 0.9 a ação sugerida é de bloquear a transação, mas essa configuração pode ser modificada ao contratar o produto ou mediante contato com o [Suporte](https://help.vtex.com/pt/docs/tutorials/abrir-chamados-para-o-suporte-vtex). |
 | Score de fraude | Pontuação de 0 a 1 que indica a probabilidade de fraude. Quanto mais próximo de 1, maior a probabilidade. |
 
+## Ativação e desativação automática das ações
+
+A Prevenção contra fraudes analisa todas as tentativas de pagamento, mas não bloqueia toda transação suspeita. Transações com score alto podem ser aprovadas, principalmente no início de um ataque ou quando são tentativas isoladas.
+
+As ações de bloqueio são ativadas automaticamente, o mais rápido possível, quando um padrão de ataque é identificado. Quando o comportamento volta ao normal, elas são desativadas para não afetar compradores legítimos.
+
+O marcador ao lado do título do dashboard no Admin mostra o estado atual:
+
+* **Ações ativas:** o bloqueio está ligado e é aplicado às tentativas suspeitas.
+* **Ações inativas:** as tentativas continuam sendo analisadas e recebendo score, mas não são bloqueadas.
+
 ## Permissões necessárias
 
 Para acessar a funcionalidade de Prevenção contra fraudes, o usuário deve ter um [perfil de acesso](https://help.vtex.com/pt/docs/tutorials/perfis-de-acesso) com o [recurso do License Manager](https://help.vtex.com/pt/docs/tutorials/recursos-do-license-manager) listado a seguir:

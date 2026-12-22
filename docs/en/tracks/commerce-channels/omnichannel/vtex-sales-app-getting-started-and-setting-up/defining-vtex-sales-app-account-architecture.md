@@ -23,7 +23,7 @@ The account architecture depends on the strategies you adopt:
 
 ## Creating franchise accounts
 
-If the chosen strategy requires franchise accounts, create at least one before proceeding with the **Sales App** installation and initial tests. All accounts must be created before the store go-live and before setting up the inventory and store teams. To create franchise accounts, open a ticket with [VTEX Support](https://help.vtex.com/support).
+If the chosen strategy requires franchise accounts, create at least one before proceeding with the **Sales App** installation and initial tests. All accounts must be created before the store go-live and before setting up the inventory and store teams. To create franchise accounts, use the VTEX Admin under **Marketplace > Seller Management**. See [Create franchise accounts from Admin](/en/docs/tutorials/create-franchise-accounts-from-admin).
 
 Each franchise account represents a physical store, has its own VTEX Admin and independent logistics, and inherits the catalog from the main account. **Sales App** is installed only on the main account and retrieves each store's inventory and delivery information from the franchise accounts.
 

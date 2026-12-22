@@ -66,7 +66,7 @@ O [Ship from Store](/pt/docs/tracks/configurar-ship-from-store) permite que o cl
 
 #### Configuração do Ship from Store
 
-- **Arquitetura de conta franquia:** recomendamos criar uma [conta franquia](/pt/docs/tutorials/o-que-e-conta-franquia) para cada loja, para que cada uma tenha sua própria logística.
+- **Arquitetura de conta franquia:** recomendamos criar uma [conta franquia](/pt/docs/tutorials/o-que-e-conta-franquia) para cada loja, para que cada uma tenha sua própria logística. Para criar contas franquia pelo Admin, veja [Criar contas franquia pelo Admin](/pt/docs/tutorials/criar-contas-franquia-pelo-admin).
 - **Configuração logística:** na conta franquia, cadastre a transportadora como uma [política de envio](/pt/docs/tutorials/politica-de-envio), associe essa política a uma doca e indique a doca como origem do estoque da loja.
 - **Integração com ERP:** obrigatória, para que o inventário da loja esteja sempre atualizado.
 

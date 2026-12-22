@@ -35,7 +35,7 @@ To configure Pay-me, follow the steps below:
 9. In **Provider Fields**, configure the fields **Merchant Code**, **Aceptar pagos con Tarjetas**, **Aceptar pagos con Billeteras Móviles (QR)**, **Aceptar pagos con Yape** , **Aceptar pagos con Cuotéalo**, **Aceptar pagos con Transferencia Bancaria** and **Aceptar pagos con PagoEfectivo** according to the provider's instructions.
 10. Click `Save`.
 
-To configure the payment methods to be processed by Pay-me, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Pay-me, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

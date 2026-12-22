@@ -31,7 +31,7 @@ Currently, this functionality does not support the application of simple interes
 
 ## How does it work
 
-To define interest rates on Customer Credit, follow the standard flow [to configure a payment condition](/en/docs/tutorials/how-to-configure-payment-conditions).
+To define interest rates on Customer Credit, follow the standard flow [to configure a payment condition](/en/docs/tutorials/configuring-payment-conditions).
 
 The first step is to make sure that Customer Credit is configured as a Gateway affiliation in your store. If this is not the case, you must create a new affiliation.
 

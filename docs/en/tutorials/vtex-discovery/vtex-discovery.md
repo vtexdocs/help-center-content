@@ -9,7 +9,7 @@ locale: en
 hidden: true
 ---
 
-VTEX Discovery is VTEX's set of solutions to help your customers find products in your store. It brings together features from [**Intelligent Search**](https://help.vtex.com/en/docs/tutorials/intelligent-search-overview), [**Product recommendations**](https://help.vtex.com/en/docs/tutorials/product-recommendations-beta), and [**Ads**](https://help.vtex.com/en/docs/tracks/vtex-ads-first-steps), and is available in two plans: **Discovery Pro** and **Discovery Max**.
+VTEX Discovery is the set of VTEX solutions that helps your customers find products in your store. It brings together features from [**Intelligent Search**](https://help.vtex.com/en/docs/tutorials/intelligent-search-overview), [**Product recommendations**](https://help.vtex.com/en/docs/tutorials/product-recommendations-beta), and [**Ads**](https://help.vtex.com/en/docs/tracks/vtex-ads-first-steps), and is available in two plans: **Discovery Pro** and **Discovery Max**.
 
 In this article, you'll find what each plan includes and links to the documentation for each feature.
 
@@ -31,10 +31,10 @@ Discovery Pro includes the following features:
 
 Discovery Max includes everything in Discovery Pro plus the following features:
 
-| Feature | Description | Learn more |
-| :-- | :-- | :-- |
-| Search Optimization Agent | Agent that supports the optimization of the store's search settings and rules, helping improve the relevance of the results shown to customers. | [Search Optimization Agent](https://help.vtex.com/en/docs/tutorials/search-agents#search-optimization-agent) |
-| Product recommendations | Personalized product shelves for each customer. | [Product recommendations](https://help.vtex.com/en/docs/tutorials/product-recommendations-beta), [Recommendation Shelf (FastStore)](https://developers.vtex.com/docs/guides/faststore/storefront-features-displaying-product-recommendations-with-recommendation-shelf) |
+| Feature                 | Description                                                                                                           | Learn more                                                                                                                                                                                                                                                              |
+| :---------------------- | :-------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Search Optimizer Agent  | Agent that helps optimize store search settings and rules, improving the relevance of the results shown to customers. | [Search Optimizer Agent](https://help.vtex.com/en/docs/tutorials/search-agents#search-optimizer-agent)                                                                                                                                                                  |
+| Product recommendations | Personalized product shelves for each customer.                                                                       | [Product recommendations](https://help.vtex.com/en/docs/tutorials/product-recommendations-beta), [Recommendation Shelf (FastStore)](https://developers.vtex.com/docs/guides/faststore/storefront-features-displaying-product-recommendations-with-recommendation-shelf) |
 
 ## Subscribe to VTEX Discovery
 

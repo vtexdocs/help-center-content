@@ -34,7 +34,7 @@ To configure Braintree-Wallet, follow the steps below:
 8. In **Provider Fields**, select or complete the **PayPal Client ID (opcional)**, **Merchant Account Id (opcional)**, **Change Order Single Charge**, **PayPal Wallett Installments**, **PayPal Merchant ID (opcional)**, **Merchant Id (Braintree)**, **PayPal Payer ID (opcional)**, and **PayPal Secret (opcional)** fields with your Braintree-Wallet account information.
 9. Click `Save`.
 
-To configure the payment methods to be processed by Braintree-Wallet, access [Configuring Payment Conditions](https://help.vtex.com/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by Braintree-Wallet, access [Configuring Payment Conditions](https://help.vtex.com/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](https://help.vtex.com/en/docs/tutorials/special-conditions).
 

@@ -25,7 +25,7 @@ To configure Vindi, follow the steps below:
 4. Fill in the __Application Key__ and __Application Token__ fields with the data provided by Vindi.
 5. Click `Save`.
 
-To configure the payment methods to be processed by Vindi, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Vindi, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

@@ -38,7 +38,7 @@ To configure PayUv2, follow the steps below:
 12. In **Expiración pago (días)**, select the period in which you want to configure the expiration of payments made by notes payable.
 13. Click `Save`.
 
-To configure the payment methods to be processed by PayUv2, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by PayUv2, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

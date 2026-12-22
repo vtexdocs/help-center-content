@@ -27,7 +27,7 @@ To configure PlaceToPayLatam, follow the steps below:
 6. In __Payment Control__, select whether you want to activate the provider in a test environment by clicking __Enable test mode__.
 7. Click `Save`.
 
-To configure the payment methods to be processed by PlaceToPayLatam, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by PlaceToPayLatam, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

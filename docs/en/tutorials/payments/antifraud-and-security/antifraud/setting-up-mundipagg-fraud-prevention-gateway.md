@@ -39,4 +39,4 @@ To configure Mundipagg Fraud Prevention, follow the steps below:
 > ℹ️ The steps **8**, **9**, **11** and **12** must be completed if you want to offer Boleto as a payment condition in your store.
 
 ## Setting up the payment condition
-After following the steps indicated above, Mundipagg Fraud Prevention will be configured in your store. Thus, while you're registering a payment condition, it will be available in the __Process with affiliation__ field (provided the payment method is compatible with Mundipagg Fraud Prevention). To learn how to set up payment conditions, visit [this Help article](/en/docs/tutorials/how-to-configure-payment-conditions).
+After following the steps indicated above, Mundipagg Fraud Prevention will be configured in your store. Thus, while you're registering a payment condition, it will be available in the __Process with affiliation__ field (provided the payment method is compatible with Mundipagg Fraud Prevention). To learn how to set up payment conditions, visit [this Help article](/en/docs/tutorials/configuring-payment-conditions).

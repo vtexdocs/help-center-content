@@ -22,7 +22,7 @@ To configure AdyenV3-v2, follow the steps below:
 7. In **Provider Fields**, fill in the **Live URL prefix**, **Company account**, **Live POS URL**, **Client key**, **Auto Capture Settings**, **POS Auto Capture Settings**, **Boleto Expiration Days**, **QR code expiration time to PIX (in minutes) - min 10 / max 60**, **3DS Authentication Type**, and **Origin URL** fields according to the provider's instructions.
 8. Click `Save`.
 
-To configure the payment methods to be processed by AdyenV3-v2, access [Configuring Payment Conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by AdyenV3-v2, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/docs/tutorials/special-conditions).
 

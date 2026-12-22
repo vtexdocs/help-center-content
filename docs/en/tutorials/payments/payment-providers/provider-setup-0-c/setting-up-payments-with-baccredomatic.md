@@ -29,7 +29,7 @@ To configure Baccredomatic, follow the steps below:
 6. In **Provider Fields**, select or complete the fields **Client ID**, **Secret Token**, **Currency**, **Installments**, and **Type Flow Payment** according to the provider's  instructions.
 7. Click `Save`.
 
-To configure the payment methods to be processed by Baccredomatic, access [Configuring Payment Conditions](/en/docs/tutorials/how-to-configure-payment-conditions).
+To configure the payment methods to be processed by Baccredomatic, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/docs/tutorials/special-conditions).
 

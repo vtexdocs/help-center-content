@@ -24,7 +24,7 @@ To configure Fiserv AR, follow the steps below:
 9. If your store processes payments in Uruguay, fill in the __Legislación aplicable (Aplica solo para Uruguay)__ field according to the provider's instructions.
 10. Click `Save`.
 
-To configure the payment methods to be processed by Fiserv AR, access [Configuring Payment Conditions](/en/tutorial/how-to-configure-payment-conditions--tutorials_455#).
+To configure the payment methods to be processed by Fiserv AR, access [Configuring Payment Conditions](/en/docs/tutorials/configuring-payment-conditions#).
 
 To set special conditions on payment methods, go to [Configuring payment special conditions](/en/tutorial/special-conditions--tutorials_456#).
 

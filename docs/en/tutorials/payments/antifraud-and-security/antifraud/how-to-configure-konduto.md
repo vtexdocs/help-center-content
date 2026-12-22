@@ -47,6 +47,6 @@ On your GTM account, create a tag (customized html type) with the script below.
 To link the **Konduto** to a form of payment:
 
 1. Access the tab **Payment terms**.
-2. Click on the desired condition or [Configuring payment conditions](/en/docs/tutorials/how-to-configure-payment-conditions) 
+2. Click on the desired condition or [Configuring payment conditions](/en/docs/tutorials/configuring-payment-conditions) 
 3. Select the option **Use anti-fraud**.
 4. Select the **Konduto**.
