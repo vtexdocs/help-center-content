@@ -34,7 +34,7 @@ A continuación, explicamos algunos escenarios que se pueden configurar en la pl
 
 ### Escenario 1:
 
-Si habilita la opción **Aplicar el descuento solo para la opción de envío más barata**, el descuento del flete se aplicará únicamente al valor de flete estimado más bajo. Esta opción ya aparece habilitada de manera predeterminada, pero la puede desactivar si prefiere configurar la promoción según el [Escenario 3](#escenario-3) o el [Escenario 4](escenario-4). 
+Si habilita la opción **Aplicar el descuento solo para la opción de envío más barata**, el descuento del flete se aplicará únicamente al valor de flete estimado más bajo. Esta opción ya aparece habilitada de manera predeterminada, pero la puede desactivar si prefiere configurar la promoción según el [Escenario 3](#escenario-3) o el [Escenario 4](#escenario-4). 
 
 Si la tienda configura la estrategia de envío __Retiro__, que tiene un costo de R$ 0,00 para el cliente, la promoción puede considerar este valor como el más bajo y no aplicar el descuento en los costos de envío. Para garantizar que la promoción funcione como se espera, aplicando el descuento de envío gratuito a los costos de envío, selecciona todos los métodos en el cuadro, excepto Retiro en Tienda.
 
@@ -78,4 +78,4 @@ En resumen, la casilla **Aplique el descuento solo cuando el cliente seleccione 
 
 Durante la configuración en el módulo **Tasas y Promociones**, usted puede habilitar más de una transportadora para la misma promoción. Sin embargo, su cliente solo podrá seleccionar una transportadora al finalizar la compra.
 
-Otra posibilidad es configurar una promoción de flete creando una promoción de campaña. Para conocer las especificidades de flete en esta modalidad de descuento, [lea nuestro artículo](/es/tutorial/crear-promocion-de-campana--1ChYXhK2AQGuS6wAqS8Ume#).
+Otra posibilidad es configurar una promoción de flete creando una promoción de campaña. Para conocer las especificidades de flete en esta modalidad de descuento, [lea nuestro artículo](/es/docs/tutorials/promocion-de-campana#).

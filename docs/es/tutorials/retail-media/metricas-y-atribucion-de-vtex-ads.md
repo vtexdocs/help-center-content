@@ -1,7 +1,7 @@
 ---
 title: 'Métricas y atribución de VTEX Ads'
 createdAt: '2026-05-04T10:00:00.000Z'
-updatedAt: '2026-08-21T10:00:00.000Z'
+updatedAt: '2026-12-10T00:00:00.000Z'
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-metrics-and-attribution
@@ -43,7 +43,7 @@ Las siguientes métricas describen el volumen, la eficiencia y el resultado dire
 | **Conversiones**                                        | Número total de conversiones atribuidas al anuncio (clic + vista), aplicando la prioridad Clic > Vista. Cada conversión se atribuye una única vez. | -                                           |
 | **Conversiones (clic)**              | Número de conversiones atribuidas exclusivamente por clic.                                                                                                                            | -                                           |
 | **Ventas**                                              | Valor monetario total de las ventas atribuidas al anuncio.                                                                                                                            | -                                           |
-| **Ingresos**                                            | Ingresos totales atribuidos directamente al anuncio. Considera las ventas de los productos anunciados, sin incluir ventas halo.                                       | -                                           |
+| **Ingresos**                                            | Ingresos totales atribuidos directamente al anuncio. Considera las ventas de los productos anunciados, sin incluir ventas asistidas.                                       | -                                           |
 | **ACOS** (Advertising Cost of Sales) | Proporción de los ingresos gastados en publicidad. Cuanto menor es el ACOS, más eficiente es la campaña.                                                              | (Costo / Ingresos) × 100 |
 
 ### Tasa de conversión
@@ -96,14 +96,14 @@ VTEX Ads usa el modelo de **último contacto**, que atribuye la conversión a la
 
 > ℹ️ La interacción (clic o vista) debe ocurrir antes de la confirmación del pedido para que la conversión sea válida. Cada conversión se atribuye a un único anuncio y a una única interacción, sin división proporcional del crédito.
 
-### Conversión directa y ventas halo
+### Conversión directa y ventas asistidas
 
 La interacción del usuario puede generar dos tipos de venta:
 
 - **Conversión directa:** venta del propio producto anunciado, atribuida al anuncio por clic o por vista.
-- **Venta halo:** venta de **otro producto no anunciado**, comprado en el mismo pedido influenciado por el anuncio. Son los ingresos asistidos generados por ítems distintos del producto anunciado que se compraron junto con este como resultado de la interacción con el anuncio.
+- **Venta asistida:** venta de **otro producto no anunciado**, comprado en el mismo pedido influenciado por el anuncio. Son los ingresos generados por ítems distintos del producto anunciado que se compraron junto con este como resultado de la interacción con el anuncio.
 
-Por ejemplo, un anuncio de tenis lleva al cliente a comprarlos (conversión directa) y, en el mismo pedido, también compra medias (venta halo).
+Por ejemplo, un anuncio de tenis lleva al cliente a comprarlos (conversión directa) y, en el mismo pedido, también compra medias (venta asistida).
 
 ### Mapeo de productos
 
@@ -127,15 +127,15 @@ Por **origen de la atribución** (clic, vista o ambos):
 
 Por **tipo de venta** (producto anunciado o productos influenciados):
 
-- **Ingresos directos:** ingresos de las conversiones directas del producto anunciado. Se usa en contraposición a los ingresos halo.
-- **Ingresos halo:** ingresos generados por ventas halo, es decir, de otros productos no anunciados comprados en el mismo pedido influenciado por el anuncio.
+- **Ingresos directos:** ingresos de las conversiones directas del producto anunciado. Se usa en contraposición a los ingresos asistidos.
+- **Ingresos asistidos:** ingresos generados por ventas asistidas, es decir, de otros productos no anunciados comprados en el mismo pedido influenciado por el anuncio.
 
 | Métrica           | Definición                                                                                                                                                                                                                                                           | Fórmula                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
 | **ROAS**          | Retorno sobre la inversión a partir de las conversiones atribuidas (clic y vista combinados).                                                                                                                                     | Ingresos atribuidos / Costo                                    |
 | **ROAS por clic** | Ingresos generados por usuarios que hicieron clic en el anuncio. Disponible como métrica complementaria para comparación por canal de atribución.                                                                                    | Ingresos atribuidos a clics / Costo                            |
-| **ROAS halo**     | ROAS de ingresos asistidos: ingresos de otros productos del pedido que no eran el anunciado, pero fueron influenciados por el anuncio, divididos entre la inversión.                                                                 | Ingresos halo / Costo                                          |
-| **ROAS total**    | ROAS total: suma los ingresos directos (producto anunciado) y los ingresos halo (otros productos del mismo pedido). Mide el impacto total de la campaña en el pedido completo. | (Ingresos directos + Ingresos halo) / Costo |
+| **ROAS asistido** | Retorno sobre los ingresos asistidos: ingresos de otros productos del pedido que no eran el anunciado, pero fueron influenciados por el anuncio, divididos entre la inversión.                                                                 | Ingresos asistidos / Costo                                     |
+| **ROAS total**    | ROAS total: suma los ingresos directos (producto anunciado) y los ingresos asistidos (otros productos del mismo pedido). Mide el impacto total de la campaña en el pedido completo. | (Ingresos directos + Ingresos asistidos) / Costo |
 
 > ℹ️ Los ingresos atribuidos por vista se incluyen en el cálculo del **ROAS** consolidado, pero no se muestran como métrica aislada en los dashboards ni en las tablas.
 
@@ -143,15 +143,15 @@ Comparar el ROAS consolidado con el **ROAS por clic** ayuda a identificar qué c
 
 > ⚠️ El **ROAS por clic** está disponible solo para usuarios con permisos de superadministrador (superAdmin) en VTEX Ads. Los usuarios estándar no ven esta métrica en los dashboards ni en las tablas.
 
-## Métricas de ventas influenciadas (halo)
+## Métricas de ventas asistidas
 
-Las métricas halo miden el impacto indirecto de un anuncio en las ventas de otros productos no anunciados que se compraron en el mismo pedido gracias a su influencia.
+Las métricas de ventas asistidas miden el impacto indirecto de un anuncio en las ventas de otros productos no anunciados que se compraron en el mismo pedido gracias a su influencia.
 
-| Métrica           | Definición                                                                                                    | Fórmula |
-| ----------------- | ------------------------------------------------------------------------------------------------------------- | ------- |
-| **Pedidos halo**  | Número de pedidos con al menos un ítem halo.                                                  | -       |
-| **Ingresos halo** | Ingresos de productos no anunciados comprados en el mismo pedido influenciado por el anuncio. | -       |
-| **Ítems halo**    | Cantidad de ítems halo vendidos.                                                              | -       |
+| Métrica               | Definición                                                                                                    | Fórmula |
+| --------------------- | ------------------------------------------------------------------------------------------------------------- | ------- |
+| **Pedidos asistidos**  | Número de pedidos con al menos un ítem asistido.                                              | -       |
+| **Ingresos asistidos** | Ingresos de productos no anunciados comprados en el mismo pedido influenciado por el anuncio. | -       |
+| **Ítems asistidos**    | Cantidad de ítems asistidos vendidos.                                                         | -       |
 
 ## Métricas de porcentaje de impresiones
 
@@ -201,6 +201,29 @@ También están disponibles en los siguientes informes:
 
 > ℹ️ En las tarjetas y en las columnas, los nombres de las métricas aparecen abreviados como **% de impresiones ganadas**, **% de imp. perdidas (por clasificación)** y **% de imp. perdidas (por presupuesto)**.
 
+## Métricas de nuevos compradores de la marca (NTB)
+
+Las métricas de **nuevos compradores de la marca (NTB)**, en beta abierta, muestran cuántos de los compradores atribuidos a la campaña compraron productos de esa marca por primera vez y cuántos ingresos generaron esos compradores.
+
+| Métrica                    | Definición                                                                                                             | Fórmula                                                  |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| **NTB Mensual**            | Número de compradores únicos atribuidos a la campaña que compraron productos de esa marca por primera vez.             | -                                                        |
+| **% NTB Mensual**          | Proporción de nuevos compradores de la marca sobre el total de compradores atribuidos a la campaña.                    | (NTB Mensual / Total de compradores atribuidos) × 100    |
+| **Ingresos NTB Mensual**   | Ingresos totales generados por los nuevos compradores de la marca atribuidos a la campaña.                             | -                                                        |
+| **% Ingresos NTB Mensual** | Proporción de los ingresos atribuidos que provino de nuevos compradores de la marca.                                   | (Ingresos NTB Mensual / Ingresos totales atribuidos) × 100 |
+
+Para conocer la definición de nuevo comprador de la marca, las ventanas de lookback disponibles y la interpretación de los resultados, consulta [Métricas de nuevos compradores de la marca (NTB) en VTEX Ads](/es/docs/tutorials/metricas-de-nuevos-compradores-de-la-marca-en-vtex-ads).
+
+> ℹ️ Las métricas de **NTB** dependen del vínculo entre productos y marcas en el catálogo de **VTEX Ads**, que es diferente del [mapeo de productos](#mapeo-de-productos) de cada campaña. Para configurar este vínculo, consulta [Mapear productos y marcas en el catálogo de VTEX Ads](/es/docs/tutorials/mapear-productos-y-marcas-en-el-catalogo-de-vtex-ads).
+
+### Ventana de medición de las métricas de NTB
+
+Las cuatro métricas de **NTB** se calculan sobre una ventana fija de 30 días que termina en la fecha final seleccionada en el dashboard, independientemente de la fecha inicial. En cambio, las **Conversiones** reflejan solo el periodo filtrado.
+
+Por eso, en periodos menores a 30 días, el **NTB Mensual** puede ser mayor que las **Conversiones**. Este comportamiento es esperado y no indica un error en los informes. Consulta el ejemplo detallado en [Métricas de nuevos compradores de la marca (NTB) en VTEX Ads](/es/docs/tutorials/metricas-de-nuevos-compradores-de-la-marca-en-vtex-ads).
+
+> ℹ️ **Recomendación de análisis:** para comparar el **NTB Mensual** con el total de **Conversiones**, selecciona un periodo de 30 días en el dashboard. En ese caso, las bases de cálculo de ambas métricas se aproximan y los números se vuelven comparables.
+
 ## Comportamiento en ventanas de fechas mixtas
 
 La metodología de atribución de los productos patrocinados cambió el 1 de julio de 2026 y comenzó a incluir conversiones por vista, además de las conversiones por clic. Además, para todos los formatos, la tasa de conversión comenzó a usar **vistas** en el denominador, en lugar del valor de clics usado anteriormente.
@@ -223,3 +246,6 @@ Para obtener resultados consistentes, selecciona el periodo de análisis de acue
 - La personalización de tarjetas y columnas se mantiene entre sesiones. Los publicadores y anunciantes tienen configuraciones independientes.
 - Las tarjetas y columnas opcionales de las métricas de **porcentaje de impresiones** siguen la misma persistencia de personalización entre sesiones.
 - Cuando no hay datos para una métrica, el campo muestra cero.
+- Las métricas de **NTB** son exclusivas de cuentas de anunciante. Las cuentas de publicador no tienen acceso a estas métricas. Las métricas están en beta abierta. Para habilitarlas en tu cuenta, ponte en contacto con el equipo de **VTEX Ads**.
+- Las métricas de **NTB** están disponibles como tarjetas opcionales y como columnas en las pestañas **Publicadores**, **Campañas** y **Anuncios**. Para saber qué muestra cada pestaña, consulta [Disponibilidad por pestaña del dashboard](/es/docs/tutorials/metricas-de-nuevos-compradores-de-la-marca-en-vtex-ads#disponibilidad-por-pestana-del-dashboard).
+- Las columnas de **NTB** muestran un guion (-), y no cero, cuando el dato no está disponible.

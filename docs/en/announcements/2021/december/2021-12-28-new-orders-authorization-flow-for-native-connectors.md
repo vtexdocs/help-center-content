@@ -15,6 +15,8 @@ announcementImageID: 'undefined'
 announcementSynopsisEN: 'Orders from native connectors that present price divergence errors are now processed by Orders management.'
 ---
 
+> ℹ️ The log pages under **Marketplace > Connections** have been unified into the **Sync Center**. Learn more in the [Sync Center: new experience for integration logs](/en/announcements/2026-12-09-sync-center-new-experience-for-integration-logs) announcement.
+
 When the price set by a seller is different from the price offered by the marketplace, orders placed on marketplaces may not be processed correctly. In VTEX, the Orders Authorization flow allows the control and automatic approval of these orders, based on the configuration that the seller makes of a [Price Divergence rule](/en/docs/tutorials/price-divergence-rule).
 
 This feature had global reach for VTEX marketplaces, external marketplaces, and [certified connectors (partners)](/en/docs/tutorials/marketplace-strategies-at-vtex#integrating-with-a-certified-connector-partner), but was in Beta phase for native connectors. It now applies to all integrations with [native connectors](/en/docs/tutorials/marketplace-strategies-at-vtex#integrating-with-a-native-connector-vtex), with the exception of Zoom.
@@ -44,7 +46,7 @@ Mandatory fields for setting up order processing with price divergence error had
 
 These fields were removed from the connector registers and the following message was added: 
 
-> Note: Orders with price divergence between the marketplace and VTEX will only be integrated after [configuring a Price Divergence rule](/en/docs/tutorials/configuring-price-divergence-rule).
+> Orders with price divergence between the marketplace and VTEX will only be integrated after [configuring a Price Divergence rule](/en/docs/tutorials/configuring-price-divergence-rule).
 
 > ℹ️ When first integrating with a native connector, it is recommended that the seller create the Price Divergence rule before configuring the integration. Not following the recommendation does not prevent the integration from being completed.
 

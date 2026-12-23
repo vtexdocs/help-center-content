@@ -3,7 +3,7 @@ title: 'O que é conta franquia?'
 id: kWQC6RkFSCUFGgY5gSjdl
 status: PUBLISHED
 createdAt: 2021-10-13T20:38:07.014Z
-updatedAt: 2024-05-24T16:38:26.710Z
+updatedAt: 2026-12-15T00:00:00.000Z
 publishedAt: 2024-05-24T16:38:26.710Z
 firstPublishedAt: 2021-10-13T20:57:01.457Z
 contentType: tutorial
@@ -29,7 +29,7 @@ Neste artigo, você verá:
 - [Configurações da conta franquia](#configuracoes-da-conta-franquia)
     -  [Preços](#precos)    
     -  [Pagamentos](#pagamentos)
-- [Solicitar criação de conta franquia](#solicitar-criacao-de-conta-franquia)
+- [Criar conta franquia](#criar-conta-franquia)
 
 ## Características da conta franquia
 
@@ -51,7 +51,7 @@ Os clientes finais não escolhem e não têm visibilidade da existência dos Sel
 
 ## Configurações da conta franquia
 
-Você pode acessar e realizar configurações nos módulos de **[Logística](/pt/tracks/logistica-101--13TFDwDttPl9ki9OXQhyjx/7k4SWtm3EIvLQ3aGXWC07#)**, **[Gerenciamento de pedidos](/pt/tracks/pedidos--2xkTisx4SXOWXQel8Jg8sa#)**, **[Preços](/pt/tracks/precos-101--6f8pwCns3PJHqMvQSugNfP#)**, **[Pagamentos ](/pt/tracks/pagamentos--6GAS7ZzGAm7AGoEAwDbwJG#)** e **[Promoções & Taxas](/pt/tracks/promocoes--6asfF1vFYiZgTQtOzwJchR#)** diretamente no Admin de cada uma das contas franquias ou utilizando as [APIs da VTEX](https://developers.vtex.com/vtex-rest-api/reference/get-to-know-vtex-apis).
+Você pode acessar e realizar configurações nos módulos de **[Logística](/pt/tracks/logistica-101--13TFDwDttPl9ki9OXQhyjx/7k4SWtm3EIvLQ3aGXWC07#)**, **[Gerenciamento de pedidos](/pt/docs/tutorials/pedidos-data-pipeline-beta#)**, **[Preços](/pt/tracks/precos-101--6f8pwCns3PJHqMvQSugNfP#)**, **[Pagamentos ](/pt/tracks/pagamentos--6GAS7ZzGAm7AGoEAwDbwJG#)** e **[Promoções & Taxas](/pt/tracks/promocoes--6asfF1vFYiZgTQtOzwJchR#)** diretamente no Admin de cada uma das contas franquias ou utilizando as [APIs da VTEX](https://developers.vtex.com/vtex-rest-api/reference/get-to-know-vtex-apis).
 
 Para acessar o Admin de cada conta franquia, entre na URL `{{nomedacontafranquia}}.myvtex.com/admin`, substituindo `{{nomedacontafranquia}}` pelo nome da conta franquia que você deseja gerenciar.
 
@@ -92,18 +92,16 @@ A VTEX oferece soluções de split de pagamentos que podem tornar automática a 
 
 > ⚠️ Caso você deseje implementar o VTEX Sales App,é necessario que as lojas físicas utilizem os meios de pagamento da conta principal.
 
-## Solicitar criação de conta franquia
+## Criar conta franquia
 
-Para abrir uma conta franquia entre em contato com o nosso time de Growth Operations pelo *[Suporte](https://supporticket.vtex.com/support)* selecionando a opção **Comercial** e o tipo de solicitação `Criação de Ambiente White Label`.
+> ⚠️ Agora é possível criar contas franquia diretamente no Admin VTEX, em **Marketplace > Gerenciamento de sellers**. A criação pelo Suporte não é mais necessária. Veja o passo a passo em [Criar contas franquia pelo Admin](/pt/docs/tutorials/criar-contas-franquia-pelo-admin).
 
-A criação de uma conta franquia terá um custo previsto no seu contrato de OMS. Caso não esteja previsto em seu contrato, adicione essa observação a sua solicitação para que seja realizado um aditivo contratual correspondente. 
+Para criar contas franquia pelo Admin, a conta principal precisa cumprir os seguintes requisitos:
 
-Os campos deverão ser preenchidos com as seguintes informações:
+- Ter um contrato ativo de conta franquia.
+- O usuário precisa ter o recurso **Save Seller** (`save-seller`) e a permissão **Create franchise accounts**.
 
-- Email do Usuário Master
-- Nome dos Sellers: composto por (Main Vtex Account) + sufixo
-
-Caso a quantidade de contas seja superior a dez contas, favor incluí-las em formato de tabela em anexo.
+A permissão **Create franchise accounts** já vem habilitada por padrão para o perfil **Owner (Admin Super)**. Para conceder a permissão a um usuário que não seja Super Admin, inclua o recurso em um perfil de acesso desse usuário.
 
 ## Saiba mais
 

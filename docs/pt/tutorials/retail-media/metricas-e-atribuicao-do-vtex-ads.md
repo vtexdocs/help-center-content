@@ -1,7 +1,7 @@
 ---
 title: 'Métricas e atribuição do VTEX Ads'
 createdAt: '2026-07-01T10:00:00.000Z'
-updatedAt: '2026-08-21T10:00:00.000Z'
+updatedAt: '2026-12-10T00:00:00.000Z'
 contentType: tutorial
 productTeam: Others
 slugEN: vtex-ads-metrics-and-attribution
@@ -45,7 +45,7 @@ As métricas a seguir descrevem o volume, a eficiência e o resultado direto das
 | **Conversões**                       | Número total de conversões atribuídas ao anúncio (clique + visualização), aplicando a prioridade Clique > Visualização. Cada conversão é atribuída uma única vez. | -                       |
 | **Conversões (clique)**              | Número de conversões atribuídas exclusivamente por clique.                                                                                                        | -                       |
 | **Vendas**                           | Valor monetário total das vendas atribuídas ao anúncio.                                                                                                           | -                       |
-| **Receita**                          | Receita total atribuída diretamente ao anúncio. Considera as vendas dos produtos anunciados, sem incluir vendas Halo.                                             | -                       |
+| **Receita**                          | Receita total atribuída diretamente ao anúncio. Considera as vendas dos produtos anunciados, sem incluir vendas assistidas.                                             | -                       |
 | **ACOS** (Advertising Cost of Sales) | Proporção da receita gasta com publicidade. Quanto menor o ACOS, mais eficiente a campanha.                                                                       | (Custo / Receita) × 100 |
 
 
@@ -105,14 +105,14 @@ O VTEX Ads usa o modelo **Last Touch**, que credita a conversão à interação 
 
 > ℹ️ A interação (clique ou visualização) deve ocorrer antes da efetivação do pedido para que a conversão seja válida. Cada conversão é atribuída a um único anúncio e a uma única interação, sem divisão proporcional de crédito.
 
-### Conversão direta e vendas Halo
+### Conversão direta e vendas assistidas
 
 A interação do usuário pode gerar dois tipos de venda:
 
 - **Conversão direta:** venda do próprio produto anunciado, atribuída ao anúncio por clique ou por visualização.
-- **Venda Halo:** venda de **outro produto não anunciado**, comprado no mesmo pedido influenciado pelo anúncio. É a receita assistida gerada por itens que não eram o produto anunciado, mas foram adquiridos junto por influência do anúncio.
+- **Venda assistida:** venda de **outro produto não anunciado**, comprado no mesmo pedido influenciado pelo anúncio. É a receita gerada por itens que não eram o produto anunciado, mas foram adquiridos junto por influência do anúncio.
 
-Por exemplo, um anúncio de tênis leva o cliente a comprar o tênis (conversão direta) e, no mesmo pedido, uma meia (venda Halo).
+Por exemplo, um anúncio de tênis leva o cliente a comprar o tênis (conversão direta) e, no mesmo pedido, uma meia (venda assistida).
 
 ### Mapeamento de produtos
 
@@ -136,16 +136,16 @@ Por **origem da atribuição** (clique, visualização ou ambos):
 
 Por **tipo de venda** (produto anunciado ou produtos influenciados):
 
-- **Receita direta:** receita das conversões diretas do produto anunciado. Usada em contraposição à receita Halo.
-- **Receita Halo:** receita gerada por vendas Halo, ou seja, de outros produtos não anunciados comprados no mesmo pedido influenciado pelo anúncio.
+- **Receita direta:** receita das conversões diretas do produto anunciado. Usada em contraposição à receita assistida.
+- **Receita assistida:** receita gerada por vendas assistidas, ou seja, de outros produtos não anunciados comprados no mesmo pedido influenciado pelo anúncio.
 
 
 | Métrica             | O que mede                                                                                                                                                    | Fórmula                                 |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
 | **ROAS**            | Retorno sobre o investimento a partir das conversões atribuídas (clique e visualização combinados).                                                           | Receita atribuída / Custo               |
 | **ROAS por clique** | Retorno gerado por usuários que clicaram no anúncio. Disponível como métrica complementar para comparação por canal de atribuição.                            | Receita atribuída a cliques / Custo     |
-| **ROAS Halo**       | ROAS de receita assistida: receita de outros produtos do pedido que não eram o anunciado, mas foram influenciados pelo anúncio, dividida pelo investimento.   | Receita Halo / Custo                    |
-| **ROAS total**      | ROAS total: soma a receita direta (produto anunciado) e a receita Halo (outros produtos do mesmo pedido). Mede o impacto total da campanha no pedido inteiro. | (Receita direta + Receita Halo) / Custo |
+| **ROAS assistido**  | Retorno sobre a receita assistida: receita de outros produtos do pedido que não eram o anunciado, mas foram influenciados pelo anúncio, dividida pelo investimento. | Receita assistida / Custo                    |
+| **ROAS total**      | ROAS total: soma a receita direta (produto anunciado) e a receita assistida (outros produtos do mesmo pedido). Mede o impacto total da campanha no pedido inteiro. | (Receita direta + Receita assistida) / Custo |
 
 
 > ℹ️ A receita atribuída por visualização é incluída no cálculo do **ROAS** consolidado, mas não é exibida como métrica isolada nos dashboards ou nas tabelas.
@@ -154,16 +154,16 @@ Comparar o ROAS consolidado com o **ROAS por clique** ajuda a identificar quais 
 
 > ⚠️ O **ROAS por clique** está disponível apenas para usuários com permissões de super administrador (superAdmin) no VTEX Ads. Usuários padrão não verão essa métrica nos dashboards ou nas tabelas.
 
-## Métricas de vendas influenciadas (Halo)
+## Métricas de vendas assistidas
 
-As métricas Halo medem o impacto indireto do anúncio em vendas de outros produtos não anunciados comprados no mesmo pedido influenciado pelo anúncio.
+As métricas de vendas assistidas medem o impacto indireto do anúncio em vendas de outros produtos não anunciados comprados no mesmo pedido influenciado pelo anúncio.
 
 
-| Métrica          | O que mede                                                                              | Fórmula |
-| ---------------- | --------------------------------------------------------------------------------------- | ------- |
-| **Pedidos Halo** | Número de pedidos com pelo menos um item Halo.                                          | -       |
-| **Receita Halo** | Receita de produtos não anunciados comprados no mesmo pedido influenciado pelo anúncio. | -       |
-| **Itens Halo**   | Quantidade de itens Halo vendidos.                                                      | -       |
+| Métrica               | O que mede                                                                              | Fórmula |
+| --------------------- | --------------------------------------------------------------------------------------- | ------- |
+| **Pedidos assistidos** | Número de pedidos com pelo menos um item assistido.                                     | -       |
+| **Receita assistida**  | Receita de produtos não anunciados comprados no mesmo pedido influenciado pelo anúncio. | -       |
+| **Itens assistidos**   | Quantidade de itens assistidos vendidos.                                                | -       |
 
 ## Métricas de percentual de impressões
 
@@ -217,6 +217,31 @@ Também estão disponíveis nos seguintes relatórios:
 
 > ℹ️ Nos cards e nas colunas, os nomes das métricas aparecem abreviados como **% de impressões ganhas**, **% de imp. perdidas (por classificação)** e **% de imp. perdidas (por orçamento)**.
 
+## Métricas de novos compradores da marca (NCM)
+
+As métricas de **novos compradores da marca (NCM)**, em beta aberto, mostram quantos dos compradores atribuídos à campanha compraram produtos daquela marca pela primeira vez e quanta receita esses compradores geraram.
+
+
+| Métrica                  | O que mede                                                                                                 | Fórmula                                              |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| **NCM Mensal**           | Número de compradores únicos atribuídos à campanha que compraram produtos daquela marca pela primeira vez. | -                                                    |
+| **% NCM Mensal**         | Proporção de novos compradores da marca sobre o total de compradores atribuídos à campanha.                | (NCM Mensal / Total de compradores atribuídos) × 100 |
+| **Receita NCM Mensal**   | Receita total gerada pelos novos compradores da marca atribuídos à campanha.                               | -                                                    |
+| **% Receita NCM Mensal** | Proporção da receita atribuída que veio de novos compradores da marca.                                     | (Receita NCM Mensal / Receita total atribuída) × 100 |
+
+
+Para a definição de novo comprador da marca, as janelas de lookback disponíveis e a interpretação dos resultados, consulte [Métricas de novos compradores da marca (NCM) no VTEX Ads](/pt/docs/tutorials/metricas-de-novos-compradores-da-marca-no-vtex-ads).
+
+> ℹ️ As métricas de **NCM** dependem do vínculo entre produtos e marcas no catálogo do **VTEX Ads**, que é diferente do [mapeamento de produtos](#mapeamento-de-produtos) de cada campanha. Para configurar esse vínculo, consulte [Mapear produtos e marcas no catálogo do VTEX Ads](/pt/docs/tutorials/mapear-produtos-e-marcas-no-catalogo-do-vtex-ads).
+
+### Janela de medição das métricas de NCM
+
+As quatro métricas de **NCM** são calculadas sobre uma janela fixa de 30 dias que termina na data final selecionada no dashboard, independentemente da data inicial. Já as **Conversões** refletem apenas o período filtrado.
+
+Por isso, em períodos menores que 30 dias, o **NCM Mensal** pode ser maior que as **Conversões**. Esse comportamento é esperado e não indica erro nos relatórios. Veja o exemplo detalhado em [Métricas de novos compradores da marca (NCM) no VTEX Ads](/pt/docs/tutorials/metricas-de-novos-compradores-da-marca-no-vtex-ads).
+
+> ℹ️ **Recomendação de análise:** para comparar o **NCM Mensal** com o total de **Conversões**, selecione um período de 30 dias no dashboard. Nesse caso, as bases de cálculo das duas métricas se aproximam e os números se tornam comparáveis.
+
 ## Comportamento em janelas de data mistas
 
 A metodologia de atribuição dos produtos patrocinados (Sponsored Products) mudou em 1º de julho de 2026 e passou a incluir conversões por visualização, além das conversões por clique. Além disso, para todos os formatos, a taxa de conversão passou a usar as **visualizações** no denominador, em vez dos cliques usados anteriormente.
@@ -239,4 +264,7 @@ Para obter resultados consistentes, selecione o período de análise de acordo c
 - A customização de cards e colunas é persistida entre sessões. Publisher e anunciante têm configurações independentes.
 - Os cards e colunas opcionais das métricas de **percentual de impressões** seguem a mesma persistência de customização entre sessões.
 - Quando não há dados para uma métrica, o campo exibe zero.
+- As métricas de **NCM** são exclusivas de contas de anunciante. Contas de publisher não têm acesso a essas métricas. As métricas estão em beta aberto. Para habilitá-las na sua conta, entre em contato com o time do **VTEX Ads**.
+- As métricas de **NCM** estão disponíveis como cards opcionais e como colunas nas abas **Publishers**, **Campanhas** e **Anúncios**. Para saber o que cada aba exibe, consulte [Disponibilidade por aba do dashboard](/pt/docs/tutorials/metricas-de-novos-compradores-da-marca-no-vtex-ads#disponibilidade-por-aba-do-dashboard).
+- As colunas de **NCM** exibem um traço (-), e não zero, quando o dado não está disponível.
 

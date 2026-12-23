@@ -41,7 +41,7 @@ Los _sellers_ son las tiendas que tienen los productos y son responsables del _f
 - **_Seller_ VTEX:** tienda hospedada en la plataforma VTEX.  
 - **_Seller_ externo:** tienda hospedada en otra plataforma de _ecommerce_, o que aún no está hospedada en ninguna plataforma.  
 
-Para agregar _sellers_ a tu _marketplace_ por el Admin VTEX, sigue las instrucciones en [Agregar seller](/es/tutorial/adding-a-seller--tutorials_392/). También puedes realizar este proceso a través de la integración de la API. Para ello, siga las instrucciones en [External seller integration guide](https://developers.vtex.com/vtex-rest-api/docs/external-seller-integration-guide). Si el _seller_ que deseas agregar aún no tiene una cuenta VTEX o no está hospedado en ninguna plataforma, te sugerimos que lo agregues a través del [Seller Portal](#seller-portal)
+Para agregar _sellers_ a tu _marketplace_ por el Admin VTEX, sigue las instrucciones en [Agregar seller](/es/docs/tutorials/agregar-seller). También puedes realizar este proceso a través de la integración de la API. Para ello, siga las instrucciones en [External seller integration guide](https://developers.vtex.com/vtex-rest-api/docs/external-seller-integration-guide). Si el _seller_ que deseas agregar aún no tiene una cuenta VTEX o no está hospedado en ninguna plataforma, te sugerimos que lo agregues a través del [Seller Portal](#seller-portal)
 
 ### Seller Portal
 
@@ -60,7 +60,7 @@ El [catálogo](/es/docs/tracks/arquitectura-del-catalogo) de los _sellers_ que v
 
 Esto permite introducir los productos enviados por un _seller_ con la información equivalente en el catálogo del _marketplace_ VTEX. 
 
-Para realizar este paso, sigue las instrucciones en [Mapeo de categorías, marcas y especificaciones para marketplace](/es/tutorial/mapeando-categorias-e-marcas-para-marketplace/). 
+Para realizar este paso, sigue las instrucciones en [Mapeo de categorías, marcas y especificaciones para marketplace](/es/docs/tutorials/mapeo-de-categorias-y-marcas-para-marketplace). 
 
 ## Configurar la selección de sellers en el storefront y en el checkout
 
@@ -73,7 +73,7 @@ Puedes definir si la tienda del _seller_ será visible en la experiencia de comp
 - **_Seller_ identificable:** el _seller_ es visible en el _storefront_ de tu _marketplace,_ y es elegido por el consumidor durante la experiencia de compra en _buy box_.  
 - **_Seller_ no identificable (_white label_):** los _[sellers white label](/es/tutorial/definicoes-de-conta-franquia-e-seller-white-label)_ son cuentas franquicia en VTEX, ocultas en la experiencia de compra, y seleccionadas automáticamente por el sistema del _checkout_ para el _fulfillment_.  
 
-Para agregar un _seller_ no identificable (_seller white label_), es necesario tener este modelo previsto en el contrato con VTEX. Una vez acordado un contrato con el representante de ventas de VTEX responsable de tu _marketplace_, envía una solicitud para agregar una cuenta franquicia siguiendo las instrucciones presentes en el siguiente artículo: [Solicitar la creación de una cuenta franquicia](/es/docs/tutorials/que-es-una-cuenta-franquicia#solicitar-criacao-de-conta-franquia). Todas las cuentas franquicia se crean como un _seller white label_, y no es posible cambiar el tipo de _seller_ después de su creación. Obtén más información en [Agregar sellers](/es/docs/tutorials/agregar-seller).
+Para agregar un _seller_ no identificable (_seller white label_), es necesario tener este modelo previsto en el contrato con VTEX. Con un contrato activo de cuenta franquicia, crea las cuentas directamente en el Admin VTEX, en **Marketplace > Gestión de sellers**. Consulta el paso a paso en [Crear cuentas franquicia desde el Admin](/es/docs/tutorials/crear-cuentas-franquicia-desde-el-admin). Todas las cuentas franquicia se crean como un _seller white label_, y no es posible cambiar el tipo de _seller_ después de su creación. Obtén más información en [Agregar sellers](/es/docs/tutorials/agregar-seller).
 
 ### Ubicación
 
@@ -132,5 +132,5 @@ Ahora que has configurado la plataforma VTEX para convertirla en un marketplace,
 
 ## Sepa más
 
-- [Aprobar anuncios recibidos](/es/tutorial/sugerindo-e-aprovando-skus/)
+- [Aprobar anuncios recibidos](/es/docs/tutorials/catalogacion-manual-de-skus)
 - [Información compartida entre el marketplace y el seller en VTEX](/es/docs/tutorials/informacion-compartida-entre-el-marketplace-y-el-seller-en-vtex)

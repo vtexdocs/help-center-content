@@ -15,7 +15,7 @@ locale: en
 subcategoryId: 42hDtnYXHw5ExG6l19RP1l
 ---
 
-The import of customer data must be made in Master Data. To find out more about sending data, use this article on [Importing data to Master Data](/en/tutorial/importing-data-into-master-data).
+The import of customer data must be made in Master Data. To find out more about sending data, use this article on [Importing data to Master Data](/en/docs/tutorials/importing-data-into-master-data-v1).
 
 > ❗ You can see the guide on [how to import customer information programattically using the Master Data v1 API](https://developers.vtex.com/docs/guides/import-customer-data).
 
@@ -29,15 +29,39 @@ The tables below include the data and the formats required for the import.
 
 ### Personal information fields
 
-<iframe src="https://vtexhelp.myvtex.com/tables/checkoutprofilepersonal/en" title="Required personal information fields" frameBorder="0" width="100%" height="850"></iframe>
+<DataTable
+  src="data-tables/checkout-profile-personal.json"
+  columns={[
+    { key: 'country', label: 'Country', type: 'country', sortable: true, filterable: true },
+    { key: 'fieldName', label: 'Field name', type: 'code', sortable: true, filterable: true },
+    { key: 'description', label: 'Description' },
+    { key: 'type', label: 'Type' },
+  ]}
+/>
 
 ### Address fields
 
-<iframe src="https://vtexhelp.myvtex.com/tables/checkoutprofileaddress/en" title="Required address fields" frameBorder="0" width="100%" height="850"></iframe>
+<DataTable
+  src="data-tables/checkout-profile-address.json"
+  columns={[
+    { key: 'country', label: 'Country', type: 'country', sortable: true, filterable: true },
+    { key: 'fieldName', label: 'Field name', type: 'code', sortable: true, filterable: true },
+    { key: 'description', label: 'Description' },
+    { key: 'type', label: 'Type' },
+  ]}
+/>
 
 ### Corporate fields
 
-<iframe src="https://vtexhelp.myvtex.com/tables/checkoutprofilecorporate/en" title="Required corporate fields" frameBorder="0" width="100%" height="850"></iframe>
+<DataTable
+  src="data-tables/checkout-profile-corporate.json"
+  columns={[
+    { key: 'country', label: 'Country', type: 'country', sortable: true, filterable: true },
+    { key: 'fieldName', label: 'Field name', type: 'code', sortable: true, filterable: true },
+    { key: 'description', label: 'Description' },
+    { key: 'type', label: 'Type' },
+  ]}
+/>
 
 ### Learn more
 

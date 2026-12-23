@@ -41,7 +41,7 @@ The sellers are the stores that own the product and are responsible for fulfilli
 - **VTEX seller:** store hosted on the VTEX platform.  
 - **External seller:** store hosted on another ecommerce platform or not yet hosted on any platform.  
 
-To add sellers to your marketplace from the VTEX Admin, follow the instructions in [Adding a seller](/en/tutorial/configurando-seller/). You can also do this using API integration. To use the API, follow the instructions in the [External Seller Integration Guide](https://developers.vtex.com/vtex-rest-api/docs/external-seller-integration-guide). If the seller you want to add does not have a VTEX account or is not hosted on any platform, we suggest adding it via the [Seller Portal](#seller-portal)
+To add sellers to your marketplace from the VTEX Admin, follow the instructions in [Adding a seller](/en/docs/tutorials/adding-a-seller). You can also do this using API integration. To use the API, follow the instructions in the [External Seller Integration Guide](https://developers.vtex.com/vtex-rest-api/docs/external-seller-integration-guide). If the seller you want to add does not have a VTEX account or is not hosted on any platform, we suggest adding it via the [Seller Portal](#seller-portal)
 
 ### Seller Portal
 
@@ -60,7 +60,7 @@ The [catalog](/en/docs/tracks/catalog-architecture) of sellers who sell products
 
 This allows adding the products sent by the seller to the catalog of the VTEX marketplace with the equivalent information. 
 
-To complete this step, follow the instructions in [Mapping categories, brands and specifications for a marketplace](/en/tutorial/mapeando-categorias-e-marcas-para-marketplace/). 
+To complete this step, follow the instructions in [Mapping categories, brands and specifications for a marketplace](/en/docs/tutorials/mapping-categories-and-brands-for-the-marketplace). 
 
 ## Configuring the seller selection on the storefront and at checkout
 
@@ -73,7 +73,7 @@ You can define whether the seller’s store will be visible in your marketplace 
 - **Identifiable seller:** the seller is visible on your marketplace storefront and the consumer can choose them from the buy box during the shopping experience.  
 - **Unidentifiable seller (white label):** [white label sellers](/en/tutorial/definicoes-de-conta-franquia-e-seller-white-label) are franchise accounts on VTEX. They are not displayed in the storefront during the shopping experience and are automatically selected by the checkout system to fulfill the order.  
 
-If you would like to add a white label seller, this model must be covered by your contract with VTEX. Once the VTEX business representative assigned to your marketplace has adjusted the contract, submit a request to add a franchise account by following the instructions in [Requesting the creation of a franchise account](/en/docs/tutorials/what-is-a-franchise-account#request-the-creation-of-a-franchise-account). Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation. Learn more in [Adding sellers](/en/docs/tutorials/adding-a-seller). 
+To add a white label seller, this model must be covered by your contract with VTEX. With an active franchise account contract, create the accounts directly in the VTEX Admin under **Marketplace > Seller Management**. See the step-by-step guide in [Create franchise accounts from Admin](/en/docs/tutorials/create-franchise-accounts-from-admin). Every franchise account is created as a white label seller. It is not possible to change the seller type after its creation. Learn more in [Adding sellers](/en/docs/tutorials/adding-a-seller). 
 
 ### Location
 
@@ -132,5 +132,5 @@ Now that you have configured the VTEX platform to become a marketplace, you need
 
 ## Learn more
 
-- [Approving received offers](/en/tutorial/sugerindo-e-aprovando-skus/)
+- [Approving received offers](/en/docs/tutorials/manual-sku-cataloging)
 - [Shared information between a marketplace and a seller on VTEX](/en/docs/tutorials/shared-information-between-a-marketplace-and-a-seller-on-vtex)

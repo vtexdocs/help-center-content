@@ -3,7 +3,7 @@ title: 'Promoção não foi aplicada ao cluster de clientes'
 id: 1fQEKdmWwIAPfDQAbuP3Kr
 status: PUBLISHED
 createdAt: 2025-02-28T18:00:30.100Z
-updatedAt: 2025-08-14T22:53:01.477Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt: 2025-08-14T22:53:01.477Z
 firstPublishedAt: 2025-02-28T19:31:52.785Z
 contentType: tutorial
@@ -23,6 +23,8 @@ Uma [promoção personalizada](/pt/docs/tutorials/criando-promocao-para-um-clust
 
 - Ausência ou cadastro incorreto do valor do cluster durante a configuração da promoção.
 - Inconsistência entre os valores cadastrados na promoção e os valores atribuídos nos perfis dos clientes.
+
+> ℹ️ O [VTEX Copilot](/pt/docs/tutorials/vtex-copilot-no-admin-vtex), no Admin VTEX, compara os dois lados deste problema: informe o nome da promoção e o e-mail de um cliente do cluster e ele confere a condição de cluster configurada e os valores no cadastro desse cliente no Master Data.
 
 ## Solução
 
@@ -58,6 +60,6 @@ Para resolver este caso, você poderia realizar uma das seguintes ações:
 
 - Alterar a opção __Cluster de clientes__ para a condição __Pelo menos um dos seguintes__, permitindo que clientes identificados como __funcionário__ ou com código __platinum__ possam acessar a promoção.
 
-- Manter a opção __Cluster de clientes__ com a condição __Todos os seguintes__ e atualizar os cadastros dos clientes desejados por meio do [Master Data](/pt/docs/tutorials/master-data) para incluir ambos os critérios: ser __funcionário__ e estar classificado na categoria __platinum__.
+- Manter a opção __Cluster de clientes__ com a condição __Todos os seguintes__ e atualizar os cadastros dos clientes desejados por meio do [Master Data](/pt/docs/tutorials/master-data-pt) para incluir ambos os critérios: ser __funcionário__ e estar classificado na categoria __platinum__.
 
 - Manter a opção __Cluster de clientes__ com a condição __Todos os seguintes__ e declarar outros valores que estejam atualmente presentes nos clientes aos quais deseja exibir a promoção.

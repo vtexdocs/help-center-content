@@ -1,7 +1,7 @@
 ---
 title: "Idiomas y regiones admitidos"
 createdAt: 2026-03-27T17:08:52.219Z
-updatedAt: 2026-04-01T17:08:52.219Z
+updatedAt: 2026-12-07T20:27:54.000Z
 contentType: tutorial
 productTeam: CMS
 slugEN: supported-languages-and-regions
@@ -25,7 +25,10 @@ Puedes agregar configuraciones regionales utilizando los siguientes idiomas:
 
 * Alemán (de)  
 * Búlgaro (bg)  
+* Catalán (ca)  
 * Checo (cs)  
+* Chino (zh)  
+* Coreano (ko)  
 * Croata (hr)  
 * Danés (da)  
 * Eslovaco (sk)  
@@ -39,6 +42,7 @@ Puedes agregar configuraciones regionales utilizando los siguientes idiomas:
 * Inglés (en)  
 * Irlandés (ga)  
 * Italiano (it)  
+* Japonés (ja)  
 * Letón (lv)  
 * Lituano (lt)  
 * Maltés (mt)  
@@ -53,21 +57,13 @@ Puedes agregar configuraciones regionales utilizando los siguientes idiomas:
 
 Puedes asociar los idiomas con las siguientes regiones al crear las configuraciones regionales:
 
-### Norteamérica
+### Asia
 
-* Canadá (CA)  
-  * Estados Unidos (US)  
-  * México (MX)
-
-### Centroamérica
-
-* Belice (BZ)  
-  * Costa Rica (CR)  
-  * El Salvador (SV)  
-  * Guatemala (GT)  
-  * Honduras (HN)  
-  * Nicaragua (NI)  
-  * Panamá (PA)
+* China (CN)  
+  * Corea del Sur (KR)  
+  * Hong Kong (HK)  
+  * Japón (JP)  
+  * Taiwán (TW)
 
 ### Caribe
 
@@ -84,6 +80,16 @@ Puedes asociar los idiomas con las siguientes regiones al crear las configuracio
   * San Vicente y las Granadinas (VC)  
   * Santa Lucía (LC)  
   * Trinidad y Tobago (TT)
+
+### Centroamérica
+
+* Belice (BZ)  
+  * Costa Rica (CR)  
+  * El Salvador (SV)  
+  * Guatemala (GT)  
+  * Honduras (HN)  
+  * Nicaragua (NI)  
+  * Panamá (PA)
 
 ### Europa
 
@@ -115,6 +121,12 @@ Puedes asociar los idiomas con las siguientes regiones al crear las configuracio
   * Reino Unido (GB)  
   * Rumania (RO)  
   * Suecia (SE)
+
+### Norteamérica
+
+* Canadá (CA)  
+  * Estados Unidos (US)  
+  * México (MX)
 
 ### Sudamérica
 

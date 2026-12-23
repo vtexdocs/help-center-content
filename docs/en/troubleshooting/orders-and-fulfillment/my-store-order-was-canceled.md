@@ -3,7 +3,7 @@ title: 'My store order was canceled'
 id: 6qOCSBno1vS9TmHWWveOc
 status: PUBLISHED
 createdAt: 2025-02-04T13:04:34.645Z
-updatedAt: 2025-02-04T13:30:15.393Z
+updatedAt: 2026-11-27T00:00:00.000Z
 publishedAt: 2025-02-04T13:30:15.393Z
 firstPublishedAt: 2025-02-04T13:30:15.393Z
 contentType: tutorial
@@ -26,6 +26,8 @@ Smart Checkout supports the "Pre-Auth" feature from some acquirers. So the platf
 
 In this process, an order is created, but if the operator denies, this transaction is automatically canceled.
 
+> ℹ️ In the VTEX Admin, [VTEX Copilot](/en/docs/tutorials/vtex-copilot-in-the-vtex-admin) can identify why an order was canceled. Provide the order number, and VTEX Copilot will check the order's cancellation data and the acquirer's response in the transaction to determine who requested the cancellation and why.
+
 ## Solution
 
 To identify the reason for the cancellation, you need to:
@@ -37,7 +39,7 @@ To identify the reason for the cancellation, you need to:
 
 In the VTEX Admin, under **Orders > Transactions**, all payment interactions are recorded with the payment operator/gateway and with the anti-fraud solution, which are responsible for most cancellations.
 
-When a cancellation occurs, a message is recorded in the order transaction events identifying the reason. To learn how to view these events, see [Viewing the order's details in Orders](/en/tutorial/como-visualizar-detalhes-do-pedido/).
+When a cancellation occurs, a message is recorded in the order transaction events identifying the reason. To learn how to view these events, see [Viewing the order's details in Orders](/en/docs/tutorials/how-to-view-the-orders-details).
 
 ### Checking order interactions
 

@@ -25,18 +25,50 @@ La funcionalidad **Modificar pedido** brinda la posibilidad de editar un pedido 
 
 En la siguiente guía puedes consultar las instrucciones sobre [Cómo modificar pedidos](/es/docs/tutorials/como-modificar-pedidos). Este artículo aborda otros aspectos sobre **Modificar pedido** y se organiza de la siguiente forma:
 
-- [Modificaciones a través del Admin VTEX y API](#modificaciones-a-traves-del-admin-vtex-y-api)
+- [Modificación vía Admin VTEX](#modificacion-via-admin-vtex)
+- [Modificación vía API](#modificacion-via-api)
 - [Características generales](#caracteristicas-generales)
 - [Cambios de precio](#cambios-de-precio)
 
 ## Modificaciones a través del Admin VTEX y API
 
-Hay dos formas de modificar un pedido, detalladas en la tabla a continuación:
+Existen dos vías por las cuales se puede modificar un pedido:
 
-| A través de | Descripción | Status que admite modificaciones |
-|---|--- |--- |
-| Admin VTEX | La modificación se realiza desde [la página donde se muestran los detalles del pedido](/es/docs/tutorials/pagina-de-detalles-del-pedido), a la que se accede seleccionando el pedido deseado en **Pedidos > Todos los pedidos**.También puedes acceder al pedido mediante la barra de búsqueda situada en la parte superior del Admin VTEX. Haz clic en la barra, selecciona la opción **Pedidos** y utiliza alguno de los siguientes criterios:<ul><li>ID del pedido</li><li>Nombre del cliente</li><li>Email del cliente</li><li>Documento del cliente</li></ul>**Artículo en el Help Center:** [Cómo modificar pedidos](/es/docs/tutorials/como-modificar-pedidos) | <ul><li>`preparando envío`</li></ul> |
-| API | Se modifica por los endpoints:<ul><li>[Create order modifications](https://developers.vtex.com/docs/api-reference/orders-api#patch-/api/order-system/orders/-changeOrderId-/changes)</li><li>[Preview order modifications](https://developers.vtex.com/docs/api-reference/orders-api#post-/api/order-system/orders/-changeOrderId-/changes/preview)</li><li>[Get order modifications detail](https://developers.vtex.com/docs/api-reference/orders-api#get-/api/order-system/orders/-changeOrderId-/changes/-changeRequestId-)</li><li>[Get order modifications history](https://developers.vtex.com/docs/api-reference/orders-api#get-/api/order-system/orders/-changeOrderId-/changes)</li><li>[Retry order modifications](https://developers.vtex.com/docs/api-reference/orders-api#post-/api/order-system/orders/-changeOrderId-/changes/-changeRequestId-/retry)</li><li>[Cancel order modifications](https://developers.vtex.com/docs/api-reference/orders-api#post-/api/order-system/orders/-changeOrderId-/changes/-changeRequestId-/cancel)</li><li>[Get Order modifications settings](https://developers.vtex.com/docs/api-reference/orders-api#get-/api/order-system/orders/changes/settings)</li><li>[Update Order modifications settings](https://developers.vtex.com/docs/api-reference/orders-api#put-/api/order-system/orders/changes/settings)</li></ul> | <ul><li>`handling`</li><li>`waiting-for-fulfillment`</li><li>`ready for invoicing`</li></ul> |
+- [Vía Admin VTEX](#modificacion-via-admin-vtex)
+- [Vía API](#modificacion-via-api)
+
+### Modificación vía Admin VTEX
+
+> ⚠️ Solo los pedidos con status `preparando envío` pueden modificarse desde el Admin VTEX.
+
+Esta modificación en el Admin VTEX se realiza desde la [página de detalles del pedido](https://help.vtex.com/es/docs/tutorials/pagina-de-detalles-del-pedido), a la que puedes acceder en **Pedidos > Todos los pedidos** seleccionando el pedido deseado.
+
+También puedes acceder al pedido a través de la barra de búsqueda situada en la parte superior del Admin VTEX siguiendo los pasos a continuación:
+
+1. Haz clic en la barra de búsqueda.
+2. De entre las opciones, selecciona **Pedidos**.
+3. Ingresa alguno de los siguientes criterios:
+- ID del pedido
+- Nombre del cliente
+- Email del cliente
+- Documento del cliente
+
+Para más información consulta el artículo [Cómo modificar pedidos](https://help.vtex.com/es/docs/tutorials/como-modificar-pedidos).
+
+### Modificación vía API
+
+> ⚠️ Es posible modificar pedidos en cualquier status siempre que se respeten las restricciones de la funcionalidad Modificar pedidos. Para más información consulta las [características generales](#caracteristicas-generales) y la sección [Cambios de precio](#cambios-de-precio).
+
+Para modificar pedidos, ver los cambios realizados o ajustar la configuración de modificación de pedidos por API puedes usar los siguientes endpoints.
+
+- [Create order modifications](https://developers.vtex.com/docs/api-reference/orders-api#patch-/api/order-system/orders/-changeOrderId-/changes).
+- [Preview order modifications](https://developers.vtex.com/docs/api-reference/orders-api#post-/api/order-system/orders/-changeOrderId-/changes/preview).
+- [Get order modifications detail](https://developers.vtex.com/docs/api-reference/orders-api#get-/api/order-system/orders/-changeOrderId-/changes/-changeRequestId-).
+- [Get order modifications history](https://developers.vtex.com/docs/api-reference/orders-api#get-/api/order-system/orders/-changeOrderId-/changes).
+- [Retry order modifications](https://developers.vtex.com/docs/api-reference/orders-api#post-/api/order-system/orders/-changeOrderId-/changes/-changeRequestId-/retry).
+- [Cancel order modifications](https://developers.vtex.com/docs/api-reference/orders-api#post-/api/order-system/orders/-changeOrderId-/changes/-changeRequestId-/cancel).
+- [Get Order modifications settings](https://developers.vtex.com/docs/api-reference/orders-api#get-/api/order-system/orders/changes/settings).
+- [Update Order modifications settings](https://developers.vtex.com/docs/api-reference/orders-api#put-/api/order-system/orders/changes/settings).
 
 El historial de modificaciones en el pedido se registra en la [página de detalles](/es/docs/tutorials/pagina-de-detalles-del-pedido), en la sección **Historial de ítems modificados**. Para consultar esta información a través de la API, utiliza el endpoint [Get order modifications history](https://developers.vtex.com/docs/api-reference/orders-api#get-/api/order-system/orders/-changeOrderId-/changes).
 
@@ -67,9 +99,9 @@ Consulta la tabla siguiente para obtener más información sobre el pago y la fa
 
 | Tema | Información |
 |---|--- |
-| Condiciones para aumentar el precio del pedido | Solo es posible aumentar el precio del pedido cuando cumple alguno de los siguientes criterios:<ul><li>El pedido se realizó utilizando una tarjeta de crédito, [pagarés](/es/docs/tutorials/configurar-pagos-con-pagare) o [customer credit](/es/docs/tutorials/customer-credit-vision-general).</li><li>El [adquirente](/es/docs/tutorials/que-es-un-adquirente) del pedido permite transacciones sin el código CVV.</li><li>El adquirente del pedido permite dos transacciones de cobro sobre el mismo pedido.</li></ul>Si el [conector](/es/docs/tutorials/que-es-el-conector) no permite cambios a valores mayores, se realizará una nueva transacción con el valor excedente, y la transacción no tendrá ningún vínculo con el pedido original. |
+| Condiciones para aumentar el precio del pedido | Solo se puede aumentar el precio de un pedido cuando cumple los siguientes criterios:<ul><li>El pedido se hizo con tarjeta de crédito, [pagarés](/es/docs/tutorials/configurar-pagos-con-pagare) o [Customer Credit](/es/docs/tutorials/customer-credit-vision-general).</li><li>El [adquirente](/es/docs/tutorials/agentes-financieros-en-el-flujo-de-pago#adquirente) del pedido permite transacciones sin el código CVV.</li><li>El adquirente del pedido permite dos transacciones de cobro en el mismo pedido.</li></ul>Si el [conector](/es/docs/tutorials/que-es-el-conector) no permite cambios a valores mayores, se hará una transacción nueva con el valor excedente, y la transacción no quedará vinculada al pedido original. |
 | Modificaciones en pedido liquidado | En el [flujo de la transacción](/es/docs/tracks/flujo-de-una-transaccion), el pedido puede cambiar de status `settled` (liquidado), siempre que cumpla las siguientes condiciones:<ul><li>El pedido se realizó con tarjeta de crédito.</li><li>La liquidación del pago tiene lugar antes de que el pedido sea [facturado](/es/docs/tutorials/como-facturar-manualmente-un-pedido).</li><li>El conector de pago está configurado para permitir reembolsos parciales. Actualmente, [Adyen](/es/tutorial/configuring-payment-with-adyenv3--7xAz67E2Eg63LWCQNjVdwv) es el único conector de pago que admite esa operación.</li></ul>Los pedidos en que la transacción se encuentra con el status `finished` (finalizado) no pueden modificarse. |
 | Transacción compartida entre sellers y marketplace | Es posible realizar modificaciones en pedidos que involucren a más de un seller y cuyos pagos tengan lugar en el entorno del marketplace, es decir, escenarios con [split de pagos](/es/docs/tutorials/split-de-pagos). |
 | Descuentos | No es posible modificar el pedido aplicando descuentos superiores o iguales al valor total del pedido original. |
-| Factura | Con respecto a la [factura](/es/docs/tracks/facturar-un-pedido), la modificación de pedidos se comporta de la siguiente manera:<ul><li>Si el pedido ya ha sido [facturado](/es/docs/tutorials/como-facturar-manualmente-un-pedido) por completo, no podrá modificarse.</li><li>Pueden modificarse pedidos aún no facturados o [parcialmente facturados](/es/docs/tracks/facturas-parciales).</li><li>El valor de las facturas parciales del pedido modificado debe ser igual o superior al valor de una factura ya emitida.</li><li>Si el valor total del pedido modificado es inferior al valor de una factura ya emitida, no podrá modificarse.</li></ul>En general, es la facturación del pedido lo que desencadena la liquidación del pago. Este comportamiento es diferente para las tiendas que han configurado la [liquidación automática](/es/docs/tutorials/configurar-tiempo-maximo-para-la-liquidacion-automatica). |
+| Factura | Con respecto a la [factura](https://help.vtex.com/es/docs/tracks/facturar-un-pedido), la modificación de pedidos se comporta de la siguiente manera:<ul><li>Los pedidos [facturados](https://help.vtex.com/es/docs/tutorials/como-facturar-manualmente-un-pedido) por completo no pueden modificarse.</li><li>Pueden modificarse pedidos aún no facturados o [parcialmente facturados](https://help.vtex.com/es/docs/tracks/facturas-parciales).</li><li>Es posible modificar ítems que aún no se han facturado. Por ejemplo, en un pedido con los ítems A y B en el que se facturó 1 unidad del ítem A, puedes modificar las demás unidades del ítem A y todas las unidades del ítem B.</li><li>El valor de las facturas parciales del pedido modificado debe ser igual o superior al valor de una factura ya emitida.</li><li>Si el valor total del pedido modificado es inferior al valor de una factura ya emitida, no podrá modificarse.</li></ul>En general es la facturación del pedido la que inicia la liquidación del pago. Este comportamiento es diferente para las tiendas que configuraron la [liquidación automática](https://help.vtex.com/es/docs/tutorials/configurar-tiempo-maximo-para-la-liquidacion-automatica). |
 

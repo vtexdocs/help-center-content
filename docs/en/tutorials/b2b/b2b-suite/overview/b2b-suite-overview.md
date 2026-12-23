@@ -3,7 +3,7 @@ title: 'B2B Suite - Overview (B2B Suite)'
 id: 5eG6UfveWrai7looK0kVG3
 status: PUBLISHED
 createdAt: 2024-05-09T10:31:51.517Z
-updatedAt: 2024-05-10T18:37:56.917Z
+updatedAt: 2026-12-01T00:00:00.000Z
 publishedAt: 2024-05-10T18:37:56.917Z
 firstPublishedAt: 2024-05-10T11:07:09.230Z
 contentType: tutorial
@@ -83,7 +83,7 @@ Enables B2B users to create quotes and save carts, which can be shared with othe
 
 ### B2B Checkout Settings
 
-Extends the checkout experience to users that are not members of B2B organizations. This app allows you to provide specific payment methods for the user's organization, autocompleted address based on the user's cost center, and add a purchase order number to the order. Customers can also create an order quote before placing an order.
+Extends the checkout experience to users who are members of B2B organizations. This app allows you to provide specific payment methods for the user's organization, autocompleted address based on the user's cost center, and add a purchase order number to the order. Customers can also create an order quote before placing an order.
 
 ### B2B Orders History
 

@@ -85,7 +85,7 @@ After enabling the payment provider, you need to configure the payment methods a
 5. Activate the **Status** toggle switch.
 6. In **Process with provider**, select the name of the payment provider.
 7. If you want to use an anti-fraud system, check the option **Use anti-fraud solution**. Learn more in [Configuring an anti-fraud provider (optional)](#setting-up-an-anti-fraud-provider).
-8. If the chosen payment method allows you to set up payments in installments, select the **In installments** option under **Paid in full or in installments?** and enter the desired information. Learn more in [Configuring payment terms](/en/docs/tutorials/how-to-configure-payment-conditions).
+8. If the chosen payment method allows you to set up payments in installments, select the **In installments** option under **Paid in full or in installments?** and enter the desired information. Learn more in [Configuring payment terms](/en/docs/tutorials/configuring-payment-conditions).
 9. If you want, you can also set up special payment conditions. Learn more in [Adding special payment conditions](#adding-special-payment-conditions).
 10. Click `Save`.
 
