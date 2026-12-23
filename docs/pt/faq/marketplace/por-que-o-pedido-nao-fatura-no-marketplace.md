@@ -15,7 +15,7 @@ locale: pt
 legacySlug: por-que-o-pedido-nao-fatura-no-marketplace
 ---
 
-Este cenário é caracterizado pela inserção da nota fiscal e a fatura do pedido na VTEX, mas a permanência do status anterior no marketplace.
+Este cenário é caracterizado pela inserção da nota fiscal e da fatura do pedido na VTEX, mas a permanência do status anterior no marketplace.
 
 > ℹ️ O [VTEX Copilot](/pt/docs/tutorials/vtex-copilot-no-admin-vtex), no Admin VTEX, verifica o pedido do lado da VTEX: envie o número do pedido e ele confirma o status e as notas fiscais registradas. O que acontece no marketplace deve ser [conferido na Central de sincronização](#verifique-a-central-de-sincronizacao).
 
@@ -27,14 +27,14 @@ Como em qualquer passo da compra, algo pode ocorrer com a integração. Porém, 
 
 ## Insira a chave de acesso com a nota fiscal
 
-Para realizar o faturamento dos pedidos na CNova é necessário o fornecimento da Chave de Acesso da Nota Fiscal** **no momento da inserção da nota fiscal no pedido. Sem isto, não é possível inserir dados de rastreio na VTEX pela CNova. 
+Alguns marketplaces exigem o fornecimento da chave de acesso da nota fiscal no momento da inserção da nota fiscal no pedido. Sem essa informação, não é possível inserir dados de rastreio na VTEX nesses marketplaces.
 
-O impacto disto é que conseguimos ir até o status faturado apenas na VTEX, sendo necessário a atualização manual diretamente no backoffice da Nova.com.
+Nesse caso, o pedido passa ao status faturado apenas na VTEX, sendo necessário atualizar o status manualmente no painel do próprio marketplace.
 
-A Chave de Acesso da Nota Fiscal é um instrumento auxiliar para consulta da NF-e que permite ao detentor desse documento confirmar a sua efetiva existência, nome do campo Invoice Key:
+A chave de acesso da nota fiscal é um instrumento auxiliar para a consulta da NF-e, permitindo ao detentor desse documento confirmar sua efetiva existência. O nome do campo é **Invoice Key**:
 
-[]![ChaveDeAcesso](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/faq/marketplace/por-que-o-pedido-nao-fatura-no-marketplace_1.png)
+![ChaveDeAcesso](https://cdn.statically.io/gh/vtexdocs/help-center-content/refs/heads/main/docs/pt/faq/marketplace/por-que-o-pedido-nao-fatura-no-marketplace_1.png)
 
-**Lembre-se!** Este dado é criado na geração da Nota Fiscal e comporta ao ERP. Caso tenha um, solicite-o.
+> ℹ️ Este dado é gerado na emissão da nota fiscal e é de responsabilidade do ERP. Caso tenha um, solicite-o.
 
 Esse valor pode ser inserido manualmente pelo admin ou pela [API de notificação da fatura](https://developers.vtex.com/docs/api-reference/orders-api#post-/api/oms/pvt/orders/-orderId-/invoice), pelo campo **invoiceKey**.
