@@ -20877,23 +20877,7 @@
                   },
                   "origin": "",
                   "type": "markdown",
-                  "children": [
-                    {
-                      "name": {
-                        "en": "Sharing referenced content across stores and accounts",
-                        "es": "Compartir contenido referenciado entre tiendas y cuentas",
-                        "pt": "Compartilhar conteúdo referenciado entre lojas e contas"
-                      },
-                      "slug": {
-                        "en": "sharing-referenced-content-across-stores-and-accounts",
-                        "es": "compartir-contenido-referenciado-entre-tiendas-y-cuentas",
-                        "pt": "compartilhar-conteudo-referenciado-entre-lojas-e-contas"
-                      },
-                      "origin": "",
-                      "type": "markdown",
-                      "children": []
-                    }
-                  ]
+                  "children": []
                 },
                 {
                   "name": {
@@ -20905,6 +20889,21 @@
                     "en": "cms-roles-and-permissions",
                     "es": "cms-roles-y-permisos",
                     "pt": "cms-perfis-de-acesso-e-permissoes"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
+                },
+                {
+                  "name": {
+                    "en": "Sharing referenced content across stores and accounts",
+                    "es": "Compartir contenido referenciado entre tiendas y cuentas",
+                    "pt": "Compartilhar conteúdo referenciado entre lojas e contas"
+                  },
+                  "slug": {
+                    "en": "sharing-referenced-content-across-stores-and-accounts",
+                    "es": "compartir-contenido-referenciado-entre-tiendas-y-cuentas",
+                    "pt": "compartilhar-conteudo-referenciado-entre-lojas-e-contas"
                   },
                   "origin": "",
                   "type": "markdown",
