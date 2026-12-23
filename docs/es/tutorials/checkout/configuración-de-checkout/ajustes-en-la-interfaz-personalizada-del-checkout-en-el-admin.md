@@ -15,6 +15,8 @@ locale: es
 subcategoryId: 6XAvmMxp7yyY06ewYMuggs
 ---
 
+> ⚠️ La aplicación Checkout UI Custom ya no recibe soporte ni mantenimiento de VTEX.
+
 Las personalizaciones del checkout descritas en este artículo se llevan a cabo utilizando la aplicación Checkout UI Custom. Antes de iniciar los ajustes debes comprobar que la aplicación está instalada en la tienda, o instalarla como se indica en el artículo [Checkout UI Custom](https://developers.vtex.com/docs/apps/vtex.checkout-ui-custom).
 
 ## Personalizar el checkout
@@ -33,9 +35,9 @@ Se puede acceder a las funcionalidades de personalización de la aplicación a t
 
 En esta pestaña puedes configurar los siguientes ajustes:
 
-1. **Opciones de pago como acordeón:** al activar el botón, las formas de pago se muestran en cascada (acordeón) si hay hasta cinco medios de pago. Cuando está desactivado, los medios de pago se muestran en pestañas laterales.
+1. **Opciones de pago como acordeón:** al activar el botón, los medios de pago se muestran en cascada (acordeón) si hay hasta cinco medios de pago. Cuando está desactivado, los medios de pago se muestran en pestañas laterales.
 
-2. **Fecha de envío simplificada:** al activar el botón, podrás ver la estimación de envío en formato de fecha (por ejemplo, "lunes 18/09/23").  Cuando la opción está desactivada, los datos proporcionados se limitarán a una estimación del plazo en días por ejemplo, en hasta 5 días laborables.
+2. **Fecha de envío simplificada:** al activar el botón, podrás ver la estimación de envío en formato de fecha (por ejemplo, `lunes, 18/09/23`). Cuando la opción está desactivada, los datos proporcionados se limitarán a una estimación del plazo en días (por ejemplo, `Hasta 5 días laborables`).
 
 3. **Mostrar el precio unitario del ítem:** al activar el botón, el usuario verá el valor unitario de cada producto y el valor total sumado, si se agregan al carrito dos o más unidades. Cuando la opción está desactivada, solo se puede ver el valor unitario de cada producto.
 
