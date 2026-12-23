@@ -3,7 +3,7 @@ title: 'Configurar recurrencia en condiciones de pago'
 id: 6EGuoAytLqU2CqUuaI2GUW
 status: PUBLISHED
 createdAt: 2017-06-29T20:56:04.718Z
-updatedAt: 2024-01-09T19:47:20.977Z
+updatedAt: 2026-12-07T21:19:00.000Z
 publishedAt: 2024-01-09T19:47:20.977Z
 firstPublishedAt: 2017-07-03T15:16:40.562Z
 contentType: tutorial

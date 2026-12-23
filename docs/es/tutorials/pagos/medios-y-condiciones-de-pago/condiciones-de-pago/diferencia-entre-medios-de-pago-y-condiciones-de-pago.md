@@ -3,7 +3,7 @@ title: 'Diferencia entre medios de pago y condiciones de pago'
 id: 3azJenhGFyUy2gsocms42Q
 status: PUBLISHED
 createdAt: 2018-02-23T12:28:37.517Z
-updatedAt: 2019-12-31T15:21:25.758Z
+updatedAt: 2026-12-07T00:00:00.000Z
 publishedAt: 2019-12-31T15:21:25.758Z
 firstPublishedAt: 2018-02-23T15:30:45.363Z
 contentType: tutorial
