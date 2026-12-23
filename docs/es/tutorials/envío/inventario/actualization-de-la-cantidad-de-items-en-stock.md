@@ -17,9 +17,10 @@ subcategoryId: 3PQwnyOcNyYgawy06oe6gE
 
 La actualización de los ítems en _[stock](/es/docs/tutorials/almacen)_ se produce cuando la tienda modifica, hacia arriba o hacia abajo, la cantidad de unidades de un SKU. Esta actualización se realiza a través del **_[stock](/es/docs/tutorials/gestionar-items-en-inventario)_** en la plataforma VTEX.
 
-Existen tres formas de realizar la actualización de los ítems en _stock_:
+Existen cuatro formas de realizar la actualización de los ítems en _stock_:
 
 * **A través de la API:** utilizando la [API Update inventory by SKU and warehouse](https://developers.vtex.com/docs/api-reference/logistics-api#put-/api/logistics/pvt/inventory/skus/-skuId-/warehouses/-warehouseId-).
+* **Vía API, en masa:** utilizando [Batch Inventory Updates](https://developers.vtex.com/docs/guides/batch-inventory-updates), una función que permite actualizar el stock de un gran volumen de SKU a la vez. El envío se realiza mediante un archivo CSV con las combinaciones de SKU, seller y stock, procesado de forma asíncrona, y la plataforma ofrece un informe con los errores encontrados. Esta opción es adecuada para actualizaciones completas del inventario y para sincronizaciones en masa con otros sistemas. La función está en fase open beta.
 * **En el Admin, mediante una plantilla:** utilizando la plantilla de _stock_ generada pela plataforma VTEX. Debes exportar la plantilla y luego importarla cuando esté completada. Esta opción permite actualizar los datos de forma masiva. Obtén más información en el artículo [Importar y exportar plantilla de stock](/es/docs/tutorials/importando-y-exportando-plantilla-de-stock).
 * **En el Admin, manualmente:** actualizando manualmente un SKU a la vez, según las instrucciones a continuación.
 
