@@ -20924,6 +20924,21 @@
                   "origin": "",
                   "type": "markdown",
                   "children": []
+                },
+                {
+                  "name": {
+                    "en": "Configuring SEO via CMS",
+                    "es": "Configurar SEO vía CMS",
+                    "pt": "Configurar SEO via CMS"
+                  },
+                  "slug": {
+                    "en": "cms-configuring-seo",
+                    "es": "cms-configurar-seo",
+                    "pt": "cms-configurando-seo"
+                  },
+                  "origin": "",
+                  "type": "markdown",
+                  "children": []
                 }
               ]
             },
