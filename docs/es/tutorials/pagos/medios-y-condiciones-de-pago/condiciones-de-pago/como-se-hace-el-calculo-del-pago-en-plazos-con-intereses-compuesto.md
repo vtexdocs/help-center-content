@@ -3,7 +3,7 @@ title: '¿Cómo se hace el cálculo del pago en plazos con interés compuesto?'
 id: frequentlyAskedQuestions_4758
 status: PUBLISHED
 createdAt: 2019-01-24T20:46:01.816Z
-updatedAt: 2021-03-30T14:40:30.092Z
+updatedAt: 2026-12-04T17:31:00.000Z
 publishedAt: 2020-09-16T18:58:19.340Z
 firstPublishedAt: 2019-01-24T22:15:15.153Z
 contentType: tutorial
