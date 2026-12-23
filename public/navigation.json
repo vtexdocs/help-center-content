@@ -49830,12 +49830,12 @@
             {
               "name": {
                 "en": "When deleting routes from the routes.json file they are not deleted from the UI",
-                "es": "Al eliminar rutas del archivo routes.json, estas no se eliminan de la interfaz de usuario.",
-                "pt": "Ao excluir rotas do arquivo routes.json, elas não são excluídas da interface do usuário."
+                "es": "Al eliminar rutas del archivo routes.json, no se eliminan de la interfaz de usuario.",
+                "pt": "Ao excluir rotas do arquivo routes.json, elas não são excluídas da interface do usuário"
               },
               "slug": {
                 "en": "when-deleting-routes-from-the-routesjson-file-they-are-not-deleted-from-the-ui",
-                "es": "al-eliminar-rutas-del-archivo-routesjson-estas-no-se-eliminan-de-la-interfaz-de-usuario",
+                "es": "al-eliminar-rutas-del-archivo-routesjson-no-se-eliminan-de-la-interfaz-de-usuario",
                 "pt": "ao-excluir-rotas-do-arquivo-routesjson-elas-nao-sao-excluidas-da-interface-do-usuario"
               },
               "origin": "",
