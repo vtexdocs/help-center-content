@@ -17,6 +17,8 @@ subcategoryId: 6XAvmMxp7yyY06ewYMuggs
 
 The Checkout customizations covered in this article are made using the Checkout UI Custom app. Before configuring it in your app, check if the app is installed in your store or install it as explained in the[ Checkout UI Custom](https://developers.vtex.com/docs/apps/vtex.checkout-ui-custom) article.
 
+>⚠️ The Checkout UI Custom app is deprecated, and VTEX no longer supports or updates it. Don't use it for new Checkout UI customizations. Use the [Checkout UI Settings app](https://developers.vtex.com/docs/guides/vtex-checkout-ui-settings) or the [VTEX Admin](https://developers.vtex.com/docs/guides/checkout-customization-guide#customizing-checkout-ui-vtex-admin) instead. For more information, see [VTEX IO deprecated apps](https://developers.vtex.com/docs/guides/vtex-io-deprecated-apps).
+
 ## Customizing the Checkout
 
 In the VTEX Admin, go to **Store Settings > Storefront > Checkout UI Custom** or type **Checkout UI Custom** in the search bar at the top of the page.
